@@ -11,10 +11,21 @@
   "tint": "#F2F6FF",
   "onAccent": "#FFFFFF"
  },
- "packCount": 10,
- "questionCount": 19376,
- "subjectCount": 72,
+ "packCount": 12,
+ "questionCount": 24506,
+ "subjectCount": 109,
  "packs": [
+  {
+   "file": "packs/de-jagdschein-2026_pack.json",
+   "appSlug": "de-jagdschein-2026",
+   "title": "독일 수렵면허 Jagdschein (Jägerprüfung)",
+   "questionCount": 2968,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 5002471,
+   "sha256": "a52f19e88bbe3576f99ca990655c73ea50c0472d59da3feca39d9a7a4ac36c51",
+   "sourceType": "consolidated"
+  },
   {
    "file": "packs/eu-de-tax-wp-ihk-pro_pack.json",
    "appSlug": "eu-de-tax-wp-ihk-pro",
@@ -24,6 +35,28 @@
    "choiceCount": 4,
    "bytes": 2454560,
    "sha256": "77ef51dc3d9d045066e4d585d0698c1ffeb464ffe2c438d853a5be5961bdf8c7",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/nlcbrtheorie_pack.json",
+   "appSlug": "nlcbrtheorie",
+   "title": "CBR Theorie-examen B 2026",
+   "questionCount": 2165,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 4439527,
+   "sha256": "6f5389e8566deed68ace0393c03953fb3ea5aa9908db171aab77fc35e92150e5",
+   "sourceType": "exam_standard"
+  },
+  {
+   "file": "packs/18-ttalki-es-testdgt_pack.json",
+   "appSlug": "18-ttalki-es-testdgt",
+   "title": "스페인 운전면허(DGT) 이론",
+   "questionCount": 2100,
+   "subjects": 1,
+   "choiceCount": 3,
+   "bytes": 934643,
+   "sha256": "3eb08564d5f0cf0d72728e2baed54a21d231b60c302e2ae24eb6d85f29530d56",
    "sourceType": "consolidated"
   },
   {
@@ -38,36 +71,25 @@
    "sourceType": "consolidated"
   },
   {
-   "file": "packs/ch-autotheorie-2026_pack.json",
-   "appSlug": "ch-autotheorie-2026",
-   "title": "스위스 운전면허(Auto-Theorie)",
-   "questionCount": 2100,
-   "subjects": 1,
+   "file": "packs/de-angelschein-2026_pack.json",
+   "appSlug": "de-angelschein-2026",
+   "title": "독일 낚시면허 Angelschein (Fischerprüfung)",
+   "questionCount": 2097,
+   "subjects": 5,
    "choiceCount": 4,
-   "bytes": 1154813,
-   "sha256": "c9edd7b9c82dd0776305224c1bac58acbcdd25b9f3dd49af37a80956077ab59a",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/18-ttalki-es-testdgt_pack.json",
-   "appSlug": "18-ttalki-es-testdgt",
-   "title": "스페인 운전면허(DGT) 이론",
-   "questionCount": 2100,
-   "subjects": 1,
-   "choiceCount": 3,
-   "bytes": 934643,
-   "sha256": "3eb08564d5f0cf0d72728e2baed54a21d231b60c302e2ae24eb6d85f29530d56",
+   "bytes": 3391900,
+   "sha256": "4c7b8cb55351c8ac31f69c9bc281d624dda785127e7efea52dd2520d40e20ed8",
    "sourceType": "consolidated"
   },
   {
    "file": "packs/uk-driving-theory-2026_pack.json",
    "appSlug": "uk-driving-theory-2026",
-   "title": "영국 운전면허 이론(DVSA)",
+   "title": "영국 운전면허 이론 DVSA 2026",
    "questionCount": 2078,
-   "subjects": 1,
+   "subjects": 12,
    "choiceCount": 4,
-   "bytes": 1446261,
-   "sha256": "7bd2627ee357dd98b4046949d1a1f352eef0ab322501c570a36264b4194ba419",
+   "bytes": 3205806,
+   "sha256": "721bc3ef3bca9e6d865ac9ae97ad237915a97aff8d74fd270afde73ebca6c6ac",
    "sourceType": "consolidated"
   },
   {
@@ -82,14 +104,14 @@
    "sourceType": "consolidated"
   },
   {
-   "file": "packs/life-in-uk-2026_pack.json",
-   "appSlug": "life-in-uk-2026",
-   "title": "영국 Life in the UK 영주권 시험",
+   "file": "packs/uk-lifeinuk-2026_pack.json",
+   "appSlug": "uk-lifeinuk-2026",
+   "title": "영국 Life in the UK 2026 — 영주권·시민권 시험",
    "questionCount": 2009,
-   "subjects": 1,
+   "subjects": 10,
    "choiceCount": 4,
-   "bytes": 1351210,
-   "sha256": "d6fa4d8d9b2e378e86840648a7971b5ef2268560a6a7119d8f22f4c2351f863d",
+   "bytes": 2787407,
+   "sha256": "55a0359d8b4b87cbdb84b252d6387b552b8e107d0de1d034615f4ede00f8614e",
    "sourceType": "consolidated"
   },
   {
@@ -126,5 +148,6 @@
    "sourceType": "consolidated"
   }
  ],
- "updatedAt": "2026-12-10T11:28:09+09:00"
+ "updatedAt": "2026-12-11T05:50:59+09:00",
+ "bundleVersion": "1.3.0"
 }
