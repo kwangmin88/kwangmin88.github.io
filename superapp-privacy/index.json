@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-10",
+  "developer": "Lord Durius",
+  "legalEntity": "주식회사 워크인비전",
+  "contactEmail": "km46170008@gmail.com",
+  "baseUrl": "https://kwangmin88.github.io/superapp-privacy/",
+  "apps": [
+    {
+      "slug": "jagyeok-jeongseok",
+      "appNameKo": "자격의 정석",
+      "appNameEn": "Jagyeok Jeongseok",
+      "packageId": "kr.workinvision.superapp.jagyeok",
+      "privacyUrl": "https://kwangmin88.github.io/superapp-privacy/jagyeok-jeongseok/"
+    },
+    {
+      "slug": "gongsi-jeongseok",
+      "appNameKo": "공시의 정석",
+      "appNameEn": "Gongsi Jeongseok",
+      "packageId": "kr.workinvision.superapp.gongsi",
+      "privacyUrl": "https://kwangmin88.github.io/superapp-privacy/gongsi-jeongseok/"
+    },
+    {
+      "slug": "suneung-jeongseok",
+      "appNameKo": "수능·논술의 정석",
+      "appNameEn": "Suneung & Nonsul Jeongseok",
+      "packageId": "kr.workinvision.superapp.suneung",
+      "privacyUrl": "https://kwangmin88.github.io/superapp-privacy/suneung-jeongseok/"
+    },
+    {
+      "slug": "certatlas-us",
+      "appNameKo": "CertAtlas US",
+      "appNameEn": "CertAtlas US",
+      "packageId": "kr.workinvision.superapp.certatlas",
+      "privacyUrl": "https://kwangmin88.github.io/superapp-privacy/certatlas-us/"
+    },
+    {
+      "slug": "exampass-asia",
+      "appNameKo": "ExamPass Asia",
+      "appNameEn": "ExamPass Asia",
+      "packageId": "kr.workinvision.superapp.exampass",
+      "privacyUrl": "https://kwangmin88.github.io/superapp-privacy/exampass-asia/"
+    },
+    {
+      "slug": "eurocert-master",
+      "appNameKo": "EuroCert Master",
+      "appNameEn": "EuroCert Master",
+      "packageId": "kr.workinvision.superapp.eurocert",
+      "privacyUrl": "https://kwangmin88.github.io/superapp-privacy/eurocert-master/"
+    },
+    {
+      "slug": "globalpass",
+      "appNameKo": "GlobalPass",
+      "appNameEn": "GlobalPass",
+      "packageId": "kr.workinvision.superapp.globalpass",
+      "privacyUrl": "https://kwangmin88.github.io/superapp-privacy/globalpass/"
+    },
+    {
+      "slug": "techcert-pro",
+      "appNameKo": "TechCert Pro",
+      "appNameEn": "TechCert Pro",
+      "packageId": "kr.workinvision.superapp.techcert",
+      "privacyUrl": "https://kwangmin88.github.io/superapp-privacy/techcert-pro/"
+    },
+    {
+      "slug": "linguapass-global",
+      "appNameKo": "LinguaPass Global",
+      "appNameEn": "LinguaPass Global",
+      "packageId": "kr.workinvision.superapp.linguapass",
+      "privacyUrl": "https://kwangmin88.github.io/superapp-privacy/linguapass-global/"
+    }
+  ]
+}
