@@ -11,10 +11,87 @@
   "tint": "#F2F6FF",
   "onAccent": "#FFFFFF"
  },
- "packCount": 5,
- "questionCount": 2321,
- "subjectCount": 23,
+ "packCount": 12,
+ "questionCount": 17621,
+ "subjectCount": 82,
  "packs": [
+  {
+   "file": "packs/gongsi-9grade-common-2026_pack.json",
+   "appSlug": "gongsi-9grade-common-2026",
+   "title": "공시의 정석 · 국가·지방직 9·7급 공통·행정",
+   "questionCount": 2200,
+   "subjects": 15,
+   "choiceCount": 4,
+   "bytes": 1614293,
+   "sha256": "fde2f9687027f81bce74289e9db935071362f176529ebb099e30e2a28938c57b",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/gongsi-correction-labor-2026_pack.json",
+   "appSlug": "gongsi-correction-labor-2026",
+   "title": "공시의 정석 · 교정·보호·고용노동·사회복지직",
+   "questionCount": 2200,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 1596415,
+   "sha256": "187deeaa4d3e0851cacca76731ffc2f732b1c7cb37ce1fb81a5f32d0a02a6f40",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/gongsi-edu-health-2026_pack.json",
+   "appSlug": "gongsi-edu-health-2026",
+   "title": "공시의 정석 · 교육행정·사서·보건직 마스터",
+   "questionCount": 2200,
+   "subjects": 9,
+   "choiceCount": 4,
+   "bytes": 1764797,
+   "sha256": "c5fbbfd7bc10f2cf73f369efcafbde1534cae4a4e5f8e2a75a49f2488e1372c1",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/gongsi-postal-court-2026_pack.json",
+   "appSlug": "gongsi-postal-court-2026",
+   "title": "공시의 정석 · 계리직·법원직·국회직 마스터",
+   "questionCount": 2200,
+   "subjects": 7,
+   "choiceCount": 4,
+   "bytes": 1573835,
+   "sha256": "81a19e0a5f3117adc093af26c783e0c60b4e5c7473b90ac4e4cf996dd19d9632",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/gongsi-tax-customs-2026_pack.json",
+   "appSlug": "gongsi-tax-customs-2026",
+   "title": "공시의 정석 · 세무·관세·회계직 마스터",
+   "questionCount": 2200,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 1750202,
+   "sha256": "4898fd181293752b8987d7e83674562d50f75a74c8051b8a4b47874c7bc91f85",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/gongsi-tech-civil-2026_pack.json",
+   "appSlug": "gongsi-tech-civil-2026",
+   "title": "공시의 정석 · 기술직(전산·토목·건축·전기) 마스터",
+   "questionCount": 2200,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 1437583,
+   "sha256": "bbc677a20386f6bbf2af823fa756445a32dde41510d93199b303c61f8dff7a75",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/psatpass_pack.json",
+   "appSlug": "psatpass",
+   "title": "PSAT 공직적격성평가 마스터",
+   "questionCount": 2100,
+   "subjects": 7,
+   "choiceCount": 5,
+   "bytes": 3181977,
+   "sha256": "dc5305b2128cdc364837f204d1cfa69f86c95d9d174dcb8db3986d734e577c71",
+   "sourceType": "official_curriculum"
+  },
   {
    "file": "packs/ncs-json_pack.json",
    "appSlug": "ncs-json",
@@ -71,5 +148,6 @@
    "sourceType": "authored_seed"
   }
  ],
- "updatedAt": "2026-12-10T11:28:05+09:00"
+ "updatedAt": "2026-12-11T05:50:59+09:00",
+ "bundleVersion": "1.3.0"
 }
