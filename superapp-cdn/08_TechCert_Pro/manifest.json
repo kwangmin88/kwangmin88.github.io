@@ -11,9 +11,9 @@
   "tint": "#F2F6FF",
   "onAccent": "#FFFFFF"
  },
- "packCount": 7,
- "questionCount": 18736,
- "subjectCount": 46,
+ "packCount": 9,
+ "questionCount": 22942,
+ "subjectCount": 126,
  "packs": [
   {
    "file": "packs/linux-infra-master-pro_pack.json",
@@ -91,7 +91,30 @@
    "bytes": 2009471,
    "sha256": "b0e02d8871f3ac76b8a4e6f653f53c57319b469994255ed0a2c4e627b67a9085",
    "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/global-cissp-cism-2026_pack.json",
+   "appSlug": "global-cissp-cism-2026",
+   "title": "국제 CISSP·CISM 정보보안",
+   "questionCount": 2106,
+   "subjects": 72,
+   "choiceCount": 4,
+   "bytes": 3927591,
+   "sha256": "1d7b9c73b9f21883096816655bb4523351df1262405fb83f37731ebce7b15f40",
+   "sourceType": "CISSP 2024-04-15 출제 개요(ISC2) · CISM 4개 직무 영역(ISACA) 및 NIST·ISO·OWASP 공개 표준"
+  },
+  {
+   "file": "packs/officeautocad_pack.json",
+   "appSlug": "officeautocad",
+   "title": "사무자동화산업기사 + 전산응용건축제도기능사 통합",
+   "questionCount": 2100,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 5574401,
+   "sha256": "9bfde28c282e191f613dfb3f2963c5b8bc14d97fe8b07ba8a38cb5af324fb43b",
+   "sourceType": "출제기준·표준 규격 기반 자체 제작(exam_equivalent)"
   }
  ],
- "updatedAt": "2026-12-10T11:28:11+09:00"
+ "updatedAt": "2026-12-11T05:50:59+09:00",
+ "bundleVersion": "1.3.0"
 }
