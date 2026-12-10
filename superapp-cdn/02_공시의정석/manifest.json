@@ -1,0 +1,75 @@
+{
+ "schemaVersion": "1.0.0",
+ "manifestType": "category_manifest",
+ "category": "02_공시의정석",
+ "displayName": "공시의 정석",
+ "designSystem": "SEED Design V3",
+ "accent": {
+  "main": "#1D4ED8",
+  "dark": "#1E40AF",
+  "soft": "#DBE6FE",
+  "tint": "#F2F6FF",
+  "onAccent": "#FFFFFF"
+ },
+ "packCount": 5,
+ "questionCount": 2321,
+ "subjectCount": 23,
+ "packs": [
+  {
+   "file": "packs/ncs-json_pack.json",
+   "appSlug": "ncs-json",
+   "title": "공기업 NCS 직업기초능력평가",
+   "questionCount": 2037,
+   "subjects": 10,
+   "choiceCount": 4,
+   "bytes": 2555959,
+   "sha256": "12e2b9cc9d50b66f7f84883e1743266a1566048910803ecf5db9591ec8e90454",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/app1-police_pack.json",
+   "appSlug": "app1-police",
+   "title": "경찰공무원 채용시험(순경·경위)",
+   "questionCount": 94,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 72718,
+   "sha256": "d97ea9ed5f8cf3db51db77367ef58cdb4f49982afa38db0917170fad0f82f7b4",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/app2-fire_pack.json",
+   "appSlug": "app2-fire",
+   "title": "소방공무원 채용시험",
+   "questionCount": 86,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 59609,
+   "sha256": "b2ad47e1b53a5a3f0fb939fa44bd78a95387b056704d5e0ec2f07b18e450c15f",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/app4-military-civil_pack.json",
+   "appSlug": "app4-military-civil",
+   "title": "군무원 채용시험",
+   "questionCount": 80,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 47858,
+   "sha256": "f6019037c2cbb64c581fab5498f4f019ab56761befd6a56168a8f703f548817d",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/gongsi-seed_pack.json",
+   "appSlug": "gongsi-seed",
+   "title": "공시 마스터팩(시드)",
+   "questionCount": 24,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 19381,
+   "sha256": "cdbf3a01c95eeeaa695b841f1edfd7b7145ace69c6c924065d0fb406892e86b5",
+   "sourceType": "authored_seed"
+  }
+ ],
+ "updatedAt": "2026-12-10T11:28:05+09:00"
+}

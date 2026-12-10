@@ -1,0 +1,251 @@
+{
+ "schemaVersion": "1.0.0",
+ "manifestType": "category_manifest",
+ "category": "04_CertAtlas_US",
+ "displayName": "CertAtlas US",
+ "designSystem": "SEED Design V3",
+ "accent": {
+  "main": "#1D4ED8",
+  "dark": "#1E40AF",
+  "soft": "#DBE6FE",
+  "tint": "#F2F6FF",
+  "onAccent": "#FFFFFF"
+ },
+ "packCount": 21,
+ "questionCount": 61227,
+ "subjectCount": 578,
+ "packs": [
+  {
+   "file": "packs/us-finra-series-pro_pack.json",
+   "appSlug": "us-finra-series-pro",
+   "title": "FINRA SIE · Series 7 · Series 66",
+   "questionCount": 7463,
+   "subjects": 23,
+   "choiceCount": 4,
+   "bytes": 5741315,
+   "sha256": "4c059425bf8a41da3a9ef21bbb94e4849187fd1f4215875e18413ae6a008c8f5",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/aicpa-2026_pack.json",
+   "appSlug": "aicpa-2026",
+   "title": "AICPA CPA Exam (FAR·AUD·REG·BEC)",
+   "questionCount": 5094,
+   "subjects": 12,
+   "choiceCount": 4,
+   "bytes": 4400182,
+   "sha256": "1ce727dd77afaac2de1159179b9fdb93d8da06d468ba5df2a1a85c29006e9c3a",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/us-hr-shrm-pro_pack.json",
+   "appSlug": "us-hr-shrm-pro",
+   "title": "SHRM · PHR 인사자격 마스터",
+   "questionCount": 3291,
+   "subjects": 20,
+   "choiceCount": 4,
+   "bytes": 2252156,
+   "sha256": "1a30beb168f35e758c5339b32cc3e6e2d6674b6ddcc05ab7d462460df19a9311",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/us-trades-hvac-nec-pro_pack.json",
+   "appSlug": "us-trades-hvac-nec-pro",
+   "title": "EPA 608 · NEC · HVAC 기술자격",
+   "questionCount": 3253,
+   "subjects": 17,
+   "choiceCount": 4,
+   "bytes": 1932508,
+   "sha256": "be6c694afbfb71902c896df4da554d8ae1f48974e525e8d8a85f056bcf9d7ef4",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/03-cbt-frm-pro_pack.json",
+   "appSlug": "03-cbt-frm-pro",
+   "title": "FRM 금융리스크 매니저",
+   "questionCount": 3236,
+   "subjects": 9,
+   "choiceCount": 4,
+   "bytes": 2010971,
+   "sha256": "a08e2685a89891461b778b075416e2df92f37056c2f0c71e83dc0c7b4938e1ae",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/us-ea-cma-pro_pack.json",
+   "appSlug": "us-ea-cma-pro",
+   "title": "IRS EA · CMA 세무·관리회계",
+   "questionCount": 3075,
+   "subjects": 25,
+   "choiceCount": 4,
+   "bytes": 1751564,
+   "sha256": "b9de7dd5003f4d406838843b8a2a0e89bfad56c772fb73cbcef2e564aaab3846",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/pmp-cbt-pro_pack.json",
+   "appSlug": "pmp-cbt-pro",
+   "title": "PMI PMP 프로젝트관리",
+   "questionCount": 3029,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 1925289,
+   "sha256": "d21bff3f3f47a541de76c20a51d546e588397c34403638315578c9b6df949aa2",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/06-nmls-safe-3021_pack.json",
+   "appSlug": "06-nmls-safe-3021",
+   "title": "NMLS SAFE MLO 모기지론",
+   "questionCount": 3021,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 2342340,
+   "sha256": "03fd8b3bb75d3b94a90406100c17a44be5e319de254b1ca62cf079e82afe93d4",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/04-cbt-nclex-rn-pro_pack.json",
+   "appSlug": "04-cbt-nclex-rn-pro",
+   "title": "NCLEX-RN 간호사 면허",
+   "questionCount": 3018,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 2235976,
+   "sha256": "c4561ed9844dbb69412db3445788ccae4c83055785ac63848529ace5f422759b",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/us-prop-mlo-pc-pro_pack.json",
+   "appSlug": "us-prop-mlo-pc-pro",
+   "title": "NMLS SAFE MLO · 손해보험(PC) 자격",
+   "questionCount": 3000,
+   "subjects": 18,
+   "choiceCount": 4,
+   "bytes": 1559023,
+   "sha256": "3bd94e97450ab2144cbf8e96d7896ab97ac64ad4364e3033e0eee4929005e50e",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/02-미국-inbde-치과_pack.json",
+   "appSlug": "02-미국-inbde-치과",
+   "title": "INBDE 미국 치과의사 면허",
+   "questionCount": 2302,
+   "subjects": 20,
+   "choiceCount": 4,
+   "bytes": 1960683,
+   "sha256": "83f6fa08fbba0f082eea611e5c4c454449b1e06abccad783648ed8216fd3af9b",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/otr-slp-2026_pack.json",
+   "appSlug": "otr-slp-2026",
+   "title": "미국 작업치료·언어재활(NBCOT·Praxis SLP)",
+   "questionCount": 2290,
+   "subjects": 7,
+   "choiceCount": 4,
+   "bytes": 4296071,
+   "sha256": "4f42b51f941770f6e4ee1db541f434d5b11f15c5d3ca3ed5df9dc4c45b8c5032",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/us-epa608-2026_pack.json",
+   "appSlug": "us-epa608-2026",
+   "title": "EPA Section 608 냉매취급",
+   "questionCount": 2268,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 1339243,
+   "sha256": "a17c9dc622791b37bd4f9a218c97b656c439e78e0ea530c7d673d846cc8fc61f",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/03-미국-navle-수의사_pack.json",
+   "appSlug": "03-미국-navle-수의사",
+   "title": "NAVLE 미국 수의사 면허",
+   "questionCount": 2160,
+   "subjects": 327,
+   "choiceCount": 4,
+   "bytes": 3276297,
+   "sha256": "b34b99aa4c851c4dceb54f154e4b8ef22bc0f0d8e050abf6e96742d4034cbb5a",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/us-asvab-2026_pack.json",
+   "appSlug": "us-asvab-2026",
+   "title": "ASVAB 미군 적성검사",
+   "questionCount": 2154,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 1060826,
+   "sha256": "77df6d66e6d241f4ef600666ca7a7e7df049dd7d4f0433fdf1d2b017ccc8bb20",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/cfa-2026_pack.json",
+   "appSlug": "cfa-2026",
+   "title": "CFA Level I·II·III",
+   "questionCount": 2143,
+   "subjects": 10,
+   "choiceCount": 4,
+   "bytes": 1306823,
+   "sha256": "8fa4d54263ebaf9c44e3e3072c5345dd34a7d53d56378b58ab72bf0232ad80d5",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/usmle-step1-2ck-2026_pack.json",
+   "appSlug": "usmle-step1-2ck-2026",
+   "title": "USMLE Step 1 · Step 2 CK",
+   "questionCount": 2134,
+   "subjects": 18,
+   "choiceCount": 4,
+   "bytes": 2213439,
+   "sha256": "22df0640f238f61799b88377069da8a10334fc26363f4a03807d7cc3e912c4f4",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/npte-2026_pack.json",
+   "appSlug": "npte-2026",
+   "title": "NPTE 미국 물리치료사 면허",
+   "questionCount": 2112,
+   "subjects": 14,
+   "choiceCount": 4,
+   "bytes": 2502886,
+   "sha256": "43838048fe4a38e003fccead69cc5deb3e2684f246f91845a5245cbcfbc86776",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/us-faa-part107-2026_pack.json",
+   "appSlug": "us-faa-part107-2026",
+   "title": "FAA Part 107 드론 자격",
+   "questionCount": 2097,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 1364996,
+   "sha256": "f9cace5fb719c32231f4614a28e1369f99e3c3c40642c7408a48bcf3c27ceb13",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/arrt-ardms-2026_pack.json",
+   "appSlug": "arrt-ardms-2026",
+   "title": "ARRT · ARDMS 방사선·초음파",
+   "questionCount": 2080,
+   "subjects": 17,
+   "choiceCount": 4,
+   "bytes": 1207837,
+   "sha256": "c52a416b353c56c0be4b085f8fde58ba0c083b536a3580825f9e04c1504063d8",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/us-real-estate-2026_pack.json",
+   "appSlug": "us-real-estate-2026",
+   "title": "미국 부동산 중개(Salesperson)",
+   "questionCount": 2007,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 1296551,
+   "sha256": "6977e02853301e516ac603cb455bf6f05aec447abe3e3b96116680dad6ee7b57",
+   "sourceType": "consolidated"
+  }
+ ],
+ "updatedAt": "2026-12-10T11:28:07+09:00"
+}

@@ -1,0 +1,31 @@
+{
+ "schemaVersion": "1.0.0",
+ "manifestType": "category_manifest",
+ "category": "03_수능논술의정석",
+ "displayName": "수능논술의 정석",
+ "designSystem": "SEED Design V3",
+ "accent": {
+  "main": "#1D4ED8",
+  "dark": "#1E40AF",
+  "soft": "#DBE6FE",
+  "tint": "#F2F6FF",
+  "onAccent": "#FFFFFF"
+ },
+ "packCount": 1,
+ "questionCount": 24,
+ "subjectCount": 3,
+ "packs": [
+  {
+   "file": "packs/suneung-seed_pack.json",
+   "appSlug": "suneung-seed",
+   "title": "수능 마스터팩(시드)",
+   "questionCount": 24,
+   "subjects": 3,
+   "choiceCount": 5,
+   "bytes": 19137,
+   "sha256": "b4163e1a4b4981a9270cd783d6b2a811e1e283ec7a4c4d90f9ae2ab0a17d7f88",
+   "sourceType": "authored_seed"
+  }
+ ],
+ "updatedAt": "2026-12-10T11:28:05+09:00"
+}
