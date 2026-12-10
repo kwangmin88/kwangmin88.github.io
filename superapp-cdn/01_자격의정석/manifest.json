@@ -11,53 +11,229 @@
   "tint": "#F2F6FF",
   "onAccent": "#FFFFFF"
  },
- "packCount": 49,
- "questionCount": 107341,
- "subjectCount": 381,
+ "packCount": 178,
+ "questionCount": 530923,
+ "subjectCount": 1042,
  "packs": [
+  {
+   "file": "packs/craneheavyopspass_pack.json",
+   "appSlug": "craneheavyopspass",
+   "title": "중장비양중패스",
+   "questionCount": 12165,
+   "subjects": 16,
+   "choiceCount": 4,
+   "bytes": 13057622,
+   "sha256": "1d1375e749a93ac5f021bf45aa09ac7ec3af9bcfc5ae1b96e6227af11a01819b",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/radioequippass_pack.json",
+   "appSlug": "radioequippass",
+   "title": "무선설비패스",
+   "questionCount": 9543,
+   "subjects": 13,
+   "choiceCount": 4,
+   "bytes": 11488876,
+   "sha256": "57e5061a9038cf7ea8d7ec4165808d3f431f44c61513657fe161901abb18edd9",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/aidstonavpass_pack.json",
+   "appSlug": "aidstonavpass",
+   "title": "항로표지패스",
+   "questionCount": 8095,
+   "subjects": 11,
+   "choiceCount": 4,
+   "bytes": 9468235,
+   "sha256": "99cd71d0005c092cb14f470d688723e4bb269a5e0c454f108390f75b984aeb70",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/pianotuningpass_pack.json",
+   "appSlug": "pianotuningpass",
+   "title": "피아노조율패스",
+   "questionCount": 7044,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 7679846,
+   "sha256": "6da2e408eaf9b91ea59c49883bb3acb9fff2ccb9cf311bf456a8ce49e06b3346",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/earthmovingopspass_pack.json",
+   "appSlug": "earthmovingopspass",
+   "title": "건설기계토공패스",
+   "questionCount": 6943,
+   "subjects": 15,
+   "choiceCount": 4,
+   "bytes": 7747112,
+   "sha256": "d6b98c5a1bce39571677e428f07f9a7010766d84c7cc01810338277fff99b268",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/minesafetypass_pack.json",
+   "appSlug": "minesafetypass",
+   "title": "광산보안패스",
+   "questionCount": 6732,
+   "subjects": 9,
+   "choiceCount": 4,
+   "bytes": 7504241,
+   "sha256": "1ff316b2d7421acc7b451458002457398d6b2aecd15537fdf7ce071576374b8e",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/forestseedpass_pack.json",
+   "appSlug": "forestseedpass",
+   "title": "임업종묘패스",
+   "questionCount": 6318,
+   "subjects": 7,
+   "choiceCount": 4,
+   "bytes": 6757769,
+   "sha256": "dcd1edaed0df68bf1f0b35d6517b8087bf36c15513913626901dc312dd3edfaf",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/lifeguardpass_pack.json",
+   "appSlug": "lifeguardpass",
+   "title": "수상구조사패스",
+   "questionCount": 5683,
+   "subjects": 14,
+   "choiceCount": 4,
+   "bytes": 7593435,
+   "sha256": "3c854eb3199e27695967f06645260ece4573a5ccf98ca4695065de02a16fed00",
+   "sourceType": "official_curriculum"
+  },
   {
    "file": "packs/electro-tech-pro_pack.json",
    "appSlug": "electro-tech-pro",
    "title": "전기기사 · 전기산업기사 · 전기공사기사",
-   "questionCount": 5407,
+   "questionCount": 5405,
    "subjects": 5,
    "choiceCount": 4,
-   "bytes": 5213979,
-   "sha256": "ee783dcc70cbaeef0ce0c28176e36da2d1f933383f2821fc277bd5d142522178",
+   "bytes": 5212479,
+   "sha256": "38ee30a398b4c50f7d3b4c9ba95e227775f680f06ce83426d6018bcf739c20ab",
    "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/commlinepass_pack.json",
+   "appSlug": "commlinepass",
+   "title": "통신선로패스",
+   "questionCount": 5377,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 6300322,
+   "sha256": "7fff286e81213855cd165f1d6175e6768328bd14f251dc65e25029d3eae7412b",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/archcadpass_pack.json",
+   "appSlug": "archcadpass",
+   "title": "전산응용건축제도패스",
+   "questionCount": 5361,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 6117209,
+   "sha256": "ddb89224195c41a93c35679795a6f49c7785ced8e44eb5b058be2f072f6f50fb",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/foundrypass_pack.json",
    "appSlug": "foundrypass",
-   "title": "주조패스 — 주조기능사 3과목",
+   "title": "주조패스",
    "questionCount": 5322,
    "subjects": 7,
    "choiceCount": 4,
-   "bytes": 5833360,
-   "sha256": "f974a3a1370f71a91193d8b162ab7cb8fc3330a7a5bc5c4e627d829873b4849b",
-   "sourceType": "consolidated"
+   "bytes": 5837859,
+   "sha256": "043b72ec9d882429b4da7ce5f8015b8fbfbb77048f181f632ba09358c0418603",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/programmingcraftpass_pack.json",
+   "appSlug": "programmingcraftpass",
+   "title": "프로그래밍기능패스",
+   "questionCount": 5153,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 6106749,
+   "sha256": "98ba358fa9d4a6eb41386b05549390d0b0e38ac9448ee0b457d7e157a4619111",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/ironmakingpass_pack.json",
+   "appSlug": "ironmakingpass",
+   "title": "제선기능패스",
+   "questionCount": 5106,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 5318613,
+   "sha256": "7c46d94c0558ab99095579cd324305f30258195a7fd89fe7e3bde20d4fb9ba5f",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/furniturepass_pack.json",
+   "appSlug": "furniturepass",
+   "title": "가구제작패스",
+   "questionCount": 5062,
+   "subjects": 6,
+   "choiceCount": 4,
+   "bytes": 5168325,
+   "sha256": "4d8a72a22a81b4caf33c2f606a9242ba34d35d8c6806a526cfa9f0000eadf53f",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/foresthealingpass_pack.json",
+   "appSlug": "foresthealingpass",
+   "title": "산림치유지도사패스",
+   "questionCount": 5035,
+   "subjects": 8,
+   "choiceCount": 5,
+   "bytes": 6183461,
+   "sha256": "2bc641e37e43b3282554dd6de78dc592833c74df1296c43931e626b38ee47894",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/smartfactorypass_pack.json",
+   "appSlug": "smartfactorypass",
+   "title": "스마트공장패스",
+   "questionCount": 4929,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 6196320,
+   "sha256": "f697ad304427dbd61efbbcd719fef101089cfe2c042fb48b10d6596a51abbb36",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/industrial-safety-tech-pro_pack.json",
    "appSlug": "industrial-safety-tech-pro",
    "title": "산업안전기사 · 산업위생 · 위험물",
-   "questionCount": 4901,
+   "questionCount": 4900,
    "subjects": 5,
    "choiceCount": 4,
-   "bytes": 5129463,
-   "sha256": "c9283f077a85b4421cd8424d41a528e9101c6948c90c5ed8912d6d1e658df21e",
+   "bytes": 5128835,
+   "sha256": "f3f30f6fa36d77b40a3d93006654f9a9362af39032a818b246462864e5d84d0b",
    "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/smtequippass_pack.json",
+   "appSlug": "smtequippass",
+   "title": "표면실장장비패스",
+   "questionCount": 4898,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 5429433,
+   "sha256": "1f85d296a01a923d7bba477b6ec4c5dae7c42428ef446d146353bef1c179bf58",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/craneoppass_pack.json",
    "appSlug": "craneoppass",
-   "title": "크레인운전패스 — 타워크레인·천장크레인",
+   "title": "크레인운전패스",
    "questionCount": 4874,
    "subjects": 8,
    "choiceCount": 4,
-   "bytes": 5398441,
-   "sha256": "4c97d74419e9087abc60e665fb35a605cbde1d005bc97459c276713f5b4bc46e",
-   "sourceType": "consolidated"
+   "bytes": 5402964,
+   "sha256": "d42f264c4c2a362d3325a86cc60c69ca3b340cc3351df353e758e0e565785b0e",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/kisa-allinone-pro_pack.json",
@@ -71,6 +247,215 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/pufferculinarypass_pack.json",
+   "appSlug": "pufferculinarypass",
+   "title": "복어조리패스",
+   "questionCount": 4774,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 6191885,
+   "sha256": "37e9fd75ad4426b65ec251e1f45b4c8dd2bedbed7d447e55d7c2f97bb4731dc6",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/roadpavingpass_pack.json",
+   "appSlug": "roadpavingpass",
+   "title": "도로포장장비패스",
+   "questionCount": 4754,
+   "subjects": 10,
+   "choiceCount": 4,
+   "bytes": 4893158,
+   "sha256": "76eda4626e09c6e3db38ed307ec24d705d344dddb196f9e133e2edfe2b390620",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/steelmakingpass_pack.json",
+   "appSlug": "steelmakingpass",
+   "title": "제강압연패스",
+   "questionCount": 4537,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 4646511,
+   "sha256": "2cfbcb037c3dc35171ff926c894e92c4da8af887fa4e06b4d8aaf6ff6808eef2",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/hotelpropass_pack.json",
+   "appSlug": "hotelpropass",
+   "title": "호텔전문가패스",
+   "questionCount": 4432,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 4694340,
+   "sha256": "6e47915913b23cb70823d4c8cec50061726e930b371da8f1295b4e240ea07fe8",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/fishdiseasepass_pack.json",
+   "appSlug": "fishdiseasepass",
+   "title": "어병기사패스",
+   "questionCount": 4402,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 5985604,
+   "sha256": "e22dd6b7487e6f5ba53c73f2d9ca2cc3a765f38be02cc663255d58097b5a37e0",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/projectionpass_pack.json",
+   "appSlug": "projectionpass",
+   "title": "영사패스",
+   "questionCount": 4400,
+   "subjects": 7,
+   "choiceCount": 4,
+   "bytes": 4502874,
+   "sha256": "f6a2d6145d5e7932188cb2cf9531de2fa3f8792fb1939241816adcdff9625e08",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/forestproductspass_pack.json",
+   "appSlug": "forestproductspass",
+   "title": "임산가공패스",
+   "questionCount": 4274,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 4417669,
+   "sha256": "707242b4fe34c77c22bc1f8be2b5d51f750241f67b2f2a102e808e6b0a66d90d",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/agrisafetypass_pack.json",
+   "appSlug": "agrisafetypass",
+   "title": "농작업안전보건패스",
+   "questionCount": 4254,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 4950704,
+   "sha256": "22f30a3ba6c0622b06e74b9144cb6368cf2fc39448caabe414b65e66652a41c0",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/sheetmetalpass_pack.json",
+   "appSlug": "sheetmetalpass",
+   "title": "판금제관패스",
+   "questionCount": 4240,
+   "subjects": 7,
+   "choiceCount": 4,
+   "bytes": 4482934,
+   "sha256": "a1fc9789678ae2451cd252eeb9eddb20475b254d5198b671cb874c2d4649edf6",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/footwearpass_pack.json",
+   "appSlug": "footwearpass",
+   "title": "신발패스",
+   "questionCount": 4225,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 5061511,
+   "sha256": "da44415f51df730cc1f4a2954cec4e0003d75931ad6637e5112e09cad53b2b66",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/hanbokpass_pack.json",
+   "appSlug": "hanbokpass",
+   "title": "한복패스",
+   "questionCount": 4166,
+   "subjects": 2,
+   "choiceCount": 4,
+   "bytes": 5219167,
+   "sha256": "d177a91a2f6a8b7d5e64af2e19ecf7135b08b846a607c4c2c9fb268b796af95e",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/tailoringpass_pack.json",
+   "appSlug": "tailoringpass",
+   "title": "양복양장패스",
+   "questionCount": 4151,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 4725246,
+   "sha256": "43d519f5e92f0bbee88c73222d834b067d6bbdc846c048a87a1b4c8de40ed07b",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/aviationengpass_pack.json",
+   "appSlug": "aviationengpass",
+   "title": "항공기사패스",
+   "questionCount": 4110,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 4536582,
+   "sha256": "7d0ec5bcad6b2954668abec03f792385715834a570e6c6a3e0b16f2eca93d000",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/jewelrycraftpass_pack.json",
+   "appSlug": "jewelrycraftpass",
+   "title": "귀금속보석가공패스",
+   "questionCount": 4109,
+   "subjects": 7,
+   "choiceCount": 4,
+   "bytes": 4544253,
+   "sha256": "72b6f91f46583d0d972254ebfc8cb1cd69c4cecece6caad670607100ca4423c7",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/masterelectricpass_pack.json",
+   "appSlug": "masterelectricpass",
+   "title": "전기기능장패스",
+   "questionCount": 4035,
+   "subjects": 7,
+   "choiceCount": 4,
+   "bytes": 5389043,
+   "sha256": "73119126b991ce45b390578e3eea65a9e53c16afa2afef24320b36d9a02c15bc",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/kr-drone-gyeongbi-2026_pack.json",
+   "appSlug": "kr-drone-gyeongbi-2026",
+   "title": "한국 드론·경비지도사 기출 2026",
+   "questionCount": 3945,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 5080727,
+   "sha256": "32f928d6f12a5843458614820f21b29ccc90495aec820cc2cc095b24293aadd9",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/midwifepass_pack.json",
+   "appSlug": "midwifepass",
+   "title": "조산사국시패스",
+   "questionCount": 3868,
+   "subjects": 4,
+   "choiceCount": 5,
+   "bytes": 4657156,
+   "sha256": "5f3fb4c19a43835b2bc4928e560468336d29f43f2f3b0f366489c922c7641ce7",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/mastermachiningpass_pack.json",
+   "appSlug": "mastermachiningpass",
+   "title": "기계가공기능장패스",
+   "questionCount": 3820,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 4569497,
+   "sha256": "9e1ef5cf94e30aa490ff33d4fe15b958b7a36c3449c4d7036f5534bafcca91b5",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/semilayoutpass_pack.json",
+   "appSlug": "semilayoutpass",
+   "title": "반도체레이아웃패스",
+   "questionCount": 3751,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 4140295,
+   "sha256": "ee38f6e669562c82fa10c9653bb220b13b71b15aaff5b13af74590ceefb8ee69",
+   "sourceType": "official_curriculum"
+  },
+  {
    "file": "packs/kr-history-pro_pack.json",
    "appSlug": "kr-history-pro",
    "title": "한국사능력검정시험",
@@ -80,6 +465,50 @@
    "bytes": 3673699,
    "sha256": "2eb839148dcef481dcfade8e4bb5a211063ec016d6dccfaba08aedc91ba6aea1",
    "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/concretepass_pack.json",
+   "appSlug": "concretepass",
+   "title": "콘크리트기능패스",
+   "questionCount": 3704,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 4003312,
+   "sha256": "be3c138c1e931e60d34068964020308fda2ee34edfde6fe052a6152bfe4036e4",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/mechcadpass_pack.json",
+   "appSlug": "mechcadpass",
+   "title": "전산응용기계제도패스",
+   "questionCount": 3606,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 3875843,
+   "sha256": "ef57f971db13c99163432cecc64484249c298bec188c1187a159e7764de13f99",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/oceansurveypass_pack.json",
+   "appSlug": "oceansurveypass",
+   "title": "해양조사패스",
+   "questionCount": 3573,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 4029703,
+   "sha256": "5780ad5dbc8ac90953e9e671bcecc8a1444497568dbc51d98d864177b078c553",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/productmodelingpass_pack.json",
+   "appSlug": "productmodelingpass",
+   "title": "제품응용모델링패스",
+   "questionCount": 3534,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 4226149,
+   "sha256": "6baf1b6bdb4b7b4547f7218551ce0ba5032706ee713936a94e5eb665ae228b93",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/24-딸기-드론조종자-경비지도사_pack.json",
@@ -93,15 +522,48 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/masterbeautypass_pack.json",
+   "appSlug": "masterbeautypass",
+   "title": "미용장패스",
+   "questionCount": 3428,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 4337226,
+   "sha256": "cb356098a560377c299318cfb3cc21af1749d078e66d151a674f9bc914dfc8cc",
+   "sourceType": "official_curriculum"
+  },
+  {
    "file": "packs/heattreatmentpass_pack.json",
    "appSlug": "heattreatmentpass",
-   "title": "열처리패스 — 열처리기능사",
-   "questionCount": 3377,
+   "title": "열처리패스",
+   "questionCount": 3420,
    "subjects": 3,
    "choiceCount": 4,
-   "bytes": 3833863,
-   "sha256": "eeb9b290ce64583bbf30aa43ef188f57f484cc7de320b984b0cb21e3d4789d98",
-   "sourceType": "consolidated"
+   "bytes": 3872387,
+   "sha256": "37007c68e4c2cf16735360386c78a27fec6a07b40e237437c871b402b338f7fb",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/livestockaipass_pack.json",
+   "appSlug": "livestockaipass",
+   "title": "가축인공수정사패스",
+   "questionCount": 3412,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 3828867,
+   "sha256": "cd06b83982e3972a75af67807c56e4361c8100d70cb3e05f7cdf2f68f7fce056",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/masterbarberpass_pack.json",
+   "appSlug": "masterbarberpass",
+   "title": "이용장패스",
+   "questionCount": 3402,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 4196632,
+   "sha256": "43d1575dda2941339409ab1733b969bef3377c64af3db4c62fde50f7974e605a",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/02-oa실무인기3종-cbt_pack.json",
@@ -115,6 +577,17 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/ecadpass_pack.json",
+   "appSlug": "ecadpass",
+   "title": "전자캐드패스",
+   "questionCount": 3353,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 3793703,
+   "sha256": "28b55921db66bb12fe0809e09bf3f675b31a95209a8839e2382dbea2451f220c",
+   "sourceType": "official_curriculum"
+  },
+  {
    "file": "packs/05-인기생활창업3종-cbt_pack.json",
    "appSlug": "05-인기생활창업3종-cbt",
    "title": "생활·창업 인기 자격 3종",
@@ -124,6 +597,17 @@
    "bytes": 2252812,
    "sha256": "e1d6c2ffc198dd1075e5e8b5a2d40c2b815d4a08c575e6b04a09bf0d85f5fdb2",
    "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/forgingpass_pack.json",
+   "appSlug": "forgingpass",
+   "title": "단조기능패스",
+   "questionCount": 3320,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3379729,
+   "sha256": "2e42009619fd1836c731d12e512852051e87270943ab44220931e964e9eaf79b",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/k-chef-hansik-pro_pack.json",
@@ -139,13 +623,13 @@
   {
    "file": "packs/pneumaticspass_pack.json",
    "appSlug": "pneumaticspass",
-   "title": "공유압패스 — 공유압기능사",
+   "title": "공유압패스",
    "questionCount": 3263,
    "subjects": 3,
    "choiceCount": 4,
-   "bytes": 3539608,
-   "sha256": "4763b226470f4866e01810f59a0895b44b5ac8a663e84a13261160235b48fa04",
-   "sourceType": "consolidated"
+   "bytes": 3539712,
+   "sha256": "99738b1fe2d436a8832c77a37dfe0889cf89385100dcb6fa5f7a5efe9b2196e0",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/psych-app-2026_pack.json",
@@ -159,15 +643,92 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/careworkerpass_pack.json",
+   "appSlug": "careworkerpass",
+   "title": "요양보호사패스",
+   "questionCount": 3188,
+   "subjects": 5,
+   "choiceCount": 5,
+   "bytes": 4048759,
+   "sha256": "91c258677e17679838d5f84ab5cd944e5fae39d9ee5a391accda781a123b51f8",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/masterplumbingpass_pack.json",
+   "appSlug": "masterplumbingpass",
+   "title": "배관기능장패스",
+   "questionCount": 3186,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 4065714,
+   "sha256": "3492727c1fbb3c432e9c7f902d53783f76ba13a28c1f9e7fe1891075f6e44438",
+   "sourceType": "official_curriculum"
+  },
+  {
    "file": "packs/cammachiningpass_pack.json",
    "appSlug": "cammachiningpass",
-   "title": "컴퓨터응용가공패스 — CAM·CNC",
+   "title": "컴퓨터응용가공패스",
    "questionCount": 3175,
    "subjects": 3,
    "choiceCount": 4,
-   "bytes": 3725917,
-   "sha256": "c3afdb094563b5883a7679de1fb3f9946aac82ef819fe5d1173e47a7fd3b4f01",
-   "sourceType": "consolidated"
+   "bytes": 3729224,
+   "sha256": "2ad74177cb58067d300b9a6a247dea37b64b4809aa55e6a187f6d28f5202337f",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/oceanengpass_pack.json",
+   "appSlug": "oceanengpass",
+   "title": "해양공학패스",
+   "questionCount": 3166,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 3501191,
+   "sha256": "c26ded16609d10e81b3e8f4833fea7852fd3230e4d3d132a334c5cef3011c79e",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/mastercommpass_pack.json",
+   "appSlug": "mastercommpass",
+   "title": "통신설비기능장패스",
+   "questionCount": 3139,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 3793119,
+   "sha256": "3f391d34cfb358cb898ab49e0b2de80047c8a56cc1cd5b6dec3c2194686122fc",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/commdevicepass_pack.json",
+   "appSlug": "commdevicepass",
+   "title": "통신기기패스",
+   "questionCount": 3116,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3669723,
+   "sha256": "276c5c02845d8373cb2edf3523d935119b71a947c937a86ec30562e8bb76e4e1",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/furnacepass_pack.json",
+   "appSlug": "furnacepass",
+   "title": "축로패스",
+   "questionCount": 3114,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3155109,
+   "sha256": "0eb2b6ff98ec87b2cecdd998009c7cec6f319f4862e7fbe9099b197c845d3ccb",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/laundrypass_pack.json",
+   "appSlug": "laundrypass",
+   "title": "세탁패스",
+   "questionCount": 3100,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 3403156,
+   "sha256": "1adc2a2a84535a723abcf1a5af6a37564214ef28a204be3f912b2c71b72884a7",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/03-welfare-survey_pack.json",
@@ -192,6 +753,83 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/precisionchempass_pack.json",
+   "appSlug": "precisionchempass",
+   "title": "정밀화학패스",
+   "questionCount": 3048,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3530282,
+   "sha256": "0d29054a88aa1fed5a51d2dc4499e20309ee401ea6306f56bb403ffea79d2393",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/autoequippass_pack.json",
+   "appSlug": "autoequippass",
+   "title": "자동화설비기능패스",
+   "questionCount": 3006,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 3582278,
+   "sha256": "9aded9e1f93c9d741fafbee425de6fab588ec9de6527bc749a9ae6a344cb79fc",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/civilcadpass_pack.json",
+   "appSlug": "civilcadpass",
+   "title": "전산응용토목제도패스",
+   "questionCount": 3006,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 3314252,
+   "sha256": "70d66e7ad0a8f6f5bdb397b227b6ed042353e594efb6556a01c20dbcdd7cd534",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/weatherappraiserpass_pack.json",
+   "appSlug": "weatherappraiserpass",
+   "title": "기상감정기사패스",
+   "questionCount": 2980,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 3583682,
+   "sha256": "75e250071d807317e946fc48bb5a53243fd8641acad48d0c8d58c5a6370407f4",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/fisherygearpass_pack.json",
+   "appSlug": "fisherygearpass",
+   "title": "어로산업기사패스",
+   "questionCount": 2977,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3722623,
+   "sha256": "6a9697579fde4f2ee31225e51756fa425e0bc0c2e8c01e28bb6166404bceea31",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/epublicationpass_pack.json",
+   "appSlug": "epublicationpass",
+   "title": "전자출판패스",
+   "questionCount": 2974,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 3269636,
+   "sha256": "6eee0d6df98955853cb25b8201b71b715ef97592f6f1987f9ce568d327a92d2e",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/masterelectronicspass_pack.json",
+   "appSlug": "masterelectronicspass",
+   "title": "전자기능장패스",
+   "questionCount": 2952,
+   "subjects": 6,
+   "choiceCount": 4,
+   "bytes": 3504597,
+   "sha256": "181869b5b89de8f3ffafe9b7c55aa4cd7524355f14d2fb21625ab3c1c43acd04",
+   "sourceType": "official_curriculum"
+  },
+  {
    "file": "packs/heavy-equip-pro_pack.json",
    "appSlug": "heavy-equip-pro",
    "title": "건설기계·굴착기 운전기능사",
@@ -201,6 +839,94 @@
    "bytes": 2655028,
    "sha256": "bb9d0a112d89493936d4e6fcb0356da7dcf3c25d651e460f0c647cd7aa23f9ec",
    "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/aviationindpass_pack.json",
+   "appSlug": "aviationindpass",
+   "title": "항공산업기사패스",
+   "questionCount": 2902,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3386655,
+   "sha256": "287c2f911295b653cf817454b44a79f030ead82524ed1afa6d0a915eaf08d79c",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/meatprocessingpass_pack.json",
+   "appSlug": "meatprocessingpass",
+   "title": "식육처리패스",
+   "questionCount": 2879,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 3181567,
+   "sha256": "741da9fc36e6861215ef3a907c4e2301148fa80a8aa016d3a5b12cbd69c31bbc",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/elevatorindpass_pack.json",
+   "appSlug": "elevatorindpass",
+   "title": "승강기산업기사패스",
+   "questionCount": 2878,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3296969,
+   "sha256": "9f46602ed41d4310a052d3f980178213ea7d1ae91de215d9a5ecf5369a991331",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/envcraftpass_pack.json",
+   "appSlug": "envcraftpass",
+   "title": "환경기능패스",
+   "questionCount": 2859,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3502558,
+   "sha256": "c993ec879d0c1be7e88fed07cd191455a063e4e58e63dba4b606a72bccf1b5c4",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/ceqmtechpass_pack.json",
+   "appSlug": "ceqmtechpass",
+   "title": "건설기계정비패스",
+   "questionCount": 2829,
+   "subjects": 2,
+   "choiceCount": 4,
+   "bytes": 3061733,
+   "sha256": "81663d1e37d3f7f944ba1f949772984e79e3961bef9fc167100ffb6bf26f8210",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/mastermetalpass_pack.json",
+   "appSlug": "mastermetalpass",
+   "title": "금속재료기능장패스",
+   "questionCount": 2829,
+   "subjects": 6,
+   "choiceCount": 4,
+   "bytes": 3260248,
+   "sha256": "7b8736fe6207d84b591d9d95f68b586ba350e0f02ed64b2d6f5d65fdec8fa244",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/masterweldingpass_pack.json",
+   "appSlug": "masterweldingpass",
+   "title": "용접기능장패스",
+   "questionCount": 2828,
+   "subjects": 6,
+   "choiceCount": 4,
+   "bytes": 3312153,
+   "sha256": "6dfbcde805a5f0e719aa0269619f7c4be5b3956aaacbc4ad67ccffd848d830e5",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/greenevpass_pack.json",
+   "appSlug": "greenevpass",
+   "title": "그린전동자동차패스",
+   "questionCount": 2776,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 3255605,
+   "sha256": "3746afec256e880475a1f7ccad0319ddae06dcb7428ab2da5d0740750bcc6b66",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/bigdata-analyst-pro_pack.json",
@@ -214,6 +940,105 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/mastergaspass_pack.json",
+   "appSlug": "mastergaspass",
+   "title": "가스기능장패스",
+   "questionCount": 2739,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3604960,
+   "sha256": "f0da8d3d1d1d64d1efb320c33164091ec0b1b504c1a29db166d043f970176050",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/masterwoodworkpass_pack.json",
+   "appSlug": "masterwoodworkpass",
+   "title": "건축목재시공기능장패스",
+   "questionCount": 2729,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3032865,
+   "sha256": "07f740358df28a95833e6c99a06acb63242b865fa68bc7c0d25f6bca9b2e5bce",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/railsafetymgrpass_pack.json",
+   "appSlug": "railsafetymgrpass",
+   "title": "철도교통안전관리자패스",
+   "questionCount": 2718,
+   "subjects": 12,
+   "choiceCount": 4,
+   "bytes": 3385098,
+   "sha256": "e3587eca1c1cd5931ff02a767f34806ffd34a4f446bcd1f084eedc0323c4fccd",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/plumbingpass_pack.json",
+   "appSlug": "plumbingpass",
+   "title": "배관기능패스",
+   "questionCount": 2690,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2954066,
+   "sha256": "2bdfc9de1b484561a2766d7179d1f44b2eabb9a2c9a03a78ada77f48115b4f9d",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/bioprocesspass_pack.json",
+   "appSlug": "bioprocesspass",
+   "title": "바이오공정패스",
+   "questionCount": 2666,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 3118198,
+   "sha256": "823b32a3abdbd297580b748c3cb2e82a4d598999b075381b743f3daa22a5cd94",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/cncmillingpass_pack.json",
+   "appSlug": "cncmillingpass",
+   "title": "컴퓨터응용밀링패스",
+   "questionCount": 2628,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2922473,
+   "sha256": "1fb18ef50064f8009e9866ed0efc4339c75b3e8f5793cb51ab1d0c4485b256d3",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/cnclathepass_pack.json",
+   "appSlug": "cnclathepass",
+   "title": "컴퓨터응용선반패스",
+   "questionCount": 2612,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2898421,
+   "sha256": "88c4d7f8aa9a371ad17243ba4c2eb614429cab030a5fefa024d0a0d85726a904",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/meatprocengpass_pack.json",
+   "appSlug": "meatprocengpass",
+   "title": "식육가공기사패스",
+   "questionCount": 2604,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 2916232,
+   "sha256": "667aa37fc1a49bf5234ae8d60e50da3952303f40b8952a5199e82cb1cdba2ed2",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/mechdesignindpass_pack.json",
+   "appSlug": "mechdesignindpass",
+   "title": "기계설계산업기사패스",
+   "questionCount": 2604,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 3116040,
+   "sha256": "bdf454b5e6bf5626b6cbc92c1cef1327bdf53f3a1011dbaeb2d85b91098c3b75",
+   "sourceType": "official_curriculum"
+  },
+  {
    "file": "packs/gongin-2026_pack.json",
    "appSlug": "gongin-2026",
    "title": "공인중개사 1·2차",
@@ -223,6 +1048,105 @@
    "bytes": 2397323,
    "sha256": "6d3abf6cfa748dcd880c358fdf99c134338b8c6c2bcdac2a7bd0bba6bb372f08",
    "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/medicalelecpass_pack.json",
+   "appSlug": "medicalelecpass",
+   "title": "의료전자기능패스",
+   "questionCount": 2549,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2605181,
+   "sha256": "3b5cf59c23610e125add86f1433af55e709b51486936f15fb59567dcd7cca48e",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/infoequippass_pack.json",
+   "appSlug": "infoequippass",
+   "title": "정보기기패스",
+   "questionCount": 2540,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 3125786,
+   "sha256": "d4e2dd03084bf8e37832c51764c6515e00efd9cbeda076a260ee3f9009fdd847",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/drillingrigpass_pack.json",
+   "appSlug": "drillingrigpass",
+   "title": "천공기운전패스",
+   "questionCount": 2527,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 2626293,
+   "sha256": "1455d605ac24a38207e244f864f7ecdd8ece37b857edcd0a864cb43420557ebc",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/potterycraftpass_pack.json",
+   "appSlug": "potterycraftpass",
+   "title": "도자공예패스",
+   "questionCount": 2526,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 2549416,
+   "sha256": "8cf56647da128f585c0fa09d30e6686445afb9292cdd5e88dbed22ce1894e81a",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/machiningassemblypass_pack.json",
+   "appSlug": "machiningassemblypass",
+   "title": "기계가공조립패스",
+   "questionCount": 2525,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 3187915,
+   "sha256": "11e82f5901737ac7910ea2438b8e123db85d686be7402ade8d4bddc0a50ee7e1",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/aircrafteleccraftpass_pack.json",
+   "appSlug": "aircrafteleccraftpass",
+   "title": "항공전기전자정비패스",
+   "questionCount": 2511,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2945783,
+   "sha256": "a602ea4c9beb612fd3b969c3586363d81f6f4af45a3c887ea347ae19878345bb",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/aircraftmaintcraftpass_pack.json",
+   "appSlug": "aircraftmaintcraftpass",
+   "title": "항공기정비기능패스",
+   "questionCount": 2511,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2950709,
+   "sha256": "e119a077b8bef9c74f20eeb10aa921e739f0cbb71d9bdc789b4da9e53d14198f",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/motorcyclemaintpass_pack.json",
+   "appSlug": "motorcyclemaintpass",
+   "title": "이륜자동차정비패스",
+   "questionCount": 2486,
+   "subjects": 7,
+   "choiceCount": 4,
+   "bytes": 3005064,
+   "sha256": "6ad7376f14a0751d507408a754fdf717d215db716165dc145470e90afbd955fd",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/jeonsansemu2026_pack.json",
+   "appSlug": "jeonsansemu2026",
+   "title": "전산세무·전산회계 2026",
+   "questionCount": 2480,
+   "subjects": 6,
+   "choiceCount": 4,
+   "bytes": 5908525,
+   "sha256": "0893261104a9d33a8a8a8d5246ca70a401a94ed005561614eb12c834708f3765",
+   "sourceType": "exam_standard"
   },
   {
    "file": "packs/사회복지사1급-15개년_pack.json",
@@ -236,6 +1160,72 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/domesticguidepass_pack.json",
+   "appSlug": "domesticguidepass",
+   "title": "국내여행안내패스",
+   "questionCount": 2449,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 2590849,
+   "sha256": "4be096f800653f7b9cebf2cff366e2c69a15cc1800f475b34923eacd8e1e0f39",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/foodprocessingpass_pack.json",
+   "appSlug": "foodprocessingpass",
+   "title": "식품가공기능패스",
+   "questionCount": 2415,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2609235,
+   "sha256": "b48cfe7de25f42d93729f245f8a2530873e45290aaaefad7cae69ad453b8153b",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/shiphullpass_pack.json",
+   "appSlug": "shiphullpass",
+   "title": "선체건조패스",
+   "questionCount": 2409,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2603402,
+   "sha256": "6f859776858aae3bdfbd39002e38d86b0c3a4b0c4e87b8d8cfb2a4a6aa2165df",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/krsports2026_pack.json",
+   "appSlug": "krsports2026",
+   "title": "한국 생활스포츠지도사 2급 · 건강운동관리사 2026",
+   "questionCount": 2373,
+   "subjects": 18,
+   "choiceCount": 4,
+   "bytes": 4137485,
+   "sha256": "4352c5e0ed30eef5e36888771ccba9d393fe9fd22e504dae681b171c298fea13",
+   "sourceType": "exam_standard"
+  },
+  {
+   "file": "packs/sanupanjeon2026_pack.json",
+   "appSlug": "sanupanjeon2026",
+   "title": "산업안전기사 필기 2026",
+   "questionCount": 2360,
+   "subjects": 6,
+   "choiceCount": 4,
+   "bytes": 6002576,
+   "sha256": "01beadb7eda3e50a4634f7406a427cdf31ebdfec23a9b3cae7bffd420314eec8",
+   "sourceType": "exam_standard"
+  },
+  {
+   "file": "packs/oceanresourcespass_pack.json",
+   "appSlug": "oceanresourcespass",
+   "title": "해양자원개발패스",
+   "questionCount": 2322,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 2661230,
+   "sha256": "79b8491b1007d6ef9a7ab61e2316a6d212c69ff07cb46a7f9a433b20f2515aec",
+   "sourceType": "official_curriculum"
+  },
+  {
    "file": "packs/semusa-2026_pack.json",
    "appSlug": "semusa-2026",
    "title": "세무사 1차",
@@ -247,6 +1237,17 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/fisheryprodpass_pack.json",
+   "appSlug": "fisheryprodpass",
+   "title": "어업생산관리패스",
+   "questionCount": 2243,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 2528095,
+   "sha256": "490d322a0efe7bfd230f3b114e0f74105eeb37e5d1fba480e644d0c1dcd9f083",
+   "sourceType": "official_curriculum"
+  },
+  {
    "file": "packs/mechdesign-json_pack.json",
    "appSlug": "mechdesign-json",
    "title": "기계설계·일반기계 기사",
@@ -256,6 +1257,28 @@
    "bytes": 2891294,
    "sha256": "e146b00f5a3100e0f6cf37e2d65c9237d0a6df335c80d26773872029b929a425",
    "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/beopmusa2026_pack.json",
+   "appSlug": "beopmusa2026",
+   "title": "법무사 1차 예상 2026",
+   "questionCount": 2215,
+   "subjects": 8,
+   "choiceCount": 4,
+   "bytes": 5617763,
+   "sha256": "eee4ce151e9af3d946a1fcc21420c2e8b75df9d235e1b6b0baf88642801b71cf",
+   "sourceType": "exam_standard"
+  },
+  {
+   "file": "packs/apparelpass_pack.json",
+   "appSlug": "apparelpass",
+   "title": "의류패스",
+   "questionCount": 2207,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 2248228,
+   "sha256": "ecd52944c24cb0407bd07b1443fe2897fa3a3427c12f7fc823e73d27bf5b67c1",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/energy-db_pack.json",
@@ -291,6 +1314,17 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/kr-driving-2026_pack.json",
+   "appSlug": "kr-driving-2026",
+   "title": "한국 도로교통공단 운전면허 필기",
+   "questionCount": 2136,
+   "subjects": 7,
+   "choiceCount": 4,
+   "bytes": 4041336,
+   "sha256": "3a2cf146c6559e60fb06a32c8483e1044e9184dbd24e07e01ac97ea000f7fb37",
+   "sourceType": "도로교통공단 안전운전 통합민원 학과시험 문제은행 [2026년 11월 30일 시행]"
+  },
+  {
    "file": "packs/cook-db_pack.json",
    "appSlug": "cook-db",
    "title": "양식·중식·일식 조리기능사",
@@ -300,6 +1334,17 @@
    "bytes": 2279829,
    "sha256": "9aa430b77b6c4ba0a5e2d077e90585035722aff5f715e4f07c7392cfa4771067",
    "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/trackedvehiclepass_pack.json",
+   "appSlug": "trackedvehiclepass",
+   "title": "궤도장비정비패스",
+   "questionCount": 2107,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2381291,
+   "sha256": "1dbfe504e4968cf3a7c222f3cbbf0ca4d8ea700414c3e92b248d2b73ffb6dc43",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/14-한능검-화이트_pack.json",
@@ -313,6 +1358,94 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/photographypass_pack.json",
+   "appSlug": "photographypass",
+   "title": "사진기능패스",
+   "questionCount": 2106,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 2384057,
+   "sha256": "cfab1642e5b4c1a771ee9e8e3b1529bc345cf44e5e663815b75a53b932781256",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/barberwood_pack.json",
+   "appSlug": "barberwood",
+   "title": "이용사(이발) + 도배 + 건축목공 통합",
+   "questionCount": 2100,
+   "subjects": 9,
+   "choiceCount": 4,
+   "bytes": 5211808,
+   "sha256": "d4f3b88ff2fbffe428d090ace6fca371886a43cfa2dd1438da4c56c6949471d9",
+   "sourceType": "출제기준·법령·표준 규격 기반 자체 제작(exam_equivalent)"
+  },
+  {
+   "file": "packs/bizvizpass_pack.json",
+   "appSlug": "bizvizpass",
+   "title": "경영정보시각화능력 마스터",
+   "questionCount": 2100,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 3135366,
+   "sha256": "93112f60cb2b53a97a755de790ef5ac55fccfaf40caee858498c6862184036ac",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/bldgfacilitygisa_pack.json",
+   "appSlug": "bldgfacilitygisa",
+   "title": "건축설비기사 마스터",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3115659,
+   "sha256": "67d826e38ceb5969d25cca1e14a5aff623aa8e62fb9571371d5b41245a0132e6",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/cosmeticspass_pack.json",
+   "appSlug": "cosmeticspass",
+   "title": "맞춤형화장품조제관리사 마스터",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 5,
+   "bytes": 3538718,
+   "sha256": "9ec12508c05f1e2bb8f7fa39ffdc3c3dc7a24358bdc823fb97371393d01655f8",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/costanalyst_pack.json",
+   "appSlug": "costanalyst",
+   "title": "원가분석사 마스터",
+   "questionCount": 2100,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 3091086,
+   "sha256": "c886d4d49f60d56dc5684ef5b8ca14962d601f5d4f389017dd3f5b6b80bb8395",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/elearningpass_pack.json",
+   "appSlug": "elearningpass",
+   "title": "이러닝운영관리사 마스터",
+   "questionCount": 2100,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 3100051,
+   "sha256": "e7cc136d1f6277657bf4a832bab8695142a92f3a6bf0ec43024b730f234fef6a",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/electronicsgisa_pack.json",
+   "appSlug": "electronicsgisa",
+   "title": "전자기사 마스터",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3115170,
+   "sha256": "dfb1e21379d1d6ea78b1d94a86e128ad1e3da9dd0d514d44c070174655d6c3ab",
+   "sourceType": "official_curriculum"
+  },
+  {
    "file": "packs/envcert-db_pack.json",
    "appSlug": "envcert-db",
    "title": "환경·안전 자격 3종",
@@ -322,6 +1455,237 @@
    "bytes": 2787630,
    "sha256": "0f605db67867d71e3ab41955907b35945da66ec1a5884c7b4e5077facbfbb546",
    "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/envriskpass_pack.json",
+   "appSlug": "envriskpass",
+   "title": "환경위해관리기사 마스터",
+   "questionCount": 2100,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 3089030,
+   "sha256": "3c32a893a79b98fd5f52f79c30a2c28b46f32796b8f1372e1ab54dbe46020eaf",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/firemanagerpass_pack.json",
+   "appSlug": "firemanagerpass",
+   "title": "소방시설관리사 마스터",
+   "questionCount": 2100,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 3100128,
+   "sha256": "98c74f76523c3030fc74a80a6425aca2c1a0a00a40b380cc185d6c5ccbe25864",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/hazmattech_pack.json",
+   "appSlug": "hazmattech",
+   "title": "위험물산업기사 + 위험물기능장 통합",
+   "questionCount": 2100,
+   "subjects": 6,
+   "choiceCount": 4,
+   "bytes": 5813039,
+   "sha256": "14fbfbb8cc8c0bb5caadbda6165eeda1e58bb95b336ce6b2d14103a97dcb0e8d",
+   "sourceType": "출제기준·법령 기준 기반 자체 제작(exam_equivalent)"
+  },
+  {
+   "file": "packs/hospadminpass_pack.json",
+   "appSlug": "hospadminpass",
+   "title": "병원행정사 마스터",
+   "questionCount": 2100,
+   "subjects": 7,
+   "choiceCount": 4,
+   "bytes": 2718082,
+   "sha256": "eefaf4c0c9e27f2b1a397c004b19c4df953925d4b85a7cb1dc1d0c42e2189763",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/indhygieneergo_pack.json",
+   "appSlug": "indhygieneergo",
+   "title": "산업위생관리기사 + 인간공학기사 통합",
+   "questionCount": 2100,
+   "subjects": 9,
+   "choiceCount": 4,
+   "bytes": 5444345,
+   "sha256": "f947eac1f8c39719dce72ae2493c83b0bde7c462a421224505a6a7366c93a9b5",
+   "sourceType": "출제기준·표준 규격 기반 자체 제작(exam_equivalent)"
+  },
+  {
+   "file": "packs/infoprocessingind_pack.json",
+   "appSlug": "infoprocessingind",
+   "title": "정보처리산업기사 마스터",
+   "questionCount": 2100,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 3005584,
+   "sha256": "4bcef55cd423c64fe7138065cd569506f26136d8b52bb46de234e7b3378fb874",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/ipatpass_pack.json",
+   "appSlug": "ipatpass",
+   "title": "IPAT 지식재산능력시험 마스터",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 5,
+   "bytes": 3276462,
+   "sha256": "23311989eccc7b243f613db8322e9037920c71d7f0dd2dc4e30186260cd329a4",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/jewelrydesignind_pack.json",
+   "appSlug": "jewelrydesignind",
+   "title": "보석디자인산업기사 마스터",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 2946953,
+   "sha256": "4157bc3afb48cf4aeccc9dc8910d5ffc6d142d3a40fe4985408be521bfab6af3",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/machinefitind_pack.json",
+   "appSlug": "machinefitind",
+   "title": "기계조립산업기사 마스터",
+   "questionCount": 2100,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2841279,
+   "sha256": "525210ba4be47738bd449f536bb804f2140ec37f3e70b0a047e0d492ab8ab347",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/mktestpass_pack.json",
+   "appSlug": "mktestpass",
+   "title": "매경TEST 마스터",
+   "questionCount": 2100,
+   "subjects": 6,
+   "choiceCount": 5,
+   "bytes": 3255661,
+   "sha256": "207ac5782d78894487d7d5439238aa345f9d66960661a7302a78f40cfe800a67",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/mushroomindpass_pack.json",
+   "appSlug": "mushroomindpass",
+   "title": "버섯산업기사 마스터",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 2905436,
+   "sha256": "2382831e0ecec2dd6c57455d2d1e7c225eec87fa4f128473e423ffe6fcc398f4",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/nursepass_pack.json",
+   "appSlug": "nursepass",
+   "title": "간호사 국가시험 마스터",
+   "questionCount": 2100,
+   "subjects": 8,
+   "choiceCount": 5,
+   "bytes": 4506331,
+   "sha256": "c5042dc78da8b1a1077012c156b7469ca032cb1eab9a3b5256c8aeb0cc31b13f",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/petbehaviorpass_pack.json",
+   "appSlug": "petbehaviorpass",
+   "title": "반려동물행동지도사 1·2급 마스터",
+   "questionCount": 2100,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 3743537,
+   "sha256": "c14b29601220530a3f2a0967ce1fe517fc5bdb0253a210888371c03afb6946e0",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/pharmacistpass_pack.json",
+   "appSlug": "pharmacistpass",
+   "title": "약사 국가시험 마스터",
+   "questionCount": 2100,
+   "subjects": 5,
+   "choiceCount": 5,
+   "bytes": 2953274,
+   "sha256": "e36ac108b968410481e41f46f43676213170dca719135b5a093aa430eeeb1113",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/plantseedtech_pack.json",
+   "appSlug": "plantseedtech",
+   "title": "식물보호기사 + 종자기사 통합",
+   "questionCount": 2100,
+   "subjects": 10,
+   "choiceCount": 4,
+   "bytes": 5364507,
+   "sha256": "c72a0fa1a1ffd67ac4d8979de67aa00b9bf78464a30d4b916a0078414b95ca1a",
+   "sourceType": "출제기준·표준 규격 기반 자체 제작(exam_equivalent)"
+  },
+  {
+   "file": "packs/pulppaperpass_pack.json",
+   "appSlug": "pulppaperpass",
+   "title": "펄프종이제조기능사 마스터",
+   "questionCount": 2100,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 2824250,
+   "sha256": "062adbcb0afc7e726b8f1a021de08fcdf8cf685e703a0013ffdbef444c2d74a7",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/rehabcounselpass_pack.json",
+   "appSlug": "rehabcounselpass",
+   "title": "장애인재활상담사 마스터",
+   "questionCount": 2100,
+   "subjects": 14,
+   "choiceCount": 5,
+   "bytes": 3223186,
+   "sha256": "c593c2e9910a5bfa9f0ce78f4f0fc0d3e831139f3dd81af22826dadf1f604ecd",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/soilassessind_pack.json",
+   "appSlug": "soilassessind",
+   "title": "농림토양평가관리산업기사 마스터",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 2780396,
+   "sha256": "e52240b8f6e4430fbc96e0f0b4d64053f0278cedd8486ea0da8387fc8bf0d30e",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/svcexpdesigngisa_pack.json",
+   "appSlug": "svcexpdesigngisa",
+   "title": "서비스·경험디자인기사 마스터",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 3046495,
+   "sha256": "230d545837cd0b49656362c11abe59d6a0641f28579bfe088621d6cae62bba3d",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/waterproofind_pack.json",
+   "appSlug": "waterproofind",
+   "title": "방수산업기사 마스터",
+   "questionCount": 2100,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2966481,
+   "sha256": "968f30ee94c02deb7668b0c7072b03101d8410b8455bd6a6f054399138199c3a",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/wirelessgisa_pack.json",
+   "appSlug": "wirelessgisa",
+   "title": "무선설비기사 마스터",
+   "questionCount": 2100,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 3099172,
+   "sha256": "9d3b74b457134fc470f0c6957e328455046d526a88e28c228e4bcb29c620cf2c",
+   "sourceType": "official_curriculum"
   },
   {
    "file": "packs/fireeng-json_pack.json",
@@ -368,6 +1732,28 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/clinicallabpass_pack.json",
+   "appSlug": "clinicallabpass",
+   "title": "임상병리사패스",
+   "questionCount": 2000,
+   "subjects": 4,
+   "choiceCount": 5,
+   "bytes": 1752546,
+   "sha256": "4069a87e1349a5d6d67e17575b5d656e719e98f4e66247a596d2e81c6585b50f",
+   "sourceType": "출제기준 보완형 자체 제작"
+  },
+  {
+   "file": "packs/electricengineerpass_pack.json",
+   "appSlug": "electricengineerpass",
+   "title": "전기기사패스",
+   "questionCount": 2000,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 1428373,
+   "sha256": "eb483999330ea411196c5bb5ad1922051d9f0cde16ca56b0d1c369a2b38e14ae",
+   "sourceType": "출제기준 보완형 자체 제작"
+  },
+  {
    "file": "packs/gas-json_pack.json",
    "appSlug": "gas-json",
    "title": "가스기사 · 가스산업기사",
@@ -377,6 +1763,39 @@
    "bytes": 2619175,
    "sha256": "263f38a33852047d987f5d2794afd1bed7f8435eddbe4dea54eb63aaf319cb41",
    "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/maekyungtestpass_pack.json",
+   "appSlug": "maekyungtestpass",
+   "title": "매경TEST패스",
+   "questionCount": 2000,
+   "subjects": 2,
+   "choiceCount": 5,
+   "bytes": 1979146,
+   "sha256": "9bbff08cdcb0040d71e88370cbbb2cf18bda69e424c5e72e2af0c996f7d1744c",
+   "sourceType": "출제기준 보완형 자체 제작"
+  },
+  {
+   "file": "packs/physicaltherapypass_pack.json",
+   "appSlug": "physicaltherapypass",
+   "title": "물리치료사패스",
+   "questionCount": 2000,
+   "subjects": 5,
+   "choiceCount": 5,
+   "bytes": 1634008,
+   "sha256": "c620e3c66ceb0d6d60f6c319b76d925f3c132ee31a3781358b6183582d03a87c",
+   "sourceType": "출제기준 보완형 자체 제작"
+  },
+  {
+   "file": "packs/tesatpass_pack.json",
+   "appSlug": "tesatpass",
+   "title": "TESAT패스",
+   "questionCount": 2000,
+   "subjects": 3,
+   "choiceCount": 5,
+   "bytes": 2067673,
+   "sha256": "cf2bb9cec24fab64977089711a72f49b84f31481dd8e8593d4e8689bf9feb34b",
+   "sourceType": "출제기준 보완형 자체 제작"
   },
   {
    "file": "packs/jutaek-2026_pack.json",
@@ -478,17 +1897,6 @@
    "sourceType": "consolidated"
   },
   {
-   "file": "packs/app4-web-design-media_pack.json",
-   "appSlug": "app4-web-design-media",
-   "title": "웹디자인기능사 · 컴퓨터그래픽스 · 멀티미디어콘텐츠",
-   "questionCount": 100,
-   "subjects": 10,
-   "choiceCount": 4,
-   "bytes": 59803,
-   "sha256": "9eab6883515f64bb85f5395ef335ff70cd69e7ba3693196ec4c0528dae75f5ad",
-   "sourceType": "consolidated"
-  },
-  {
    "file": "packs/app1-sports-coach_pack.json",
    "appSlug": "app1-sports-coach",
    "title": "스포츠지도사 2급",
@@ -500,17 +1908,6 @@
    "sourceType": "consolidated"
   },
   {
-   "file": "packs/app5-forest-plant_pack.json",
-   "appSlug": "app5-forest-plant",
-   "title": "산림기사 · 식물보호기사",
-   "questionCount": 100,
-   "subjects": 10,
-   "choiceCount": 4,
-   "bytes": 58574,
-   "sha256": "1c80250d00255e4de690701ad44330c822348a87d6234e680854e22286e3f625",
-   "sourceType": "consolidated"
-  },
-  {
    "file": "packs/app3-nutrition-hygiene_pack.json",
    "appSlug": "app3-nutrition-hygiene",
    "title": "영양사 · 위생사",
@@ -519,6 +1916,28 @@
    "choiceCount": 5,
    "bytes": 63313,
    "sha256": "7172893d54930652487f1cf8e677d197f9fcd47986bee5c4fb1d87712e42241b",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/app4-web-design-media_pack.json",
+   "appSlug": "app4-web-design-media",
+   "title": "웹디자인기능사 · 컴퓨터그래픽스 · 멀티미디어콘텐츠",
+   "questionCount": 100,
+   "subjects": 10,
+   "choiceCount": 4,
+   "bytes": 59803,
+   "sha256": "9eab6883515f64bb85f5395ef335ff70cd69e7ba3693196ec4c0528dae75f5ad",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/app5-forest-plant_pack.json",
+   "appSlug": "app5-forest-plant",
+   "title": "산림기사 · 식물보호기사",
+   "questionCount": 100,
+   "subjects": 10,
+   "choiceCount": 4,
+   "bytes": 58574,
+   "sha256": "1c80250d00255e4de690701ad44330c822348a87d6234e680854e22286e3f625",
    "sourceType": "consolidated"
   },
   {
@@ -555,5 +1974,6 @@
    "sourceType": "consolidated"
   }
  ],
- "updatedAt": "2026-12-10T11:28:04+09:00"
+ "updatedAt": "2026-12-11T05:50:59+09:00",
+ "bundleVersion": "1.3.0"
 }
