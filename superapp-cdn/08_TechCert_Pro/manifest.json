@@ -1,0 +1,97 @@
+{
+ "schemaVersion": "1.0.0",
+ "manifestType": "category_manifest",
+ "category": "08_TechCert_Pro",
+ "displayName": "TechCert Pro",
+ "designSystem": "SEED Design V3",
+ "accent": {
+  "main": "#1D4ED8",
+  "dark": "#1E40AF",
+  "soft": "#DBE6FE",
+  "tint": "#F2F6FF",
+  "onAccent": "#FFFFFF"
+ },
+ "packCount": 7,
+ "questionCount": 18736,
+ "subjectCount": 46,
+ "packs": [
+  {
+   "file": "packs/linux-infra-master-pro_pack.json",
+   "appSlug": "linux-infra-master-pro",
+   "title": "Linux · 서버 인프라(RHCE·LPIC)",
+   "questionCount": 2989,
+   "subjects": 25,
+   "choiceCount": 4,
+   "bytes": 2039949,
+   "sha256": "7bf3dfba30985ce7b2cac10da3245fcabd528567f2f2a9b7b5235ccb3effd865",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/cisco-net-pro_pack.json",
+   "appSlug": "cisco-net-pro",
+   "title": "Cisco CCNA · CCNP",
+   "questionCount": 2900,
+   "subjects": 16,
+   "choiceCount": 4,
+   "bytes": 2122834,
+   "sha256": "b2e73999d550a586e5bd326e63ef70b12b6af506399f1dd48c67ed503e0262cd",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/enterprise-saas-pro_pack.json",
+   "appSlug": "enterprise-saas-pro",
+   "title": "SaaS · 엔터프라이즈 아키텍처",
+   "questionCount": 2717,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1648122,
+   "sha256": "9b4a6c2bf5df83e492e41930e558b60a2f5c04884d30621caf0e84eb68ad7952",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/comptia-adv-cyber-pro_pack.json",
+   "appSlug": "comptia-adv-cyber-pro",
+   "title": "CompTIA Security+ · CySA+",
+   "questionCount": 2676,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1429988,
+   "sha256": "aa89669acb5bb104219f22b1b61e21559b6ac288277db97d0e9e94289fe3dcff",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/global-cybersec-pro_pack.json",
+   "appSlug": "global-cybersec-pro",
+   "title": "글로벌 정보보안(CISSP·CISM)",
+   "questionCount": 2631,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1444408,
+   "sha256": "58b73c437514167817b986b51c105a5a5910ba1ba34e339b57c125043173f3bd",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/aws-pro-specialty-master_pack.json",
+   "appSlug": "aws-pro-specialty-master",
+   "title": "AWS Professional · Specialty",
+   "questionCount": 2445,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1799626,
+   "sha256": "9454a92a7fa4af1863222c29ff6168d9fbe355111e0e0e7d4a911513b25fea05",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/databricks-ai-eng-pro_pack.json",
+   "appSlug": "databricks-ai-eng-pro",
+   "title": "Databricks AI Engineering",
+   "questionCount": 2378,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 2009471,
+   "sha256": "b0e02d8871f3ac76b8a4e6f653f53c57319b469994255ed0a2c4e627b67a9085",
+   "sourceType": "consolidated"
+  }
+ ],
+ "updatedAt": "2026-12-10T11:28:11+09:00"
+}

@@ -1,0 +1,86 @@
+{
+ "schemaVersion": "1.0.0",
+ "manifestType": "category_manifest",
+ "category": "09_LinguaPass_Global",
+ "displayName": "LinguaPass Global",
+ "designSystem": "SEED Design V3",
+ "accent": {
+  "main": "#1D4ED8",
+  "dark": "#1E40AF",
+  "soft": "#DBE6FE",
+  "tint": "#F2F6FF",
+  "onAccent": "#FFFFFF"
+ },
+ "packCount": 6,
+ "questionCount": 14094,
+ "subjectCount": 71,
+ "packs": [
+  {
+   "file": "packs/korean-hanja-3_pack.json",
+   "appSlug": "korean-hanja-3",
+   "title": "국어·한자 3종",
+   "questionCount": 4092,
+   "subjects": 3,
+   "choiceCount": 4,
+   "bytes": 2405301,
+   "sha256": "2dd737ab584f6b5655daed2e21fcb0fb821f57c0b0fa651191fca176490060ec",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/jp-hangul-2026_pack.json",
+   "appSlug": "jp-hangul-2026",
+   "title": "ハングル能力検定 (한글검정)",
+   "questionCount": 2722,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 1214778,
+   "sha256": "286241897911b651aeb6a1d5f8dd04cbe5fbc8806a2013b6f95af7287b337cff",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/goethe-prep_pack.json",
+   "appSlug": "goethe-prep",
+   "title": "Goethe-Zertifikat A1–C1",
+   "questionCount": 2627,
+   "subjects": 31,
+   "choiceCount": 4,
+   "bytes": 941251,
+   "sha256": "b9dc19d2c101cf644da284803e573be7c0be2ab68fe9a94afb5f0de9d19d297e",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/07-미국-변호사-ube-lsat_pack.json",
+   "appSlug": "07-미국-변호사-ube-lsat",
+   "title": "미국 변호사 UBE · LSAT",
+   "questionCount": 2106,
+   "subjects": 9,
+   "choiceCount": 4,
+   "bytes": 2189548,
+   "sha256": "dc841f0a9e5bd3bb4f492d47992e80911852eb2f741363a4a51bfb99076c2e10",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/topik-db_pack.json",
+   "appSlug": "topik-db",
+   "title": "TOPIK 한국어능력시험 I·II",
+   "questionCount": 2033,
+   "subjects": 2,
+   "choiceCount": 4,
+   "bytes": 1007023,
+   "sha256": "3c7de08869789018f22da60c2573a0949a6e89d4a08bd3f41bb75e35be648f04",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/글로벌-주요-어학시험-마스터_pack.json",
+   "appSlug": "글로벌-주요-어학시험-마스터",
+   "title": "글로벌 주요 어학시험 마스터",
+   "questionCount": 514,
+   "subjects": 21,
+   "choiceCount": 4,
+   "bytes": 267579,
+   "sha256": "afadcc02815d1e4b347a4ff7f8b9f5c9d4d60897c476bf90aabf9fd831d1674c",
+   "sourceType": "consolidated"
+  }
+ ],
+ "updatedAt": "2026-12-10T11:28:11+09:00"
+}

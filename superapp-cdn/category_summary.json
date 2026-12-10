@@ -1,0 +1,4620 @@
+{
+ "schemaVersion": "1.0.0",
+ "generatedAt": "2026-12-10T11:28:13+09:00",
+ "categories": [
+  {
+   "category": "01_자격의정석",
+   "displayName": "자격의 정석",
+   "packCount": 49,
+   "questionCount": 107341,
+   "subjectCount": 381,
+   "packs": [
+    {
+     "appSlug": "electro-tech-pro",
+     "title": "전기기사 · 전기산업기사 · 전기공사기사",
+     "questions": 5407,
+     "subjects": 5,
+     "bytes": 5213979,
+     "sha256": "ee783dcc70cbaeef0ce0c28176e36da2d1f933383f2821fc277bd5d142522178",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 2,
+       "n": 338,
+       "maxDeviation": 0.0385,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 4,
+       "n": 5069,
+       "maxDeviation": 0.0079,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "foundrypass",
+     "title": "주조패스 — 주조기능사 3과목",
+     "questions": 5322,
+     "subjects": 7,
+     "bytes": 5833360,
+     "sha256": "f974a3a1370f71a91193d8b162ab7cb8fc3330a7a5bc5c4e627d829873b4849b",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 5322,
+       "maxDeviation": 0.0001,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "industrial-safety-tech-pro",
+     "title": "산업안전기사 · 산업위생 · 위험물",
+     "questions": 4901,
+     "subjects": 5,
+     "bytes": 5129463,
+     "sha256": "c9283f077a85b4421cd8424d41a528e9101c6948c90c5ed8912d6d1e658df21e",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 2,
+       "n": 571,
+       "maxDeviation": 0.0184,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 4,
+       "n": 4330,
+       "maxDeviationBefore": 0.071,
+       "maxDeviation": 0.0001,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "craneoppass",
+     "title": "크레인운전패스 — 타워크레인·천장크레인",
+     "questions": 4874,
+     "subjects": 8,
+     "bytes": 5398441,
+     "sha256": "4c97d74419e9087abc60e665fb35a605cbde1d005bc97459c276713f5b4bc46e",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 4874,
+       "maxDeviation": 0.0001,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "kisa-allinone-pro",
+     "title": "정보처리기사 · 산업기사 · 전기기사",
+     "questions": 4837,
+     "subjects": 16,
+     "bytes": 2759381,
+     "sha256": "6df9f1d412e145e8ef12d32bd3cd49266b2535892c1f24ff3eb6d175043223c6",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 4837,
+       "maxDeviation": 0.0157,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "kr-history-pro",
+     "title": "한국사능력검정시험",
+     "questions": 3750,
+     "subjects": 41,
+     "bytes": 3673699,
+     "sha256": "2eb839148dcef481dcfade8e4bb5a211063ec016d6dccfaba08aedc91ba6aea1",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 5,
+       "n": 3750,
+       "maxDeviation": 0.0003,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "24-딸기-드론조종자-경비지도사",
+     "title": "드론조종자 · 경비지도사",
+     "questions": 3529,
+     "subjects": 11,
+     "bytes": 2671480,
+     "sha256": "d57782552910db6219c64f2415f4a14895ddcd69598e0cfffa4bf2c4de8cd599",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3529,
+       "maxDeviation": 0.0081,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "heattreatmentpass",
+     "title": "열처리패스 — 열처리기능사",
+     "questions": 3377,
+     "subjects": 3,
+     "bytes": 3833863,
+     "sha256": "eeb9b290ce64583bbf30aa43ef188f57f484cc7de320b984b0cb21e3d4789d98",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3377,
+       "maxDeviation": 0.0008,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "02-oa실무인기3종-cbt",
+     "title": "OA·실무 인기 자격 3종",
+     "questions": 3356,
+     "subjects": 3,
+     "bytes": 2409009,
+     "sha256": "8cf2d9daf1fd71eaa1f512d2833a70248bcc26a7fe9bc0f8665c4950feaa3535",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3356,
+       "maxDeviation": 0.0003,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "05-인기생활창업3종-cbt",
+     "title": "생활·창업 인기 자격 3종",
+     "questions": 3325,
+     "subjects": 3,
+     "bytes": 2252812,
+     "sha256": "e1d6c2ffc198dd1075e5e8b5a2d40c2b815d4a08c575e6b04a09bf0d85f5fdb2",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3325,
+       "maxDeviation": 0.0004,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "k-chef-hansik-pro",
+     "title": "한식조리기능사",
+     "questions": 3263,
+     "subjects": 5,
+     "bytes": 2396428,
+     "sha256": "3094ea267f9281524a3c128d7056e85017e6803d14a381b30537daf3132404d7",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 2,
+       "n": 445,
+       "maxDeviation": 0.0371,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 4,
+       "n": 2818,
+       "maxDeviation": 0.0002,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "pneumaticspass",
+     "title": "공유압패스 — 공유압기능사",
+     "questions": 3263,
+     "subjects": 3,
+     "bytes": 3539608,
+     "sha256": "4763b226470f4866e01810f59a0895b44b5ac8a663e84a13261160235b48fa04",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3263,
+       "maxDeviation": 0.0002,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "psych-app-2026",
+     "title": "청소년상담사 · 임상심리사",
+     "questions": 3222,
+     "subjects": 17,
+     "bytes": 2917268,
+     "sha256": "582c96f9081bedf247cea17653831617ec1a70f97fd53cd44a862991aecf22de",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 223,
+       "maxDeviationBefore": 0.324,
+       "maxDeviation": 0.0034,
+       "biased": true,
+       "reshuffled": true
+      },
+      {
+       "choiceCount": 5,
+       "n": 2999,
+       "maxDeviation": 0.0166,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "cammachiningpass",
+     "title": "컴퓨터응용가공패스 — CAM·CNC",
+     "questions": 3175,
+     "subjects": 3,
+     "bytes": 3725917,
+     "sha256": "c3afdb094563b5883a7679de1fb3f9946aac82ef819fe5d1173e47a7fd3b4f01",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3175,
+       "maxDeviation": 0.0002,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "03-welfare-survey",
+     "title": "복지·상담·조사 자격 3종",
+     "questions": 3098,
+     "subjects": 3,
+     "bytes": 2555480,
+     "sha256": "eafd88ecff63bb413161e8d6fdb1a93592a7b5ff962fb29801c7b10585cc0a56",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3098,
+       "maxDeviation": 0.0005,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "krmulryu-dis-2026",
+     "title": "물류관리사 · 유통관리사",
+     "questions": 3083,
+     "subjects": 14,
+     "bytes": 2213646,
+     "sha256": "8aaf053f50a3f0056ef98726ab92b60e3b2b5aba0ca3e4ae7db98b6707737e68",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 5,
+       "n": 3083,
+       "maxDeviation": 0.0044,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "heavy-equip-pro",
+     "title": "건설기계·굴착기 운전기능사",
+     "questions": 2912,
+     "subjects": 9,
+     "bytes": 2655028,
+     "sha256": "bb9d0a112d89493936d4e6fcb0356da7dcf3c25d651e460f0c647cd7aa23f9ec",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 2,
+       "n": 535,
+       "maxDeviation": 0.0009,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 4,
+       "n": 2377,
+       "maxDeviation": 0.0184,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "bigdata-analyst-pro",
+     "title": "빅데이터분석기사 · SQLD · ADsP",
+     "questions": 2774,
+     "subjects": 4,
+     "bytes": 1663322,
+     "sha256": "6be0f8060df0e323e68a48489256c10185830ca1a6d7ab5af1173ad9200ff058",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 2,
+       "n": 170,
+       "maxDeviation": 0.0,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 4,
+       "n": 2604,
+       "maxDeviationBefore": 0.0641,
+       "maxDeviation": 0.0,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "gongin-2026",
+     "title": "공인중개사 1·2차",
+     "questions": 2599,
+     "subjects": 6,
+     "bytes": 2397323,
+     "sha256": "6d3abf6cfa748dcd880c358fdf99c134338b8c6c2bcdac2a7bd0bba6bb372f08",
+     "errors": [],
+     "warnings": [
+      "해설 누락 1999건"
+     ],
+     "missingExplanations": 1999,
+     "distributionLog": [
+      {
+       "choiceCount": 5,
+       "n": 2599,
+       "maxDeviation": 0.008,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "사회복지사1급-15개년",
+     "title": "사회복지사 1급",
+     "questions": 2462,
+     "subjects": 8,
+     "bytes": 1476537,
+     "sha256": "f71c5264fb90d21446e2bbe88758a5202da2524e02c032c350750db30fe3195f",
+     "errors": [],
+     "warnings": [
+      "해설 누락 2457건"
+     ],
+     "missingExplanations": 2457,
+     "distributionLog": [
+      {
+       "choiceCount": 5,
+       "n": 2462,
+       "maxDeviationBefore": 0.198,
+       "maxDeviation": 0.0002,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "semusa-2026",
+     "title": "세무사 1차",
+     "questions": 2252,
+     "subjects": 6,
+     "bytes": 4069681,
+     "sha256": "4fa97c36f2c14e1fcc87677447f4cb4828cc370945976aff4abc60042a4a3446",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 5,
+       "n": 2252,
+       "maxDeviation": 0.0114,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "mechdesign-json",
+     "title": "기계설계·일반기계 기사",
+     "questions": 2230,
+     "subjects": 8,
+     "bytes": 2891294,
+     "sha256": "e146b00f5a3100e0f6cf37e2d65c9237d0a6df335c80d26773872029b929a425",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2230,
+       "maxDeviation": 0.0056,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "energy-db",
+     "title": "에너지관리기사",
+     "questions": 2200,
+     "subjects": 9,
+     "bytes": 3118737,
+     "sha256": "859c2377cf671257ed6475bee2014e6bf2e7e8628875ffebd50410c491cc049f",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2200,
+       "maxDeviation": 0.0059,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "archcivil-json",
+     "title": "건축기사 · 토목기사",
+     "questions": 2195,
+     "subjects": 12,
+     "bytes": 2672820,
+     "sha256": "d56fe350716d84f85caa1480d2dca748a383f65b0c36052e6ff1f6aeddbdc7d6",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2195,
+       "maxDeviation": 0.012,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "bigdata-json",
+     "title": "빅데이터분석기사 · SQLD · ADsP",
+     "questions": 2140,
+     "subjects": 9,
+     "bytes": 3400043,
+     "sha256": "6a036dd74a3038dc52ea8c1f229c44e440b95a58919a430f2df75b99be524cfe",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2140,
+       "maxDeviation": 0.0098,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "cook-db",
+     "title": "양식·중식·일식 조리기능사",
+     "questions": 2110,
+     "subjects": 7,
+     "bytes": 2279829,
+     "sha256": "9aa430b77b6c4ba0a5e2d077e90585035722aff5f715e4f07c7392cfa4771067",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2110,
+       "maxDeviation": 0.0083,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "14-한능검-화이트",
+     "title": "한국사능력검정 화이트",
+     "questions": 2106,
+     "subjects": 4,
+     "bytes": 2968906,
+     "sha256": "bc28b6c6051361f9be549af6914eedba32e8ba652807bac3ed81c99f94db9812",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 5,
+       "n": 2106,
+       "maxDeviation": 0.0158,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "envcert-db",
+     "title": "환경·안전 자격 3종",
+     "questions": 2100,
+     "subjects": 13,
+     "bytes": 2787630,
+     "sha256": "0f605db67867d71e3ab41955907b35945da66ec1a5884c7b4e5077facbfbb546",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2100,
+       "maxDeviation": 0.0143,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "fireeng-json",
+     "title": "소방설비기사 전기·기계",
+     "questions": 2079,
+     "subjects": 6,
+     "bytes": 2582788,
+     "sha256": "a05ccc9cae27acdf2329a07b726dd25fcf9786a1a7ba7508fa59e547b5e4f340",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2079,
+       "maxDeviation": 0.0131,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "airrefrig-json",
+     "title": "공조냉동기계기사 · 에너지관리",
+     "questions": 2045,
+     "subjects": 6,
+     "bytes": 2971837,
+     "sha256": "c20e116dabc081abb991b6e138081a52d31687ba132202c0fa1229914f9be828",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2045,
+       "maxDeviation": 0.0131,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "jijeok-json",
+     "title": "지적기사 · 측량기사",
+     "questions": 2040,
+     "subjects": 9,
+     "bytes": 2907396,
+     "sha256": "9533b7ce2c4e762b4e4e14229a96de3f1766185b338b341b25e7204993ff42ce",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2040,
+       "maxDeviation": 0.0093,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "automech-db",
+     "title": "자동차정비 · 굴착기 운전기능사",
+     "questions": 2010,
+     "subjects": 7,
+     "bytes": 2716332,
+     "sha256": "06bdec5fef005723ce72e917696ee30724a9523a4c05560713726bb23be47082",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2010,
+       "maxDeviation": 0.0137,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "gas-json",
+     "title": "가스기사 · 가스산업기사",
+     "questions": 2000,
+     "subjects": 5,
+     "bytes": 2619175,
+     "sha256": "263f38a33852047d987f5d2794afd1bed7f8435eddbe4dea54eb63aaf319cb41",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2000,
+       "maxDeviation": 0.049,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "jutaek-2026",
+     "title": "주택관리사보 1차",
+     "questions": 1989,
+     "subjects": 3,
+     "bytes": 1429621,
+     "sha256": "6876c7b32c36db7ed6d92d3b7711e930ca2f0a88a1c0ba06077847b589d730ab",
+     "errors": [],
+     "warnings": [
+      "해설 누락 1237건"
+     ],
+     "missingExplanations": 1237,
+     "distributionLog": [
+      {
+       "choiceCount": 5,
+       "n": 1989,
+       "maxDeviationBefore": 0.0951,
+       "maxDeviation": 0.0004,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "electro-craft-pro",
+     "title": "전기기능사 · 전기공사기능사",
+     "questions": 1938,
+     "subjects": 4,
+     "bytes": 1669811,
+     "sha256": "543072575fc25ac398e64fd95289fd5d9f33be8b0e20b65e07024235fc1a3e45",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 2,
+       "n": 266,
+       "maxDeviation": 0.0338,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 4,
+       "n": 1672,
+       "maxDeviation": 0.0078,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "nomusa-2026",
+     "title": "공인노무사 1차",
+     "questions": 1821,
+     "subjects": 5,
+     "bytes": 3013755,
+     "sha256": "98588a806cf48c507279b210916af4aa1134944d0307af61408cce05a689a416",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 5,
+       "n": 1821,
+       "maxDeviation": 0.0188,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "tradepass",
+     "title": "국제무역사 · 무역영어",
+     "questions": 240,
+     "subjects": 7,
+     "bytes": 182831,
+     "sha256": "5f85c072926b123b38acfd732acf7560eb24e976ea42966c193688345987af8d",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 240,
+       "maxDeviation": 0.0125,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "assetpass",
+     "title": "자산관리사 · 신용관리사",
+     "questions": 174,
+     "subjects": 9,
+     "bytes": 90360,
+     "sha256": "634d01ad831c5537cbb03eb24c880d127fe8b6be518f3b6c993e4bc4adf32fcb",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 174,
+       "maxDeviationBefore": 0.0546,
+       "maxDeviation": 0.0029,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "taxacctpass",
+     "title": "전산세무 · 전산회계",
+     "questions": 155,
+     "subjects": 4,
+     "bytes": 69623,
+     "sha256": "f8f80810e448e4e7b01503252fba0323b7acbb957007ec552ee4603d88a1e060",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 155,
+       "maxDeviationBefore": 0.0629,
+       "maxDeviation": 0.0048,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "advisepass",
+     "title": "증권투자권유자문인력",
+     "questions": 130,
+     "subjects": 3,
+     "bytes": 74519,
+     "sha256": "e7c307264e1a3a330927ea9107445984cc653e201bdbee30f21e71bc5d06ac3d",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 130,
+       "maxDeviation": 0.0423,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "atpass",
+     "title": "AT자격시험(회계실무)",
+     "questions": 120,
+     "subjects": 3,
+     "bytes": 54488,
+     "sha256": "a2f6dc5996ed0773944a00bb1e4eb834ec9a7740bb5ad7d908768304acdc5dab",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 120,
+       "maxDeviation": 0.0417,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "app2-landscape",
+     "title": "조경기사 · 조경산업기사",
+     "questions": 102,
+     "subjects": 6,
+     "bytes": 60028,
+     "sha256": "6938fb10c524bb1a53d2680aef1087553a6e992fd97e1c29fcddb83ffa646a8a",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 102,
+       "maxDeviationBefore": 0.0833,
+       "maxDeviation": 0.0049,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "app4-web-design-media",
+     "title": "웹디자인기능사 · 컴퓨터그래픽스 · 멀티미디어콘텐츠",
+     "questions": 100,
+     "subjects": 10,
+     "bytes": 59803,
+     "sha256": "9eab6883515f64bb85f5395ef335ff70cd69e7ba3693196ec4c0528dae75f5ad",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 100,
+       "maxDeviationBefore": 0.08,
+       "maxDeviation": 0.0,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "app1-sports-coach",
+     "title": "스포츠지도사 2급",
+     "questions": 100,
+     "subjects": 10,
+     "bytes": 64232,
+     "sha256": "0c404155e919acc253e18a0ddc54c2d263349a4dde7ef94e1d23f8acd5b33358",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 100,
+       "maxDeviationBefore": 0.12,
+       "maxDeviation": 0.0,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "app5-forest-plant",
+     "title": "산림기사 · 식물보호기사",
+     "questions": 100,
+     "subjects": 10,
+     "bytes": 58574,
+     "sha256": "1c80250d00255e4de690701ad44330c822348a87d6234e680854e22286e3f625",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 100,
+       "maxDeviation": 0.04,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "app3-nutrition-hygiene",
+     "title": "영양사 · 위생사",
+     "questions": 100,
+     "subjects": 9,
+     "bytes": 63313,
+     "sha256": "7172893d54930652487f1cf8e677d197f9fcd47986bee5c4fb1d87712e42241b",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 5,
+       "n": 100,
+       "maxDeviationBefore": 0.06,
+       "maxDeviation": 0.0,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "app5-loss-actuary",
+     "title": "손해사정사 · 보험계리사",
+     "questions": 81,
+     "subjects": 6,
+     "bytes": 49078,
+     "sha256": "fa06d2d4863407c96bf76e4de664ec08a690800e0f01c25907fadf7c828c9513",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 81,
+       "maxDeviationBefore": 0.6759,
+       "maxDeviation": 0.0093,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "app6-customs-franchise",
+     "title": "관세사 · 가맹거래사",
+     "questions": 79,
+     "subjects": 9,
+     "bytes": 52385,
+     "sha256": "afdba41e82691c1af06f7b16340ca7622254b633c6bd9df14b35b5faaee52eb3",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 79,
+       "maxDeviationBefore": 0.5981,
+       "maxDeviation": 0.0095,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "app3-beopmusa",
+     "title": "법무사",
+     "questions": 76,
+     "subjects": 8,
+     "bytes": 52770,
+     "sha256": "78513f34fea9fe75e797337fd42b820596899da30396982fe6ce8238eeced4cf",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 76,
+       "maxDeviationBefore": 0.6447,
+       "maxDeviation": 0.0,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    }
+   ],
+   "validation": {
+    "errors": 0,
+    "warnings": 3,
+    "missingExplanations": 5693,
+    "answerDistribution": [
+     {
+      "pack": "electro-tech-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 5069,
+        "shares": {
+         "1": 0.2421,
+         "2": 0.2539,
+         "3": 0.2494,
+         "4": 0.2547
+        },
+        "maxDeviation": 0.0079,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 2,
+        "n": 338,
+        "shares": {
+         "1": 0.5385,
+         "2": 0.4615
+        },
+        "maxDeviation": 0.0385,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "foundrypass",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 5322,
+        "shares": {
+         "1": 0.2501,
+         "2": 0.2501,
+         "3": 0.2499,
+         "4": 0.2499
+        },
+        "maxDeviation": 0.0001,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "industrial-safety-tech-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 4330,
+        "shares": {
+         "1": 0.2501,
+         "2": 0.2501,
+         "3": 0.2499,
+         "4": 0.2499
+        },
+        "maxDeviation": 0.0001,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 2,
+        "n": 571,
+        "shares": {
+         "1": 0.5184,
+         "2": 0.4816
+        },
+        "maxDeviation": 0.0184,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "craneoppass",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 4874,
+        "shares": {
+         "1": 0.2501,
+         "2": 0.2501,
+         "3": 0.2499,
+         "4": 0.2499
+        },
+        "maxDeviation": 0.0001,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "kisa-allinone-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 4837,
+        "shares": {
+         "1": 0.2435,
+         "2": 0.2657,
+         "3": 0.2487,
+         "4": 0.2421
+        },
+        "maxDeviation": 0.0157,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "kr-history-pro",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 3750,
+        "shares": {
+         "1": 0.2003,
+         "2": 0.2,
+         "3": 0.2,
+         "4": 0.2,
+         "5": 0.1997
+        },
+        "maxDeviation": 0.0003,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "24-딸기-드론조종자-경비지도사",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3529,
+        "shares": {
+         "1": 0.2443,
+         "2": 0.2454,
+         "3": 0.2522,
+         "4": 0.2581
+        },
+        "maxDeviation": 0.0081,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "heattreatmentpass",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3377,
+        "shares": {
+         "1": 0.2508,
+         "2": 0.2496,
+         "3": 0.2493,
+         "4": 0.2502
+        },
+        "maxDeviation": 0.0008,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "02-oa실무인기3종-cbt",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3356,
+        "shares": {
+         "1": 0.2503,
+         "2": 0.2503,
+         "3": 0.2497,
+         "4": 0.2497
+        },
+        "maxDeviation": 0.0003,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "05-인기생활창업3종-cbt",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3325,
+        "shares": {
+         "1": 0.2502,
+         "2": 0.2502,
+         "3": 0.2499,
+         "4": 0.2496
+        },
+        "maxDeviation": 0.0004,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "k-chef-hansik-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2818,
+        "shares": {
+         "1": 0.2502,
+         "2": 0.2502,
+         "3": 0.2498,
+         "4": 0.2498
+        },
+        "maxDeviation": 0.0002,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 2,
+        "n": 445,
+        "shares": {
+         "1": 0.5371,
+         "2": 0.4629
+        },
+        "maxDeviation": 0.0371,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "pneumaticspass",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3263,
+        "shares": {
+         "1": 0.2501,
+         "2": 0.2501,
+         "3": 0.2501,
+         "4": 0.2498
+        },
+        "maxDeviation": 0.0002,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "psych-app-2026",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 2999,
+        "shares": {
+         "1": 0.1834,
+         "2": 0.1987,
+         "3": 0.2084,
+         "4": 0.2037,
+         "5": 0.2057
+        },
+        "maxDeviation": 0.0166,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 4,
+        "n": 223,
+        "shares": {
+         "1": 0.2511,
+         "2": 0.2511,
+         "3": 0.2511,
+         "4": 0.2466
+        },
+        "maxDeviation": 0.0034,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "cammachiningpass",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3175,
+        "shares": {
+         "1": 0.2501,
+         "2": 0.2501,
+         "3": 0.2501,
+         "4": 0.2498
+        },
+        "maxDeviation": 0.0002,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "03-welfare-survey",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3098,
+        "shares": {
+         "1": 0.2502,
+         "2": 0.2502,
+         "3": 0.2502,
+         "4": 0.2495
+        },
+        "maxDeviation": 0.0005,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "krmulryu-dis-2026",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 3083,
+        "shares": {
+         "1": 0.2021,
+         "2": 0.1956,
+         "3": 0.1982,
+         "4": 0.2037,
+         "5": 0.2005
+        },
+        "maxDeviation": 0.0044,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "heavy-equip-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2377,
+        "shares": {
+         "1": 0.2528,
+         "2": 0.2322,
+         "3": 0.2465,
+         "4": 0.2684
+        },
+        "maxDeviation": 0.0184,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 2,
+        "n": 535,
+        "shares": {
+         "1": 0.4991,
+         "2": 0.5009
+        },
+        "maxDeviation": 0.0009,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "bigdata-analyst-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2604,
+        "shares": {
+         "1": 0.25,
+         "2": 0.25,
+         "3": 0.25,
+         "4": 0.25
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 2,
+        "n": 170,
+        "shares": {
+         "1": 0.5,
+         "2": 0.5
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "gongin-2026",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 2599,
+        "shares": {
+         "1": 0.192,
+         "2": 0.1974,
+         "3": 0.2062,
+         "4": 0.2016,
+         "5": 0.2028
+        },
+        "maxDeviation": 0.008,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "사회복지사1급-15개년",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 2462,
+        "shares": {
+         "1": 0.2002,
+         "2": 0.2002,
+         "3": 0.1998,
+         "4": 0.1998,
+         "5": 0.1998
+        },
+        "maxDeviation": 0.0002,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "semusa-2026",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 2252,
+        "shares": {
+         "1": 0.1918,
+         "2": 0.1958,
+         "3": 0.1985,
+         "4": 0.2114,
+         "5": 0.2025
+        },
+        "maxDeviation": 0.0114,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "mechdesign-json",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2230,
+        "shares": {
+         "1": 0.2444,
+         "2": 0.2552,
+         "3": 0.2453,
+         "4": 0.2552
+        },
+        "maxDeviation": 0.0056,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "energy-db",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2200,
+        "shares": {
+         "1": 0.2509,
+         "2": 0.245,
+         "3": 0.2559,
+         "4": 0.2482
+        },
+        "maxDeviation": 0.0059,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "archcivil-json",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2195,
+        "shares": {
+         "1": 0.262,
+         "2": 0.2465,
+         "3": 0.2437,
+         "4": 0.2478
+        },
+        "maxDeviation": 0.012,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "bigdata-json",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2140,
+        "shares": {
+         "1": 0.2598,
+         "2": 0.2561,
+         "3": 0.2435,
+         "4": 0.2407
+        },
+        "maxDeviation": 0.0098,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "cook-db",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2110,
+        "shares": {
+         "1": 0.2583,
+         "2": 0.246,
+         "3": 0.2498,
+         "4": 0.246
+        },
+        "maxDeviation": 0.0083,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "14-한능검-화이트",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 2106,
+        "shares": {
+         "1": 0.2056,
+         "2": 0.2013,
+         "3": 0.199,
+         "4": 0.2099,
+         "5": 0.1842
+        },
+        "maxDeviation": 0.0158,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "envcert-db",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2100,
+        "shares": {
+         "1": 0.2562,
+         "2": 0.2357,
+         "3": 0.2595,
+         "4": 0.2486
+        },
+        "maxDeviation": 0.0143,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "fireeng-json",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2079,
+        "shares": {
+         "1": 0.2496,
+         "2": 0.2482,
+         "3": 0.2631,
+         "4": 0.2391
+        },
+        "maxDeviation": 0.0131,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "airrefrig-json",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2045,
+        "shares": {
+         "1": 0.244,
+         "2": 0.2372,
+         "3": 0.2631,
+         "4": 0.2557
+        },
+        "maxDeviation": 0.0131,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "jijeok-json",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2040,
+        "shares": {
+         "1": 0.2578,
+         "2": 0.2525,
+         "3": 0.2407,
+         "4": 0.249
+        },
+        "maxDeviation": 0.0093,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "automech-db",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2010,
+        "shares": {
+         "1": 0.2547,
+         "2": 0.2522,
+         "3": 0.2363,
+         "4": 0.2567
+        },
+        "maxDeviation": 0.0137,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "gas-json",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2000,
+        "shares": {
+         "1": 0.2655,
+         "2": 0.257,
+         "3": 0.2765,
+         "4": 0.201
+        },
+        "maxDeviation": 0.049,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "jutaek-2026",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 1989,
+        "shares": {
+         "1": 0.2001,
+         "2": 0.2001,
+         "3": 0.2001,
+         "4": 0.2001,
+         "5": 0.1996
+        },
+        "maxDeviation": 0.0004,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "electro-craft-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 1672,
+        "shares": {
+         "1": 0.2578,
+         "2": 0.2446,
+         "3": 0.2542,
+         "4": 0.2434
+        },
+        "maxDeviation": 0.0078,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 2,
+        "n": 266,
+        "shares": {
+         "1": 0.5338,
+         "2": 0.4662
+        },
+        "maxDeviation": 0.0338,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "nomusa-2026",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 1821,
+        "shares": {
+         "1": 0.1812,
+         "2": 0.2048,
+         "3": 0.2087,
+         "4": 0.2081,
+         "5": 0.1971
+        },
+        "maxDeviation": 0.0188,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "tradepass",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 240,
+        "shares": {
+         "1": 0.2458,
+         "2": 0.2458,
+         "3": 0.2458,
+         "4": 0.2625
+        },
+        "maxDeviation": 0.0125,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "assetpass",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 174,
+        "shares": {
+         "1": 0.2529,
+         "2": 0.2529,
+         "3": 0.2471,
+         "4": 0.2471
+        },
+        "maxDeviation": 0.0029,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "taxacctpass",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 155,
+        "shares": {
+         "1": 0.2516,
+         "2": 0.2516,
+         "3": 0.2516,
+         "4": 0.2452
+        },
+        "maxDeviation": 0.0048,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "advisepass",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 130,
+        "shares": {
+         "1": 0.2308,
+         "2": 0.2846,
+         "3": 0.2769,
+         "4": 0.2077
+        },
+        "maxDeviation": 0.0423,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "atpass",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 120,
+        "shares": {
+         "1": 0.275,
+         "2": 0.2083,
+         "3": 0.225,
+         "4": 0.2917
+        },
+        "maxDeviation": 0.0417,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "app2-landscape",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 102,
+        "shares": {
+         "1": 0.2549,
+         "2": 0.2549,
+         "3": 0.2451,
+         "4": 0.2451
+        },
+        "maxDeviation": 0.0049,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "app4-web-design-media",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 100,
+        "shares": {
+         "1": 0.25,
+         "2": 0.25,
+         "3": 0.25,
+         "4": 0.25
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "app1-sports-coach",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 100,
+        "shares": {
+         "1": 0.25,
+         "2": 0.25,
+         "3": 0.25,
+         "4": 0.25
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "app5-forest-plant",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 100,
+        "shares": {
+         "1": 0.21,
+         "2": 0.21,
+         "3": 0.29,
+         "4": 0.29
+        },
+        "maxDeviation": 0.04,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "app3-nutrition-hygiene",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 100,
+        "shares": {
+         "1": 0.2,
+         "2": 0.2,
+         "3": 0.2,
+         "4": 0.2,
+         "5": 0.2
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "app5-loss-actuary",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 81,
+        "shares": {
+         "1": 0.2593,
+         "2": 0.2469,
+         "3": 0.2469,
+         "4": 0.2469
+        },
+        "maxDeviation": 0.0093,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "app6-customs-franchise",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 79,
+        "shares": {
+         "1": 0.2532,
+         "2": 0.2532,
+         "3": 0.2532,
+         "4": 0.2405
+        },
+        "maxDeviation": 0.0095,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "app3-beopmusa",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 76,
+        "shares": {
+         "1": 0.25,
+         "2": 0.25,
+         "3": 0.25,
+         "4": 0.25
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "category": "02_공시의정석",
+   "displayName": "공시의 정석",
+   "packCount": 5,
+   "questionCount": 2321,
+   "subjectCount": 23,
+   "packs": [
+    {
+     "appSlug": "ncs-json",
+     "title": "공기업 NCS 직업기초능력평가",
+     "questions": 2037,
+     "subjects": 10,
+     "bytes": 2555959,
+     "sha256": "12e2b9cc9d50b66f7f84883e1743266a1566048910803ecf5db9591ec8e90454",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2037,
+       "maxDeviation": 0.0166,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "app1-police",
+     "title": "경찰공무원 채용시험(순경·경위)",
+     "questions": 94,
+     "subjects": 3,
+     "bytes": 72718,
+     "sha256": "d97ea9ed5f8cf3db51db77367ef58cdb4f49982afa38db0917170fad0f82f7b4",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 93,
+       "maxDeviationBefore": 0.5457,
+       "maxDeviation": 0.0081,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "app2-fire",
+     "title": "소방공무원 채용시험",
+     "questions": 86,
+     "subjects": 3,
+     "bytes": 59609,
+     "sha256": "b2ad47e1b53a5a3f0fb939fa44bd78a95387b056704d5e0ec2f07b18e450c15f",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 86,
+       "maxDeviationBefore": 0.6221,
+       "maxDeviation": 0.0058,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "app4-military-civil",
+     "title": "군무원 채용시험",
+     "questions": 80,
+     "subjects": 4,
+     "bytes": 47858,
+     "sha256": "f6019037c2cbb64c581fab5498f4f019ab56761befd6a56168a8f703f548817d",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 80,
+       "maxDeviationBefore": 0.475,
+       "maxDeviation": 0.0,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "gongsi-seed",
+     "title": "공시 마스터팩(시드)",
+     "questions": 24,
+     "subjects": 3,
+     "bytes": 19381,
+     "sha256": "cdbf3a01c95eeeaa695b841f1edfd7b7145ace69c6c924065d0fb406892e86b5",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 24,
+       "maxDeviationBefore": 0.0833,
+       "maxDeviation": 0.0,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    }
+   ],
+   "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "missingExplanations": 0,
+    "answerDistribution": [
+     {
+      "pack": "ncs-json",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2037,
+        "shares": {
+         "1": 0.2484,
+         "2": 0.2371,
+         "3": 0.2479,
+         "4": 0.2666
+        },
+        "maxDeviation": 0.0166,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "app1-police",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 93,
+        "shares": {
+         "1": 0.2581,
+         "2": 0.2473,
+         "3": 0.2473,
+         "4": 0.2473
+        },
+        "maxDeviation": 0.0081,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "app2-fire",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 86,
+        "shares": {
+         "1": 0.2558,
+         "2": 0.2558,
+         "3": 0.2442,
+         "4": 0.2442
+        },
+        "maxDeviation": 0.0058,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "app4-military-civil",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 80,
+        "shares": {
+         "1": 0.25,
+         "2": 0.25,
+         "3": 0.25,
+         "4": 0.25
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "gongsi-seed",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 24,
+        "shares": {
+         "1": 0.25,
+         "2": 0.25,
+         "3": 0.25,
+         "4": 0.25
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "category": "03_수능논술의정석",
+   "displayName": "수능논술의 정석",
+   "packCount": 1,
+   "questionCount": 24,
+   "subjectCount": 3,
+   "packs": [
+    {
+     "appSlug": "suneung-seed",
+     "title": "수능 마스터팩(시드)",
+     "questions": 24,
+     "subjects": 3,
+     "bytes": 19137,
+     "sha256": "b4163e1a4b4981a9270cd783d6b2a811e1e283ec7a4c4d90f9ae2ab0a17d7f88",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 5,
+       "n": 24,
+       "maxDeviationBefore": 0.2167,
+       "maxDeviation": 0.0333,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    }
+   ],
+   "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "missingExplanations": 0,
+    "answerDistribution": [
+     {
+      "pack": "suneung-seed",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 24,
+        "shares": {
+         "1": 0.2083,
+         "2": 0.2083,
+         "3": 0.2083,
+         "4": 0.2083,
+         "5": 0.1667
+        },
+        "maxDeviation": 0.0333,
+        "withinTolerance": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "category": "04_CertAtlas_US",
+   "displayName": "CertAtlas US",
+   "packCount": 21,
+   "questionCount": 61227,
+   "subjectCount": 578,
+   "packs": [
+    {
+     "appSlug": "us-finra-series-pro",
+     "title": "FINRA SIE · Series 7 · Series 66",
+     "questions": 7463,
+     "subjects": 23,
+     "bytes": 5741315,
+     "sha256": "4c059425bf8a41da3a9ef21bbb94e4849187fd1f4215875e18413ae6a008c8f5",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 7463,
+       "maxDeviation": 0.0028,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "aicpa-2026",
+     "title": "AICPA CPA Exam (FAR·AUD·REG·BEC)",
+     "questions": 5094,
+     "subjects": 12,
+     "bytes": 4400182,
+     "sha256": "1ce727dd77afaac2de1159179b9fdb93d8da06d468ba5df2a1a85c29006e9c3a",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 5094,
+       "maxDeviation": 0.0119,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "us-hr-shrm-pro",
+     "title": "SHRM · PHR 인사자격 마스터",
+     "questions": 3291,
+     "subjects": 20,
+     "bytes": 2252156,
+     "sha256": "1a30beb168f35e758c5339b32cc3e6e2d6674b6ddcc05ab7d462460df19a9311",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3291,
+       "maxDeviation": 0.0101,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "us-trades-hvac-nec-pro",
+     "title": "EPA 608 · NEC · HVAC 기술자격",
+     "questions": 3253,
+     "subjects": 17,
+     "bytes": 1932508,
+     "sha256": "be6c694afbfb71902c896df4da554d8ae1f48974e525e8d8a85f056bcf9d7ef4",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3253,
+       "maxDeviation": 0.0176,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "03-cbt-frm-pro",
+     "title": "FRM 금융리스크 매니저",
+     "questions": 3236,
+     "subjects": 9,
+     "bytes": 2010971,
+     "sha256": "a08e2685a89891461b778b075416e2df92f37056c2f0c71e83dc0c7b4938e1ae",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3236,
+       "maxDeviation": 0.0,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "us-ea-cma-pro",
+     "title": "IRS EA · CMA 세무·관리회계",
+     "questions": 3075,
+     "subjects": 25,
+     "bytes": 1751564,
+     "sha256": "b9de7dd5003f4d406838843b8a2a0e89bfad56c772fb73cbcef2e564aaab3846",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3075,
+       "maxDeviation": 0.011,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "pmp-cbt-pro",
+     "title": "PMI PMP 프로젝트관리",
+     "questions": 3029,
+     "subjects": 3,
+     "bytes": 1925289,
+     "sha256": "d21bff3f3f47a541de76c20a51d546e588397c34403638315578c9b6df949aa2",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3029,
+       "maxDeviation": 0.0002,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "06-nmls-safe-3021",
+     "title": "NMLS SAFE MLO 모기지론",
+     "questions": 3021,
+     "subjects": 5,
+     "bytes": 2342340,
+     "sha256": "03fd8b3bb75d3b94a90406100c17a44be5e319de254b1ca62cf079e82afe93d4",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3021,
+       "maxDeviation": 0.0006,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "04-cbt-nclex-rn-pro",
+     "title": "NCLEX-RN 간호사 면허",
+     "questions": 3018,
+     "subjects": 8,
+     "bytes": 2235976,
+     "sha256": "c4561ed9844dbb69412db3445788ccae4c83055785ac63848529ace5f422759b",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3018,
+       "maxDeviation": 0.0002,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "us-prop-mlo-pc-pro",
+     "title": "NMLS SAFE MLO · 손해보험(PC) 자격",
+     "questions": 3000,
+     "subjects": 18,
+     "bytes": 1559023,
+     "sha256": "3bd94e97450ab2144cbf8e96d7896ab97ac64ad4364e3033e0eee4929005e50e",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3000,
+       "maxDeviation": 0.0087,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "02-미국-inbde-치과",
+     "title": "INBDE 미국 치과의사 면허",
+     "questions": 2302,
+     "subjects": 20,
+     "bytes": 1960683,
+     "sha256": "83f6fa08fbba0f082eea611e5c4c454449b1e06abccad783648ed8216fd3af9b",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2302,
+       "maxDeviation": 0.0067,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "otr-slp-2026",
+     "title": "미국 작업치료·언어재활(NBCOT·Praxis SLP)",
+     "questions": 2290,
+     "subjects": 7,
+     "bytes": 4296071,
+     "sha256": "4f42b51f941770f6e4ee1db541f434d5b11f15c5d3ca3ed5df9dc4c45b8c5032",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2290,
+       "maxDeviation": 0.0107,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "us-epa608-2026",
+     "title": "EPA Section 608 냉매취급",
+     "questions": 2268,
+     "subjects": 4,
+     "bytes": 1339243,
+     "sha256": "a17c9dc622791b37bd4f9a218c97b656c439e78e0ea530c7d673d846cc8fc61f",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2268,
+       "maxDeviation": 0.0154,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "03-미국-navle-수의사",
+     "title": "NAVLE 미국 수의사 면허",
+     "questions": 2160,
+     "subjects": 327,
+     "bytes": 3276297,
+     "sha256": "b34b99aa4c851c4dceb54f154e4b8ef22bc0f0d8e050abf6e96742d4034cbb5a",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2160,
+       "maxDeviation": 0.0111,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "us-asvab-2026",
+     "title": "ASVAB 미군 적성검사",
+     "questions": 2154,
+     "subjects": 8,
+     "bytes": 1060826,
+     "sha256": "77df6d66e6d241f4ef600666ca7a7e7df049dd7d4f0433fdf1d2b017ccc8bb20",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2154,
+       "maxDeviation": 0.0118,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "cfa-2026",
+     "title": "CFA Level I·II·III",
+     "questions": 2143,
+     "subjects": 10,
+     "bytes": 1306823,
+     "sha256": "8fa4d54263ebaf9c44e3e3072c5345dd34a7d53d56378b58ab72bf0232ad80d5",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 3,
+       "n": 831,
+       "maxDeviation": 0.0132,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 4,
+       "n": 1312,
+       "maxDeviation": 0.0168,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "usmle-step1-2ck-2026",
+     "title": "USMLE Step 1 · Step 2 CK",
+     "questions": 2134,
+     "subjects": 18,
+     "bytes": 2213439,
+     "sha256": "22df0640f238f61799b88377069da8a10334fc26363f4a03807d7cc3e912c4f4",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 1971,
+       "maxDeviation": 0.011,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 5,
+       "n": 138,
+       "maxDeviationBefore": 0.8,
+       "maxDeviation": 0.0043,
+       "biased": true,
+       "reshuffled": true
+      },
+      {
+       "choiceCount": 6,
+       "n": 25,
+       "maxDeviationBefore": 0.8333,
+       "maxDeviation": 0.0333,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "npte-2026",
+     "title": "NPTE 미국 물리치료사 면허",
+     "questions": 2112,
+     "subjects": 14,
+     "bytes": 2502886,
+     "sha256": "43838048fe4a38e003fccead69cc5deb3e2684f246f91845a5245cbcfbc86776",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2112,
+       "maxDeviation": 0.0109,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "us-faa-part107-2026",
+     "title": "FAA Part 107 드론 자격",
+     "questions": 2097,
+     "subjects": 5,
+     "bytes": 1364996,
+     "sha256": "f9cace5fb719c32231f4614a28e1369f99e3c3c40642c7408a48bcf3c27ceb13",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 3,
+       "n": 33,
+       "maxDeviationBefore": 0.1212,
+       "maxDeviation": 0.0,
+       "biased": true,
+       "reshuffled": true
+      },
+      {
+       "choiceCount": 4,
+       "n": 2064,
+       "maxDeviation": 0.0087,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "arrt-ardms-2026",
+     "title": "ARRT · ARDMS 방사선·초음파",
+     "questions": 2080,
+     "subjects": 17,
+     "bytes": 1207837,
+     "sha256": "c52a416b353c56c0be4b085f8fde58ba0c083b536a3580825f9e04c1504063d8",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2080,
+       "maxDeviation": 0.0082,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "us-real-estate-2026",
+     "title": "미국 부동산 중개(Salesperson)",
+     "questions": 2007,
+     "subjects": 8,
+     "bytes": 1296551,
+     "sha256": "6977e02853301e516ac603cb455bf6f05aec447abe3e3b96116680dad6ee7b57",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2007,
+       "maxDeviation": 0.0103,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    }
+   ],
+   "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "missingExplanations": 0,
+    "answerDistribution": [
+     {
+      "pack": "us-finra-series-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 7463,
+        "shares": {
+         "1": 0.2522,
+         "2": 0.2515,
+         "3": 0.2472,
+         "4": 0.2491
+        },
+        "maxDeviation": 0.0028,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "aicpa-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 5094,
+        "shares": {
+         "1": 0.253,
+         "2": 0.2581,
+         "3": 0.2381,
+         "4": 0.2507
+        },
+        "maxDeviation": 0.0119,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "us-hr-shrm-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3291,
+        "shares": {
+         "1": 0.2413,
+         "2": 0.2601,
+         "3": 0.2519,
+         "4": 0.2467
+        },
+        "maxDeviation": 0.0101,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "us-trades-hvac-nec-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3253,
+        "shares": {
+         "1": 0.2545,
+         "2": 0.2607,
+         "3": 0.2524,
+         "4": 0.2324
+        },
+        "maxDeviation": 0.0176,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "03-cbt-frm-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3236,
+        "shares": {
+         "1": 0.25,
+         "2": 0.25,
+         "3": 0.25,
+         "4": 0.25
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "us-ea-cma-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3075,
+        "shares": {
+         "1": 0.2462,
+         "2": 0.2546,
+         "3": 0.2602,
+         "4": 0.239
+        },
+        "maxDeviation": 0.011,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "pmp-cbt-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3029,
+        "shares": {
+         "1": 0.2502,
+         "2": 0.2499,
+         "3": 0.2499,
+         "4": 0.2499
+        },
+        "maxDeviation": 0.0002,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "06-nmls-safe-3021",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3021,
+        "shares": {
+         "1": 0.2506,
+         "2": 0.2502,
+         "3": 0.2496,
+         "4": 0.2496
+        },
+        "maxDeviation": 0.0006,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "04-cbt-nclex-rn-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3018,
+        "shares": {
+         "1": 0.2502,
+         "2": 0.2502,
+         "3": 0.2498,
+         "4": 0.2498
+        },
+        "maxDeviation": 0.0002,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "us-prop-mlo-pc-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3000,
+        "shares": {
+         "1": 0.242,
+         "2": 0.2417,
+         "3": 0.2587,
+         "4": 0.2577
+        },
+        "maxDeviation": 0.0087,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "02-미국-inbde-치과",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2302,
+        "shares": {
+         "1": 0.2446,
+         "2": 0.2567,
+         "3": 0.2472,
+         "4": 0.2515
+        },
+        "maxDeviation": 0.0067,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "otr-slp-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2290,
+        "shares": {
+         "1": 0.2393,
+         "2": 0.2603,
+         "3": 0.2467,
+         "4": 0.2537
+        },
+        "maxDeviation": 0.0107,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "us-epa608-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2268,
+        "shares": {
+         "1": 0.2654,
+         "2": 0.2522,
+         "3": 0.2425,
+         "4": 0.2399
+        },
+        "maxDeviation": 0.0154,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "03-미국-navle-수의사",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2160,
+        "shares": {
+         "1": 0.2611,
+         "2": 0.2472,
+         "3": 0.2412,
+         "4": 0.2505
+        },
+        "maxDeviation": 0.0111,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "us-asvab-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2154,
+        "shares": {
+         "1": 0.2419,
+         "2": 0.2618,
+         "3": 0.2442,
+         "4": 0.2521
+        },
+        "maxDeviation": 0.0118,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "cfa-2026",
+      "groups": [
+       {
+        "choiceCount": 3,
+        "n": 831,
+        "shares": {
+         "1": 0.3273,
+         "2": 0.3261,
+         "3": 0.3466
+        },
+        "maxDeviation": 0.0132,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 4,
+        "n": 1312,
+        "shares": {
+         "1": 0.2668,
+         "2": 0.2462,
+         "3": 0.2431,
+         "4": 0.2439
+        },
+        "maxDeviation": 0.0168,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "usmle-step1-2ck-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 1971,
+        "shares": {
+         "1": 0.2547,
+         "2": 0.239,
+         "3": 0.2522,
+         "4": 0.2542
+        },
+        "maxDeviation": 0.011,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 5,
+        "n": 138,
+        "shares": {
+         "1": 0.2029,
+         "2": 0.2029,
+         "3": 0.2029,
+         "4": 0.1957,
+         "5": 0.1957
+        },
+        "maxDeviation": 0.0043,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 6,
+        "n": 25,
+        "shares": {
+         "1": 0.2,
+         "2": 0.16,
+         "3": 0.16,
+         "4": 0.16,
+         "5": 0.16,
+         "6": 0.16
+        },
+        "maxDeviation": 0.0333,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "npte-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2112,
+        "shares": {
+         "1": 0.2457,
+         "2": 0.2528,
+         "3": 0.2405,
+         "4": 0.2609
+        },
+        "maxDeviation": 0.0109,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "us-faa-part107-2026",
+      "groups": [
+       {
+        "choiceCount": 3,
+        "n": 33,
+        "shares": {
+         "1": 0.3333,
+         "2": 0.3333,
+         "3": 0.3333
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 4,
+        "n": 2064,
+        "shares": {
+         "1": 0.2442,
+         "2": 0.2432,
+         "3": 0.2587,
+         "4": 0.2539
+        },
+        "maxDeviation": 0.0087,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "arrt-ardms-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2080,
+        "shares": {
+         "1": 0.2538,
+         "2": 0.2437,
+         "3": 0.2442,
+         "4": 0.2582
+        },
+        "maxDeviation": 0.0082,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "us-real-estate-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2007,
+        "shares": {
+         "1": 0.2516,
+         "2": 0.2397,
+         "3": 0.2526,
+         "4": 0.2561
+        },
+        "maxDeviation": 0.0103,
+        "withinTolerance": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "category": "05_ExamPass_Asia",
+   "displayName": "ExamPass Asia",
+   "packCount": 7,
+   "questionCount": 59832,
+   "subjectCount": 134,
+   "packs": [
+    {
+     "appSlug": "china-question-bank",
+     "title": "知题库 — 중국 高考·공무원·자격 20과목",
+     "questions": 44969,
+     "subjects": 20,
+     "bytes": 39347063,
+     "sha256": "d94d4d54e9fc47544231bc3e49ce696596b43cbb5db28023b7a8a4b73bc01d99",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 44969,
+       "maxDeviationBefore": 0.25,
+       "maxDeviation": 0.0,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "12-ttalki-jp-nisshoboki-3000",
+     "title": "日商簿記 2·3급",
+     "questions": 3919,
+     "subjects": 4,
+     "bytes": 2914678,
+     "sha256": "ba70f22d7e1c29750d9761f1241b7b3a70eff6aca264f9edcbc3f0f97e3f279e",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 2,
+       "n": 145,
+       "maxDeviationBefore": 0.1621,
+       "maxDeviation": 0.0034,
+       "biased": true,
+       "reshuffled": true
+      },
+      {
+       "choiceCount": 4,
+       "n": 3774,
+       "maxDeviation": 0.011,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "jp-takken-fp-pro",
+     "title": "宅建 · FP(일본 금융·부동산)",
+     "questions": 3504,
+     "subjects": 98,
+     "bytes": 2628960,
+     "sha256": "7d92802da366997044bd099298f25fb7f2b5af85b8e7cec2d4fd06290baec1df",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3504,
+       "maxDeviation": 0.0068,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "jp-kaigo-2026",
+     "title": "일본 개호복지사(介護福祉士)",
+     "questions": 2440,
+     "subjects": 1,
+     "bytes": 1784118,
+     "sha256": "7925a80dc1d1d4b5502a111c29a1ed16896a167b74a71fe36f409369d488ff5c",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 2,
+       "n": 777,
+       "maxDeviation": 0.0084,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 4,
+       "n": 1291,
+       "maxDeviation": 0.0137,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 5,
+       "n": 372,
+       "maxDeviation": 0.0124,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "jp-sonpo-2026",
+     "title": "일본 손해보험(損保) 자격",
+     "questions": 2373,
+     "subjects": 1,
+     "bytes": 1378357,
+     "sha256": "6d266de155e7c81958136b9ae456a2f6337d56d5c3912b7c8a1c9922ab5023e0",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 2,
+       "n": 957,
+       "maxDeviation": 0.0005,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 4,
+       "n": 1416,
+       "maxDeviation": 0.0177,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "02-ttalki-jp-itpassport-fe",
+     "title": "일본 ITパスポート · 基本情報技術者",
+     "questions": 1883,
+     "subjects": 4,
+     "bytes": 1307522,
+     "sha256": "72d6a8f6d265f4b75c75909b0494f321cee44b40b60220b33ed95c4328c6676b",
+     "errors": [],
+     "warnings": [
+      "해설 누락 321건"
+     ],
+     "missingExplanations": 321,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 1883,
+       "maxDeviation": 0.0102,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "일본-행정서사-15개년-실제기출-앱",
+     "title": "일본 행정서사(行政書士) 15개년",
+     "questions": 744,
+     "subjects": 6,
+     "bytes": 1459462,
+     "sha256": "52d3b0b77219d12f33ab71c99f96e22abba570d810810751c584e55d23f62a86",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 5,
+       "n": 744,
+       "maxDeviation": 0.032,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    }
+   ],
+   "validation": {
+    "errors": 0,
+    "warnings": 1,
+    "missingExplanations": 321,
+    "answerDistribution": [
+     {
+      "pack": "china-question-bank",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 44969,
+        "shares": {
+         "1": 0.25,
+         "2": 0.25,
+         "3": 0.25,
+         "4": 0.25
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "12-ttalki-jp-nisshoboki-3000",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3774,
+        "shares": {
+         "1": 0.261,
+         "2": 0.2472,
+         "3": 0.2454,
+         "4": 0.2464
+        },
+        "maxDeviation": 0.011,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 2,
+        "n": 145,
+        "shares": {
+         "1": 0.5034,
+         "2": 0.4966
+        },
+        "maxDeviation": 0.0034,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "jp-takken-fp-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3504,
+        "shares": {
+         "1": 0.2457,
+         "2": 0.2543,
+         "3": 0.2432,
+         "4": 0.2568
+        },
+        "maxDeviation": 0.0068,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "jp-kaigo-2026",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 372,
+        "shares": {
+         "1": 0.1909,
+         "2": 0.1962,
+         "3": 0.2124,
+         "4": 0.1935,
+         "5": 0.207
+        },
+        "maxDeviation": 0.0124,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 4,
+        "n": 1291,
+        "shares": {
+         "1": 0.2626,
+         "2": 0.2556,
+         "3": 0.2363,
+         "4": 0.2455
+        },
+        "maxDeviation": 0.0137,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 2,
+        "n": 777,
+        "shares": {
+         "1": 0.5084,
+         "2": 0.4916
+        },
+        "maxDeviation": 0.0084,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "jp-sonpo-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 1416,
+        "shares": {
+         "1": 0.2323,
+         "2": 0.2578,
+         "3": 0.2592,
+         "4": 0.2507
+        },
+        "maxDeviation": 0.0177,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 2,
+        "n": 957,
+        "shares": {
+         "1": 0.4995,
+         "2": 0.5005
+        },
+        "maxDeviation": 0.0005,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "02-ttalki-jp-itpassport-fe",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 1883,
+        "shares": {
+         "1": 0.2416,
+         "2": 0.2544,
+         "3": 0.2438,
+         "4": 0.2602
+        },
+        "maxDeviation": 0.0102,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "일본-행정서사-15개년-실제기출-앱",
+      "groups": [
+       {
+        "choiceCount": 5,
+        "n": 744,
+        "shares": {
+         "1": 0.168,
+         "2": 0.2016,
+         "3": 0.2043,
+         "4": 0.207,
+         "5": 0.2191
+        },
+        "maxDeviation": 0.032,
+        "withinTolerance": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "category": "06_EuroCert_Master",
+   "displayName": "EuroCert Master",
+   "packCount": 10,
+   "questionCount": 19376,
+   "subjectCount": 72,
+   "packs": [
+    {
+     "appSlug": "eu-de-tax-wp-ihk-pro",
+     "title": "독일 세무사(Steuerberater) · IHK",
+     "questions": 2510,
+     "subjects": 21,
+     "bytes": 2454560,
+     "sha256": "77ef51dc3d9d045066e4d585d0698c1ffeb464ffe2c438d853a5be5961bdf8c7",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2510,
+       "maxDeviation": 0.0094,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "20-ttalki-de-fuehrerschein",
+     "title": "독일 운전면허(Führerschein) 이론",
+     "questions": 2100,
+     "subjects": 1,
+     "bytes": 1102922,
+     "sha256": "e14221875e87562ea581f8009af191e095b495989dbaf52cf4a6201b2e0ba1ba",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2100,
+       "maxDeviation": 0.009,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "ch-autotheorie-2026",
+     "title": "스위스 운전면허(Auto-Theorie)",
+     "questions": 2100,
+     "subjects": 1,
+     "bytes": 1154813,
+     "sha256": "c9edd7b9c82dd0776305224c1bac58acbcdd25b9f3dd49af37a80956077ab59a",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2100,
+       "maxDeviation": 0.0086,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "18-ttalki-es-testdgt",
+     "title": "스페인 운전면허(DGT) 이론",
+     "questions": 2100,
+     "subjects": 1,
+     "bytes": 934643,
+     "sha256": "3eb08564d5f0cf0d72728e2baed54a21d231b60c302e2ae24eb6d85f29530d56",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 3,
+       "n": 2100,
+       "maxDeviation": 0.0,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "uk-driving-theory-2026",
+     "title": "영국 운전면허 이론(DVSA)",
+     "questions": 2078,
+     "subjects": 1,
+     "bytes": 1446261,
+     "sha256": "7bd2627ee357dd98b4046949d1a1f352eef0ab322501c570a36264b4194ba419",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2078,
+       "maxDeviation": 0.0103,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "citb-hse-2026",
+     "title": "영국 CITB HSE 안전보건",
+     "questions": 2014,
+     "subjects": 1,
+     "bytes": 1435147,
+     "sha256": "cad9994b896f72494c438b081fe0690f79263d057cd1ba4a2bdbfd334b55a0d7",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2014,
+       "maxDeviation": 0.0102,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "life-in-uk-2026",
+     "title": "영국 Life in the UK 영주권 시험",
+     "questions": 2009,
+     "subjects": 1,
+     "bytes": 1351210,
+     "sha256": "d6fa4d8d9b2e378e86840648a7971b5ef2268560a6a7119d8f22f4c2351f863d",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2009,
+       "maxDeviation": 0.0039,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "se-korkort-2026",
+     "title": "스웨덴 운전면허(Körkort) 이론",
+     "questions": 2005,
+     "subjects": 43,
+     "bytes": 1055841,
+     "sha256": "7f11443239c19b073dde998c37f54767aa9083fcd5ba727c25052a75942c2131",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2005,
+       "maxDeviation": 0.0059,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "19-ttalki-fr-codedelaroute",
+     "title": "프랑스 운전면허(Code de la route)",
+     "questions": 2000,
+     "subjects": 1,
+     "bytes": 1002913,
+     "sha256": "e8db30d7d36909840c24fc829ffc6fb90b977fad834ff48ebe18ca127fb139cd",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2000,
+       "maxDeviation": 0.0,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "fr-de-cert-master",
+     "title": "독일 귀화시험(Einbürgerungstest, BAMF)",
+     "questions": 460,
+     "subjects": 1,
+     "bytes": 162763,
+     "sha256": "de9970f9b7da16419f4cd6f2b1e7c3968335d85256d42517207ace129401b3d0",
+     "errors": [],
+     "warnings": [
+      "해설 누락 460건"
+     ],
+     "missingExplanations": 460,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 460,
+       "maxDeviationBefore": 0.0761,
+       "maxDeviation": 0.0,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    }
+   ],
+   "validation": {
+    "errors": 0,
+    "warnings": 1,
+    "missingExplanations": 460,
+    "answerDistribution": [
+     {
+      "pack": "eu-de-tax-wp-ihk-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2510,
+        "shares": {
+         "1": 0.2406,
+         "2": 0.2554,
+         "3": 0.2534,
+         "4": 0.2506
+        },
+        "maxDeviation": 0.0094,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "20-ttalki-de-fuehrerschein",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2100,
+        "shares": {
+         "1": 0.2533,
+         "2": 0.241,
+         "3": 0.2519,
+         "4": 0.2538
+        },
+        "maxDeviation": 0.009,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "ch-autotheorie-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2100,
+        "shares": {
+         "1": 0.2424,
+         "2": 0.2486,
+         "3": 0.2586,
+         "4": 0.2505
+        },
+        "maxDeviation": 0.0086,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "18-ttalki-es-testdgt",
+      "groups": [
+       {
+        "choiceCount": 3,
+        "n": 2100,
+        "shares": {
+         "1": 0.3333,
+         "2": 0.3333,
+         "3": 0.3333
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "uk-driving-theory-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2078,
+        "shares": {
+         "1": 0.257,
+         "2": 0.2397,
+         "3": 0.2575,
+         "4": 0.2459
+        },
+        "maxDeviation": 0.0103,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "citb-hse-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2014,
+        "shares": {
+         "1": 0.2398,
+         "2": 0.2478,
+         "3": 0.2602,
+         "4": 0.2522
+        },
+        "maxDeviation": 0.0102,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "life-in-uk-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2009,
+        "shares": {
+         "1": 0.2504,
+         "2": 0.2494,
+         "3": 0.2464,
+         "4": 0.2539
+        },
+        "maxDeviation": 0.0039,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "se-korkort-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2005,
+        "shares": {
+         "1": 0.2489,
+         "2": 0.2489,
+         "3": 0.2559,
+         "4": 0.2464
+        },
+        "maxDeviation": 0.0059,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "19-ttalki-fr-codedelaroute",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2000,
+        "shares": {
+         "1": 0.25,
+         "2": 0.25,
+         "3": 0.25,
+         "4": 0.25
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "fr-de-cert-master",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 460,
+        "shares": {
+         "1": 0.25,
+         "2": 0.25,
+         "3": 0.25,
+         "4": 0.25
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "category": "07_GlobalPass",
+   "displayName": "GlobalPass",
+   "packCount": 5,
+   "questionCount": 13397,
+   "subjectCount": 306,
+   "packs": [
+    {
+     "appSlug": "br-oab-2026",
+     "title": "브라질 OAB 변호사시험",
+     "questions": 3665,
+     "subjects": 1,
+     "bytes": 8446793,
+     "sha256": "0cf45fffec9d7d5b9ab9a588ae1296547abb74f69652020e34734127ed926a7a",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 3665,
+       "maxDeviation": 0.0164,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "pe-enam-2026",
+     "title": "페루 ENAM 의사국시",
+     "questions": 2781,
+     "subjects": 197,
+     "bytes": 2441818,
+     "sha256": "910b54fb6dd1b4a76be39db7dd529bcc11625d20b8ac4c84361ac09b8dc27029",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2340,
+       "maxDeviation": 0.0009,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 5,
+       "n": 441,
+       "maxDeviation": 0.0018,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "latam-br-oab-crc-concursos-pro",
+     "title": "브라질 OAB · CRC 공인회계사",
+     "questions": 2478,
+     "subjects": 27,
+     "bytes": 2339025,
+     "sha256": "48e66639e16041f3828f82f45d1c9153e28a26e720b3317854cb49608beab625",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2478,
+       "maxDeviation": 0.0123,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "col-icfes-2026",
+     "title": "콜롬비아 ICFES Saber 11",
+     "questions": 2436,
+     "subjects": 76,
+     "bytes": 1262844,
+     "sha256": "471b80b26bb53bf3302f6ba6d1a34f78cc61941104639ea93c4eef2dda77ebac",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2436,
+       "maxDeviation": 0.0452,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "칠레-paes-psu",
+     "title": "칠레 PAES · PSU 대입",
+     "questions": 2037,
+     "subjects": 5,
+     "bytes": 1075155,
+     "sha256": "e227a09864bf1f8204eab72a23667d30b1532a0debef80160a8b54ecbe8ac51d",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2022,
+       "maxDeviation": 0.0101,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    }
+   ],
+   "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "missingExplanations": 0,
+    "answerDistribution": [
+     {
+      "pack": "br-oab-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 3665,
+        "shares": {
+         "1": 0.2336,
+         "2": 0.2644,
+         "3": 0.2548,
+         "4": 0.2472
+        },
+        "maxDeviation": 0.0164,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "pe-enam-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2340,
+        "shares": {
+         "1": 0.2491,
+         "2": 0.2504,
+         "3": 0.25,
+         "4": 0.2504
+        },
+        "maxDeviation": 0.0009,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 5,
+        "n": 441,
+        "shares": {
+         "1": 0.1995,
+         "2": 0.1995,
+         "3": 0.2018,
+         "4": 0.1995,
+         "5": 0.1995
+        },
+        "maxDeviation": 0.0018,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "latam-br-oab-crc-concursos-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2478,
+        "shares": {
+         "1": 0.2623,
+         "2": 0.253,
+         "3": 0.2389,
+         "4": 0.2458
+        },
+        "maxDeviation": 0.0123,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "col-icfes-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2436,
+        "shares": {
+         "1": 0.2952,
+         "2": 0.2356,
+         "3": 0.241,
+         "4": 0.2282
+        },
+        "maxDeviation": 0.0452,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "칠레-paes-psu",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2022,
+        "shares": {
+         "1": 0.2498,
+         "2": 0.2542,
+         "3": 0.2399,
+         "4": 0.2562
+        },
+        "maxDeviation": 0.0101,
+        "withinTolerance": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "category": "08_TechCert_Pro",
+   "displayName": "TechCert Pro",
+   "packCount": 7,
+   "questionCount": 18736,
+   "subjectCount": 46,
+   "packs": [
+    {
+     "appSlug": "linux-infra-master-pro",
+     "title": "Linux · 서버 인프라(RHCE·LPIC)",
+     "questions": 2989,
+     "subjects": 25,
+     "bytes": 2039949,
+     "sha256": "7bf3dfba30985ce7b2cac10da3245fcabd528567f2f2a9b7b5235ccb3effd865",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2989,
+       "maxDeviation": 0.022,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "cisco-net-pro",
+     "title": "Cisco CCNA · CCNP",
+     "questions": 2900,
+     "subjects": 16,
+     "bytes": 2122834,
+     "sha256": "b2e73999d550a586e5bd326e63ef70b12b6af506399f1dd48c67ed503e0262cd",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2900,
+       "maxDeviation": 0.0172,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "enterprise-saas-pro",
+     "title": "SaaS · 엔터프라이즈 아키텍처",
+     "questions": 2717,
+     "subjects": 1,
+     "bytes": 1648122,
+     "sha256": "9b4a6c2bf5df83e492e41930e558b60a2f5c04884d30621caf0e84eb68ad7952",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2717,
+       "maxDeviation": 0.013,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "comptia-adv-cyber-pro",
+     "title": "CompTIA Security+ · CySA+",
+     "questions": 2676,
+     "subjects": 1,
+     "bytes": 1429988,
+     "sha256": "aa89669acb5bb104219f22b1b61e21559b6ac288277db97d0e9e94289fe3dcff",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2676,
+       "maxDeviation": 0.0131,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "global-cybersec-pro",
+     "title": "글로벌 정보보안(CISSP·CISM)",
+     "questions": 2631,
+     "subjects": 1,
+     "bytes": 1444408,
+     "sha256": "58b73c437514167817b986b51c105a5a5910ba1ba34e339b57c125043173f3bd",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2631,
+       "maxDeviation": 0.0132,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "aws-pro-specialty-master",
+     "title": "AWS Professional · Specialty",
+     "questions": 2445,
+     "subjects": 1,
+     "bytes": 1799626,
+     "sha256": "9454a92a7fa4af1863222c29ff6168d9fbe355111e0e0e7d4a911513b25fea05",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2445,
+       "maxDeviation": 0.0293,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "databricks-ai-eng-pro",
+     "title": "Databricks AI Engineering",
+     "questions": 2378,
+     "subjects": 1,
+     "bytes": 2009471,
+     "sha256": "b0e02d8871f3ac76b8a4e6f653f53c57319b469994255ed0a2c4e627b67a9085",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2378,
+       "maxDeviation": 0.0187,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    }
+   ],
+   "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "missingExplanations": 0,
+    "answerDistribution": [
+     {
+      "pack": "linux-infra-master-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2989,
+        "shares": {
+         "1": 0.2559,
+         "2": 0.272,
+         "3": 0.2352,
+         "4": 0.2369
+        },
+        "maxDeviation": 0.022,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "cisco-net-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2900,
+        "shares": {
+         "1": 0.2672,
+         "2": 0.2469,
+         "3": 0.2366,
+         "4": 0.2493
+        },
+        "maxDeviation": 0.0172,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "enterprise-saas-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2717,
+        "shares": {
+         "1": 0.2558,
+         "2": 0.2573,
+         "3": 0.2499,
+         "4": 0.237
+        },
+        "maxDeviation": 0.013,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "comptia-adv-cyber-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2676,
+        "shares": {
+         "1": 0.2631,
+         "2": 0.2388,
+         "3": 0.2481,
+         "4": 0.25
+        },
+        "maxDeviation": 0.0131,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "global-cybersec-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2631,
+        "shares": {
+         "1": 0.2554,
+         "2": 0.2448,
+         "3": 0.2368,
+         "4": 0.263
+        },
+        "maxDeviation": 0.0132,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "aws-pro-specialty-master",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2445,
+        "shares": {
+         "1": 0.2793,
+         "2": 0.2323,
+         "3": 0.2483,
+         "4": 0.2401
+        },
+        "maxDeviation": 0.0293,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "databricks-ai-eng-pro",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2378,
+        "shares": {
+         "1": 0.2687,
+         "2": 0.2393,
+         "3": 0.2452,
+         "4": 0.2468
+        },
+        "maxDeviation": 0.0187,
+        "withinTolerance": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "category": "09_LinguaPass_Global",
+   "displayName": "LinguaPass Global",
+   "packCount": 6,
+   "questionCount": 14094,
+   "subjectCount": 71,
+   "packs": [
+    {
+     "appSlug": "korean-hanja-3",
+     "title": "국어·한자 3종",
+     "questions": 4092,
+     "subjects": 3,
+     "bytes": 2405301,
+     "sha256": "2dd737ab584f6b5655daed2e21fcb0fb821f57c0b0fa651191fca176490060ec",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 4092,
+       "maxDeviation": 0.0005,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "jp-hangul-2026",
+     "title": "ハングル能力検定 (한글검정)",
+     "questions": 2722,
+     "subjects": 5,
+     "bytes": 1214778,
+     "sha256": "286241897911b651aeb6a1d5f8dd04cbe5fbc8806a2013b6f95af7287b337cff",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2722,
+       "maxDeviation": 0.0083,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "goethe-prep",
+     "title": "Goethe-Zertifikat A1–C1",
+     "questions": 2627,
+     "subjects": 31,
+     "bytes": 941251,
+     "sha256": "b9dc19d2c101cf644da284803e573be7c0be2ab68fe9a94afb5f0de9d19d297e",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2627,
+       "maxDeviation": 0.0052,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "07-미국-변호사-ube-lsat",
+     "title": "미국 변호사 UBE · LSAT",
+     "questions": 2106,
+     "subjects": 9,
+     "bytes": 2189548,
+     "sha256": "dc841f0a9e5bd3bb4f492d47992e80911852eb2f741363a4a51bfb99076c2e10",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 1721,
+       "maxDeviation": 0.0118,
+       "biased": false,
+       "reshuffled": false
+      },
+      {
+       "choiceCount": 5,
+       "n": 385,
+       "maxDeviationBefore": 0.0597,
+       "maxDeviation": 0.0,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    },
+    {
+     "appSlug": "topik-db",
+     "title": "TOPIK 한국어능력시험 I·II",
+     "questions": 2033,
+     "subjects": 2,
+     "bytes": 1007023,
+     "sha256": "3c7de08869789018f22da60c2573a0949a6e89d4a08bd3f41bb75e35be648f04",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 2033,
+       "maxDeviation": 0.0009,
+       "biased": false,
+       "reshuffled": false
+      }
+     ]
+    },
+    {
+     "appSlug": "글로벌-주요-어학시험-마스터",
+     "title": "글로벌 주요 어학시험 마스터",
+     "questions": 514,
+     "subjects": 21,
+     "bytes": 267579,
+     "sha256": "afadcc02815d1e4b347a4ff7f8b9f5c9d4d60897c476bf90aabf9fd831d1674c",
+     "errors": [],
+     "warnings": [],
+     "missingExplanations": 0,
+     "distributionLog": [
+      {
+       "choiceCount": 4,
+       "n": 514,
+       "maxDeviationBefore": 0.0768,
+       "maxDeviation": 0.001,
+       "biased": true,
+       "reshuffled": true
+      }
+     ]
+    }
+   ],
+   "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "missingExplanations": 0,
+    "answerDistribution": [
+     {
+      "pack": "korean-hanja-3",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 4092,
+        "shares": {
+         "1": 0.2505,
+         "2": 0.25,
+         "3": 0.2498,
+         "4": 0.2498
+        },
+        "maxDeviation": 0.0005,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "jp-hangul-2026",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2722,
+        "shares": {
+         "1": 0.2465,
+         "2": 0.2583,
+         "3": 0.2458,
+         "4": 0.2494
+        },
+        "maxDeviation": 0.0083,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "goethe-prep",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2627,
+        "shares": {
+         "1": 0.2547,
+         "2": 0.2448,
+         "3": 0.252,
+         "4": 0.2486
+        },
+        "maxDeviation": 0.0052,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "07-미국-변호사-ube-lsat",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 1721,
+        "shares": {
+         "1": 0.2464,
+         "2": 0.2609,
+         "3": 0.2382,
+         "4": 0.2545
+        },
+        "maxDeviation": 0.0118,
+        "withinTolerance": true
+       },
+       {
+        "choiceCount": 5,
+        "n": 385,
+        "shares": {
+         "1": 0.2,
+         "2": 0.2,
+         "3": 0.2,
+         "4": 0.2,
+         "5": 0.2
+        },
+        "maxDeviation": 0.0,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "topik-db",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 2033,
+        "shares": {
+         "1": 0.2509,
+         "2": 0.2504,
+         "3": 0.2494,
+         "4": 0.2494
+        },
+        "maxDeviation": 0.0009,
+        "withinTolerance": true
+       }
+      ]
+     },
+     {
+      "pack": "글로벌-주요-어학시험-마스터",
+      "groups": [
+       {
+        "choiceCount": 4,
+        "n": 514,
+        "shares": {
+         "1": 0.251,
+         "2": 0.251,
+         "3": 0.249,
+         "4": 0.249
+        },
+        "maxDeviation": 0.001,
+        "withinTolerance": true
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "totals": {
+  "packCount": 111,
+  "questionCount": 296348,
+  "subjectCount": 1614,
+  "categoryCount": 9
+ }
+}
