@@ -11,9 +11,9 @@
   "tint": "#F2F6FF",
   "onAccent": "#FFFFFF"
  },
- "packCount": 5,
- "questionCount": 13397,
- "subjectCount": 306,
+ "packCount": 6,
+ "questionCount": 16242,
+ "subjectCount": 123,
  "packs": [
   {
    "file": "packs/br-oab-2026_pack.json",
@@ -27,14 +27,25 @@
    "sourceType": "consolidated"
   },
   {
+   "file": "packs/enem16anos_pack.json",
+   "appSlug": "enem16anos",
+   "title": "ENEM 16년 — 브라질 ENEM 16개년 기출",
+   "questionCount": 2845,
+   "subjects": 4,
+   "choiceCount": 5,
+   "bytes": 11305750,
+   "sha256": "c3d015faf20326c4883044865aca35e4dc2e7d59d1005d794401c81eb32b98b7",
+   "sourceType": "consolidated"
+  },
+  {
    "file": "packs/pe-enam-2026_pack.json",
    "appSlug": "pe-enam-2026",
-   "title": "페루 ENAM 의사국시",
+   "title": "페루 ENAM 의사국시 2026 — Examen Nacional de Medicina",
    "questionCount": 2781,
-   "subjects": 197,
+   "subjects": 10,
    "choiceCount": 4,
-   "bytes": 2441818,
-   "sha256": "910b54fb6dd1b4a76be39db7dd529bcc11625d20b8ac4c84361ac09b8dc27029",
+   "bytes": 6879651,
+   "sha256": "7c696457e2a6de10888df6fb20bb97a15e89ca94b25a321656b25be16de1b6fc",
    "sourceType": "consolidated"
   },
   {
@@ -71,5 +82,6 @@
    "sourceType": "consolidated"
   }
  ],
- "updatedAt": "2026-12-10T11:28:10+09:00"
+ "updatedAt": "2026-12-11T05:50:59+09:00",
+ "bundleVersion": "1.3.0"
 }
