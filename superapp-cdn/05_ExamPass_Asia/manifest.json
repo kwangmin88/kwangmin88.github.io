@@ -1,0 +1,97 @@
+{
+ "schemaVersion": "1.0.0",
+ "manifestType": "category_manifest",
+ "category": "05_ExamPass_Asia",
+ "displayName": "ExamPass Asia",
+ "designSystem": "SEED Design V3",
+ "accent": {
+  "main": "#1D4ED8",
+  "dark": "#1E40AF",
+  "soft": "#DBE6FE",
+  "tint": "#F2F6FF",
+  "onAccent": "#FFFFFF"
+ },
+ "packCount": 7,
+ "questionCount": 59832,
+ "subjectCount": 134,
+ "packs": [
+  {
+   "file": "packs/china-question-bank_pack.json",
+   "appSlug": "china-question-bank",
+   "title": "知题库 — 중국 高考·공무원·자격 20과목",
+   "questionCount": 44969,
+   "subjects": 20,
+   "choiceCount": 4,
+   "bytes": 39347063,
+   "sha256": "d94d4d54e9fc47544231bc3e49ce696596b43cbb5db28023b7a8a4b73bc01d99",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/12-ttalki-jp-nisshoboki-3000_pack.json",
+   "appSlug": "12-ttalki-jp-nisshoboki-3000",
+   "title": "日商簿記 2·3급",
+   "questionCount": 3919,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 2914678,
+   "sha256": "ba70f22d7e1c29750d9761f1241b7b3a70eff6aca264f9edcbc3f0f97e3f279e",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/jp-takken-fp-pro_pack.json",
+   "appSlug": "jp-takken-fp-pro",
+   "title": "宅建 · FP(일본 금융·부동산)",
+   "questionCount": 3504,
+   "subjects": 98,
+   "choiceCount": 4,
+   "bytes": 2628960,
+   "sha256": "7d92802da366997044bd099298f25fb7f2b5af85b8e7cec2d4fd06290baec1df",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/jp-kaigo-2026_pack.json",
+   "appSlug": "jp-kaigo-2026",
+   "title": "일본 개호복지사(介護福祉士)",
+   "questionCount": 2440,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1784118,
+   "sha256": "7925a80dc1d1d4b5502a111c29a1ed16896a167b74a71fe36f409369d488ff5c",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/jp-sonpo-2026_pack.json",
+   "appSlug": "jp-sonpo-2026",
+   "title": "일본 손해보험(損保) 자격",
+   "questionCount": 2373,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1378357,
+   "sha256": "6d266de155e7c81958136b9ae456a2f6337d56d5c3912b7c8a1c9922ab5023e0",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/02-ttalki-jp-itpassport-fe_pack.json",
+   "appSlug": "02-ttalki-jp-itpassport-fe",
+   "title": "일본 ITパスポート · 基本情報技術者",
+   "questionCount": 1883,
+   "subjects": 4,
+   "choiceCount": 4,
+   "bytes": 1307522,
+   "sha256": "72d6a8f6d265f4b75c75909b0494f321cee44b40b60220b33ed95c4328c6676b",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/일본-행정서사-15개년-실제기출-앱_pack.json",
+   "appSlug": "일본-행정서사-15개년-실제기출-앱",
+   "title": "일본 행정서사(行政書士) 15개년",
+   "questionCount": 744,
+   "subjects": 6,
+   "choiceCount": 5,
+   "bytes": 1459462,
+   "sha256": "52d3b0b77219d12f33ab71c99f96e22abba570d810810751c584e55d23f62a86",
+   "sourceType": "consolidated"
+  }
+ ],
+ "updatedAt": "2026-12-10T11:28:08+09:00"
+}

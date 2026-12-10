@@ -1,0 +1,130 @@
+{
+ "schemaVersion": "1.0.0",
+ "manifestType": "category_manifest",
+ "category": "06_EuroCert_Master",
+ "displayName": "EuroCert Master",
+ "designSystem": "SEED Design V3",
+ "accent": {
+  "main": "#1D4ED8",
+  "dark": "#1E40AF",
+  "soft": "#DBE6FE",
+  "tint": "#F2F6FF",
+  "onAccent": "#FFFFFF"
+ },
+ "packCount": 10,
+ "questionCount": 19376,
+ "subjectCount": 72,
+ "packs": [
+  {
+   "file": "packs/eu-de-tax-wp-ihk-pro_pack.json",
+   "appSlug": "eu-de-tax-wp-ihk-pro",
+   "title": "독일 세무사(Steuerberater) · IHK",
+   "questionCount": 2510,
+   "subjects": 21,
+   "choiceCount": 4,
+   "bytes": 2454560,
+   "sha256": "77ef51dc3d9d045066e4d585d0698c1ffeb464ffe2c438d853a5be5961bdf8c7",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/20-ttalki-de-fuehrerschein_pack.json",
+   "appSlug": "20-ttalki-de-fuehrerschein",
+   "title": "독일 운전면허(Führerschein) 이론",
+   "questionCount": 2100,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1102922,
+   "sha256": "e14221875e87562ea581f8009af191e095b495989dbaf52cf4a6201b2e0ba1ba",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/ch-autotheorie-2026_pack.json",
+   "appSlug": "ch-autotheorie-2026",
+   "title": "스위스 운전면허(Auto-Theorie)",
+   "questionCount": 2100,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1154813,
+   "sha256": "c9edd7b9c82dd0776305224c1bac58acbcdd25b9f3dd49af37a80956077ab59a",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/18-ttalki-es-testdgt_pack.json",
+   "appSlug": "18-ttalki-es-testdgt",
+   "title": "스페인 운전면허(DGT) 이론",
+   "questionCount": 2100,
+   "subjects": 1,
+   "choiceCount": 3,
+   "bytes": 934643,
+   "sha256": "3eb08564d5f0cf0d72728e2baed54a21d231b60c302e2ae24eb6d85f29530d56",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/uk-driving-theory-2026_pack.json",
+   "appSlug": "uk-driving-theory-2026",
+   "title": "영국 운전면허 이론(DVSA)",
+   "questionCount": 2078,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1446261,
+   "sha256": "7bd2627ee357dd98b4046949d1a1f352eef0ab322501c570a36264b4194ba419",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/citb-hse-2026_pack.json",
+   "appSlug": "citb-hse-2026",
+   "title": "영국 CITB HSE 안전보건",
+   "questionCount": 2014,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1435147,
+   "sha256": "cad9994b896f72494c438b081fe0690f79263d057cd1ba4a2bdbfd334b55a0d7",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/life-in-uk-2026_pack.json",
+   "appSlug": "life-in-uk-2026",
+   "title": "영국 Life in the UK 영주권 시험",
+   "questionCount": 2009,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1351210,
+   "sha256": "d6fa4d8d9b2e378e86840648a7971b5ef2268560a6a7119d8f22f4c2351f863d",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/se-korkort-2026_pack.json",
+   "appSlug": "se-korkort-2026",
+   "title": "스웨덴 운전면허(Körkort) 이론",
+   "questionCount": 2005,
+   "subjects": 43,
+   "choiceCount": 4,
+   "bytes": 1055841,
+   "sha256": "7f11443239c19b073dde998c37f54767aa9083fcd5ba727c25052a75942c2131",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/19-ttalki-fr-codedelaroute_pack.json",
+   "appSlug": "19-ttalki-fr-codedelaroute",
+   "title": "프랑스 운전면허(Code de la route)",
+   "questionCount": 2000,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 1002913,
+   "sha256": "e8db30d7d36909840c24fc829ffc6fb90b977fad834ff48ebe18ca127fb139cd",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/fr-de-cert-master_pack.json",
+   "appSlug": "fr-de-cert-master",
+   "title": "독일 귀화시험(Einbürgerungstest, BAMF)",
+   "questionCount": 460,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 162763,
+   "sha256": "de9970f9b7da16419f4cd6f2b1e7c3968335d85256d42517207ace129401b3d0",
+   "sourceType": "consolidated"
+  }
+ ],
+ "updatedAt": "2026-12-10T11:28:09+09:00"
+}

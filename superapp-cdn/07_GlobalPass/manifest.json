@@ -1,0 +1,75 @@
+{
+ "schemaVersion": "1.0.0",
+ "manifestType": "category_manifest",
+ "category": "07_GlobalPass",
+ "displayName": "GlobalPass",
+ "designSystem": "SEED Design V3",
+ "accent": {
+  "main": "#1D4ED8",
+  "dark": "#1E40AF",
+  "soft": "#DBE6FE",
+  "tint": "#F2F6FF",
+  "onAccent": "#FFFFFF"
+ },
+ "packCount": 5,
+ "questionCount": 13397,
+ "subjectCount": 306,
+ "packs": [
+  {
+   "file": "packs/br-oab-2026_pack.json",
+   "appSlug": "br-oab-2026",
+   "title": "브라질 OAB 변호사시험",
+   "questionCount": 3665,
+   "subjects": 1,
+   "choiceCount": 4,
+   "bytes": 8446793,
+   "sha256": "0cf45fffec9d7d5b9ab9a588ae1296547abb74f69652020e34734127ed926a7a",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/pe-enam-2026_pack.json",
+   "appSlug": "pe-enam-2026",
+   "title": "페루 ENAM 의사국시",
+   "questionCount": 2781,
+   "subjects": 197,
+   "choiceCount": 4,
+   "bytes": 2441818,
+   "sha256": "910b54fb6dd1b4a76be39db7dd529bcc11625d20b8ac4c84361ac09b8dc27029",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/latam-br-oab-crc-concursos-pro_pack.json",
+   "appSlug": "latam-br-oab-crc-concursos-pro",
+   "title": "브라질 OAB · CRC 공인회계사",
+   "questionCount": 2478,
+   "subjects": 27,
+   "choiceCount": 4,
+   "bytes": 2339025,
+   "sha256": "48e66639e16041f3828f82f45d1c9153e28a26e720b3317854cb49608beab625",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/col-icfes-2026_pack.json",
+   "appSlug": "col-icfes-2026",
+   "title": "콜롬비아 ICFES Saber 11",
+   "questionCount": 2436,
+   "subjects": 76,
+   "choiceCount": 4,
+   "bytes": 1262844,
+   "sha256": "471b80b26bb53bf3302f6ba6d1a34f78cc61941104639ea93c4eef2dda77ebac",
+   "sourceType": "consolidated"
+  },
+  {
+   "file": "packs/칠레-paes-psu_pack.json",
+   "appSlug": "칠레-paes-psu",
+   "title": "칠레 PAES · PSU 대입",
+   "questionCount": 2037,
+   "subjects": 5,
+   "choiceCount": 4,
+   "bytes": 1075155,
+   "sha256": "e227a09864bf1f8204eab72a23667d30b1532a0debef80160a8b54ecbe8ac51d",
+   "sourceType": "consolidated"
+  }
+ ],
+ "updatedAt": "2026-12-10T11:28:10+09:00"
+}
