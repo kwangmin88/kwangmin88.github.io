@@ -11,10 +11,120 @@
   "tint": "#F2F6FF",
   "onAccent": "#FFFFFF"
  },
- "packCount": 1,
- "questionCount": 24,
- "subjectCount": 3,
+ "packCount": 11,
+ "questionCount": 21024,
+ "subjectCount": 69,
  "packs": [
+  {
+   "file": "packs/kgedpass_pack.json",
+   "appSlug": "kgedpass",
+   "title": "검정고시 마스터: 초졸·중졸·고졸",
+   "questionCount": 2100,
+   "subjects": 24,
+   "choiceCount": 4,
+   "bytes": 2799925,
+   "sha256": "1509a4b624de602d35b9e6c24f5e6fb8a7fef41bc0de20d0ac57e666b80806e2",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/leetpass_pack.json",
+   "appSlug": "leetpass",
+   "title": "LEET 법학적성시험 마스터",
+   "questionCount": 2100,
+   "subjects": 2,
+   "choiceCount": 5,
+   "bytes": 3761478,
+   "sha256": "f9eff555dba4432935da16915912355581c1963e767a95254110a35c57d39593",
+   "sourceType": "official_curriculum"
+  },
+  {
+   "file": "packs/suneung-english-essay-2026_pack.json",
+   "appSlug": "suneung-english-essay-2026",
+   "title": "수능 영어 · 대학별 논술/구술 마스터",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 5,
+   "bytes": 2012083,
+   "sha256": "7f020f6cb87497b044750702299d21b6d839385f3977b8fce4e803b01dcad5b6",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/suneung-history-essay-2026_pack.json",
+   "appSlug": "suneung-history-essay-2026",
+   "title": "수능 한국사 · 심층면접·의학논술 마스터",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 5,
+   "bytes": 3059762,
+   "sha256": "351babb0ace7930350bf89b1f803d4118ae8b9debd3f259400d3545261796f60",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/suneung-korean-2026_pack.json",
+   "appSlug": "suneung-korean-2026",
+   "title": "수능 국어 마스터 · 독서·문학·화작·언매",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 5,
+   "bytes": 3334744,
+   "sha256": "f311d17d024747bbada5a2e991a6ceaafd5285eed875607756a2c96193374490",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/suneung-math-2026_pack.json",
+   "appSlug": "suneung-math-2026",
+   "title": "수능 수학 마스터 · 수I·수II·확통·미적·기하",
+   "questionCount": 2100,
+   "subjects": 5,
+   "choiceCount": 5,
+   "bytes": 964739,
+   "sha256": "2e7b8c143aa8bbec829f8afb4eb83b0cf8568bc6d7c573b70a0d992b5b400b5e",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/suneung-sci2-lang-2026_pack.json",
+   "appSlug": "suneung-sci2-lang-2026",
+   "title": "수능 과탐Ⅱ · 제2외국어/한문 마스터",
+   "questionCount": 2100,
+   "subjects": 9,
+   "choiceCount": 5,
+   "bytes": 1430431,
+   "sha256": "4d76bf5a58cf0834162253ee52a652e2d9c672add6b823699113588b2577056b",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/suneung-science-inquiry-2026_pack.json",
+   "appSlug": "suneung-science-inquiry-2026",
+   "title": "수능 과학탐구 마스터 · 물I·화I·생I·지I",
+   "questionCount": 2100,
+   "subjects": 4,
+   "choiceCount": 5,
+   "bytes": 1409666,
+   "sha256": "56bf6d6504b12164f109093f7206c6658235c341cf4766830402e73810244dc1",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/suneung-soc2-essay-2026_pack.json",
+   "appSlug": "suneung-soc2-essay-2026",
+   "title": "수능 사탐Ⅱ(세계지리·세계사·동아시아사·경제) · 수리논술 마스터",
+   "questionCount": 2100,
+   "subjects": 5,
+   "choiceCount": 5,
+   "bytes": 2436892,
+   "sha256": "533c26862f776030923f8d1a9a2d5928842f422c9651a042f0b93c13955e529f",
+   "sourceType": "original_curriculum_aligned"
+  },
+  {
+   "file": "packs/suneung-social-inquiry-2026_pack.json",
+   "appSlug": "suneung-social-inquiry-2026",
+   "title": "수능 사회탐구 마스터 · 생윤·윤사·한지·사문·정법",
+   "questionCount": 2100,
+   "subjects": 5,
+   "choiceCount": 5,
+   "bytes": 2633785,
+   "sha256": "eccea23abbf5a130e72ff5238fa5d362f5fd14c99a6eef7b0a4dd28c017cc804",
+   "sourceType": "original_curriculum_aligned"
+  },
   {
    "file": "packs/suneung-seed_pack.json",
    "appSlug": "suneung-seed",
@@ -27,5 +137,6 @@
    "sourceType": "authored_seed"
   }
  ],
- "updatedAt": "2026-12-10T11:28:05+09:00"
+ "updatedAt": "2026-12-11T05:50:59+09:00",
+ "bundleVersion": "1.3.0"
 }
