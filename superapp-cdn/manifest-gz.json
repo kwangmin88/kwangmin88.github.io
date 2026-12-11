@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0.0",
+  "manifestType": "root_manifest",
+  "designSystem": "SEED Design V3",
+  "accent": {
+    "main": "#1D4ED8",
+    "dark": "#1E40AF",
+    "soft": "#DBE6FE",
+    "tint": "#F2F6FF",
+    "onAccent": "#FFFFFF"
+  },
+  "generatedBy": "tools/superapp-ingest",
+  "bundleVersion": "2.3.0",
+  "categoryCount": 9,
+  "packCount": 739,
+  "questionCount": 2155643,
+  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "categories": [
+    {
+      "category": "01_자격의정석",
+      "categoryNo": 1,
+      "displayName": "자격의 정석",
+      "manifest": "01_자격의정석/manifest-gz.json",
+      "basePath": "01_자격의정석/",
+      "bundleVersion": "2.3.0",
+      "packCount": 484,
+      "questionCount": 1511969,
+      "subjectCount": 2187,
+      "updatedAt": "2026-12-12T04:49:40+09:00"
+    },
+    {
+      "category": "02_공시의정석",
+      "categoryNo": 2,
+      "displayName": "공시의 정석",
+      "manifest": "02_공시의정석/manifest-gz.json",
+      "basePath": "02_공시의정석/",
+      "bundleVersion": "2.3.0",
+      "packCount": 23,
+      "questionCount": 41622,
+      "subjectCount": 158,
+      "updatedAt": "2026-12-12T04:49:40+09:00"
+    },
+    {
+      "category": "03_수능논술의정석",
+      "categoryNo": 3,
+      "displayName": "수능논술의 정석",
+      "manifest": "03_수능논술의정석/manifest-gz.json",
+      "basePath": "03_수능논술의정석/",
+      "bundleVersion": "2.3.0",
+      "packCount": 21,
+      "questionCount": 42039,
+      "subjectCount": 114,
+      "updatedAt": "2026-12-12T04:49:40+09:00"
+    },
+    {
+      "category": "04_CertAtlas_US",
+      "categoryNo": 4,
+      "displayName": "CertAtlas US",
+      "manifest": "04_CertAtlas_US/manifest-gz.json",
+      "basePath": "04_CertAtlas_US/",
+      "bundleVersion": "2.3.0",
+      "packCount": 77,
+      "questionCount": 210904,
+      "subjectCount": 1070,
+      "updatedAt": "2026-12-12T04:49:40+09:00"
+    },
+    {
+      "category": "05_ExamPass_Asia",
+      "categoryNo": 5,
+      "displayName": "ExamPass Asia",
+      "manifest": "05_ExamPass_Asia/manifest-gz.json",
+      "basePath": "05_ExamPass_Asia/",
+      "bundleVersion": "2.3.0",
+      "packCount": 29,
+      "questionCount": 110192,
+      "subjectCount": 285,
+      "updatedAt": "2026-12-12T04:49:40+09:00"
+    },
+    {
+      "category": "06_EuroCert_Master",
+      "categoryNo": 6,
+      "displayName": "EuroCert Master",
+      "manifest": "06_EuroCert_Master/manifest-gz.json",
+      "basePath": "06_EuroCert_Master/",
+      "bundleVersion": "2.3.0",
+      "packCount": 36,
+      "questionCount": 78337,
+      "subjectCount": 282,
+      "updatedAt": "2026-12-12T04:49:40+09:00"
+    },
+    {
+      "category": "07_GlobalPass",
+      "categoryNo": 7,
+      "displayName": "GlobalPass",
+      "manifest": "07_GlobalPass/manifest-gz.json",
+      "basePath": "07_GlobalPass/",
+      "bundleVersion": "2.3.0",
+      "packCount": 20,
+      "questionCount": 49187,
+      "subjectCount": 241,
+      "updatedAt": "2026-12-12T04:49:40+09:00"
+    },
+    {
+      "category": "08_TechCert_Pro",
+      "categoryNo": 8,
+      "displayName": "TechCert Pro",
+      "manifest": "08_TechCert_Pro/manifest-gz.json",
+      "basePath": "08_TechCert_Pro/",
+      "bundleVersion": "2.3.0",
+      "packCount": 28,
+      "questionCount": 64024,
+      "subjectCount": 365,
+      "updatedAt": "2026-12-12T04:49:40+09:00"
+    },
+    {
+      "category": "09_LinguaPass_Global",
+      "categoryNo": 9,
+      "displayName": "LinguaPass Global",
+      "manifest": "09_LinguaPass_Global/manifest-gz.json",
+      "basePath": "09_LinguaPass_Global/",
+      "bundleVersion": "2.3.0",
+      "packCount": 21,
+      "questionCount": 47369,
+      "subjectCount": 243,
+      "updatedAt": "2026-12-12T04:49:40+09:00"
+    }
+  ],
+  "note": "v2.3.0 통합 마감 — 22차 마감: _incoming 신규 69팩(231,111문항) + 내용 변경 126팩 편입, 검사 규칙 v1.3.0(미완성·test dummy 오탐 정밀화), craneheavyopspass·us-lactation·archcad·pufferculinary·구세대 2팩 제외",
+  "cdnProfile": "gzip"
+}

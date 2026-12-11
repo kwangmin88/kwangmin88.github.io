@@ -1,0 +1,4218 @@
+{
+  "schemaVersion": "1.0.0",
+  "manifestType": "category_manifest",
+  "category": "05_ExamPass_Asia",
+  "displayName": "ExamPass Asia",
+  "designSystem": "SEED Design V3",
+  "accent": {
+    "main": "#1D4ED8",
+    "dark": "#1E40AF",
+    "soft": "#DBE6FE",
+    "tint": "#F2F6FF",
+    "onAccent": "#FFFFFF"
+  },
+  "packCount": 29,
+  "questionCount": 110192,
+  "subjectCount": 285,
+  "packs": [
+    {
+      "appSlug": "ctetpass",
+      "appId": "ctetpass",
+      "packageId": "kr.workinvision.ctetpass",
+      "title": "CTET 인도 교원자격시험 마스터 — Paper I·II",
+      "subtitle": "CBSE Central Teacher Eligibility Test · 아동발달·교육학·언어·수학·EVS·과학·사회과학 · 4지선다 2,100문항",
+      "tagline": "2024년 12월 한 회차에만 17만 명이 응시한 인도 교원자격시험, 150문항 4지선다 구조 그대로",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "ctet",
+          "name": "CTET — Central Teacher Eligibility Test (Paper I·II)",
+          "short": null,
+          "org": null,
+          "subjectCount": 7,
+          "minutes": 150,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "CTET — Central Teacher Eligibility Test (Paper I·II)"
+      ],
+      "subjects": [
+        {
+          "key": "ctet:아동발달·교육학",
+          "exam": "ctet",
+          "name": "아동발달·교육학",
+          "short": "CDP",
+          "no": 1,
+          "q": 400
+        },
+        {
+          "key": "ctet:언어 I (English)",
+          "exam": "ctet",
+          "name": "언어 I (English)",
+          "short": "Eng I",
+          "no": 2,
+          "q": 320
+        },
+        {
+          "key": "ctet:언어 II (Hindi)",
+          "exam": "ctet",
+          "name": "언어 II (Hindi)",
+          "short": "Hindi",
+          "no": 3,
+          "q": 260
+        },
+        {
+          "key": "ctet:수학",
+          "exam": "ctet",
+          "name": "수학",
+          "short": "Math",
+          "no": 4,
+          "q": 380
+        },
+        {
+          "key": "ctet:환경학 (EVS)",
+          "exam": "ctet",
+          "name": "환경학 (EVS)",
+          "short": "EVS",
+          "no": 5,
+          "q": 240
+        },
+        {
+          "key": "ctet:과학",
+          "exam": "ctet",
+          "name": "과학",
+          "short": "Science",
+          "no": 6,
+          "q": 300
+        },
+        {
+          "key": "ctet:사회과학",
+          "exam": "ctet",
+          "name": "사회과학",
+          "short": "SocSci",
+          "no": 7,
+          "q": 200
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2011,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/ctetpass_pack.json.gz",
+      "bytes": 183190,
+      "sha256": "a125c935d35e6feb9a37f79807931d1f0617c651d83d7803ec1648dc329bea91",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T13:43:45+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming19_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "ctetpass_pack.json",
+        "sha256": "a125c935d35e6feb9a37f79807931d1f0617c651d83d7803ec1648dc329bea91",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2146559,
+      "sha256Gz": "91b91b460e1023c153ea5c1f478e674f54f71b6ff268fc84d0da971dcec16354"
+    },
+    {
+      "appSlug": "in-jee-neet-2026",
+      "appId": "in-jee-neet-2026",
+      "packageId": "com.workinvision.injeeneet2026",
+      "title": "ExamPass Asia · 인도 JEE·NEET 마스터",
+      "subtitle": "JEE Main·Advanced · NEET UG 물리·화학·수학·생물 2,100문항",
+      "tagline": "인도 공학·의학 대입(JEE Main·Advanced·NEET UG) NCERT 범위 물리·화학·수학·생물 2,100제 · 4지선다 · 한국어 해설 + 영어 원어 용어",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "ex-jee",
+          "name": "JEE Main · JEE Advanced (인도 공학 대입)",
+          "short": "JEE",
+          "org": "National Testing Agency (NTA) · IIT",
+          "subjectCount": 3,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "ex-neet",
+          "name": "NEET UG (인도 의·치·약학 대입)",
+          "short": "NEET",
+          "org": "National Testing Agency (NTA)",
+          "subjectCount": 3,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "JEE Main · JEE Advanced (인도 공학 대입)",
+        "NEET UG (인도 의·치·약학 대입)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-jee:물리학",
+          "exam": "ex-jee",
+          "name": "물리학",
+          "short": "물리",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "ex-neet:물리학",
+          "exam": "ex-neet",
+          "name": "물리학",
+          "short": "물리",
+          "no": 2,
+          "q": 525
+        },
+        {
+          "key": "ex-jee:화학",
+          "exam": "ex-jee",
+          "name": "화학",
+          "short": "화학",
+          "no": 3,
+          "q": 525
+        },
+        {
+          "key": "ex-neet:화학",
+          "exam": "ex-neet",
+          "name": "화학",
+          "short": "화학",
+          "no": 4,
+          "q": 525
+        },
+        {
+          "key": "ex-jee:수학",
+          "exam": "ex-jee",
+          "name": "수학",
+          "short": "수학",
+          "no": 5,
+          "q": 525
+        },
+        {
+          "key": "ex-neet:생물학",
+          "exam": "ex-neet",
+          "name": "생물학",
+          "short": "생물",
+          "no": 6,
+          "q": 525
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/in-jee-neet-2026_pack.json.gz",
+      "bytes": 107574,
+      "sha256": "4901554232cb43a9ed6067bed1b2dbeda977c95c4c141aabec3a7a7a171b733f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:44+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "in-jee-neet-2026-pack.json",
+        "sha256": "4901554232cb43a9ed6067bed1b2dbeda977c95c4c141aabec3a7a7a171b733f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1093377,
+      "sha256Gz": "247ba29877c17cf4d1b46bac38284a4f1cfb7255e1c6576fa23c135ef4a1c8e7"
+    },
+    {
+      "appSlug": "bdhscpass",
+      "appId": "bdhscpass",
+      "packageId": "kr.workinvision.bdhscpass",
+      "title": "HSC 마스터 — বাংলাদেশ উচ্চমাধ্যমিক সার্টিফিকেট",
+      "subtitle": "বাংলা প্রথম পত্র · বাংলা দ্বিতীয় পত্র · English 1st Paper · তথ্য ও যোগাযোগ প্রযুক্তি · পদার্থবিজ্ঞান প্রথম ও দ্বিতীয় পত্র · রসায়ন প্রথম ও দ্বিতীয় পত্র · জীববিজ্ঞান প্রথম ও দ্বিতীয় পত্র · উচ্চতর গণিত প্রথম পত্র · হিসাববিজ্ঞান প্রথম পত্র · 4지선다 3,300문항",
+      "tagline": "২০২৬ সালের HSC-তে ১২,৭০,৫৮৩ জন পরীক্ষার্থী — ৩০ নম্বরের MCQ অংশকে ১২과목 ৩,৩০০문항으로",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "hsc",
+          "name": "Higher Secondary Certificate (HSC) — 방글라데시 고등중등인증시험",
+          "short": "HSC",
+          "org": "মাধ্যমিক ও উচ্চশিক্ষা বিভাগ / ৯টি সাধারণ শিক্ষা বোর্ড, মাদ্রাসা শিক্ষা বোর্ড, কারিগরি শিক্ষা বোর্ড",
+          "subjectCount": 12,
+          "minutes": 30,
+          "pass": 33
+        }
+      ],
+      "examNames": [
+        "Higher Secondary Certificate (HSC) — 방글라데시 고등중등인증시험"
+      ],
+      "subjects": [
+        {
+          "key": "hsc:বাংলা প্রথম পত্র",
+          "exam": "hsc",
+          "name": "বাংলা প্রথম পত্র",
+          "short": "বাংলা ১",
+          "no": 1,
+          "q": 300
+        },
+        {
+          "key": "hsc:বাংলা দ্বিতীয় পত্র",
+          "exam": "hsc",
+          "name": "বাংলা দ্বিতীয় পত্র",
+          "short": "বাংলা ২",
+          "no": 2,
+          "q": 260
+        },
+        {
+          "key": "hsc:English 1st Paper",
+          "exam": "hsc",
+          "name": "English 1st Paper",
+          "short": "English 1",
+          "no": 3,
+          "q": 300
+        },
+        {
+          "key": "hsc:তথ্য ও যোগাযোগ প্রযুক্তি",
+          "exam": "hsc",
+          "name": "তথ্য ও যোগাযোগ প্রযুক্তি",
+          "short": "তথ্য প্রযুক্তি",
+          "no": 4,
+          "q": 280
+        },
+        {
+          "key": "hsc:পদার্থবিজ্ঞান প্রথম পত্র",
+          "exam": "hsc",
+          "name": "পদার্থবিজ্ঞান প্রথম পত্র",
+          "short": "পদার্থ ১",
+          "no": 5,
+          "q": 300
+        },
+        {
+          "key": "hsc:পদার্থবিজ্ঞান দ্বিতীয় পত্র",
+          "exam": "hsc",
+          "name": "পদার্থবিজ্ঞান দ্বিতীয় পত্র",
+          "short": "পদার্থ ২",
+          "no": 6,
+          "q": 240
+        },
+        {
+          "key": "hsc:রসায়ন প্রথম পত্র",
+          "exam": "hsc",
+          "name": "রসায়ন প্রথম পত্র",
+          "short": "রসায়ন ১",
+          "no": 7,
+          "q": 300
+        },
+        {
+          "key": "hsc:রসায়ন দ্বিতীয় পত্র",
+          "exam": "hsc",
+          "name": "রসায়ন দ্বিতীয় পত্র",
+          "short": "রসায়ন ২",
+          "no": 8,
+          "q": 240
+        },
+        {
+          "key": "hsc:জীববিজ্ঞান প্রথম পত্র",
+          "exam": "hsc",
+          "name": "জীববিজ্ঞান প্রথম পত্র",
+          "short": "জীব ১",
+          "no": 9,
+          "q": 320
+        },
+        {
+          "key": "hsc:জীববিজ্ঞান দ্বিতীয় পত্র",
+          "exam": "hsc",
+          "name": "জীববিজ্ঞান দ্বিতীয় পত্র",
+          "short": "জীব ২",
+          "no": 10,
+          "q": 240
+        },
+        {
+          "key": "hsc:উচ্চতর গণিত প্রথম পত্র",
+          "exam": "hsc",
+          "name": "উচ্চতর গণিত প্রথম পত্র",
+          "short": "উচ্চতর গণিত ১",
+          "no": 11,
+          "q": 280
+        },
+        {
+          "key": "hsc:হিসাববিজ্ঞান প্রথম পত্র",
+          "exam": "hsc",
+          "name": "হিসাববিজ্ঞান প্রথম পত্র",
+          "short": "হিসাব ১",
+          "no": 12,
+          "q": 240
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2021,
+        2026
+      ],
+      "roundCount": 6,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/bdhscpass_pack.json.gz",
+      "bytes": 449771,
+      "sha256": "0d025b3dfe269a2366515e21a4c99631a110f7c139b9202d3ebc19d2a7a7e014",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T18:44:55+09:00",
+      "source": {
+        "folder": "local:downloads/incoming_v22",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "bdhscpass_pack.json",
+        "sha256": "0d025b3dfe269a2366515e21a4c99631a110f7c139b9202d3ebc19d2a7a7e014",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5210277,
+      "sha256Gz": "68bdf6d20d6c2683aacc8e1b419fedf76a33e47bca2dc14e60859aedc6e4b213"
+    },
+    {
+      "appSlug": "mdcatpass",
+      "appId": "mdcatpass",
+      "packageId": "kr.workinvision.mdcatpass",
+      "title": "MDCAT 마스터 — 파키스탄 의·치대 입학시험",
+      "subtitle": "Biology·Chemistry·Physics·English·Logical Reasoning · 4지선다 3,000문항",
+      "tagline": "2025년 MDCAT 14만125명 응시 · MBBS·BDS 정원 2만2,000명 — 합격선 55%",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "mdcat",
+          "name": "MDCAT — Medical and Dental College Admission Test (Pakistan)",
+          "short": "MDCAT",
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 180,
+          "pass": 55
+        }
+      ],
+      "examNames": [
+        "MDCAT — Medical and Dental College Admission Test (Pakistan)"
+      ],
+      "subjects": [
+        {
+          "key": "mdcat:Biology",
+          "exam": "mdcat",
+          "name": "Biology",
+          "short": "Biology",
+          "no": 1,
+          "q": 1200
+        },
+        {
+          "key": "mdcat:Chemistry",
+          "exam": "mdcat",
+          "name": "Chemistry",
+          "short": "Chemistry",
+          "no": 2,
+          "q": 700
+        },
+        {
+          "key": "mdcat:Physics",
+          "exam": "mdcat",
+          "name": "Physics",
+          "short": "Physics",
+          "no": 3,
+          "q": 600
+        },
+        {
+          "key": "mdcat:English",
+          "exam": "mdcat",
+          "name": "English",
+          "short": "English",
+          "no": 4,
+          "q": 250
+        },
+        {
+          "key": "mdcat:Logical Reasoning",
+          "exam": "mdcat",
+          "name": "Logical Reasoning",
+          "short": "Logical Reasoning",
+          "no": 5,
+          "q": 250
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3000,
+      "choiceCount": 4,
+      "years": [
+        2022,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 750,
+        "2": 750,
+        "3": 750,
+        "4": 750
+      },
+      "file": "packs/mdcatpass_pack.json.gz",
+      "bytes": 225334,
+      "sha256": "0557bddb7b5c093540307cc6a4bb788ff9cc57da5f7fadec23acfa99f438a071",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T18:45:16+09:00",
+      "source": {
+        "folder": "local:downloads/incoming_v22",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "mdcatpass_pack.json",
+        "sha256": "0557bddb7b5c093540307cc6a4bb788ff9cc57da5f7fadec23acfa99f438a071",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3307088,
+      "sha256Gz": "f10f418137a421e60efabc5c65e86631ce298bfa24c2f1cde55c8476f96d97b4"
+    },
+    {
+      "appSlug": "jpkikenbutsu4",
+      "appId": "jpkikenbutsu4",
+      "packageId": "com.workinvision.jpkikenbutsu4",
+      "title": "危険物取扱者 乙種第4類 2026",
+      "subtitle": "3科目 2,240問 + 模試33回",
+      "tagline": "第4類7品名の性状から指定数量の計算まで、乙4の35問を一冊で",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "jp-kikenbutsu4",
+          "name": "危険物取扱者 乙種第4類",
+          "short": null,
+          "org": null,
+          "subjectCount": 3,
+          "minutes": 120,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "危険物取扱者 乙種第4類"
+      ],
+      "subjects": [
+        {
+          "key": "jp-kikenbutsu4:危険物に関する法令",
+          "exam": "jp-kikenbutsu4",
+          "name": "危険物に関する法令",
+          "short": "法令",
+          "no": 1,
+          "q": 880
+        },
+        {
+          "key": "jp-kikenbutsu4:基礎的な物理学及び基礎的な化学",
+          "exam": "jp-kikenbutsu4",
+          "name": "基礎的な物理学及び基礎的な化学",
+          "short": "物理化学",
+          "no": 2,
+          "q": 600
+        },
+        {
+          "key": "jp-kikenbutsu4:危険物の性質並びにその火災予防及び消火の方法",
+          "exam": "jp-kikenbutsu4",
+          "name": "危険物の性質並びにその火災予防及び消火の方法",
+          "short": "性質・消火",
+          "no": 3,
+          "q": 760
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 2240,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 448,
+        "2": 448,
+        "3": 448,
+        "4": 448,
+        "5": 448
+      },
+      "file": "packs/jpkikenbutsu4_pack.json.gz",
+      "bytes": 240560,
+      "sha256": "ced12797884b700a4a304264f02713ca7840ed25349db3d3071a6850767431a4",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T11:09:31+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "jp-kikenbutsu4-2026-pack.json",
+        "sha256": "ced12797884b700a4a304264f02713ca7840ed25349db3d3071a6850767431a4",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4904066,
+      "sha256Gz": "f75f548ab88170f4d71b73cd5c1ddeb22bf3cab1976a7d21fae4443115e8cc4d"
+    },
+    {
+      "appSlug": "jp-takken-fp-pro",
+      "appId": "jp-takken-fp-pro",
+      "packageId": "kr.workinvision.superapp.jptakkenfppro",
+      "title": "宅建 · FP(일본 금융·부동산)",
+      "subtitle": "制限行為能力 · 意思表示 · 代理",
+      "tagline": "ExamPass Asia · 3,504문항 통합 팩",
+      "category": "5. 동아시아 국가자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "宅建 · FP(일본 금융·부동산)",
+          "short": "宅建·FP",
+          "org": "国土交通省",
+          "subjectCount": 98,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "宅建 · FP(일본 금융·부동산)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:制限行為能力",
+          "exam": "ex1",
+          "name": "制限行為能力",
+          "short": "制限行為能力",
+          "no": 1,
+          "q": 25
+        },
+        {
+          "key": "ex1:意思表示",
+          "exam": "ex1",
+          "name": "意思表示",
+          "short": "意思表示",
+          "no": 2,
+          "q": 36
+        },
+        {
+          "key": "ex1:代理",
+          "exam": "ex1",
+          "name": "代理",
+          "short": "代理",
+          "no": 3,
+          "q": 30
+        },
+        {
+          "key": "ex1:時効",
+          "exam": "ex1",
+          "name": "時効",
+          "short": "時効",
+          "no": 4,
+          "q": 22
+        },
+        {
+          "key": "ex1:物権変動",
+          "exam": "ex1",
+          "name": "物権変動",
+          "short": "物権変動",
+          "no": 5,
+          "q": 43
+        },
+        {
+          "key": "ex1:担保物権",
+          "exam": "ex1",
+          "name": "担保物権",
+          "short": "担保物権",
+          "no": 6,
+          "q": 66
+        },
+        {
+          "key": "ex1:債権",
+          "exam": "ex1",
+          "name": "債権",
+          "short": "債権",
+          "no": 7,
+          "q": 85
+        },
+        {
+          "key": "ex1:物権",
+          "exam": "ex1",
+          "name": "物権",
+          "short": "物権",
+          "no": 8,
+          "q": 76
+        },
+        {
+          "key": "ex1:賃貸借",
+          "exam": "ex1",
+          "name": "賃貸借",
+          "short": "賃貸借",
+          "no": 9,
+          "q": 48
+        },
+        {
+          "key": "ex1:借地借家法",
+          "exam": "ex1",
+          "name": "借地借家法",
+          "short": "借地借家法",
+          "no": 10,
+          "q": 113
+        },
+        {
+          "key": "ex1:相続",
+          "exam": "ex1",
+          "name": "相続",
+          "short": "相続",
+          "no": 11,
+          "q": 106
+        },
+        {
+          "key": "ex1:区分所有法",
+          "exam": "ex1",
+          "name": "区分所有法",
+          "short": "区分所有法",
+          "no": 12,
+          "q": 62
+        },
+        {
+          "key": "ex1:登記",
+          "exam": "ex1",
+          "name": "登記",
+          "short": "登記",
+          "no": 13,
+          "q": 6
+        },
+        {
+          "key": "ex1:不法行為",
+          "exam": "ex1",
+          "name": "不法行為",
+          "short": "不法行為",
+          "no": 14,
+          "q": 18
+        },
+        {
+          "key": "ex1:免許",
+          "exam": "ex1",
+          "name": "免許",
+          "short": "免許",
+          "no": 15,
+          "q": 57
+        },
+        {
+          "key": "ex1:宅建士",
+          "exam": "ex1",
+          "name": "宅建士",
+          "short": "宅建士",
+          "no": 16,
+          "q": 44
+        },
+        {
+          "key": "ex1:営業保証金",
+          "exam": "ex1",
+          "name": "営業保証金",
+          "short": "営業保証金",
+          "no": 17,
+          "q": 14
+        },
+        {
+          "key": "ex1:保証協会",
+          "exam": "ex1",
+          "name": "保証協会",
+          "short": "保証協会",
+          "no": 18,
+          "q": 31
+        },
+        {
+          "key": "ex1:媒介契約",
+          "exam": "ex1",
+          "name": "媒介契約",
+          "short": "媒介契約",
+          "no": 19,
+          "q": 46
+        },
+        {
+          "key": "ex1:広告",
+          "exam": "ex1",
+          "name": "広告",
+          "short": "広告",
+          "no": 20,
+          "q": 30
+        },
+        {
+          "key": "ex1:帳簿",
+          "exam": "ex1",
+          "name": "帳簿",
+          "short": "帳簿",
+          "no": 21,
+          "q": 14
+        },
+        {
+          "key": "ex1:事務所",
+          "exam": "ex1",
+          "name": "事務所",
+          "short": "事務所",
+          "no": 22,
+          "q": 19
+        },
+        {
+          "key": "ex1:重要事項説明",
+          "exam": "ex1",
+          "name": "重要事項説明",
+          "short": "重要事項説明",
+          "no": 23,
+          "q": 111
+        },
+        {
+          "key": "ex1:37条書面",
+          "exam": "ex1",
+          "name": "37条書面",
+          "short": "37条書面",
+          "no": 24,
+          "q": 36
+        },
+        {
+          "key": "ex1:8種制限",
+          "exam": "ex1",
+          "name": "8種制限",
+          "short": "8種制限",
+          "no": 25,
+          "q": 90
+        },
+        {
+          "key": "ex1:報酬",
+          "exam": "ex1",
+          "name": "報酬",
+          "short": "報酬",
+          "no": 26,
+          "q": 63
+        },
+        {
+          "key": "ex1:監督処分",
+          "exam": "ex1",
+          "name": "監督処分",
+          "short": "監督処分",
+          "no": 27,
+          "q": 26
+        },
+        {
+          "key": "ex1:罰則",
+          "exam": "ex1",
+          "name": "罰則",
+          "short": "罰則",
+          "no": 28,
+          "q": 48
+        },
+        {
+          "key": "ex1:瑕疵担保",
+          "exam": "ex1",
+          "name": "瑕疵担保",
+          "short": "瑕疵担保",
+          "no": 29,
+          "q": 19
+        },
+        {
+          "key": "ex1:その他",
+          "exam": "ex1",
+          "name": "その他",
+          "short": "その他",
+          "no": 30,
+          "q": 127
+        },
+        {
+          "key": "ex1:都市計画法",
+          "exam": "ex1",
+          "name": "都市計画法",
+          "short": "都市計画法",
+          "no": 31,
+          "q": 130
+        },
+        {
+          "key": "ex1:建築基準法",
+          "exam": "ex1",
+          "name": "建築基準法",
+          "short": "建築基準法",
+          "no": 32,
+          "q": 129
+        },
+        {
+          "key": "ex1:農地法",
+          "exam": "ex1",
+          "name": "農地法",
+          "short": "農地法",
+          "no": 33,
+          "q": 36
+        },
+        {
+          "key": "ex1:国土利用計画法",
+          "exam": "ex1",
+          "name": "国土利用計画法",
+          "short": "国土利用計画法",
+          "no": 34,
+          "q": 26
+        },
+        {
+          "key": "ex1:盛土規制法",
+          "exam": "ex1",
+          "name": "盛土規制法",
+          "short": "盛土規制法",
+          "no": 35,
+          "q": 13
+        },
+        {
+          "key": "ex1:土地区画整理法",
+          "exam": "ex1",
+          "name": "土地区画整理法",
+          "short": "土地区画整理法",
+          "no": 36,
+          "q": 12
+        },
+        {
+          "key": "ex1:自然公園法",
+          "exam": "ex1",
+          "name": "自然公園法",
+          "short": "自然公園法",
+          "no": 37,
+          "q": 12
+        },
+        {
+          "key": "ex1:森林法",
+          "exam": "ex1",
+          "name": "森林法",
+          "short": "森林法",
+          "no": 38,
+          "q": 13
+        },
+        {
+          "key": "ex1:文化財保護法",
+          "exam": "ex1",
+          "name": "文化財保護法",
+          "short": "文化財保護法",
+          "no": 39,
+          "q": 6
+        },
+        {
+          "key": "ex1:河川法",
+          "exam": "ex1",
+          "name": "河川法",
+          "short": "河川法",
+          "no": 40,
+          "q": 6
+        },
+        {
+          "key": "ex1:不動産取得税",
+          "exam": "ex1",
+          "name": "不動産取得税",
+          "short": "不動産取得税",
+          "no": 41,
+          "q": 14
+        },
+        {
+          "key": "ex1:固定資産税",
+          "exam": "ex1",
+          "name": "固定資産税",
+          "short": "固定資産税",
+          "no": 42,
+          "q": 21
+        },
+        {
+          "key": "ex1:譲渡所得",
+          "exam": "ex1",
+          "name": "譲渡所得",
+          "short": "譲渡所得",
+          "no": 43,
+          "q": 34
+        },
+        {
+          "key": "ex1:登録免許税",
+          "exam": "ex1",
+          "name": "登録免許税",
+          "short": "登録免許税",
+          "no": 44,
+          "q": 14
+        },
+        {
+          "key": "ex1:印紙税",
+          "exam": "ex1",
+          "name": "印紙税",
+          "short": "印紙税",
+          "no": 45,
+          "q": 9
+        },
+        {
+          "key": "ex1:消費税",
+          "exam": "ex1",
+          "name": "消費税",
+          "short": "消費税",
+          "no": 46,
+          "q": 18
+        },
+        {
+          "key": "ex1:地価公示",
+          "exam": "ex1",
+          "name": "地価公示",
+          "short": "地価公示",
+          "no": 47,
+          "q": 14
+        },
+        {
+          "key": "ex1:路線価",
+          "exam": "ex1",
+          "name": "路線価",
+          "short": "路線価",
+          "no": 48,
+          "q": 7
+        },
+        {
+          "key": "ex1:固定資産税評価額",
+          "exam": "ex1",
+          "name": "固定資産税評価額",
+          "short": "固定資産税評価額",
+          "no": 49,
+          "q": 7
+        },
+        {
+          "key": "ex1:鑑定評価",
+          "exam": "ex1",
+          "name": "鑑定評価",
+          "short": "鑑定評価",
+          "no": 50,
+          "q": 24
+        },
+        {
+          "key": "ex1:FP業務",
+          "exam": "ex1",
+          "name": "FP業務",
+          "short": "FP業務",
+          "no": 51,
+          "q": 24
+        },
+        {
+          "key": "ex1:資金計画",
+          "exam": "ex1",
+          "name": "資金計画",
+          "short": "資金計画",
+          "no": 52,
+          "q": 78
+        },
+        {
+          "key": "ex1:社会保険",
+          "exam": "ex1",
+          "name": "社会保険",
+          "short": "社会保険",
+          "no": 53,
+          "q": 69
+        },
+        {
+          "key": "ex1:公的年金",
+          "exam": "ex1",
+          "name": "公的年金",
+          "short": "公的年金",
+          "no": 54,
+          "q": 64
+        },
+        {
+          "key": "ex1:住宅ローン",
+          "exam": "ex1",
+          "name": "住宅ローン",
+          "short": "住宅ローン",
+          "no": 55,
+          "q": 31
+        },
+        {
+          "key": "ex1:教育資金",
+          "exam": "ex1",
+          "name": "教育資金",
+          "short": "教育資金",
+          "no": 56,
+          "q": 24
+        },
+        {
+          "key": "ex1:生命保険",
+          "exam": "ex1",
+          "name": "生命保険",
+          "short": "生命保険",
+          "no": 57,
+          "q": 131
+        },
+        {
+          "key": "ex1:損害保険",
+          "exam": "ex1",
+          "name": "損害保険",
+          "short": "損害保険",
+          "no": 58,
+          "q": 73
+        },
+        {
+          "key": "ex1:第三分野",
+          "exam": "ex1",
+          "name": "第三分野",
+          "short": "第三分野",
+          "no": 59,
+          "q": 31
+        },
+        {
+          "key": "ex1:経済",
+          "exam": "ex1",
+          "name": "経済",
+          "short": "経済",
+          "no": 60,
+          "q": 21
+        },
+        {
+          "key": "ex1:預金",
+          "exam": "ex1",
+          "name": "預金",
+          "short": "預金",
+          "no": 61,
+          "q": 24
+        },
+        {
+          "key": "ex1:債券",
+          "exam": "ex1",
+          "name": "債券",
+          "short": "債券",
+          "no": 62,
+          "q": 36
+        },
+        {
+          "key": "ex1:株式",
+          "exam": "ex1",
+          "name": "株式",
+          "short": "株式",
+          "no": 63,
+          "q": 30
+        },
+        {
+          "key": "ex1:投資信託",
+          "exam": "ex1",
+          "name": "投資信託",
+          "short": "投資信託",
+          "no": 64,
+          "q": 32
+        },
+        {
+          "key": "ex1:NISA",
+          "exam": "ex1",
+          "name": "NISA",
+          "short": "NISA",
+          "no": 65,
+          "q": 22
+        },
+        {
+          "key": "ex1:iDeCo",
+          "exam": "ex1",
+          "name": "iDeCo",
+          "short": "iDeCo",
+          "no": 66,
+          "q": 22
+        },
+        {
+          "key": "ex1:デリバティブ",
+          "exam": "ex1",
+          "name": "デリバティブ",
+          "short": "デリバティブ",
+          "no": 67,
+          "q": 11
+        },
+        {
+          "key": "ex1:ポートフォリオ",
+          "exam": "ex1",
+          "name": "ポートフォリオ",
+          "short": "ポートフォリオ",
+          "no": 68,
+          "q": 30
+        },
+        {
+          "key": "ex1:金融商品",
+          "exam": "ex1",
+          "name": "金融商品",
+          "short": "金融商品",
+          "no": 69,
+          "q": 30
+        },
+        {
+          "key": "ex1:所得税",
+          "exam": "ex1",
+          "name": "所得税",
+          "short": "所得税",
+          "no": 70,
+          "q": 24
+        },
+        {
+          "key": "ex1:所得",
+          "exam": "ex1",
+          "name": "所得",
+          "short": "所得",
+          "no": 71,
+          "q": 60
+        },
+        {
+          "key": "ex1:所得控除",
+          "exam": "ex1",
+          "name": "所得控除",
+          "short": "所得控除",
+          "no": 72,
+          "q": 62
+        },
+        {
+          "key": "ex1:税額控除",
+          "exam": "ex1",
+          "name": "税額控除",
+          "short": "税額控除",
+          "no": 73,
+          "q": 15
+        },
+        {
+          "key": "ex1:税率",
+          "exam": "ex1",
+          "name": "税率",
+          "short": "税率",
+          "no": 74,
+          "q": 14
+        },
+        {
+          "key": "ex1:住民税",
+          "exam": "ex1",
+          "name": "住民税",
+          "short": "住民税",
+          "no": 75,
+          "q": 7
+        },
+        {
+          "key": "ex1:確定申告",
+          "exam": "ex1",
+          "name": "確定申告",
+          "short": "確定申告",
+          "no": 76,
+          "q": 33
+        },
+        {
+          "key": "ex1:減価償却",
+          "exam": "ex1",
+          "name": "減価償却",
+          "short": "減価償却",
+          "no": 77,
+          "q": 12
+        },
+        {
+          "key": "ex1:法人税",
+          "exam": "ex1",
+          "name": "法人税",
+          "short": "法人税",
+          "no": 78,
+          "q": 6
+        },
+        {
+          "key": "ex1:不動産登記",
+          "exam": "ex1",
+          "name": "不動産登記",
+          "short": "不動産登記",
+          "no": 79,
+          "q": 15
+        },
+        {
+          "key": "ex1:不動産取引",
+          "exam": "ex1",
+          "name": "不動産取引",
+          "short": "不動産取引",
+          "no": 80,
+          "q": 42
+        },
+        {
+          "key": "ex1:不動産賃貸",
+          "exam": "ex1",
+          "name": "不動産賃貸",
+          "short": "不動産賃貸",
+          "no": 81,
+          "q": 11
+        },
+        {
+          "key": "ex1:不動産税制",
+          "exam": "ex1",
+          "name": "不動産税制",
+          "short": "不動産税制",
+          "no": 82,
+          "q": 11
+        },
+        {
+          "key": "ex1:不動産価格",
+          "exam": "ex1",
+          "name": "不動産価格",
+          "short": "不動産価格",
+          "no": 83,
+          "q": 12
+        },
+        {
+          "key": "ex1:不動産投資",
+          "exam": "ex1",
+          "name": "不動産投資",
+          "short": "不動産投資",
+          "no": 84,
+          "q": 20
+        },
+        {
+          "key": "ex1:建築",
+          "exam": "ex1",
+          "name": "建築",
+          "short": "建築",
+          "no": 85,
+          "q": 4
+        },
+        {
+          "key": "ex1:都市計画",
+          "exam": "ex1",
+          "name": "都市計画",
+          "short": "都市計画",
+          "no": 86,
+          "q": 8
+        },
+        {
+          "key": "ex1:農地",
+          "exam": "ex1",
+          "name": "農地",
+          "short": "農地",
+          "no": 87,
+          "q": 3
+        },
+        {
+          "key": "ex1:国土利用",
+          "exam": "ex1",
+          "name": "国土利用",
+          "short": "国土利用",
+          "no": 88,
+          "q": 3
+        },
+        {
+          "key": "ex1:不動産",
+          "exam": "ex1",
+          "name": "不動産",
+          "short": "不動産",
+          "no": 89,
+          "q": 38
+        },
+        {
+          "key": "ex1:相続法",
+          "exam": "ex1",
+          "name": "相続法",
+          "short": "相続法",
+          "no": 90,
+          "q": 76
+        },
+        {
+          "key": "ex1:相続税",
+          "exam": "ex1",
+          "name": "相続税",
+          "short": "相続税",
+          "no": 91,
+          "q": 59
+        },
+        {
+          "key": "ex1:贈与税",
+          "exam": "ex1",
+          "name": "贈与税",
+          "short": "贈与税",
+          "no": 92,
+          "q": 33
+        },
+        {
+          "key": "ex1:事業承継",
+          "exam": "ex1",
+          "name": "事業承継",
+          "short": "事業承継",
+          "no": 93,
+          "q": 48
+        },
+        {
+          "key": "ex1:金融",
+          "exam": "ex1",
+          "name": "金融",
+          "short": "金融",
+          "no": 94,
+          "q": 6
+        },
+        {
+          "key": "ex1:建ぺい率・容積率",
+          "exam": "ex1",
+          "name": "建ぺい率・容積率",
+          "short": "建ぺい率・容積率",
+          "no": 95,
+          "q": 24
+        },
+        {
+          "key": "ex1:法定相続分",
+          "exam": "ex1",
+          "name": "法定相続分",
+          "short": "法定相続分",
+          "no": 96,
+          "q": 6
+        },
+        {
+          "key": "ex1:複利計算",
+          "exam": "ex1",
+          "name": "複利計算",
+          "short": "複利計算",
+          "no": 97,
+          "q": 8
+        },
+        {
+          "key": "ex1:積立計算",
+          "exam": "ex1",
+          "name": "積立計算",
+          "short": "積立計算",
+          "no": 98,
+          "q": 5
+        }
+      ],
+      "subjectCount": 98,
+      "questionCount": 3504,
+      "choiceCount": 4,
+      "years": [],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 861,
+        "2": 891,
+        "3": 852,
+        "4": 900
+      },
+      "file": "packs/jp-takken-fp-pro_pack.json.gz",
+      "bytes": 254593,
+      "sha256": "7d92802da366997044bd099298f25fb7f2b5af85b8e7cec2d4fd06290baec1df",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "jp-takken-fp-pro_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2628960,
+      "sha256Gz": "6d78f5b093962db216891beac4008ef099546f315fa78a261a433ebb12592da3"
+    },
+    {
+      "appSlug": "12-ttalki-jp-nisshoboki-3000",
+      "appId": "12-ttalki-jp-nisshoboki-3000",
+      "packageId": "kr.workinvision.superapp.12ttalkijpnisshoboki3000",
+      "title": "日商簿記 2·3급",
+      "subtitle": "商業簿記 · 工業簿記 · 原価計算",
+      "tagline": "ExamPass Asia · 3,919문항 통합 팩",
+      "category": "5. 동아시아 국가자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "日商簿記 2·3급",
+          "short": "日商簿記",
+          "org": "日本商工会議所",
+          "subjectCount": 4,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "日商簿記 2·3급"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:商業簿記",
+          "exam": "ex1",
+          "name": "商業簿記",
+          "short": "商業簿記",
+          "no": 1,
+          "q": 2531
+        },
+        {
+          "key": "ex1:工業簿記",
+          "exam": "ex1",
+          "name": "工業簿記",
+          "short": "工業簿記",
+          "no": 2,
+          "q": 949
+        },
+        {
+          "key": "ex1:原価計算",
+          "exam": "ex1",
+          "name": "原価計算",
+          "short": "原価計算",
+          "no": 3,
+          "q": 212
+        },
+        {
+          "key": "ex1:会計学",
+          "exam": "ex1",
+          "name": "会計学",
+          "short": "会計学",
+          "no": 4,
+          "q": 227
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 3919,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 28,
+      "answerDistribution": {
+        "1": 985,
+        "2": 933,
+        "3": 926,
+        "4": 930
+      },
+      "file": "packs/12-ttalki-jp-nisshoboki-3000_pack.json.gz",
+      "bytes": 286134,
+      "sha256": "ba70f22d7e1c29750d9761f1241b7b3a70eff6aca264f9edcbc3f0f97e3f279e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:18+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "12-ttalki-jp-nisshoboki-3000_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2914678,
+      "sha256Gz": "c061883069460a3d4249d2745d9ffe1f19a633c4969baa9bb848497a2b19d863"
+    },
+    {
+      "appSlug": "jpfutsumenkyo",
+      "appId": "jpfutsumenkyo",
+      "packageId": "com.workinvision.jpfutsumenkyo",
+      "title": "普通自動車免許 学科試験 2026",
+      "subtitle": "仮免50問・本免95問 2,288問 + 模試20回",
+      "tagline": "標識79種と危険予測まで、普通免許の学科を一冊で",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "jpfutsumenkyo",
+          "name": "普通自動車第一種運転免許 学科試験",
+          "short": null,
+          "org": null,
+          "subjectCount": 9,
+          "minutes": 50,
+          "pass": 90
+        }
+      ],
+      "examNames": [
+        "普通自動車第一種運転免許 学科試験"
+      ],
+      "subjects": [
+        {
+          "key": "jpfutsumenkyo:歩行者と運転者に共通の心得・標識・信号",
+          "exam": "jpfutsumenkyo",
+          "name": "歩行者と運転者に共通の心得・標識・信号",
+          "short": "標識・信号",
+          "no": 1,
+          "q": 460
+        },
+        {
+          "key": "jpfutsumenkyo:運転する前の心得・免許・点検・積載",
+          "exam": "jpfutsumenkyo",
+          "name": "運転する前の心得・免許・点検・積載",
+          "short": "運転前",
+          "no": 2,
+          "q": 400
+        },
+        {
+          "key": "jpfutsumenkyo:自動車の運転の方法",
+          "exam": "jpfutsumenkyo",
+          "name": "自動車の運転の方法",
+          "short": "運転方法",
+          "no": 3,
+          "q": 572
+        },
+        {
+          "key": "jpfutsumenkyo:危険な場所での運転（踏切・坂道・夜間・悪天候）",
+          "exam": "jpfutsumenkyo",
+          "name": "危険な場所での運転（踏切・坂道・夜間・悪天候）",
+          "short": "危険な場所",
+          "no": 4,
+          "q": 256
+        },
+        {
+          "key": "jpfutsumenkyo:高速道路での走行",
+          "exam": "jpfutsumenkyo",
+          "name": "高速道路での走行",
+          "short": "高速道路",
+          "no": 5,
+          "q": 172
+        },
+        {
+          "key": "jpfutsumenkyo:二輪車・原動機付自転車の運転",
+          "exam": "jpfutsumenkyo",
+          "name": "二輪車・原動機付自転車の運転",
+          "short": "二輪車",
+          "no": 6,
+          "q": 128
+        },
+        {
+          "key": "jpfutsumenkyo:交通事故・故障・災害のとき",
+          "exam": "jpfutsumenkyo",
+          "name": "交通事故・故障・災害のとき",
+          "short": "事故・故障",
+          "no": 7,
+          "q": 112
+        },
+        {
+          "key": "jpfutsumenkyo:自動車の所有者・使用者の心得",
+          "exam": "jpfutsumenkyo",
+          "name": "自動車の所有者・使用者の心得",
+          "short": "所有者",
+          "no": 8,
+          "q": 56
+        },
+        {
+          "key": "jpfutsumenkyo:危険予測（イラスト問題）",
+          "exam": "jpfutsumenkyo",
+          "name": "危険予測（イラスト問題）",
+          "short": "危険予測",
+          "no": 9,
+          "q": 132
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 2288,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 572,
+        "2": 572,
+        "3": 572,
+        "4": 572
+      },
+      "file": "packs/jpfutsumenkyo_pack.json.gz",
+      "bytes": 217083,
+      "sha256": "77648308cf819966366343da5ce58db2663c0a078b10c5d24adb84ed0a01f880",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T11:22:37+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_final",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "jp-futsu-menkyo-2026-pack.json",
+        "sha256": "77648308cf819966366343da5ce58db2663c0a078b10c5d24adb84ed0a01f880",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4592507,
+      "sha256Gz": "01bfea80b126f777ad71b0fcff1f6b59db6bcac01411975ce6a1fa4b0d95b0f1"
+    },
+    {
+      "appSlug": "china-question-bank",
+      "appId": "china-question-bank",
+      "packageId": "kr.workinvision.superapp.chinaquestionbank",
+      "title": "知题库 — 중국 高考·공무원·자격 20과목",
+      "subtitle": "가오카오 어문 · 가오카오 수학 · 가오카오 영어",
+      "tagline": "ExamPass Asia · 44,969문항 통합 팩",
+      "category": "5. 동아시아 국가자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "知题库 — 중국 高考·공무원·자격 20과목",
+          "short": "知题库",
+          "org": "中国教育部",
+          "subjectCount": 20,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "知题库 — 중국 高考·공무원·자격 20과목"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:가오카오 어문",
+          "exam": "ex1",
+          "name": "가오카오 어문",
+          "short": "가오카오 어문",
+          "no": 1,
+          "q": 2264
+        },
+        {
+          "key": "ex1:가오카오 수학",
+          "exam": "ex1",
+          "name": "가오카오 수학",
+          "short": "가오카오 수학",
+          "no": 2,
+          "q": 2253
+        },
+        {
+          "key": "ex1:가오카오 영어",
+          "exam": "ex1",
+          "name": "가오카오 영어",
+          "short": "가오카오 영어",
+          "no": 3,
+          "q": 2262
+        },
+        {
+          "key": "ex1:CET-4/6 영어",
+          "exam": "ex1",
+          "name": "CET-4/6 영어",
+          "short": "CET-4/6 ",
+          "no": 4,
+          "q": 2224
+        },
+        {
+          "key": "ex1:공무원 행측",
+          "exam": "ex1",
+          "name": "공무원 행측",
+          "short": "공무원 행측",
+          "no": 5,
+          "q": 2258
+        },
+        {
+          "key": "ex1:공무원 공공기초",
+          "exam": "ex1",
+          "name": "공무원 공공기초",
+          "short": "공무원 공공기초",
+          "no": 6,
+          "q": 2247
+        },
+        {
+          "key": "ex1:운전면허 필기(과목1·4)",
+          "exam": "ex1",
+          "name": "운전면허 필기(과목1·4)",
+          "short": "운전면허 필기(",
+          "no": 7,
+          "q": 2280
+        },
+        {
+          "key": "ex1:교사자격 교육지식",
+          "exam": "ex1",
+          "name": "교사자격 교육지식",
+          "short": "교사자격 교육지",
+          "no": 8,
+          "q": 2283
+        },
+        {
+          "key": "ex1:초급회계사",
+          "exam": "ex1",
+          "name": "초급회계사",
+          "short": "초급회계사",
+          "no": 9,
+          "q": 2270
+        },
+        {
+          "key": "ex1:대학원 정치",
+          "exam": "ex1",
+          "name": "대학원 정치",
+          "short": "대학원 정치",
+          "no": 10,
+          "q": 2224
+        },
+        {
+          "key": "ex1:법률직업자격(법고)",
+          "exam": "ex1",
+          "name": "법률직업자격(법고)",
+          "short": "법률직업자격(법",
+          "no": 11,
+          "q": 2192
+        },
+        {
+          "key": "ex1:카오옌 영어",
+          "exam": "ex1",
+          "name": "카오옌 영어",
+          "short": "카오옌 영어",
+          "no": 12,
+          "q": 2265
+        },
+        {
+          "key": "ex1:카오옌 수학",
+          "exam": "ex1",
+          "name": "카오옌 수학",
+          "short": "카오옌 수학",
+          "no": 13,
+          "q": 2259
+        },
+        {
+          "key": "ex1:중국 공인회계사(CPA)",
+          "exam": "ex1",
+          "name": "중국 공인회계사(CPA)",
+          "short": "중국 공인회계사",
+          "no": 14,
+          "q": 2237
+        },
+        {
+          "key": "ex1:금융자격(증권·펀드)",
+          "exam": "ex1",
+          "name": "금융자격(증권·펀드)",
+          "short": "금융자격(증권·",
+          "no": 15,
+          "q": 2229
+        },
+        {
+          "key": "ex1:중국 의사·임상의학 종합",
+          "exam": "ex1",
+          "name": "중국 의사·임상의학 종합",
+          "short": "중국 의사·임상",
+          "no": 16,
+          "q": 2291
+        },
+        {
+          "key": "ex1:일급·이급 건축사(공정관리)",
+          "exam": "ex1",
+          "name": "일급·이급 건축사(공정관리)",
+          "short": "일급·이급 건축",
+          "no": 17,
+          "q": 2270
+        },
+        {
+          "key": "ex1:보통화 등급시험(PSC)",
+          "exam": "ex1",
+          "name": "보통화 등급시험(PSC)",
+          "short": "보통화 등급시험",
+          "no": 18,
+          "q": 2250
+        },
+        {
+          "key": "ex1:컴퓨터등급시험",
+          "exam": "ex1",
+          "name": "컴퓨터등급시험",
+          "short": "컴퓨터등급시험",
+          "no": 19,
+          "q": 2159
+        },
+        {
+          "key": "ex1:인사관리사",
+          "exam": "ex1",
+          "name": "인사관리사",
+          "short": "인사관리사",
+          "no": 20,
+          "q": 2252
+        }
+      ],
+      "subjectCount": 20,
+      "questionCount": 44969,
+      "choiceCount": 4,
+      "years": [],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 11243,
+        "2": 11242,
+        "3": 11242,
+        "4": 11242
+      },
+      "file": "packs/china-question-bank_pack.json.gz",
+      "bytes": 5371245,
+      "sha256": "d94d4d54e9fc47544231bc3e49ce696596b43cbb5db28023b7a8a4b73bc01d99",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "china-question-bank_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 39347063,
+      "sha256Gz": "d8c956957b85ea8e878d67f38e7481f44fa515274563589b7e18806bdf02deac"
+    },
+    {
+      "appSlug": "jpdenki2",
+      "appId": "jpdenki2",
+      "packageId": "com.workinvision.jpdenki2",
+      "title": "第二種電気工事士 学科 2026",
+      "subtitle": "7科目 2,112問 + 模試22回",
+      "tagline": "電気の基礎から複線図・法令まで、学科50問を一冊で",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "jp-denki2",
+          "name": "第二種電気工事士 学科試験",
+          "short": null,
+          "org": null,
+          "subjectCount": 7,
+          "minutes": 120,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "第二種電気工事士 学科試験"
+      ],
+      "subjects": [
+        {
+          "key": "jp-denki2:電気に関する基礎理論",
+          "exam": "jp-denki2",
+          "name": "電気に関する基礎理論",
+          "short": "基礎理論",
+          "no": 1,
+          "q": 272
+        },
+        {
+          "key": "jp-denki2:配電理論及び配線設計",
+          "exam": "jp-denki2",
+          "name": "配電理論及び配線設計",
+          "short": "配電理論",
+          "no": 2,
+          "q": 288
+        },
+        {
+          "key": "jp-denki2:電気機器、配線器具並びに電気工事用の材料及び工具",
+          "exam": "jp-denki2",
+          "name": "電気機器、配線器具並びに電気工事用の材料及び工具",
+          "short": "機器・材料",
+          "no": 3,
+          "q": 368
+        },
+        {
+          "key": "jp-denki2:電気工事の施工方法",
+          "exam": "jp-denki2",
+          "name": "電気工事の施工方法",
+          "short": "施工方法",
+          "no": 4,
+          "q": 352
+        },
+        {
+          "key": "jp-denki2:一般用電気工作物等の検査方法",
+          "exam": "jp-denki2",
+          "name": "一般用電気工作物等の検査方法",
+          "short": "検査方法",
+          "no": 5,
+          "q": 256
+        },
+        {
+          "key": "jp-denki2:一般用電気工作物等の保安に関する法令",
+          "exam": "jp-denki2",
+          "name": "一般用電気工作物等の保安に関する法令",
+          "short": "法令",
+          "no": 6,
+          "q": 272
+        },
+        {
+          "key": "jp-denki2:配線図",
+          "exam": "jp-denki2",
+          "name": "配線図",
+          "short": "配線図",
+          "no": 7,
+          "q": 304
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/jpdenki2_pack.json.gz",
+      "bytes": 185188,
+      "sha256": "8ae19b35b1b867596098a07a282b03f75f9882b8ca30f2005042c2647085e88c",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T05:27:10+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming13_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "jp-denki2-2026-pack.json",
+        "sha256": "8ae19b35b1b867596098a07a282b03f75f9882b8ca30f2005042c2647085e88c",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4000666,
+      "sha256Gz": "30c074b0861031ceb3d7a3b0ec258063c0600ca518773af00a8c01b7ae2edc56"
+    },
+    {
+      "appSlug": "denken3pass",
+      "appId": "denken3pass",
+      "packageId": "kr.workinvision.denken3pass",
+      "title": "電験三種 마스터 — 일본 전기주임기술자",
+      "subtitle": "이론·전력·기계·법규 2,100문항 · 5지택일 · 과목당 60점",
+      "tagline": "일본 국가시험 電験三種 4과목을 한 앱에 — 계산형·법규형 문항까지",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "dk3",
+          "name": "第三種電気主任技術者(電験三種)",
+          "short": null,
+          "org": null,
+          "subjectCount": 4,
+          "minutes": 90,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "第三種電気主任技術者(電験三種)"
+      ],
+      "subjects": [
+        {
+          "key": "dk3:理論",
+          "exam": "dk3",
+          "name": "理論",
+          "short": "이론",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "dk3:電力",
+          "exam": "dk3",
+          "name": "電力",
+          "short": "전력",
+          "no": 2,
+          "q": 525
+        },
+        {
+          "key": "dk3:機械",
+          "exam": "dk3",
+          "name": "機械",
+          "short": "기계",
+          "no": 3,
+          "q": 525
+        },
+        {
+          "key": "dk3:法規",
+          "exam": "dk3",
+          "name": "法規",
+          "short": "법규",
+          "no": 4,
+          "q": 525
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2023,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/denken3pass_pack.json.gz",
+      "bytes": 206177,
+      "sha256": "e829c25638bfc33003e93627bafcc673957909b8daf1cbcb473b63ab0216a23c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:39+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "denken3pass_pack.json",
+        "sha256": "e829c25638bfc33003e93627bafcc673957909b8daf1cbcb473b63ab0216a23c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3410891,
+      "sha256Gz": "45d5f80812dad2bd06d8dc399c1d839603a78a1597b07465b9d09a1cf19128e7"
+    },
+    {
+      "appSlug": "asia-gcc-id-driving-2026",
+      "appId": "asia-gcc-id-driving-2026",
+      "packageId": "com.workinvision.asiagcciddriving2026",
+      "title": "걸프·인도네시아 운전면허 마스터",
+      "subtitle": "UAE RTA · 사우디 Dallah · 카타르·오만 GCC · 인도네시아 SIM A·C 운전면허 이론 2,100제",
+      "tagline": "블랙포인트 24점 UAE, Saher 사우디, Fahes·14점 카타르, 좌측통행 인도네시아의 표지·속도·음주·벌점을 4지선다 2,100제로 마스터",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "ae-rta",
+          "name": "UAE RTA 지식시험 (Knowledge Test)",
+          "short": "UAE RTA",
+          "org": "Roads and Transport Authority (RTA), Dubai · Abu Dhabi Mobility",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 75
+          }
+        },
+        {
+          "key": "sa-dallah",
+          "name": "사우디아라비아 Muroor·Dallah 컴퓨터 이론시험",
+          "short": "사우디 Dallah",
+          "org": "General Department of Traffic (Muroor) · Dallah Driving School",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 85
+          }
+        },
+        {
+          "key": "qa-gcc",
+          "name": "카타르 교통국 이론시험 · 오만 ROP 운전시험",
+          "short": "카타르·오만",
+          "org": "Ministry of Interior Traffic Department (Qatar) · Royal Oman Police",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": null
+          }
+        },
+        {
+          "key": "id-sim",
+          "name": "인도네시아 SIM A·SIM C 이론시험 (E-AVIS)",
+          "short": "인도네시아 SIM",
+          "org": "Korlantas Polri (인도네시아 교통경찰)",
+          "subjectCount": 1,
+          "minutes": 15,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "UAE RTA 지식시험 (Knowledge Test)",
+        "사우디아라비아 Muroor·Dallah 컴퓨터 이론시험",
+        "카타르 교통국 이론시험 · 오만 ROP 운전시험",
+        "인도네시아 SIM A·SIM C 이론시험 (E-AVIS)"
+      ],
+      "subjects": [
+        {
+          "key": "ae-rta:아랍에미리트 RTA 운전면허 이론 (두바이·아부다비·블랙포인트·살릭)",
+          "exam": "ae-rta",
+          "name": "아랍에미리트 RTA 운전면허 이론 (두바이·아부다비·블랙포인트·살릭)",
+          "short": "UAE RTA",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "sa-dallah:사우디아라비아 Dallah·Muroor 운전면허 이론 (Saher·벌점·사막 안전)",
+          "exam": "sa-dallah",
+          "name": "사우디아라비아 Dallah·Muroor 운전면허 이론 (Saher·벌점·사막 안전)",
+          "short": "사우디 Dallah",
+          "no": 2,
+          "q": 500
+        },
+        {
+          "key": "qa-gcc:카타르·오만 GCC 운전면허 이론 (Fahes·음주 무관용·표지·우선권·벌점)",
+          "exam": "qa-gcc",
+          "name": "카타르·오만 GCC 운전면허 이론 (Fahes·음주 무관용·표지·우선권·벌점)",
+          "short": "카타르·오만",
+          "no": 3,
+          "q": 500
+        },
+        {
+          "key": "id-sim:인도네시아 SIM A·C 이론 (UU LLAJ 22/2009·Korlantas·이륜차·좌측통행)",
+          "exam": "id-sim",
+          "name": "인도네시아 SIM A·C 이론 (UU LLAJ 22/2009·Korlantas·이륜차·좌측통행)",
+          "short": "인도네시아 SIM",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/asia-gcc-id-driving-2026_pack.json.gz",
+      "bytes": 142013,
+      "sha256": "8b5ad17c591e0fa75b42ba35a4f00c370e86fcc55755e8f06a74451deba13c51",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T13:43:43+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming19_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-gcc-id-driving-2026-pack.json",
+        "sha256": "8b5ad17c591e0fa75b42ba35a4f00c370e86fcc55755e8f06a74451deba13c51",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2228588,
+      "sha256Gz": "509456e57768ece663f352a1677cbec9bb26ccbb397e4cfc7dca2a60cbd994eb"
+    },
+    {
+      "appSlug": "tw-driving-gsat-2026",
+      "appId": "tw-driving-gsat-2026",
+      "packageId": "com.workinvision.twdrivinggsat2026",
+      "title": "대만 운전면허 필기 & 學測 社會 마스터",
+      "subtitle": "대만 汽機車 필기 2과목 + 學測 社會 3,000제",
+      "tagline": "도로교통법규·標誌標線號誌 + 臺灣史·地理·公民 4지선다 마스터",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-dl",
+          "name": "대만 자동차·이륜차 운전면허 필기시험(交通法規·標誌)",
+          "short": "대만 駕照筆試",
+          "org": "交通部公路局",
+          "subjectCount": 2,
+          "minutes": 30,
+          "pass": {
+            "score": 85
+          }
+        },
+        {
+          "key": "tw-gsat",
+          "name": "대만 대학입학 학과능력시험(學測) 社會",
+          "short": "學測 社會",
+          "org": "大學入學考試中心",
+          "subjectCount": 1,
+          "minutes": 110,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "대만 자동차·이륜차 운전면허 필기시험(交通法規·標誌)",
+        "대만 대학입학 학과능력시험(學測) 社會"
+      ],
+      "subjects": [
+        {
+          "key": "tw-dl:대만 자동차·이륜차 도로교통법규·벌점·음주·안전운전",
+          "exam": "tw-dl",
+          "name": "대만 자동차·이륜차 도로교통법규·벌점·음주·안전운전",
+          "short": "도로법규",
+          "no": 1,
+          "q": 697
+        },
+        {
+          "key": "tw-dl:대만 도로표지판·노면표시·신호",
+          "exam": "tw-dl",
+          "name": "대만 도로표지판·노면표시·신호",
+          "short": "표지·신호",
+          "no": 2,
+          "q": 734
+        },
+        {
+          "key": "tw-gsat:대만 대학학측(學測) 사회 — 역사·지리·공민과 사회",
+          "exam": "tw-gsat",
+          "name": "대만 대학학측(學測) 사회 — 역사·지리·공민과 사회",
+          "short": "學測 사회",
+          "no": 3,
+          "q": 711
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 2142,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 535,
+        "2": 536,
+        "3": 536,
+        "4": 535
+      },
+      "file": "packs/tw-driving-gsat-2026_pack.json.gz",
+      "bytes": 121031,
+      "sha256": "b6eecc7ee3ca17939a3e2a3279f4d3e030ccb95140f14ef0c780e7672048b757",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:50+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tw-driving-gsat-2026-pack.json",
+        "sha256": "b6eecc7ee3ca17939a3e2a3279f4d3e030ccb95140f14ef0c780e7672048b757",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1796569,
+      "sha256Gz": "6c20b76b855855032e791bdbd46f629aefbd6ea758c718d27fd326eabf2edba6"
+    },
+    {
+      "appSlug": "sea-sg-hk-my-driving-2026",
+      "appId": "sea-sg-hk-my-driving-2026",
+      "packageId": "com.workinvision.seasghkmydriving2026",
+      "title": "동남아 3국 운전면허 마스터 (싱가포르·홍콩·말레이시아)",
+      "subtitle": "싱가포르 BTT·FTT 750제 + 홍콩 Road Users' Code 700제 + 말레이시아 JPJ KPP01 650제",
+      "tagline": "좌측통행 3개 지역의 표지·통행규칙·벌점·음주·터널요금을 4지선다 2,100제로 마스터",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "sg-btt",
+          "name": "싱가포르 교통경찰 이론시험 BTT·FTT (Basic & Final Theory Test)",
+          "short": "BTT·FTT",
+          "org": "Singapore Traffic Police (SPF) · Land Transport Authority (LTA)",
+          "subjectCount": 1,
+          "minutes": 50,
+          "pass": {
+            "score": 90
+          }
+        },
+        {
+          "key": "hk-code",
+          "name": "홍콩 운전면허 필기시험 Part A (Road Users' Code)",
+          "short": "Part A 필기",
+          "org": "Transport Department, Hong Kong SAR",
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": {
+            "score": 80
+          }
+        },
+        {
+          "key": "my-kpp",
+          "name": "말레이시아 JPJ KPP01 이론시험 (Ujian Teori KPP)",
+          "short": "KPP01",
+          "org": "Jabatan Pengangkutan Jalan (JPJ) Malaysia",
+          "subjectCount": 1,
+          "minutes": 45,
+          "pass": {
+            "score": 84
+          }
+        }
+      ],
+      "examNames": [
+        "싱가포르 교통경찰 이론시험 BTT·FTT (Basic & Final Theory Test)",
+        "홍콩 운전면허 필기시험 Part A (Road Users' Code)",
+        "말레이시아 JPJ KPP01 이론시험 (Ujian Teori KPP)"
+      ],
+      "subjects": [
+        {
+          "key": "sg-btt:싱가포르 BTT·FTT (기본·최종이론)",
+          "exam": "sg-btt",
+          "name": "싱가포르 BTT·FTT (기본·최종이론)",
+          "short": "싱가포르 BTT·FTT",
+          "no": 1,
+          "q": 750
+        },
+        {
+          "key": "hk-code:홍콩 운전면허 필기 (Road Users' Code)",
+          "exam": "hk-code",
+          "name": "홍콩 운전면허 필기 (Road Users' Code)",
+          "short": "홍콩 필기",
+          "no": 2,
+          "q": 700
+        },
+        {
+          "key": "my-kpp:말레이시아 JPJ KPP01 (Kursus Pendidikan Pemandu)",
+          "exam": "my-kpp",
+          "name": "말레이시아 JPJ KPP01 (Kursus Pendidikan Pemandu)",
+          "short": "말레이시아 KPP01",
+          "no": 3,
+          "q": 650
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/sea-sg-hk-my-driving-2026_pack.json.gz",
+      "bytes": 138799,
+      "sha256": "3d4bb5d1ebb7c63d5ae94c314a7143a3771b336165e1899822caecde2772ea6d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:39+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "sea-sg-hk-my-driving-2026-pack.json",
+        "sha256": "3d4bb5d1ebb7c63d5ae94c314a7143a3771b336165e1899822caecde2772ea6d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1573064,
+      "sha256Gz": "e61cb70afbc25da4459adcaf2aed4c6ffea07a445a7ad63040915a219a027340"
+    },
+    {
+      "appSlug": "thptpass",
+      "appId": "thptpass",
+      "packageId": "kr.workinvision.thptpass",
+      "title": "베트남 고교 졸업시험 마스터 — Kỳ thi tốt nghiệp Trung học phổ thông",
+      "subtitle": "Toán·Ngữ văn·Tiếng Anh·Vật lí·Hóa học·Sinh học·Lịch sử·Địa lí·Giáo dục kinh tế và pháp luật·Tin học · 4지선다 3,300문항",
+      "tagline": "2026년 응시 121만3,695명 — 베트남 역사상 최대 규모 졸업시험을 한 문제은행에",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "thpt",
+          "name": "Kỳ thi tốt nghiệp Trung học phổ thông — 베트남 고교 졸업시험",
+          "short": "THPT",
+          "org": null,
+          "subjectCount": 10,
+          "minutes": 90,
+          "pass": 5.0
+        }
+      ],
+      "examNames": [
+        "Kỳ thi tốt nghiệp Trung học phổ thông — 베트남 고교 졸업시험"
+      ],
+      "subjects": [
+        {
+          "key": "thpt:Toán",
+          "exam": "thpt",
+          "name": "Toán",
+          "short": "수학",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "thpt:Ngữ văn",
+          "exam": "thpt",
+          "name": "Ngữ văn",
+          "short": "국어",
+          "no": 2,
+          "q": 300
+        },
+        {
+          "key": "thpt:Tiếng Anh",
+          "exam": "thpt",
+          "name": "Tiếng Anh",
+          "short": "영어",
+          "no": 3,
+          "q": 400
+        },
+        {
+          "key": "thpt:Vật lí",
+          "exam": "thpt",
+          "name": "Vật lí",
+          "short": "물리",
+          "no": 4,
+          "q": 340
+        },
+        {
+          "key": "thpt:Hóa học",
+          "exam": "thpt",
+          "name": "Hóa học",
+          "short": "화학",
+          "no": 5,
+          "q": 340
+        },
+        {
+          "key": "thpt:Sinh học",
+          "exam": "thpt",
+          "name": "Sinh học",
+          "short": "생물",
+          "no": 6,
+          "q": 260
+        },
+        {
+          "key": "thpt:Lịch sử",
+          "exam": "thpt",
+          "name": "Lịch sử",
+          "short": "역사",
+          "no": 7,
+          "q": 300
+        },
+        {
+          "key": "thpt:Địa lí",
+          "exam": "thpt",
+          "name": "Địa lí",
+          "short": "지리",
+          "no": 8,
+          "q": 300
+        },
+        {
+          "key": "thpt:Giáo dục kinh tế và pháp luật",
+          "exam": "thpt",
+          "name": "Giáo dục kinh tế và pháp luật",
+          "short": "경제·법",
+          "no": 9,
+          "q": 280
+        },
+        {
+          "key": "thpt:Tin học",
+          "exam": "thpt",
+          "name": "Tin học",
+          "short": "정보",
+          "no": 10,
+          "q": 180
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/thptpass_pack.json.gz",
+      "bytes": 218884,
+      "sha256": "07d1992ea9038ef9044da040ffa3d55909ad769fedcbb1a949b290b77a217926",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T18:45:26+09:00",
+      "source": {
+        "folder": "local:downloads/incoming_v22",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "thptpass_pack.json",
+        "sha256": "07d1992ea9038ef9044da040ffa3d55909ad769fedcbb1a949b290b77a217926",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2534104,
+      "sha256Gz": "15b6243a78f3599993c53cac3ebaf8efe082b8bef19ae87ce2dd18f169a4cc52"
+    },
+    {
+      "appSlug": "ch-autotheorie-2026",
+      "appId": "ch-autotheorie-2026",
+      "packageId": "kr.workinvision.ch-autotheorie-2026",
+      "title": "스위스 운전면허 Autotheorie",
+      "subtitle": null,
+      "tagline": null,
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "ch-autotheorie-2026",
+          "name": "스위스 운전면허 Autotheorie",
+          "short": null,
+          "org": null,
+          "subjectCount": 14,
+          "minutes": null,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "스위스 운전면허 Autotheorie"
+      ],
+      "subjects": [
+        {
+          "key": "ch-autotheorie-2026:고속도로",
+          "exam": "ch-autotheorie-2026",
+          "name": "고속도로",
+          "short": "고속도로",
+          "no": 1,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:도로표지판·노면표시",
+          "exam": "ch-autotheorie-2026",
+          "name": "도로표지판·노면표시",
+          "short": "도로표지판·노면표시",
+          "no": 2,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:산악·터널 도로",
+          "exam": "ch-autotheorie-2026",
+          "name": "산악·터널 도로",
+          "short": "산악·터널 도로",
+          "no": 3,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:서류·사고",
+          "exam": "ch-autotheorie-2026",
+          "name": "서류·사고",
+          "short": "서류·사고",
+          "no": 4,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:속도·거리",
+          "exam": "ch-autotheorie-2026",
+          "name": "속도·거리",
+          "short": "속도·거리",
+          "no": 5,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:우선권·양보",
+          "exam": "ch-autotheorie-2026",
+          "name": "우선권·양보",
+          "short": "우선권·양보",
+          "no": 6,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:운전예절·안전",
+          "exam": "ch-autotheorie-2026",
+          "name": "운전예절·안전",
+          "short": "운전예절·안전",
+          "no": 7,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:위험인지·기상",
+          "exam": "ch-autotheorie-2026",
+          "name": "위험인지·기상",
+          "short": "위험인지·기상",
+          "no": 8,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:음주·피로·적성",
+          "exam": "ch-autotheorie-2026",
+          "name": "음주·피로·적성",
+          "short": "음주·피로·적성",
+          "no": 9,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:주차·정차",
+          "exam": "ch-autotheorie-2026",
+          "name": "주차·정차",
+          "short": "주차·정차",
+          "no": 10,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:차량기술",
+          "exam": "ch-autotheorie-2026",
+          "name": "차량기술",
+          "short": "차량기술",
+          "no": 11,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:철도건널목·트램",
+          "exam": "ch-autotheorie-2026",
+          "name": "철도건널목·트램",
+          "short": "철도건널목·트램",
+          "no": 12,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:추월·회전교차로",
+          "exam": "ch-autotheorie-2026",
+          "name": "추월·회전교차로",
+          "short": "추월·회전교차로",
+          "no": 13,
+          "q": 150
+        },
+        {
+          "key": "ch-autotheorie-2026:환경·에너지",
+          "exam": "ch-autotheorie-2026",
+          "name": "환경·에너지",
+          "short": "환경·에너지",
+          "no": 14,
+          "q": 150
+        }
+      ],
+      "subjectCount": 14,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2026
+      ],
+      "roundCount": null,
+      "answerDistribution": {
+        "1": 528,
+        "2": 525,
+        "3": 519,
+        "4": 528
+      },
+      "file": "packs/ch-autotheorie-2026_pack.json.gz",
+      "bytes": 295149,
+      "sha256": "2299b356809f0419ac3e76899728ab14485303a47954b36c460aeabcc8acf85e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:46:44+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming11",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "ch-autotheorie-2026-pack.json",
+        "sha256": "2299b356809f0419ac3e76899728ab14485303a47954b36c460aeabcc8acf85e",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_QUESTION_ANSWER",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_QUESTION_SUBJECT",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3264652,
+      "sha256Gz": "b58788b9463c109f4c1a7a154b668edd7962996cf6dc11206be74731a56f1ddc"
+    },
+    {
+      "appSlug": "asia-dlt-lto-upsc-2026",
+      "appId": "asia-dlt-lto-upsc-2026",
+      "packageId": "com.workinvision.asiadltltoupsc2026",
+      "title": "아시아 DLT·LTO·GPLX·UPSC 마스터",
+      "subtitle": "태국 DLT·필리핀 LTO·베트남 GPLX 운전면허 이론 + 인도 UPSC·SSC 기초 2,100제",
+      "tagline": "동남아 3국 운전면허 규정(좌·우측통행·속도·표지·음주·벌점)과 인도 헌법·역사·지리·경제를 4지선다 2,100제로 마스터",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "th-dlt",
+          "name": "태국 육상교통국(DLT) 운전면허 이론시험",
+          "short": "태국 DLT",
+          "org": "Department of Land Transport (DLT), Thailand",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 90
+          }
+        },
+        {
+          "key": "ph-lto",
+          "name": "필리핀 육상교통국(LTO) 운전면허 필기시험",
+          "short": "필리핀 LTO",
+          "org": "Land Transportation Office (LTO), Philippines",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 75
+          }
+        },
+        {
+          "key": "vn-gplx",
+          "name": "베트남 GPLX A1·B 운전면허 이론시험",
+          "short": "베트남 GPLX",
+          "org": "Bộ Công an · Cục Cảnh sát giao thông (교통경찰국)",
+          "subjectCount": 1,
+          "minutes": 45,
+          "pass": {
+            "score": null
+          }
+        },
+        {
+          "key": "in-upsc",
+          "name": "인도 UPSC CSE Prelims · SSC CGL 기초",
+          "short": "인도 UPSC·SSC",
+          "org": "Union Public Service Commission (UPSC) · Staff Selection Commission (SSC)",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": null
+          }
+        }
+      ],
+      "examNames": [
+        "태국 육상교통국(DLT) 운전면허 이론시험",
+        "필리핀 육상교통국(LTO) 운전면허 필기시험",
+        "베트남 GPLX A1·B 운전면허 이론시험",
+        "인도 UPSC CSE Prelims · SSC CGL 기초"
+      ],
+      "subjects": [
+        {
+          "key": "th-dlt:태국 DLT 운전면허 이론 (좌측통행·속도·표지·음주·벌점)",
+          "exam": "th-dlt",
+          "name": "태국 DLT 운전면허 이론 (좌측통행·속도·표지·음주·벌점)",
+          "short": "태국 DLT",
+          "no": 1,
+          "q": 550
+        },
+        {
+          "key": "ph-lto:필리핀 LTO 운전면허 이론 (RA 4136·RA 10586·안전)",
+          "exam": "ph-lto",
+          "name": "필리핀 LTO 운전면허 이론 (RA 4136·RA 10586·안전)",
+          "short": "필리핀 LTO",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "vn-gplx:베트남 GPLX A1·B 운전면허 이론 (Luật 36/2024·음주 0%)",
+          "exam": "vn-gplx",
+          "name": "베트남 GPLX A1·B 운전면허 이론 (Luật 36/2024·음주 0%)",
+          "short": "베트남 GPLX",
+          "no": 3,
+          "q": 500
+        },
+        {
+          "key": "in-upsc:인도 UPSC CSE Prelims·SSC CGL 기초 (헌법·역사·지리·경제·행정)",
+          "exam": "in-upsc",
+          "name": "인도 UPSC CSE Prelims·SSC CGL 기초 (헌법·역사·지리·경제·행정)",
+          "short": "인도 UPSC·SSC",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/asia-dlt-lto-upsc-2026_pack.json.gz",
+      "bytes": 161233,
+      "sha256": "c4e0d2156c174fd194a94161bd28ce9bb851679cb2ed352289a04940a98877f2",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T12:52:23+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-dlt-lto-upsc-2026-pack.json",
+        "sha256": "c4e0d2156c174fd194a94161bd28ce9bb851679cb2ed352289a04940a98877f2",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1998799,
+      "sha256Gz": "59a5a6c21eda0dda2aacb2a8227bc83143671443ed485d91c3364f39af9650e9"
+    },
+    {
+      "appSlug": "kenchikushi1pass",
+      "appId": "kenchikushi1pass",
+      "packageId": "kr.workinvision.kenchikushi1pass",
+      "title": "일본 1급 건축사(一級建築士) 학과시험 마스터",
+      "subtitle": "学科5科目 125問 · 4지선다 2,100문항",
+      "tagline": "계획・환경설비・법규・구조・시공, 1급 건축사 학과시험 5과목을 한 앱에",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "ken1",
+          "name": "一級建築士試験（学科の試験）",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 390,
+          "pass": 75
+        }
+      ],
+      "examNames": [
+        "一級建築士試験（学科の試験）"
+      ],
+      "subjects": [
+        {
+          "key": "ken1:学科Ⅰ（計画）",
+          "exam": "ken1",
+          "name": "学科Ⅰ（計画）",
+          "short": "計画",
+          "no": 1,
+          "q": 420
+        },
+        {
+          "key": "ken1:学科Ⅱ（環境・設備）",
+          "exam": "ken1",
+          "name": "学科Ⅱ（環境・設備）",
+          "short": "環境設備",
+          "no": 2,
+          "q": 400
+        },
+        {
+          "key": "ken1:学科Ⅲ（法規）",
+          "exam": "ken1",
+          "name": "学科Ⅲ（法規）",
+          "short": "法規",
+          "no": 3,
+          "q": 500
+        },
+        {
+          "key": "ken1:学科Ⅳ（構造）",
+          "exam": "ken1",
+          "name": "学科Ⅳ（構造）",
+          "short": "構造",
+          "no": 4,
+          "q": 450
+        },
+        {
+          "key": "ken1:学科Ⅴ（施工）",
+          "exam": "ken1",
+          "name": "学科Ⅴ（施工）",
+          "short": "施工",
+          "no": 5,
+          "q": 330
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/kenchikushi1pass_pack.json.gz",
+      "bytes": 213571,
+      "sha256": "023bf56c2640db6ffe3f0b3f926739497cf4dbf7a1cf9df61e55feae63ae70d7",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:32+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "kenchikushi1pass_pack.json",
+        "sha256": "023bf56c2640db6ffe3f0b3f926739497cf4dbf7a1cf9df61e55feae63ae70d7",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3562345,
+      "sha256Gz": "61c6505fc15be04032c4a7ec28c6326915ea05b7d18e4595f3d1f4d5e36617ee"
+    },
+    {
+      "appSlug": "02-ttalki-jp-itpassport-fe",
+      "appId": "02-ttalki-jp-itpassport-fe",
+      "packageId": "kr.workinvision.superapp.02ttalkijpitpassportfe",
+      "title": "일본 ITパスポート · 基本情報技術者",
+      "subtitle": "1 · 2 · 3",
+      "tagline": "ExamPass Asia · 1,883문항 통합 팩",
+      "category": "5. 동아시아 국가자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "일본 ITパスポート · 基本情報技術者",
+          "short": "ITパスポート",
+          "org": "IPA",
+          "subjectCount": 4,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "일본 ITパスポート · 基本情報技術者"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:1",
+          "exam": "ex1",
+          "name": "1",
+          "short": "1",
+          "no": 1,
+          "q": 447
+        },
+        {
+          "key": "ex1:2",
+          "exam": "ex1",
+          "name": "2",
+          "short": "2",
+          "no": 2,
+          "q": 298
+        },
+        {
+          "key": "ex1:3",
+          "exam": "ex1",
+          "name": "3",
+          "short": "3",
+          "no": 3,
+          "q": 1100
+        },
+        {
+          "key": "ex1:4",
+          "exam": "ex1",
+          "name": "4",
+          "short": "4",
+          "no": 4,
+          "q": 38
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 1883,
+      "choiceCount": 4,
+      "years": [],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 455,
+        "2": 479,
+        "3": 459,
+        "4": 490
+      },
+      "file": "packs/02-ttalki-jp-itpassport-fe_pack.json.gz",
+      "bytes": 191889,
+      "sha256": "e44d4a0ee5ec5da1b8713d8f240944db50fd981c014c5c25c57b47a1b3f3039b",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T00:00:56+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "02-ttalki-jp-itpassport-fe_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1359913,
+      "sha256Gz": "2502d82165d3180146a1d78369955f262423902611b8c7a9009f4b24375baf60"
+    },
+    {
+      "appSlug": "jp-kaigo-2026",
+      "appId": "jp-kaigo-2026",
+      "packageId": "kr.workinvision.superapp.jpkaigo2026",
+      "title": "일본 개호복지사(介護福祉士)",
+      "subtitle": "일반",
+      "tagline": "ExamPass Asia · 2,440문항 통합 팩",
+      "category": "5. 동아시아 국가자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "일본 개호복지사(介護福祉士)",
+          "short": "介護福祉士",
+          "org": "厚生労働省",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "일본 개호복지사(介護福祉士)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 2440
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 2440,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 382,
+      "answerDistribution": {
+        "1": 339,
+        "2": 330,
+        "3": 305,
+        "4": 317
+      },
+      "file": "packs/jp-kaigo-2026_pack.json.gz",
+      "bytes": 255574,
+      "sha256": "7925a80dc1d1d4b5502a111c29a1ed16896a167b74a71fe36f409369d488ff5c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "jp-kaigo-2026_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1784118,
+      "sha256Gz": "fdad4815df451f4316d1e6016d6f426b873bcec130aaecc219777094b1f64aef"
+    },
+    {
+      "appSlug": "kanrishuninpass",
+      "appId": "kanrishuninpass",
+      "packageId": "kr.workinvision.kanrishuninpass",
+      "title": "일본 관리업무주임자(管理業務主任者) 마스터",
+      "subtitle": "5분야 50문항 · 4지선다 대비 · 2,100문항",
+      "tagline": "위탁계약·회계·유지수선·적정화법·구분소유법, 관리업무주임자 5분야를 한 앱에",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "kanri",
+          "name": "管理業務主任者試験",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 120,
+          "pass": 72
+        }
+      ],
+      "examNames": [
+        "管理業務主任者試験"
+      ],
+      "subjects": [
+        {
+          "key": "kanri:管理事務の委託契約（民法・標準管理委託契約書）",
+          "exam": "kanri",
+          "name": "管理事務の委託契約（民法・標準管理委託契約書）",
+          "short": "委託契約",
+          "no": 1,
+          "q": 550
+        },
+        {
+          "key": "kanri:管理組合の会計",
+          "exam": "kanri",
+          "name": "管理組合の会計",
+          "short": "会計",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "kanri:建物・附属施設の維持修繕",
+          "exam": "kanri",
+          "name": "建物・附属施設の維持修繕",
+          "short": "維持修繕",
+          "no": 3,
+          "q": 450
+        },
+        {
+          "key": "kanri:マンション管理適正化法",
+          "exam": "kanri",
+          "name": "マンション管理適正化法",
+          "short": "適正化法",
+          "no": 4,
+          "q": 400
+        },
+        {
+          "key": "kanri:管理事務の実施（区分所有法ほか）",
+          "exam": "kanri",
+          "name": "管理事務の実施（区分所有法ほか）",
+          "short": "管理実務",
+          "no": 5,
+          "q": 350
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/kanrishuninpass_pack.json.gz",
+      "bytes": 219507,
+      "sha256": "97cf8115eaf47ba3f66b40bae523b2ad4a5a46a1120f15753baf89121e5b2e28",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:32+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "kanrishuninpass_pack.json",
+        "sha256": "97cf8115eaf47ba3f66b40bae523b2ad4a5a46a1120f15753baf89121e5b2e28",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3951356,
+      "sha256Gz": "fc121a77f6ee9956e3217c59b470e76d8e33881d4984980283279f1e055affe9"
+    },
+    {
+      "appSlug": "kanrieiyoushipass",
+      "appId": "kanrieiyoushipass",
+      "packageId": "kr.workinvision.kanrieiyoushipass",
+      "title": "일본 관리영양사(管理栄養士) 국가시험 마스터",
+      "subtitle": "9과목 + 응용력 200문항 · 5지선다 대비",
+      "tagline": "국민건강·임상영양부터 급식경영까지, 관리영양사 10개 출제영역을 한 앱에",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "eiyo",
+          "name": "管理栄養士国家試験",
+          "short": null,
+          "org": null,
+          "subjectCount": 10,
+          "minutes": 305,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "管理栄養士国家試験"
+      ],
+      "subjects": [
+        {
+          "key": "eiyo:社会・環境と健康",
+          "exam": "eiyo",
+          "name": "社会・環境と健康",
+          "short": "社会環境",
+          "no": 1,
+          "q": 200
+        },
+        {
+          "key": "eiyo:人体の構造と機能及び疾病の成り立ち",
+          "exam": "eiyo",
+          "name": "人体の構造と機能及び疾病の成り立ち",
+          "short": "人体機能",
+          "no": 2,
+          "q": 280
+        },
+        {
+          "key": "eiyo:食べ物と健康",
+          "exam": "eiyo",
+          "name": "食べ物と健康",
+          "short": "食べ物",
+          "no": 3,
+          "q": 260
+        },
+        {
+          "key": "eiyo:基礎栄養学",
+          "exam": "eiyo",
+          "name": "基礎栄養学",
+          "short": "基礎栄養",
+          "no": 4,
+          "q": 180
+        },
+        {
+          "key": "eiyo:応用栄養学",
+          "exam": "eiyo",
+          "name": "応用栄養学",
+          "short": "応用栄養",
+          "no": 5,
+          "q": 200
+        },
+        {
+          "key": "eiyo:栄養教育論",
+          "exam": "eiyo",
+          "name": "栄養教育論",
+          "short": "栄養教育",
+          "no": 6,
+          "q": 160
+        },
+        {
+          "key": "eiyo:臨床栄養学",
+          "exam": "eiyo",
+          "name": "臨床栄養学",
+          "short": "臨床栄養",
+          "no": 7,
+          "q": 300
+        },
+        {
+          "key": "eiyo:公衆栄養学",
+          "exam": "eiyo",
+          "name": "公衆栄養学",
+          "short": "公衆栄養",
+          "no": 8,
+          "q": 180
+        },
+        {
+          "key": "eiyo:給食経営管理論",
+          "exam": "eiyo",
+          "name": "給食経営管理論",
+          "short": "給食経営",
+          "no": 9,
+          "q": 200
+        },
+        {
+          "key": "eiyo:応用力試験",
+          "exam": "eiyo",
+          "name": "応用力試験",
+          "short": "応用力",
+          "no": 10,
+          "q": 140
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 40,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/kanrieiyoushipass_pack.json.gz",
+      "bytes": 249994,
+      "sha256": "eb4a3d8354306ea604548a6e3bc4187743f0ab5203f45f3fecd2095ac48d203f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:31+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "kanrieiyoushipass_pack.json",
+        "sha256": "eb4a3d8354306ea604548a6e3bc4187743f0ab5203f45f3fecd2095ac48d203f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3205175,
+      "sha256Gz": "2ee8122190f9ca4cfee3cdeae3460dd49ee203ec630d4916351fc08fc7b9680e"
+    },
+    {
+      "appSlug": "shafukupass",
+      "appId": "shafukupass",
+      "packageId": "kr.workinvision.shafukupass",
+      "title": "일본 사회복지사(社会福祉士) 국가시험 마스터",
+      "subtitle": "19과목 2,100문항 · 5지선다 · 129문항 225분 대비",
+      "tagline": "공통 12과목과 전문 7과목, 6개 과목군 득점 조건까지 반영한 국가시험 대비",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "shafuku",
+          "name": "社会福祉士国家試験",
+          "short": null,
+          "org": null,
+          "subjectCount": 19,
+          "minutes": 225,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "社会福祉士国家試験"
+      ],
+      "subjects": [
+        {
+          "key": "shafuku:医学概論",
+          "exam": "shafuku",
+          "name": "医学概論",
+          "short": "의학개론",
+          "no": 1,
+          "q": 100
+        },
+        {
+          "key": "shafuku:心理学と心理的支援",
+          "exam": "shafuku",
+          "name": "心理学と心理的支援",
+          "short": "심리학",
+          "no": 2,
+          "q": 100
+        },
+        {
+          "key": "shafuku:社会学と社会システム",
+          "exam": "shafuku",
+          "name": "社会学と社会システム",
+          "short": "사회학",
+          "no": 3,
+          "q": 100
+        },
+        {
+          "key": "shafuku:社会福祉の原理と政策",
+          "exam": "shafuku",
+          "name": "社会福祉の原理と政策",
+          "short": "원리와정책",
+          "no": 4,
+          "q": 140
+        },
+        {
+          "key": "shafuku:社会保障",
+          "exam": "shafuku",
+          "name": "社会保障",
+          "short": "사회보장",
+          "no": 5,
+          "q": 140
+        },
+        {
+          "key": "shafuku:権利擁護を支える法制度",
+          "exam": "shafuku",
+          "name": "権利擁護を支える法制度",
+          "short": "권리옹호",
+          "no": 6,
+          "q": 100
+        },
+        {
+          "key": "shafuku:地域福祉と包括的支援体制",
+          "exam": "shafuku",
+          "name": "地域福祉と包括的支援体制",
+          "short": "지역복지",
+          "no": 7,
+          "q": 140
+        },
+        {
+          "key": "shafuku:障害者福祉",
+          "exam": "shafuku",
+          "name": "障害者福祉",
+          "short": "장애인복지",
+          "no": 8,
+          "q": 100
+        },
+        {
+          "key": "shafuku:刑事司法と福祉",
+          "exam": "shafuku",
+          "name": "刑事司法と福祉",
+          "short": "형사사법",
+          "no": 9,
+          "q": 100
+        },
+        {
+          "key": "shafuku:ソーシャルワークの基盤と専門職",
+          "exam": "shafuku",
+          "name": "ソーシャルワークの基盤と専門職",
+          "short": "SW기반",
+          "no": 10,
+          "q": 100
+        },
+        {
+          "key": "shafuku:ソーシャルワークの理論と方法",
+          "exam": "shafuku",
+          "name": "ソーシャルワークの理論と方法",
+          "short": "SW이론",
+          "no": 11,
+          "q": 140
+        },
+        {
+          "key": "shafuku:社会福祉調査の基礎",
+          "exam": "shafuku",
+          "name": "社会福祉調査の基礎",
+          "short": "복지조사",
+          "no": 12,
+          "q": 100
+        },
+        {
+          "key": "shafuku:高齢者福祉",
+          "exam": "shafuku",
+          "name": "高齢者福祉",
+          "short": "고령자복지",
+          "no": 13,
+          "q": 100
+        },
+        {
+          "key": "shafuku:児童・家庭福祉",
+          "exam": "shafuku",
+          "name": "児童・家庭福祉",
+          "short": "아동가정",
+          "no": 14,
+          "q": 100
+        },
+        {
+          "key": "shafuku:貧困に対する支援",
+          "exam": "shafuku",
+          "name": "貧困に対する支援",
+          "short": "빈곤지원",
+          "no": 15,
+          "q": 100
+        },
+        {
+          "key": "shafuku:保健医療と福祉",
+          "exam": "shafuku",
+          "name": "保健医療と福祉",
+          "short": "보건의료",
+          "no": 16,
+          "q": 100
+        },
+        {
+          "key": "shafuku:ソーシャルワークの基盤と専門職（専門）",
+          "exam": "shafuku",
+          "name": "ソーシャルワークの基盤と専門職（専門）",
+          "short": "SW기반전문",
+          "no": 17,
+          "q": 100
+        },
+        {
+          "key": "shafuku:ソーシャルワークの理論と方法（専門）",
+          "exam": "shafuku",
+          "name": "ソーシャルワークの理論と方法（専門）",
+          "short": "SW이론전문",
+          "no": 18,
+          "q": 140
+        },
+        {
+          "key": "shafuku:福祉サービスの組織と経営",
+          "exam": "shafuku",
+          "name": "福祉サービスの組織と経営",
+          "short": "조직경영",
+          "no": 19,
+          "q": 100
+        }
+      ],
+      "subjectCount": 19,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/shafukupass_pack.json.gz",
+      "bytes": 244105,
+      "sha256": "d96470d876fdc08f599d6723e45d956061ab808f313bb7a86f631aa4a31df99d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:39+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "shafukupass_pack.json",
+        "sha256": "d96470d876fdc08f599d6723e45d956061ab808f313bb7a86f631aa4a31df99d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3426249,
+      "sha256Gz": "89bd326711694906c0519e8a979ea065a38d6e73b3ee868a6ab5eed9366cb472"
+    },
+    {
+      "appSlug": "jp-sonpo-2026",
+      "appId": "jp-sonpo-2026",
+      "packageId": "kr.workinvision.superapp.jpsonpo2026",
+      "title": "일본 손해보험(損保) 자격",
+      "subtitle": "일반",
+      "tagline": "ExamPass Asia · 2,373문항 통합 팩",
+      "category": "5. 동아시아 국가자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "일본 손해보험(損保) 자격",
+          "short": "損保",
+          "org": "日本損害保険協会",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "일본 손해보험(損保) 자격"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 2373
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 2373,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 10,
+      "answerDistribution": {
+        "1": 329,
+        "2": 365,
+        "3": 367,
+        "4": 355
+      },
+      "file": "packs/jp-sonpo-2026_pack.json.gz",
+      "bytes": 104547,
+      "sha256": "6d266de155e7c81958136b9ae456a2f6337d56d5c3912b7c8a1c9922ab5023e0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "jp-sonpo-2026_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1378357,
+      "sha256Gz": "40d7e99ac447b2aa1c25010d10a52742ccd9762020176e9bd0f40edbefaf0559"
+    },
+    {
+      "appSlug": "travelmgrpass",
+      "appId": "travelmgrpass",
+      "packageId": "kr.workinvision.travelmgrpass",
+      "title": "일본 여행업무취급관리자(総合·国内) 마스터",
+      "subtitle": "総合4과목·国内3과목 · 4지선다 2,100문항",
+      "tagline": "여행업법·약관·국내실무·해외실무까지, 두 시험을 한 앱에",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "travel-sogo",
+          "name": "総合旅行業務取扱管理者試験",
+          "short": null,
+          "org": null,
+          "subjectCount": 4,
+          "minutes": 200,
+          "pass": 60
+        },
+        {
+          "key": "travel-dom",
+          "name": "国内旅行業務取扱管理者試験",
+          "short": null,
+          "org": null,
+          "subjectCount": 3,
+          "minutes": 120,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "総合旅行業務取扱管理者試験",
+        "国内旅行業務取扱管理者試験"
+      ],
+      "subjects": [
+        {
+          "key": "travel-sogo:旅行業法及びこれに基づく命令",
+          "exam": "travel-sogo",
+          "name": "旅行業法及びこれに基づく命令",
+          "short": "業法",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "travel-sogo:旅行業約款、運送約款及び宿泊約款",
+          "exam": "travel-sogo",
+          "name": "旅行業約款、運送約款及び宿泊約款",
+          "short": "約款",
+          "no": 2,
+          "q": 600
+        },
+        {
+          "key": "travel-sogo:国内旅行実務",
+          "exam": "travel-sogo",
+          "name": "国内旅行実務",
+          "short": "国内実務",
+          "no": 3,
+          "q": 600
+        },
+        {
+          "key": "travel-sogo:海外旅行実務",
+          "exam": "travel-sogo",
+          "name": "海外旅行実務",
+          "short": "海外実務",
+          "no": 4,
+          "q": 300
+        },
+        {
+          "key": "travel-dom:旅行業法及びこれに基づく命令",
+          "exam": "travel-dom",
+          "name": "旅行業法及びこれに基づく命令",
+          "short": "業法",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "travel-dom:旅行業約款、運送約款及び宿泊約款",
+          "exam": "travel-dom",
+          "name": "旅行業約款、運送約款及び宿泊約款",
+          "short": "約款",
+          "no": 2,
+          "q": 600
+        },
+        {
+          "key": "travel-dom:国内旅行実務",
+          "exam": "travel-dom",
+          "name": "国内旅行実務",
+          "short": "国内実務",
+          "no": 3,
+          "q": 600
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/travelmgrpass_pack.json.gz",
+      "bytes": 217849,
+      "sha256": "f8793f709dbbf52655ce0ae8ea17cca18f406457fb172e31f24bdc2daed119e5",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:41+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "travelmgrpass_pack.json",
+        "sha256": "f8793f709dbbf52655ce0ae8ea17cca18f406457fb172e31f24bdc2daed119e5",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3535415,
+      "sha256Gz": "90db58f9c3f68992dc2cbbd0705eb0f71027483eccf7b581f42b09aba11c682e"
+    },
+    {
+      "appSlug": "chourishipass",
+      "appId": "chourishipass",
+      "packageId": "kr.workinvision.chourishipass",
+      "title": "일본 조리사(調理師) 마스터",
+      "subtitle": "6과목 60문항 · 4지선다 대비 · 2,100문항",
+      "tagline": "공중위생학부터 조리이론·식문화까지, 조리사 시험 6과목을 한 앱에",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "chouri",
+          "name": "調理師試験",
+          "short": null,
+          "org": null,
+          "subjectCount": 6,
+          "minutes": 120,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "調理師試験"
+      ],
+      "subjects": [
+        {
+          "key": "chouri:公衆衛生学",
+          "exam": "chouri",
+          "name": "公衆衛生学",
+          "short": "公衆衛生",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "chouri:食品学",
+          "exam": "chouri",
+          "name": "食品学",
+          "short": "食品学",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "chouri:栄養学",
+          "exam": "chouri",
+          "name": "栄養学",
+          "short": "栄養学",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "chouri:食品衛生学",
+          "exam": "chouri",
+          "name": "食品衛生学",
+          "short": "食品衛生",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "chouri:調理理論",
+          "exam": "chouri",
+          "name": "調理理論",
+          "short": "調理理論",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "chouri:食文化概論",
+          "exam": "chouri",
+          "name": "食文化概論",
+          "short": "食文化",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/chourishipass_pack.json.gz",
+      "bytes": 185329,
+      "sha256": "5c8b8c957ba3b41a3cfba434857488c40de4d8f5fd6605c632b0c18b995b5216",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:25+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "chourishipass_pack.json",
+        "sha256": "5c8b8c957ba3b41a3cfba434857488c40de4d8f5fd6605c632b0c18b995b5216",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2967202,
+      "sha256Gz": "b941ce384f3801c594dd82e9927902b7d613501356b842be624dd974dd5c32c8"
+    },
+    {
+      "appSlug": "jp-gyosei-sharoshi-boki-2026",
+      "appId": "jp-gyosei-sharoshi-boki-2026",
+      "packageId": "com.workinvision.jpgyoseisharoshiboki2026",
+      "title": "일본 행정서사 · 사노 · 일상부기 2급 · FP 2급 마스터",
+      "subtitle": "行政書士 · 社会保険労務士 · 日商簿記2・3級 · FP2級 2,578題 (日本語問題・解説)",
+      "tagline": "憲法・行政法・民法・会社法, 労基法・労災・雇用保険・健保・年金, 仕訳・決算整理・原価計算, 6つの係数・所得税・相続税まで4択/5択 2,578題",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "gyosei",
+          "name": "行政書士試験",
+          "short": "行政書士",
+          "org": "一般財団法人 行政書士試験研究センター（総務大臣指定試験機関）",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "sharoshi",
+          "name": "社会保険労務士試験",
+          "short": "社労士",
+          "org": "社会保険労務士試験委員会（厚生労働大臣指定試験機関）",
+          "subjectCount": 1,
+          "minutes": 210,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "boki",
+          "name": "日商簿記検定 2級・3級",
+          "short": "日商簿記",
+          "org": "日本商工会議所",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "fp",
+          "name": "FP技能検定 2級",
+          "short": "FP2級",
+          "org": "日本FP協会・金融財政事情研究会（きんざい）",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "行政書士試験",
+        "社会保険労務士試験",
+        "日商簿記検定 2級・3級",
+        "FP技能検定 2級"
+      ],
+      "subjects": [
+        {
+          "key": "gyosei:行政書士（憲法・行政法・民法・会社法）",
+          "exam": "gyosei",
+          "name": "行政書士（憲法・行政法・民法・会社法）",
+          "short": "行政書士",
+          "no": 1,
+          "q": 867
+        },
+        {
+          "key": "sharoshi:社会保険労務士（労働法・健康保険・年金）",
+          "exam": "sharoshi",
+          "name": "社会保険労務士（労働法・健康保険・年金）",
+          "short": "社労士",
+          "no": 2,
+          "q": 572
+        },
+        {
+          "key": "boki:日商簿記2・3級（商業簿記・工業簿記）",
+          "exam": "boki",
+          "name": "日商簿記2・3級（商業簿記・工業簿記）",
+          "short": "日商簿記",
+          "no": 3,
+          "q": 598
+        },
+        {
+          "key": "fp:FP2級（ライフプラン・金融・タックス・不動産・相続）",
+          "exam": "fp",
+          "name": "FP2級（ライフプラン・金融・タックス・不動産・相続）",
+          "short": "FP2級",
+          "no": 4,
+          "q": 541
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2578,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 579,
+        "2": 577,
+        "3": 575,
+        "4": 574,
+        "5": 273
+      },
+      "file": "packs/jp-gyosei-sharoshi-boki-2026_pack.json.gz",
+      "bytes": 394716,
+      "sha256": "60a39031976d5845ad1f2a337cbebcf265e39a9325b1d2437f8f81ac2c9edf43",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T04:46:27+09:00",
+      "source": {
+        "folder": "local:downloads/incoming22_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "jp-gyosei-sharoshi-boki-2026-pack.json",
+        "sha256": "60a39031976d5845ad1f2a337cbebcf265e39a9325b1d2437f8f81ac2c9edf43",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2220271,
+      "sha256Gz": "4cfb089a5f0089a5c55a768a0d06e84edddcf22c39ea3e247b71870dd2100916"
+    },
+    {
+      "appSlug": "일본-행정서사-15개년-실제기출-앱",
+      "appId": "일본-행정서사-15개년-실제기출-앱",
+      "packageId": "kr.workinvision.superapp.15",
+      "title": "일본 행정서사(行政書士) 15개년",
+      "subtitle": "basic_law · constitution · admin_law",
+      "tagline": "ExamPass Asia · 744문항 통합 팩",
+      "category": "5. 동아시아 국가자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "일본 행정서사(行政書士) 15개년",
+          "short": "行政書士",
+          "org": "総務省",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "일본 행정서사(行政書士) 15개년"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:basic_law",
+          "exam": "ex1",
+          "name": "basic_law",
+          "short": "basic_la",
+          "no": 1,
+          "q": 21
+        },
+        {
+          "key": "ex1:constitution",
+          "exam": "ex1",
+          "name": "constitution",
+          "short": "constitu",
+          "no": 2,
+          "q": 69
+        },
+        {
+          "key": "ex1:admin_law",
+          "exam": "ex1",
+          "name": "admin_law",
+          "short": "admin_la",
+          "no": 3,
+          "q": 283
+        },
+        {
+          "key": "ex1:civil_law",
+          "exam": "ex1",
+          "name": "civil_law",
+          "short": "civil_la",
+          "no": 4,
+          "q": 133
+        },
+        {
+          "key": "ex1:commercial_law",
+          "exam": "ex1",
+          "name": "commercial_law",
+          "short": "commerci",
+          "no": 5,
+          "q": 75
+        },
+        {
+          "key": "ex1:general_knowledge",
+          "exam": "ex1",
+          "name": "general_knowledge",
+          "short": "general_",
+          "no": 6,
+          "q": 163
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 744,
+      "choiceCount": 5,
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 125,
+        "2": 150,
+        "3": 152,
+        "4": 154,
+        "5": 163
+      },
+      "file": "packs/일본-행정서사-15개년-실제기출-앱_pack.json.gz",
+      "bytes": 363248,
+      "sha256": "52d3b0b77219d12f33ab71c99f96e22abba570d810810751c584e55d23f62a86",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "일본-행정서사-15개년-실제기출-앱_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1459462,
+      "sha256Gz": "6498187ec3f98357e329dcb7f1744bafee0d2e5328aed88a55a7e618996dfc62"
+    },
+    {
+      "appSlug": "asia-hk-sg-tw-pro-2026",
+      "appId": "asia-hk-sg-tw-pro-2026",
+      "packageId": "com.workinvision.asiahksgtwpro2026",
+      "title": "홍콩·싱가포르·대만 부동산·공직 전문가 마스터",
+      "subtitle": "싱가포르 RES(CEA) · 홍콩 CRE/BLNST·EAA · 대만 고보통공시 · 홍콩·싱가포르 회사법·세무·AML 2,100제",
+      "tagline": "ABSD 60%·SSD 16%, 홍콩 AVD 구간세율, 대만 토지증치세 20/30/40%, HK 8.25/16.5%·SG 17%·GST 9%까지 4지선다 2,100제로 계산·개념·사례를 한 번에 정리",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "sg-res",
+          "name": "싱가포르 RES(Real Estate Salesperson) 시험",
+          "short": "SG RES",
+          "org": "Council for Estate Agencies (CEA) · NTUC LearningHub",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "hk-cre-eaa",
+          "name": "홍콩 CRE·BLNST 및 EAA 부동산중개사 시험",
+          "short": "HK CRE/EAA",
+          "org": "Civil Service Bureau · Estate Agents Authority",
+          "subjectCount": 1,
+          "minutes": 45,
+          "pass": {
+            "score": null
+          }
+        },
+        {
+          "key": "tw-gosi",
+          "name": "대만 고보통공시(高考三級·普考) 및 부동산 중개 실무",
+          "short": "TW 高普考",
+          "org": "考選部(Ministry of Examination) · 內政部地政司",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": null
+          }
+        },
+        {
+          "key": "hk-sg-corp-aml",
+          "name": "홍콩·싱가포르 회사법·세무·AML 실무 역량 평가",
+          "short": "HK·SG 법인/AML",
+          "org": "Companies Registry · ACRA · IRD · IRAS · JFIU · STRO",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": null
+          }
+        }
+      ],
+      "examNames": [
+        "싱가포르 RES(Real Estate Salesperson) 시험",
+        "홍콩 CRE·BLNST 및 EAA 부동산중개사 시험",
+        "대만 고보통공시(高考三級·普考) 및 부동산 중개 실무",
+        "홍콩·싱가포르 회사법·세무·AML 실무 역량 평가"
+      ],
+      "subjects": [
+        {
+          "key": "sg-res:싱가포르 RES (CEA 부동산중개사 시험 Paper 1·2: 토지법·HDB 규정·ABSD/SSD 세율 계산·계약/대리)",
+          "exam": "sg-res",
+          "name": "싱가포르 RES (CEA 부동산중개사 시험 Paper 1·2: 토지법·HDB 규정·ABSD/SSD 세율 계산·계약/대리)",
+          "short": "SG RES",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "hk-cre-eaa:홍콩 CRE/BLNST 공무원 시험 & EAA 부동산중개사 (기본법 Basic Law·국안법·부동산 매매/임대차·인지세 계산)",
+          "exam": "hk-cre-eaa",
+          "name": "홍콩 CRE/BLNST 공무원 시험 & EAA 부동산중개사 (기본법 Basic Law·국안법·부동산 매매/임대차·인지세 계산)",
+          "short": "HK CRE/EAA",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "tw-gosi:대만 고보통공시(高普考) 법학지식·행정학 & 부동산업자법 (헌법·행정법·민법·토지법·중개업조례)",
+          "exam": "tw-gosi",
+          "name": "대만 고보통공시(高普考) 법학지식·행정학 & 부동산업자법 (헌법·행정법·민법·토지법·중개업조례)",
+          "short": "TW 高普考",
+          "no": 3,
+          "q": 500
+        },
+        {
+          "key": "hk-sg-corp-aml:홍콩·싱가포르 회사법·세무·자금세탁방지(AML/KYC) 실무 (HK Profits Tax·SG Corporate Tax/GST 9%)",
+          "exam": "hk-sg-corp-aml",
+          "name": "홍콩·싱가포르 회사법·세무·자금세탁방지(AML/KYC) 실무 (HK Profits Tax·SG Corporate Tax/GST 9%)",
+          "short": "HK·SG 법인/AML",
+          "no": 4,
+          "q": 450
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/asia-hk-sg-tw-pro-2026_pack.json.gz",
+      "bytes": 130857,
+      "sha256": "81e6a2e38ba8826701f30ffe08223ab25ff56cbe79a44c21c79d2105a93385f0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T15:11:53+09:00",
+      "source": {
+        "folder": "local:downloads/incoming21_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-hk-sg-tw-pro-2026-pack.json",
+        "sha256": "81e6a2e38ba8826701f30ffe08223ab25ff56cbe79a44c21c79d2105a93385f0",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2019568,
+      "sha256Gz": "970e443ced7b1b32cfe80b6512eb4a943eea776499a4bdcb92819169e72926b1"
+    }
+  ],
+  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "categoryNo": 5,
+  "basePath": "packs/",
+  "generatedBy": "tools/superapp-ingest",
+  "roundCount": 488,
+  "bundleVersion": "2.3.0",
+  "cdnProfile": "gzip"
+}
