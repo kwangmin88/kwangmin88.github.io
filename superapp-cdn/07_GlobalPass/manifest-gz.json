@@ -1,0 +1,3287 @@
+{
+  "schemaVersion": "1.0.0",
+  "manifestType": "category_manifest",
+  "category": "07_GlobalPass",
+  "displayName": "GlobalPass",
+  "designSystem": "SEED Design V3",
+  "accent": {
+    "main": "#1D4ED8",
+    "dark": "#1E40AF",
+    "soft": "#DBE6FE",
+    "tint": "#F2F6FF",
+    "onAccent": "#FFFFFF"
+  },
+  "packCount": 20,
+  "questionCount": 49187,
+  "subjectCount": 241,
+  "packs": [
+    {
+      "appSlug": "audkt",
+      "appId": "audkt",
+      "packageId": "com.workinvision.audkt",
+      "title": "Australia DKT 2026",
+      "subtitle": "6 topics · 2,170 questions · 52 signs · 44 papers",
+      "tagline": "Every DKT topic, the real 45-question format and 41 to pass",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "au-dkt-driving",
+          "name": "NSW Driver Knowledge Test (Car, class C)",
+          "short": null,
+          "org": null,
+          "subjectCount": 6,
+          "minutes": 45,
+          "pass": 41
+        }
+      ],
+      "examNames": [
+        "NSW Driver Knowledge Test (Car, class C)"
+      ],
+      "subjects": [
+        {
+          "key": "au-dkt-driving:General Knowledge",
+          "exam": "au-dkt-driving",
+          "name": "General Knowledge",
+          "short": "General",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "au-dkt-driving:Traffic Signs",
+          "exam": "au-dkt-driving",
+          "name": "Traffic Signs",
+          "short": "Signs",
+          "no": 2,
+          "q": 370
+        },
+        {
+          "key": "au-dkt-driving:Give Way & Intersections",
+          "exam": "au-dkt-driving",
+          "name": "Give Way & Intersections",
+          "short": "Give way",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "au-dkt-driving:Road Safety",
+          "exam": "au-dkt-driving",
+          "name": "Road Safety",
+          "short": "Safety",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "au-dkt-driving:Traffic Lights & Lanes",
+          "exam": "au-dkt-driving",
+          "name": "Traffic Lights & Lanes",
+          "short": "Lights",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "au-dkt-driving:Fines, Demerits & Vehicle Safety",
+          "exam": "au-dkt-driving",
+          "name": "Fines, Demerits & Vehicle Safety",
+          "short": "Fines",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2170,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 543,
+        "2": 543,
+        "3": 542,
+        "4": 542
+      },
+      "file": "packs/audkt_pack.json.gz",
+      "bytes": 201613,
+      "sha256": "5d92c4153f1226f15aafe5421f0a48abab8eb567618a90187aaab1446274e419",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T07:38:37+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "au-dkt-driving-2026-pack.json",
+        "sha256": "5d92c4153f1226f15aafe5421f0a48abab8eb567618a90187aaab1446274e419",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3739812,
+      "sha256Gz": "494c1430cb66fde1e0ddfa8729b299c7080eb9a9d2fcd91287a6ab29e7038d55"
+    },
+    {
+      "appSlug": "global-cfa-frm-acca-2026",
+      "appId": "global-cfa-frm-acca-2026",
+      "packageId": "com.workinvision.globalcfafrmacca2026",
+      "title": "CFA·FRM·ACCA 글로벌 금융·리스크·국제회계 마스터 (Level I·II · Part I·II · IFRS)",
+      "subtitle": "CFA 윤리·계량·경제학 · CFA 자산가치평가 · FRM 리스크관리 · ACCA & IFRS 4과목 2,100+문항",
+      "tagline": "CFA 윤리 7개 기준·GIPS 5년 규칙, 채권 듀레이션·볼록성, Black-Scholes·풋콜패리티, VaR·ES·바젤Ⅲ 4.5/6/8%·LCR 100%, IFRS 9 3단계 ECL·IFRS 15 5단계·IFRS 16 리스부채 현재가치까지 4지선다 2,100+제",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex-cfa-ethics",
+          "name": "CFA 윤리·직업기준 & 계량분석·경제학",
+          "short": null,
+          "org": "CFA Institute",
+          "subjectCount": 1,
+          "minutes": 270,
+          "pass": {
+            "score": null,
+            "of": 180
+          }
+        },
+        {
+          "key": "ex-cfa-valuation",
+          "name": "CFA 자산가치평가 (주식·채권·파생상품·대체투자)",
+          "short": null,
+          "org": "CFA Institute",
+          "subjectCount": 1,
+          "minutes": 270,
+          "pass": {
+            "score": null,
+            "of": 88
+          }
+        },
+        {
+          "key": "ex-frm-risk",
+          "name": "FRM 리스크관리 (VaR·Basel·신용·운영·유동성)",
+          "short": null,
+          "org": "GARP · BCBS",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": null,
+            "of": 100
+          }
+        },
+        {
+          "key": "ex-acca-ifrs",
+          "name": "ACCA & IFRS 국제회계기준 (IFRS 9·15·16·연결·감사)",
+          "short": null,
+          "org": "ACCA · IASB",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": {
+            "score": 50,
+            "of": 100
+          }
+        }
+      ],
+      "examNames": [
+        "CFA 윤리·직업기준 & 계량분석·경제학",
+        "CFA 자산가치평가 (주식·채권·파생상품·대체투자)",
+        "FRM 리스크관리 (VaR·Basel·신용·운영·유동성)",
+        "ACCA & IFRS 국제회계기준 (IFRS 9·15·16·연결·감사)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-cfa-ethics:CFA 윤리·직업기준 & 계량분석·경제학",
+          "exam": "ex-cfa-ethics",
+          "name": "CFA 윤리·직업기준 & 계량분석·경제학",
+          "short": "CFA 윤리",
+          "no": 1,
+          "q": 550
+        },
+        {
+          "key": "ex-cfa-valuation:CFA 자산가치평가 (주식·채권·파생상품·대체투자)",
+          "exam": "ex-cfa-valuation",
+          "name": "CFA 자산가치평가 (주식·채권·파생상품·대체투자)",
+          "short": "CFA 밸류에이션",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "ex-frm-risk:FRM 리스크관리 (VaR·Basel·신용·운영·유동성)",
+          "exam": "ex-frm-risk",
+          "name": "FRM 리스크관리 (VaR·Basel·신용·운영·유동성)",
+          "short": "FRM 리스크",
+          "no": 3,
+          "q": 500
+        },
+        {
+          "key": "ex-acca-ifrs:ACCA & IFRS 국제회계기준 (IFRS 9·15·16·연결·감사)",
+          "exam": "ex-acca-ifrs",
+          "name": "ACCA & IFRS 국제회계기준 (IFRS 9·15·16·연결·감사)",
+          "short": "ACCA·IFRS",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/global-cfa-frm-acca-2026_pack.json.gz",
+      "bytes": 195447,
+      "sha256": "a5b930b846fb5a39967837d3ef571de15f5be2766cb32f32f98a3909450244f6",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T14:29:00+09:00",
+      "source": {
+        "folder": "local:downloads/incoming20_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-cfa-frm-acca-2026-pack.json",
+        "sha256": "a5b930b846fb5a39967837d3ef571de15f5be2766cb32f32f98a3909450244f6",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1868607,
+      "sha256Gz": "38ff808620b9af02339eda4c17b6f1df837636e79b7fa99c37398b9fc6c6fb0d"
+    },
+    {
+      "appSlug": "csecpass",
+      "appId": "csecpass",
+      "packageId": "kr.workinvision.csecpass",
+      "title": "CSEC 마스터 — Caribbean Secondary Education Certificate",
+      "subtitle": "Mathematics·English A·Biology·Chemistry·Physics·Human and Social Biology·Social Studies·Caribbean History·Principles of Business·Principles of Accounts · 4지선다 3,300문항",
+      "tagline": "2025년 CXC 5·6월 지원자 10만 명 이상·과목 응시 60만 건 — Paper 01 60문항을 10과목 모두 과목별 모의고사로",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "csec",
+          "name": "Caribbean Secondary Education Certificate (CSEC) — 카리브 중등교육 수료시험",
+          "short": "CSEC",
+          "org": "Caribbean Examinations Council (CXC)",
+          "subjectCount": 10,
+          "minutes": 90,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "Caribbean Secondary Education Certificate (CSEC) — 카리브 중등교육 수료시험"
+      ],
+      "subjects": [
+        {
+          "key": "csec:Mathematics",
+          "exam": "csec",
+          "name": "Mathematics",
+          "short": "Mathematics",
+          "no": 1,
+          "q": 440
+        },
+        {
+          "key": "csec:English A",
+          "exam": "csec",
+          "name": "English A",
+          "short": "English A",
+          "no": 2,
+          "q": 340
+        },
+        {
+          "key": "csec:Biology",
+          "exam": "csec",
+          "name": "Biology",
+          "short": "Biology",
+          "no": 3,
+          "q": 340
+        },
+        {
+          "key": "csec:Chemistry",
+          "exam": "csec",
+          "name": "Chemistry",
+          "short": "Chemistry",
+          "no": 4,
+          "q": 340
+        },
+        {
+          "key": "csec:Physics",
+          "exam": "csec",
+          "name": "Physics",
+          "short": "Physics",
+          "no": 5,
+          "q": 340
+        },
+        {
+          "key": "csec:Human and Social Biology",
+          "exam": "csec",
+          "name": "Human and Social Biology",
+          "short": "인체생물",
+          "no": 6,
+          "q": 300
+        },
+        {
+          "key": "csec:Social Studies",
+          "exam": "csec",
+          "name": "Social Studies",
+          "short": "사회",
+          "no": 7,
+          "q": 280
+        },
+        {
+          "key": "csec:Caribbean History",
+          "exam": "csec",
+          "name": "Caribbean History",
+          "short": "카리브사",
+          "no": 8,
+          "q": 280
+        },
+        {
+          "key": "csec:Principles of Business",
+          "exam": "csec",
+          "name": "Principles of Business",
+          "short": "경영원리",
+          "no": 9,
+          "q": 300
+        },
+        {
+          "key": "csec:Principles of Accounts",
+          "exam": "csec",
+          "name": "Principles of Accounts",
+          "short": "회계원리",
+          "no": 10,
+          "q": 340
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 16,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/csecpass_pack.json.gz",
+      "bytes": 331142,
+      "sha256": "c34a02ce42cbbf99b7ce9e11ef4ffe8fac53f61cca6943654e1ff6a8a91c8726",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T18:44:59+09:00",
+      "source": {
+        "folder": "local:downloads/incoming_v22",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "csecpass_pack.json",
+        "sha256": "c34a02ce42cbbf99b7ce9e11ef4ffe8fac53f61cca6943654e1ff6a8a91c8726",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3993687,
+      "sha256Gz": "911be649fb29b220967a876eb4ba7e109d71894049868cf617bc36519050a764"
+    },
+    {
+      "appSlug": "enem16anos",
+      "appId": "enem16anos",
+      "packageId": "com.workinvision.enem16anos",
+      "title": "ENEM 16년 — 브라질 ENEM 16개년 기출",
+      "subtitle": "브라질 ENEM 16개년",
+      "tagline": "브라질 ENEM 16개년",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "enem16anos",
+          "name": "Exame Nacional do Ensino Médio (ENEM)",
+          "short": null,
+          "org": null,
+          "subjectCount": 4,
+          "minutes": null,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Exame Nacional do Ensino Médio (ENEM)"
+      ],
+      "subjects": [
+        {
+          "key": "enem16anos:수학",
+          "exam": "enem16anos",
+          "name": "수학",
+          "short": "수학",
+          "no": 1,
+          "q": 636
+        },
+        {
+          "key": "enem16anos:언어·코드",
+          "exam": "enem16anos",
+          "name": "언어·코드",
+          "short": "언어·코드",
+          "no": 2,
+          "q": 728
+        },
+        {
+          "key": "enem16anos:인문과학",
+          "exam": "enem16anos",
+          "name": "인문과학",
+          "short": "인문과학",
+          "no": 3,
+          "q": 834
+        },
+        {
+          "key": "enem16anos:자연과학",
+          "exam": "enem16anos",
+          "name": "자연과학",
+          "short": "자연과학",
+          "no": 4,
+          "q": 647
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2845,
+      "choiceCount": 5,
+      "years": null,
+      "roundCount": null,
+      "answerDistribution": {
+        "1": 569,
+        "2": 569,
+        "3": 569,
+        "4": 569,
+        "5": 569
+      },
+      "file": "packs/enem16anos_pack.json.gz",
+      "bytes": 1819933,
+      "sha256": "c3d015faf20326c4883044865aca35e4dc2e7d59d1005d794401c81eb32b98b7",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:46:43+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming11",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "br-enem-2026-pack.json",
+        "sha256": "c3d015faf20326c4883044865aca35e4dc2e7d59d1005d794401c81eb32b98b7",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CONTEXT",
+          "N_QUESTION_CHOICES",
+          "N_CHOICE_SHAPE",
+          "N_CHOICE_IMAGE_ONLY",
+          "N_QUESTION_ANSWER",
+          "N_QUESTION_EXPLANATION",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_QUESTION_SUBJECT",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_LETTER",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 11305750,
+      "sha256Gz": "866a4bc11f84d7fcdf96836af13a1c4936c21738676672f59c9588605292dda0"
+    },
+    {
+      "appSlug": "mx-exani-driving-2026",
+      "appId": "mx-exani-driving-2026",
+      "packageId": "com.workinvision.mxexanidriving2026",
+      "title": "EXANI-II 멕시코 대입 & 도로교통 마스터",
+      "subtitle": "멕시코 CENEVAL EXANI-II 수리·독해·스페인어·과학 1,400제 + 연방·CDMX 교통 700제",
+      "tagline": "EXANI-II 사고력과 멕시코 도로교통법규·표지판·안전운전을 4지선다 2,100제로 마스터",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "exani2",
+          "name": "멕시코 대학입학 학력평가 EXANI-II (CENEVAL)",
+          "short": "EXANI-II",
+          "org": "CENEVAL (Centro Nacional de Evaluación para la Educación Superior)",
+          "subjectCount": 2,
+          "minutes": 270,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "mx-transito",
+          "name": "멕시코 도로교통 규정 (연방 RTCPJF · CDMX Reglamento de Tránsito)",
+          "short": "멕시코 교통",
+          "org": "SICT · Guardia Nacional · SEMOVI/SSC Ciudad de México",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "멕시코 대학입학 학력평가 EXANI-II (CENEVAL)",
+        "멕시코 도로교통 규정 (연방 RTCPJF · CDMX Reglamento de Tránsito)"
+      ],
+      "subjects": [
+        {
+          "key": "exani2:EXANI-II 수학적 사고 (Pensamiento matemático)",
+          "exam": "exani2",
+          "name": "EXANI-II 수학적 사고 (Pensamiento matemático)",
+          "short": "수리 사고",
+          "no": 1,
+          "q": 700
+        },
+        {
+          "key": "exani2:EXANI-II 독해·스페인어·과학 (Comprensión y ciencias)",
+          "exam": "exani2",
+          "name": "EXANI-II 독해·스페인어·과학 (Comprensión y ciencias)",
+          "short": "독해·언어·과학",
+          "no": 2,
+          "q": 700
+        },
+        {
+          "key": "mx-transito:멕시코 도로교통·시민 (Tránsito y civismo)",
+          "exam": "mx-transito",
+          "name": "멕시코 도로교통·시민 (Tránsito y civismo)",
+          "short": "교통·시민",
+          "no": 3,
+          "q": 700
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/mx-exani-driving-2026_pack.json.gz",
+      "bytes": 133818,
+      "sha256": "70327c811aeebca52062ce220df4767192050645773384b8f6953a87e36c4374",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:45+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "mx-exani-driving-2026-pack.json",
+        "sha256": "70327c811aeebca52062ce220df4767192050645773384b8f6953a87e36c4374",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1374599,
+      "sha256Gz": "d8f7ca6705f53051338dfa788dcf8adf7688fa99dd59a9672b05d615392a7719"
+    },
+    {
+      "appSlug": "jambpass",
+      "appId": "jambpass",
+      "packageId": "kr.workinvision.jambpass",
+      "title": "JAMB UTME 마스터 — 나이‌지리아 대학입학시험",
+      "subtitle": "Use of English + 3과목 · 180문항 · 4지선다 CBT 대비",
+      "tagline": "영어 60문항과 선택 3과목 40문항씩, JAMB UTME 180문항·2시간 CBT를 한 앱에",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "jamb",
+          "name": "JAMB Unified Tertiary Matriculation Examination (UTME)",
+          "short": null,
+          "org": null,
+          "subjectCount": 11,
+          "minutes": 120,
+          "pass": 150
+        }
+      ],
+      "examNames": [
+        "JAMB Unified Tertiary Matriculation Examination (UTME)"
+      ],
+      "subjects": [
+        {
+          "key": "jamb:Use of English",
+          "exam": "jamb",
+          "name": "Use of English",
+          "short": "English",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "jamb:Mathematics",
+          "exam": "jamb",
+          "name": "Mathematics",
+          "short": "Maths",
+          "no": 2,
+          "q": 300
+        },
+        {
+          "key": "jamb:Physics",
+          "exam": "jamb",
+          "name": "Physics",
+          "short": "Physics",
+          "no": 3,
+          "q": 175
+        },
+        {
+          "key": "jamb:Chemistry",
+          "exam": "jamb",
+          "name": "Chemistry",
+          "short": "Chemistry",
+          "no": 4,
+          "q": 175
+        },
+        {
+          "key": "jamb:Biology",
+          "exam": "jamb",
+          "name": "Biology",
+          "short": "Biology",
+          "no": 5,
+          "q": 200
+        },
+        {
+          "key": "jamb:Economics",
+          "exam": "jamb",
+          "name": "Economics",
+          "short": "Economics",
+          "no": 6,
+          "q": 200
+        },
+        {
+          "key": "jamb:Government",
+          "exam": "jamb",
+          "name": "Government",
+          "short": "Government",
+          "no": 7,
+          "q": 175
+        },
+        {
+          "key": "jamb:Literature in English",
+          "exam": "jamb",
+          "name": "Literature in English",
+          "short": "Literature",
+          "no": 8,
+          "q": 100
+        },
+        {
+          "key": "jamb:Christian Religious Studies",
+          "exam": "jamb",
+          "name": "Christian Religious Studies",
+          "short": "CRS",
+          "no": 9,
+          "q": 100
+        },
+        {
+          "key": "jamb:Accounting",
+          "exam": "jamb",
+          "name": "Accounting",
+          "short": "Accounting",
+          "no": 10,
+          "q": 75
+        },
+        {
+          "key": "jamb:Commerce",
+          "exam": "jamb",
+          "name": "Commerce",
+          "short": "Commerce",
+          "no": 11,
+          "q": 75
+        }
+      ],
+      "subjectCount": 11,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2025,
+        2026,
+        2027
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/jambpass_pack.json.gz",
+      "bytes": 212827,
+      "sha256": "18f1d304f5e6988b2b31d3e4350fdb35d21ecd6bdf46251be36bbacb503c352e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T12:52:39+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "jambpass_pack.json",
+        "sha256": "18f1d304f5e6988b2b31d3e4350fdb35d21ecd6bdf46251be36bbacb503c352e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2027675,
+      "sha256Gz": "4652bea6680f84a406cb95fcc78add69530dbe19023e885b2ae639fb6ef7e41c"
+    },
+    {
+      "appSlug": "kcsepass",
+      "appId": "kcsepass",
+      "packageId": "kr.workinvision.kcsepass",
+      "title": "KCSE 마스터 — 케냐 중등교육 수료시험",
+      "subtitle": "Mathematics·English·Kiswahili·Biology·Chemistry·Physics·History and Government·Geography·Business Studies·Agriculture·Christian Religious Education · 4지선다 3,000문항",
+      "tagline": "2025년 KCSE 99만3,226명 응시 · C+ 이상 27만715명(27.18%) — 2027년 마지막 8-4-4 KCSE까지 Form 1~4 전 범위",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "kcse",
+          "name": "KCSE — Kenya Certificate of Secondary Education",
+          "short": "KCSE",
+          "org": null,
+          "subjectCount": 11,
+          "minutes": 150,
+          "pass": 7
+        }
+      ],
+      "examNames": [
+        "KCSE — Kenya Certificate of Secondary Education"
+      ],
+      "subjects": [
+        {
+          "key": "kcse:Mathematics",
+          "exam": "kcse",
+          "name": "Mathematics",
+          "short": "Mathematics",
+          "no": 1,
+          "q": 430
+        },
+        {
+          "key": "kcse:English",
+          "exam": "kcse",
+          "name": "English",
+          "short": "English",
+          "no": 2,
+          "q": 356
+        },
+        {
+          "key": "kcse:Kiswahili",
+          "exam": "kcse",
+          "name": "Kiswahili",
+          "short": "Kiswahili",
+          "no": 3,
+          "q": 260
+        },
+        {
+          "key": "kcse:Biology",
+          "exam": "kcse",
+          "name": "Biology",
+          "short": "Biology",
+          "no": 4,
+          "q": 338
+        },
+        {
+          "key": "kcse:Chemistry",
+          "exam": "kcse",
+          "name": "Chemistry",
+          "short": "Chemistry",
+          "no": 5,
+          "q": 288
+        },
+        {
+          "key": "kcse:Physics",
+          "exam": "kcse",
+          "name": "Physics",
+          "short": "Physics",
+          "no": 6,
+          "q": 288
+        },
+        {
+          "key": "kcse:History and Government",
+          "exam": "kcse",
+          "name": "History and Government",
+          "short": "History and Government",
+          "no": 7,
+          "q": 245
+        },
+        {
+          "key": "kcse:Geography",
+          "exam": "kcse",
+          "name": "Geography",
+          "short": "Geography",
+          "no": 8,
+          "q": 214
+        },
+        {
+          "key": "kcse:Business Studies",
+          "exam": "kcse",
+          "name": "Business Studies",
+          "short": "Business Studies",
+          "no": 9,
+          "q": 224
+        },
+        {
+          "key": "kcse:Agriculture",
+          "exam": "kcse",
+          "name": "Agriculture",
+          "short": "Agriculture",
+          "no": 10,
+          "q": 190
+        },
+        {
+          "key": "kcse:Christian Religious Education",
+          "exam": "kcse",
+          "name": "Christian Religious Education",
+          "short": "Christian Religious Education",
+          "no": 11,
+          "q": 167
+        }
+      ],
+      "subjectCount": 11,
+      "questionCount": 3000,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 750,
+        "2": 750,
+        "3": 750,
+        "4": 750
+      },
+      "file": "packs/kcsepass_pack.json.gz",
+      "bytes": 266838,
+      "sha256": "9cde7f502bb6ab6402dcc4d08e394899c56cc931d69e2d7ed29909cee9b802ac",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T18:45:05+09:00",
+      "source": {
+        "folder": "local:downloads/incoming_v22",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "kcsepass_pack.json",
+        "sha256": "9cde7f502bb6ab6402dcc4d08e394899c56cc931d69e2d7ed29909cee9b802ac",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3231105,
+      "sha256Gz": "777281f412edb5c5a8997f7b5505dff80aeac83b31e4881b0f6cb5d040414e61"
+    },
+    {
+      "appSlug": "nzroadcode",
+      "appId": "nzroadcode",
+      "packageId": "com.workinvision.nzroadcode",
+      "title": "New Zealand Road Code 2026",
+      "subtitle": "5 areas · 2,155 questions · 57 signs · 73 papers",
+      "tagline": "Every Road Code area, the real 35-question test and 32 to pass",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "nz-roadcode",
+          "name": "NZ Class 1 learner licence theory test",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 30,
+          "pass": 32
+        }
+      ],
+      "examNames": [
+        "NZ Class 1 learner licence theory test"
+      ],
+      "subjects": [
+        {
+          "key": "nz-roadcode:Core Road Rules & Speed Limits",
+          "exam": "nz-roadcode",
+          "name": "Core Road Rules & Speed Limits",
+          "short": "Core rules",
+          "no": 1,
+          "q": 455
+        },
+        {
+          "key": "nz-roadcode:Give Way & Intersections",
+          "exam": "nz-roadcode",
+          "name": "Give Way & Intersections",
+          "short": "Give way",
+          "no": 2,
+          "q": 430
+        },
+        {
+          "key": "nz-roadcode:Bridges, Rail Crossings & Sharing",
+          "exam": "nz-roadcode",
+          "name": "Bridges, Rail Crossings & Sharing",
+          "short": "Bridges",
+          "no": 3,
+          "q": 420
+        },
+        {
+          "key": "nz-roadcode:Signs & Markings",
+          "exam": "nz-roadcode",
+          "name": "Signs & Markings",
+          "short": "Signs",
+          "no": 4,
+          "q": 430
+        },
+        {
+          "key": "nz-roadcode:Licensing & Safety",
+          "exam": "nz-roadcode",
+          "name": "Licensing & Safety",
+          "short": "Licence",
+          "no": 5,
+          "q": 420
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2155,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 538,
+        "4": 537
+      },
+      "file": "packs/nzroadcode_pack.json.gz",
+      "bytes": 235333,
+      "sha256": "7ad80467f90b7fd791703ed67b508f3480afc98880858935e80035a5909cefb2",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:46+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "nz-roadcode-2026-pack.json",
+        "sha256": "7ad80467f90b7fd791703ed67b508f3480afc98880858935e80035a5909cefb2",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4204681,
+      "sha256Gz": "1bcffa7729e72b83cb5b24f181b9b4bfb0521bfe78dc1432a72462a026115205"
+    },
+    {
+      "appSlug": "uaerta",
+      "appId": "uaerta",
+      "packageId": "com.workinvision.uaerta",
+      "title": "RTA Dubai Driving 2026 — UAE",
+      "subtitle": "8 subjects · 2,145 questions · 75 signs · 34 papers",
+      "tagline": "Road signs, rules and right of way with the RTA paper of 40 questions and 30 to pass",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "uaerta",
+          "name": "RTA Dubai knowledge test (light motor vehicle)",
+          "short": null,
+          "org": null,
+          "subjectCount": 8,
+          "minutes": 35,
+          "pass": 30
+        }
+      ],
+      "examNames": [
+        "RTA Dubai knowledge test (light motor vehicle)"
+      ],
+      "subjects": [
+        {
+          "key": "uaerta:Road signs, signals and markings",
+          "exam": "uaerta",
+          "name": "Road signs, signals and markings",
+          "short": "Signs",
+          "no": 1,
+          "q": 430
+        },
+        {
+          "key": "uaerta:Traffic rules and road position",
+          "exam": "uaerta",
+          "name": "Traffic rules and road position",
+          "short": "Rules",
+          "no": 2,
+          "q": 320
+        },
+        {
+          "key": "uaerta:Right of way and sharing the road",
+          "exam": "uaerta",
+          "name": "Right of way and sharing the road",
+          "short": "Priority",
+          "no": 3,
+          "q": 225
+        },
+        {
+          "key": "uaerta:Safe driving and hazard perception",
+          "exam": "uaerta",
+          "name": "Safe driving and hazard perception",
+          "short": "Safety",
+          "no": 4,
+          "q": 365
+        },
+        {
+          "key": "uaerta:Licensing, penalties and documents",
+          "exam": "uaerta",
+          "name": "Licensing, penalties and documents",
+          "short": "Law",
+          "no": 5,
+          "q": 280
+        },
+        {
+          "key": "uaerta:Vehicle care and checks",
+          "exam": "uaerta",
+          "name": "Vehicle care and checks",
+          "short": "Vehicle",
+          "no": 6,
+          "q": 210
+        },
+        {
+          "key": "uaerta:Desert, mountain and motorway",
+          "exam": "uaerta",
+          "name": "Desert, mountain and motorway",
+          "short": "Special",
+          "no": 7,
+          "q": 175
+        },
+        {
+          "key": "uaerta:Environment and efficient driving",
+          "exam": "uaerta",
+          "name": "Environment and efficient driving",
+          "short": "Env",
+          "no": 8,
+          "q": 140
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2145,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 539,
+        "2": 537,
+        "3": 535,
+        "4": 534
+      },
+      "file": "packs/uaerta_pack.json.gz",
+      "bytes": 399242,
+      "sha256": "ed491f8d42c8d2c6c94a3db6bb052c2dd22ebd7331df0beb56f6b1909e7de865",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T12:52:54+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "uae-rta-driving-2026-pack.json",
+        "sha256": "ed491f8d42c8d2c6c94a3db6bb052c2dd22ebd7331df0beb56f6b1909e7de865",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4754897,
+      "sha256Gz": "8c97f6e7bd62ee4563bbd0727ac0c8b4325a2d7a1839efcfa1bf47cc53095e14"
+    },
+    {
+      "appSlug": "wasscepass",
+      "appId": "wasscepass",
+      "packageId": "kr.workinvision.wasscepass",
+      "title": "WASSCE 서아프리카 졸업시험 마스터",
+      "subtitle": "WAEC WASSCE · 영어·수학 필수 + 12과목 · 4지선다",
+      "tagline": "나이지리아·가나·시에라리온·라이베리아·감비아 250만 응시, WASSCE 목표과목을 한 앱에",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "wassce",
+          "name": "West African Senior School Certificate Examination (WASSCE, WAEC)",
+          "short": null,
+          "org": null,
+          "subjectCount": 12,
+          "minutes": 60,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "West African Senior School Certificate Examination (WASSCE, WAEC)"
+      ],
+      "subjects": [
+        {
+          "key": "wassce:English Language",
+          "exam": "wassce",
+          "name": "English Language",
+          "short": "English",
+          "no": 1,
+          "q": 380
+        },
+        {
+          "key": "wassce:Mathematics",
+          "exam": "wassce",
+          "name": "Mathematics",
+          "short": "Maths",
+          "no": 2,
+          "q": 380
+        },
+        {
+          "key": "wassce:Biology",
+          "exam": "wassce",
+          "name": "Biology",
+          "short": "Biology",
+          "no": 3,
+          "q": 200
+        },
+        {
+          "key": "wassce:Chemistry",
+          "exam": "wassce",
+          "name": "Chemistry",
+          "short": "Chemistry",
+          "no": 4,
+          "q": 180
+        },
+        {
+          "key": "wassce:Physics",
+          "exam": "wassce",
+          "name": "Physics",
+          "short": "Physics",
+          "no": 5,
+          "q": 180
+        },
+        {
+          "key": "wassce:Economics",
+          "exam": "wassce",
+          "name": "Economics",
+          "short": "Economics",
+          "no": 6,
+          "q": 160
+        },
+        {
+          "key": "wassce:Government",
+          "exam": "wassce",
+          "name": "Government",
+          "short": "Government",
+          "no": 7,
+          "q": 150
+        },
+        {
+          "key": "wassce:Geography",
+          "exam": "wassce",
+          "name": "Geography",
+          "short": "Geography",
+          "no": 8,
+          "q": 110
+        },
+        {
+          "key": "wassce:Literature in English",
+          "exam": "wassce",
+          "name": "Literature in English",
+          "short": "Literature",
+          "no": 9,
+          "q": 100
+        },
+        {
+          "key": "wassce:Christian Religious Studies",
+          "exam": "wassce",
+          "name": "Christian Religious Studies",
+          "short": "CRS",
+          "no": 10,
+          "q": 90
+        },
+        {
+          "key": "wassce:Agricultural Science",
+          "exam": "wassce",
+          "name": "Agricultural Science",
+          "short": "Agric",
+          "no": 11,
+          "q": 90
+        },
+        {
+          "key": "wassce:Commerce",
+          "exam": "wassce",
+          "name": "Commerce",
+          "short": "Commerce",
+          "no": 12,
+          "q": 80
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/wasscepass_pack.json.gz",
+      "bytes": 198593,
+      "sha256": "5e0bc987c70f2e0b78b62087ceb66448d5e10be1d5df30cd58d6b57ba7541290",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T13:07:09+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "wasscepass_pack.json",
+        "sha256": "5e0bc987c70f2e0b78b62087ceb66448d5e10be1d5df30cd58d6b57ba7541290",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2186729,
+      "sha256Gz": "faf99ea37912549008c781af1012141f60879db17eeeb2208661ed663a7a2878"
+    },
+    {
+      "appSlug": "ykspass",
+      "appId": "ykspass",
+      "packageId": "kr.workinvision.ykspass",
+      "title": "YKS 마스터 — 터키 대학입학시험",
+      "subtitle": "TYT·AYT 2,100문항 · 5지선다 · 2027년 6월 19~20일 시험",
+      "tagline": "Türkçe·Matematik·Fen·Sosyal ve AYT tüm alanları tek uygulamada",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "tyt",
+          "name": "TYT (1. Oturum · Temel Yeterlilik Testi)",
+          "short": null,
+          "org": null,
+          "subjectCount": 9,
+          "minutes": 165,
+          "pass": "Baraj yok (2022'de kaldırıldı) — puan ve sıralama ÖSYM tarafından hesaplanır"
+        },
+        {
+          "key": "ayt",
+          "name": "AYT (2. Oturum · Alan Yeterlilik Testleri)",
+          "short": null,
+          "org": null,
+          "subjectCount": 11,
+          "minutes": 180,
+          "pass": "Baraj yok (2022'de kaldırıldı) — SAY·EA·SÖZ puanları ve sıralama ÖSYM'ce hesaplanır"
+        }
+      ],
+      "examNames": [
+        "TYT (1. Oturum · Temel Yeterlilik Testi)",
+        "AYT (2. Oturum · Alan Yeterlilik Testleri)"
+      ],
+      "subjects": [
+        {
+          "key": "tyt:Türkçe",
+          "exam": "tyt",
+          "name": "Türkçe",
+          "short": "Türkçe",
+          "no": 1,
+          "q": 300
+        },
+        {
+          "key": "tyt:Temel Matematik",
+          "exam": "tyt",
+          "name": "Temel Matematik",
+          "short": "Tem. Mat.",
+          "no": 2,
+          "q": 300
+        },
+        {
+          "key": "tyt:TYT Tarih",
+          "exam": "tyt",
+          "name": "TYT Tarih",
+          "short": "Tarih",
+          "no": 3,
+          "q": 38
+        },
+        {
+          "key": "tyt:TYT Coğrafya",
+          "exam": "tyt",
+          "name": "TYT Coğrafya",
+          "short": "Coğrafya",
+          "no": 4,
+          "q": 38
+        },
+        {
+          "key": "tyt:TYT Felsefe",
+          "exam": "tyt",
+          "name": "TYT Felsefe",
+          "short": "Felsefe",
+          "no": 5,
+          "q": 37
+        },
+        {
+          "key": "tyt:TYT Din Kültürü",
+          "exam": "tyt",
+          "name": "TYT Din Kültürü",
+          "short": "Din K.",
+          "no": 6,
+          "q": 37
+        },
+        {
+          "key": "tyt:TYT Fizik",
+          "exam": "tyt",
+          "name": "TYT Fizik",
+          "short": "Fizik",
+          "no": 7,
+          "q": 52
+        },
+        {
+          "key": "tyt:TYT Kimya",
+          "exam": "tyt",
+          "name": "TYT Kimya",
+          "short": "Kimya",
+          "no": 8,
+          "q": 52
+        },
+        {
+          "key": "tyt:TYT Biyoloji",
+          "exam": "tyt",
+          "name": "TYT Biyoloji",
+          "short": "Biyoloji",
+          "no": 9,
+          "q": 46
+        },
+        {
+          "key": "ayt:Türk Dili ve Edebiyatı",
+          "exam": "ayt",
+          "name": "Türk Dili ve Edebiyatı",
+          "short": "TDE",
+          "no": 1,
+          "q": 180
+        },
+        {
+          "key": "ayt:AYT Tarih-1",
+          "exam": "ayt",
+          "name": "AYT Tarih-1",
+          "short": "Tarih-1",
+          "no": 2,
+          "q": 75
+        },
+        {
+          "key": "ayt:AYT Coğrafya-1",
+          "exam": "ayt",
+          "name": "AYT Coğrafya-1",
+          "short": "Coğrafya-1",
+          "no": 3,
+          "q": 45
+        },
+        {
+          "key": "ayt:AYT Tarih-2",
+          "exam": "ayt",
+          "name": "AYT Tarih-2",
+          "short": "Tarih-2",
+          "no": 4,
+          "q": 82
+        },
+        {
+          "key": "ayt:AYT Coğrafya-2",
+          "exam": "ayt",
+          "name": "AYT Coğrafya-2",
+          "short": "Coğrafya-2",
+          "no": 5,
+          "q": 82
+        },
+        {
+          "key": "ayt:AYT Felsefe Grubu",
+          "exam": "ayt",
+          "name": "AYT Felsefe Grubu",
+          "short": "Felsefe",
+          "no": 6,
+          "q": 90
+        },
+        {
+          "key": "ayt:AYT Din Kültürü",
+          "exam": "ayt",
+          "name": "AYT Din Kültürü",
+          "short": "Din K.",
+          "no": 7,
+          "q": 45
+        },
+        {
+          "key": "ayt:AYT Matematik",
+          "exam": "ayt",
+          "name": "AYT Matematik",
+          "short": "Matematik",
+          "no": 8,
+          "q": 300
+        },
+        {
+          "key": "ayt:AYT Fizik",
+          "exam": "ayt",
+          "name": "AYT Fizik",
+          "short": "Fizik",
+          "no": 9,
+          "q": 105
+        },
+        {
+          "key": "ayt:AYT Kimya",
+          "exam": "ayt",
+          "name": "AYT Kimya",
+          "short": "Kimya",
+          "no": 10,
+          "q": 98
+        },
+        {
+          "key": "ayt:AYT Biyoloji",
+          "exam": "ayt",
+          "name": "AYT Biyoloji",
+          "short": "Biyoloji",
+          "no": 11,
+          "q": 98
+        }
+      ],
+      "subjectCount": 20,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2021,
+        2026
+      ],
+      "roundCount": 6,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/ykspass_pack.json.gz",
+      "bytes": 150746,
+      "sha256": "0f61d12465c29cc8c90352424e31c845651081a17d6b17dd3e4989d5f76c9560",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:53+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "ykspass_pack.json",
+        "sha256": "0f61d12465c29cc8c90352424e31c845651081a17d6b17dd3e4989d5f76c9560",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1493268,
+      "sha256Gz": "a1a988bdc948e48c7174aa9de4960d29d4f7e308746a7a4477c68b84f160daa1"
+    },
+    {
+      "appSlug": "nscpass",
+      "appId": "nscpass",
+      "packageId": "kr.workinvision.nscpass",
+      "title": "남아공 NSC 마스터 — Matric 국가졸업시험",
+      "subtitle": "Department of Basic Education National Senior Certificate · Mathematics·Maths Literacy·Physical/Life Sciences·Accounting·Business·Economics·Geography·History·English FAL·Life Orientation · 4지선다 2,100문항",
+      "tagline": "2025년 901,790명이 등록한 남아프리카공화국 Matric, 과목별 객관식 2,100문항으로",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "nsc",
+          "name": "NSC — National Senior Certificate (Matric, Grade 12)",
+          "short": null,
+          "org": null,
+          "subjectCount": 11,
+          "minutes": 150,
+          "pass": 40
+        }
+      ],
+      "examNames": [
+        "NSC — National Senior Certificate (Matric, Grade 12)"
+      ],
+      "subjects": [
+        {
+          "key": "nsc:Mathematics",
+          "exam": "nsc",
+          "name": "Mathematics",
+          "short": "Math",
+          "no": 1,
+          "q": 260
+        },
+        {
+          "key": "nsc:Mathematical Literacy",
+          "exam": "nsc",
+          "name": "Mathematical Literacy",
+          "short": "Maths Lit",
+          "no": 2,
+          "q": 220
+        },
+        {
+          "key": "nsc:Physical Sciences",
+          "exam": "nsc",
+          "name": "Physical Sciences",
+          "short": "Phys Sci",
+          "no": 3,
+          "q": 240
+        },
+        {
+          "key": "nsc:Life Sciences",
+          "exam": "nsc",
+          "name": "Life Sciences",
+          "short": "Life Sci",
+          "no": 4,
+          "q": 240
+        },
+        {
+          "key": "nsc:Accounting",
+          "exam": "nsc",
+          "name": "Accounting",
+          "short": "Accounting",
+          "no": 5,
+          "q": 180
+        },
+        {
+          "key": "nsc:Business Studies",
+          "exam": "nsc",
+          "name": "Business Studies",
+          "short": "Business",
+          "no": 6,
+          "q": 180
+        },
+        {
+          "key": "nsc:Economics",
+          "exam": "nsc",
+          "name": "Economics",
+          "short": "Economics",
+          "no": 7,
+          "q": 160
+        },
+        {
+          "key": "nsc:Geography",
+          "exam": "nsc",
+          "name": "Geography",
+          "short": "Geography",
+          "no": 8,
+          "q": 160
+        },
+        {
+          "key": "nsc:History",
+          "exam": "nsc",
+          "name": "History",
+          "short": "History",
+          "no": 9,
+          "q": 140
+        },
+        {
+          "key": "nsc:English FAL",
+          "exam": "nsc",
+          "name": "English FAL",
+          "short": "Eng FAL",
+          "no": 10,
+          "q": 180
+        },
+        {
+          "key": "nsc:Life Orientation",
+          "exam": "nsc",
+          "name": "Life Orientation",
+          "short": "LO",
+          "no": 11,
+          "q": 140
+        }
+      ],
+      "subjectCount": 11,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2015,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/nscpass_pack.json.gz",
+      "bytes": 207262,
+      "sha256": "f184a655ca102f51ba3243c2ed96a8a32e3e048eb212cf90c633e2c5fc065d4f",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T14:29:07+09:00",
+      "source": {
+        "folder": "local:downloads/incoming20_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "nscpass_pack.json",
+        "sha256": "f184a655ca102f51ba3243c2ed96a8a32e3e048eb212cf90c633e2c5fc065d4f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2137434,
+      "sha256Gz": "d25c4fd2ba49c9ae488172324031ec7adc8083c6fb1a326d76c071a405cad0e5"
+    },
+    {
+      "appSlug": "latam-br-oab-crc-concursos-pro",
+      "appId": "latam-br-oab-crc-concursos-pro",
+      "packageId": "kr.workinvision.superapp.latambroabcrcconcursospro",
+      "title": "브라질 OAB · CRC 공인회계사",
+      "subtitle": "etica · constitucional · civil",
+      "tagline": "GlobalPass · 2,478문항 통합 팩",
+      "category": "7. 신흥국·중남미 자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "브라질 OAB · CRC 공인회계사",
+          "short": "OAB·CRC",
+          "org": "OAB/CFC",
+          "subjectCount": 27,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "브라질 OAB · CRC 공인회계사"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:etica",
+          "exam": "ex1",
+          "name": "etica",
+          "short": "etica",
+          "no": 1,
+          "q": 101
+        },
+        {
+          "key": "ex1:constitucional",
+          "exam": "ex1",
+          "name": "constitucional",
+          "short": "constitu",
+          "no": 2,
+          "q": 66
+        },
+        {
+          "key": "ex1:civil",
+          "exam": "ex1",
+          "name": "civil",
+          "short": "civil",
+          "no": 3,
+          "q": 72
+        },
+        {
+          "key": "ex1:proc-civil",
+          "exam": "ex1",
+          "name": "proc-civil",
+          "short": "proc-civ",
+          "no": 4,
+          "q": 72
+        },
+        {
+          "key": "ex1:penal",
+          "exam": "ex1",
+          "name": "penal",
+          "short": "penal",
+          "no": 5,
+          "q": 83
+        },
+        {
+          "key": "ex1:proc-penal",
+          "exam": "ex1",
+          "name": "proc-penal",
+          "short": "proc-pen",
+          "no": 6,
+          "q": 66
+        },
+        {
+          "key": "ex1:trabalho",
+          "exam": "ex1",
+          "name": "trabalho",
+          "short": "trabalho",
+          "no": 7,
+          "q": 78
+        },
+        {
+          "key": "ex1:administrativo",
+          "exam": "ex1",
+          "name": "administrativo",
+          "short": "administ",
+          "no": 8,
+          "q": 60
+        },
+        {
+          "key": "ex1:tributario",
+          "exam": "ex1",
+          "name": "tributario",
+          "short": "tributar",
+          "no": 9,
+          "q": 54
+        },
+        {
+          "key": "ex1:empresarial",
+          "exam": "ex1",
+          "name": "empresarial",
+          "short": "empresar",
+          "no": 10,
+          "q": 48
+        },
+        {
+          "key": "ex1:humanos",
+          "exam": "ex1",
+          "name": "humanos",
+          "short": "humanos",
+          "no": 11,
+          "q": 42
+        },
+        {
+          "key": "ex1:filosofia",
+          "exam": "ex1",
+          "name": "filosofia",
+          "short": "filosofi",
+          "no": 12,
+          "q": 42
+        },
+        {
+          "key": "ex1:glossario",
+          "exam": "ex1",
+          "name": "glossario",
+          "short": "glossari",
+          "no": 13,
+          "q": 209
+        },
+        {
+          "key": "ex1:cont-geral",
+          "exam": "ex1",
+          "name": "cont-geral",
+          "short": "cont-ger",
+          "no": 14,
+          "q": 117
+        },
+        {
+          "key": "ex1:custos",
+          "exam": "ex1",
+          "name": "custos",
+          "short": "custos",
+          "no": 15,
+          "q": 101
+        },
+        {
+          "key": "ex1:auditoria",
+          "exam": "ex1",
+          "name": "auditoria",
+          "short": "auditori",
+          "no": 16,
+          "q": 84
+        },
+        {
+          "key": "ex1:direito",
+          "exam": "ex1",
+          "name": "direito",
+          "short": "direito",
+          "no": 17,
+          "q": 60
+        },
+        {
+          "key": "ex1:etica-cfc",
+          "exam": "ex1",
+          "name": "etica-cfc",
+          "short": "etica-cf",
+          "no": 18,
+          "q": 54
+        },
+        {
+          "key": "ex1:mat-fin",
+          "exam": "ex1",
+          "name": "mat-fin",
+          "short": "mat-fin",
+          "no": 19,
+          "q": 104
+        },
+        {
+          "key": "ex1:controladoria",
+          "exam": "ex1",
+          "name": "controladoria",
+          "short": "controla",
+          "no": 20,
+          "q": 58
+        },
+        {
+          "key": "ex1:teoria",
+          "exam": "ex1",
+          "name": "teoria",
+          "short": "teoria",
+          "no": 21,
+          "q": 54
+        },
+        {
+          "key": "ex1:publico",
+          "exam": "ex1",
+          "name": "publico",
+          "short": "publico",
+          "no": 22,
+          "q": 54
+        },
+        {
+          "key": "ex1:pericia",
+          "exam": "ex1",
+          "name": "pericia",
+          "short": "pericia",
+          "no": 23,
+          "q": 54
+        },
+        {
+          "key": "ex1:portugues",
+          "exam": "ex1",
+          "name": "portugues",
+          "short": "portugue",
+          "no": 24,
+          "q": 228
+        },
+        {
+          "key": "ex1:constitucional-c",
+          "exam": "ex1",
+          "name": "constitucional-c",
+          "short": "constitu",
+          "no": 25,
+          "q": 180
+        },
+        {
+          "key": "ex1:administrativo-c",
+          "exam": "ex1",
+          "name": "administrativo-c",
+          "short": "administ",
+          "no": 26,
+          "q": 168
+        },
+        {
+          "key": "ex1:rlm",
+          "exam": "ex1",
+          "name": "rlm",
+          "short": "rlm",
+          "no": 27,
+          "q": 169
+        }
+      ],
+      "subjectCount": 27,
+      "questionCount": 2478,
+      "choiceCount": 4,
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 650,
+        "2": 627,
+        "3": 592,
+        "4": 609
+      },
+      "file": "packs/latam-br-oab-crc-concursos-pro_pack.json.gz",
+      "bytes": 248241,
+      "sha256": "48e66639e16041f3828f82f45d1c9153e28a26e720b3317854cb49608beab625",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:20+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "latam-br-oab-crc-concursos-pro_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2339025,
+      "sha256Gz": "a8d7ddb2e7cd0367b104c3ec75013bf6e9b9583cd9b9f39a73f1ad615ac2bf92"
+    },
+    {
+      "appSlug": "br-oab-2026",
+      "appId": "br-oab-2026",
+      "packageId": "kr.workinvision.superapp.broab2026",
+      "title": "브라질 OAB 변호사시험",
+      "subtitle": "일반",
+      "tagline": "GlobalPass · 3,665문항 통합 팩",
+      "category": "7. 신흥국·중남미 자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "브라질 OAB 변호사시험",
+          "short": "OAB",
+          "org": "OAB",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "브라질 OAB 변호사시험"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 3665
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3665,
+      "choiceCount": 4,
+      "years": [],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 856,
+        "2": 969,
+        "3": 934,
+        "4": 906
+      },
+      "file": "packs/br-oab-2026_pack.json.gz",
+      "bytes": 1943660,
+      "sha256": "0cf45fffec9d7d5b9ab9a588ae1296547abb74f69652020e34734127ed926a7a",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:20+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "br-oab-2026_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 8446793,
+      "sha256Gz": "9f2b254a41c60f1e7b0d1a697ce41dc3dda6c69a2101a2b309a959adc048707f"
+    },
+    {
+      "appSlug": "eueepass",
+      "appId": "eueepass",
+      "packageId": "kr.workinvision.eueepass",
+      "title": "에티오피아 대학입학시험 마스터 — Ethiopian Higher Education Entrance Examination",
+      "subtitle": "English·Mathematics·Scholastic Aptitude·Physics·Chemistry·Biology·Geography·History·Economics · 4지선다 3,300문항",
+      "tagline": "2026년(2018 E.C.) 응시 56만3,501명 · 합격률 12.8% — 6과목 600점 만점, 50%(300점) 직행 기준, 전 문항 4지선다",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "euee",
+          "name": "Ethiopian Higher Education Entrance Examination (Grade 12 National Examination) — 에티오피아 대학입학시험",
+          "short": "EUEE",
+          "org": null,
+          "subjectCount": 9,
+          "minutes": 300,
+          "pass": 300
+        }
+      ],
+      "examNames": [
+        "Ethiopian Higher Education Entrance Examination (Grade 12 National Examination) — 에티오피아 대학입학시험"
+      ],
+      "subjects": [
+        {
+          "key": "euee:English",
+          "exam": "euee",
+          "name": "English",
+          "short": "English",
+          "no": 1,
+          "q": 500
+        },
+        {
+          "key": "euee:Mathematics",
+          "exam": "euee",
+          "name": "Mathematics",
+          "short": "Mathematics",
+          "no": 2,
+          "q": 450
+        },
+        {
+          "key": "euee:Scholastic Aptitude",
+          "exam": "euee",
+          "name": "Scholastic Aptitude",
+          "short": "Scholastic Aptitude",
+          "no": 3,
+          "q": 450
+        },
+        {
+          "key": "euee:Physics",
+          "exam": "euee",
+          "name": "Physics",
+          "short": "Physics",
+          "no": 4,
+          "q": 400
+        },
+        {
+          "key": "euee:Chemistry",
+          "exam": "euee",
+          "name": "Chemistry",
+          "short": "Chemistry",
+          "no": 5,
+          "q": 380
+        },
+        {
+          "key": "euee:Biology",
+          "exam": "euee",
+          "name": "Biology",
+          "short": "Biology",
+          "no": 6,
+          "q": 380
+        },
+        {
+          "key": "euee:Geography",
+          "exam": "euee",
+          "name": "Geography",
+          "short": "Geography",
+          "no": 7,
+          "q": 260
+        },
+        {
+          "key": "euee:History",
+          "exam": "euee",
+          "name": "History",
+          "short": "History",
+          "no": 8,
+          "q": 240
+        },
+        {
+          "key": "euee:Economics",
+          "exam": "euee",
+          "name": "Economics",
+          "short": "Economics",
+          "no": 9,
+          "q": 240
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2023,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/eueepass_pack.json.gz",
+      "bytes": 245705,
+      "sha256": "6db91b3dc79eebc94f670b6c6907021f3755df1ddffa22b8b99707c80d0fd1d5",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T18:45:01+09:00",
+      "source": {
+        "folder": "local:downloads/incoming_v22",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "eueepass_pack.json",
+        "sha256": "6db91b3dc79eebc94f670b6c6907021f3755df1ddffa22b8b99707c80d0fd1d5",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3252435,
+      "sha256Gz": "eb31cc3ddc54cf60a6b309f86455cfab789256a69dde681e6e1677f37bcedf46"
+    },
+    {
+      "appSlug": "global-latam-za-driving-2026",
+      "appId": "global-latam-za-driving-2026",
+      "packageId": "com.workinvision.globallatamzadriving2026",
+      "title": "중남미·남아공 운전면허 마스터 (아르헨티나·브라질·남아공)",
+      "subtitle": "아르헨티나 Licencia Nacional 700제 + 브라질 Detran CNH Teórica 700제 + 남아공 K53 Learners 700제",
+      "tagline": "알코올 제로 아르헨티나, Lei Seca 브라질, 좌측통행 남아공의 표지·우선권·속도·벌점을 4지선다 2,100제로 정리",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ar-lnc",
+          "name": "아르헨티나 국가운전면허 Licencia Nacional de Conducir",
+          "short": "LNC",
+          "org": "Agencia Nacional de Seguridad Vial (ANSV) · 주·시 발급기관",
+          "subjectCount": 1,
+          "minutes": 75,
+          "pass": {
+            "score": 90
+          }
+        },
+        {
+          "key": "br-cnh",
+          "name": "브라질 Detran CNH 이론시험 (Prova Teórica)",
+          "short": "CNH Teórica",
+          "org": "CONTRAN · SENATRAN · 주 Detran",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 67
+          }
+        },
+        {
+          "key": "za-k53",
+          "name": "남아공 K53 학습면허 시험 (Learner's Licence Test)",
+          "short": "K53",
+          "org": "RTMC · 주 DLTC (National Road Traffic Act 93/1996)",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 80
+          }
+        }
+      ],
+      "examNames": [
+        "아르헨티나 국가운전면허 Licencia Nacional de Conducir",
+        "브라질 Detran CNH 이론시험 (Prova Teórica)",
+        "남아공 K53 학습면허 시험 (Learner's Licence Test)"
+      ],
+      "subjects": [
+        {
+          "key": "ar-lnc:아르헨티나 Licencia Nacional de Conducir (Ley 24.449)",
+          "exam": "ar-lnc",
+          "name": "아르헨티나 Licencia Nacional de Conducir (Ley 24.449)",
+          "short": "아르헨티나 LNC",
+          "no": 1,
+          "q": 700
+        },
+        {
+          "key": "br-cnh:브라질 Detran CNH 이론 (CTB·Lei Seca)",
+          "exam": "br-cnh",
+          "name": "브라질 Detran CNH 이론 (CTB·Lei Seca)",
+          "short": "브라질 CNH",
+          "no": 2,
+          "q": 700
+        },
+        {
+          "key": "za-k53:남아공 K53 Learners Licence (Road Traffic Act 93/1996)",
+          "exam": "za-k53",
+          "name": "남아공 K53 Learners Licence (Road Traffic Act 93/1996)",
+          "short": "남아공 K53",
+          "no": 3,
+          "q": 700
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/global-latam-za-driving-2026_pack.json.gz",
+      "bytes": 143495,
+      "sha256": "5b77b913f4e5c7fded239fc11c7282911a0623bf178167e9d26e0c9b4e818a9b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T13:06:58+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-latam-za-driving-2026-pack.json",
+        "sha256": "5b77b913f4e5c7fded239fc11c7282911a0623bf178167e9d26e0c9b4e818a9b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1994984,
+      "sha256Gz": "9976fb55d27fc87a310be04d3cb57e285c59bf867c74cd67963dbc61c2c23f3c"
+    },
+    {
+      "appSlug": "칠레-paes-psu",
+      "appId": "칠레-paes-psu",
+      "packageId": "kr.workinvision.superapp.paespsu",
+      "title": "칠레 PAES · PSU 대입",
+      "subtitle": "ciencias · historia · lectora",
+      "tagline": "GlobalPass · 2,037문항 통합 팩",
+      "category": "7. 신흥국·중남미 자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "칠레 PAES · PSU 대입",
+          "short": "PAES",
+          "org": "DEMRE",
+          "subjectCount": 5,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "칠레 PAES · PSU 대입"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:ciencias",
+          "exam": "ex1",
+          "name": "ciencias",
+          "short": "ciencias",
+          "no": 1,
+          "q": 574
+        },
+        {
+          "key": "ex1:historia",
+          "exam": "ex1",
+          "name": "historia",
+          "short": "historia",
+          "no": 2,
+          "q": 653
+        },
+        {
+          "key": "ex1:lectora",
+          "exam": "ex1",
+          "name": "lectora",
+          "short": "lectora",
+          "no": 3,
+          "q": 212
+        },
+        {
+          "key": "ex1:m1",
+          "exam": "ex1",
+          "name": "m1",
+          "short": "m1",
+          "no": 4,
+          "q": 451
+        },
+        {
+          "key": "ex1:m2",
+          "exam": "ex1",
+          "name": "m2",
+          "short": "m2",
+          "no": 5,
+          "q": 147
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2037,
+      "choiceCount": 4,
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 17,
+      "answerDistribution": {
+        "1": 505,
+        "2": 514,
+        "3": 485,
+        "4": 518
+      },
+      "file": "packs/칠레-paes-psu_pack.json.gz",
+      "bytes": 147649,
+      "sha256": "e227a09864bf1f8204eab72a23667d30b1532a0debef80160a8b54ecbe8ac51d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:20+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "칠레-paes-psu_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1075155,
+      "sha256Gz": "545ac7f4475c959795a09159e8f9c6be3f04a8315663e3c8e67e634fa50f14f3"
+    },
+    {
+      "appSlug": "ca-g1-citizenship-2026",
+      "appId": "ca-g1-citizenship-2026",
+      "packageId": "com.workinvision.cag1citizenship2026",
+      "title": "캐나다 G1·시민권 마스터 2026",
+      "subtitle": "온타리오 G1 · BC Class 7/5 · 도로표지판 · 악천후 주행 · Discover Canada 시민권 2,175문항",
+      "tagline": "온타리오 G1·BC Class 7/5·표지판·겨울 주행·Discover Canada 시민권을 한 팩에",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "on-g1",
+          "name": "온타리오 G1 지식시험 (Ontario Class G1 Knowledge Test)",
+          "short": "G1",
+          "org": "온타리오 교통부(MTO) · DriveTest",
+          "subjectCount": 1,
+          "minutes": null,
+          "pass": null
+        },
+        {
+          "key": "bc-class7",
+          "name": "브리티시컬럼비아 Class 7L/7N·Class 5 이론시험 (ICBC)",
+          "short": "BC Class 7",
+          "org": "브리티시컬럼비아 보험공사(ICBC) · BC 교통부",
+          "subjectCount": 1,
+          "minutes": null,
+          "pass": null
+        },
+        {
+          "key": "ca-signs",
+          "name": "캐나다 도로표지판·노면표시 (Road Signs and Markings)",
+          "short": "Signs",
+          "org": "온타리오 MTO · ICBC · 캐나다 교통협회(TAC) 표준",
+          "subjectCount": 1,
+          "minutes": null,
+          "pass": null
+        },
+        {
+          "key": "ca-safe",
+          "name": "캐나다 안전운전·악천후 주행 (Safe and Winter Driving)",
+          "short": "Safe",
+          "org": "온타리오 MTO · ICBC · 캐나다 교통부(Transport Canada)",
+          "subjectCount": 1,
+          "minutes": null,
+          "pass": null
+        },
+        {
+          "key": "ca-citizenship",
+          "name": "캐나다 시민권 시험 (Citizenship Test · Discover Canada)",
+          "short": "Citizenship",
+          "org": "캐나다 이민·난민·시민권부(IRCC)",
+          "subjectCount": 1,
+          "minutes": null,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "온타리오 G1 지식시험 (Ontario Class G1 Knowledge Test)",
+        "브리티시컬럼비아 Class 7L/7N·Class 5 이론시험 (ICBC)",
+        "캐나다 도로표지판·노면표시 (Road Signs and Markings)",
+        "캐나다 안전운전·악천후 주행 (Safe and Winter Driving)",
+        "캐나다 시민권 시험 (Citizenship Test · Discover Canada)"
+      ],
+      "subjects": [
+        {
+          "key": "on-g1:도로교통법규 · 온타리오 G1",
+          "exam": "on-g1",
+          "name": "도로교통법규 · 온타리오 G1",
+          "short": "ON G1",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "bc-class7:도로교통법규 · 브리티시컬럼비아 Class 7/5",
+          "exam": "bc-class7",
+          "name": "도로교통법규 · 브리티시컬럼비아 Class 7/5",
+          "short": "BC 7/5",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ca-signs:도로표지판·노면표시",
+          "exam": "ca-signs",
+          "name": "도로표지판·노면표시",
+          "short": "표지판",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "ca-safe:안전운전·악천후 주행",
+          "exam": "ca-safe",
+          "name": "안전운전·악천후 주행",
+          "short": "안전운전",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "ca-citizenship:캐나다 시민권 (Discover Canada)",
+          "exam": "ca-citizenship",
+          "name": "캐나다 시민권 (Discover Canada)",
+          "short": "시민권",
+          "no": 5,
+          "q": 735
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2175,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 544,
+        "2": 543,
+        "3": 544,
+        "4": 544
+      },
+      "file": "packs/ca-g1-citizenship-2026_pack.json.gz",
+      "bytes": 150107,
+      "sha256": "a73603d989a77ccbd5ca39fa07875dc6d13fc7dd952119d787077390ca49cbdd",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:38+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "ca-g1-citizenship-2026-pack.json",
+        "sha256": "a73603d989a77ccbd5ca39fa07875dc6d13fc7dd952119d787077390ca49cbdd",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2278257,
+      "sha256Gz": "cc125793bd28616a07ecb779874197825460da5c352f801d58726c8f75a4d94b"
+    },
+    {
+      "appSlug": "col-icfes-2026",
+      "appId": "col-icfes-2026",
+      "packageId": "kr.workinvision.superapp.colicfes2026",
+      "title": "콜롬비아 ICFES Saber 11",
+      "subtitle": "lc.ambiente · lc.coherencia · lc.comunidad",
+      "tagline": "GlobalPass · 2,436문항 통합 팩",
+      "category": "7. 신흥국·중남미 자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "콜롬비아 ICFES Saber 11",
+          "short": "Saber 11",
+          "org": "ICFES",
+          "subjectCount": 76,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "콜롬비아 ICFES Saber 11"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:lc.ambiente",
+          "exam": "ex1",
+          "name": "lc.ambiente",
+          "short": "lc.ambie",
+          "no": 1,
+          "q": 7
+        },
+        {
+          "key": "ex1:lc.coherencia",
+          "exam": "ex1",
+          "name": "lc.coherencia",
+          "short": "lc.coher",
+          "no": 2,
+          "q": 30
+        },
+        {
+          "key": "ex1:lc.comunidad",
+          "exam": "ex1",
+          "name": "lc.comunidad",
+          "short": "lc.comun",
+          "no": 3,
+          "q": 6
+        },
+        {
+          "key": "ex1:lc.discontinuo",
+          "exam": "ex1",
+          "name": "lc.discontinuo",
+          "short": "lc.disco",
+          "no": 4,
+          "q": 20
+        },
+        {
+          "key": "ex1:lc.memoria",
+          "exam": "ex1",
+          "name": "lc.memoria",
+          "short": "lc.memor",
+          "no": 5,
+          "q": 6
+        },
+        {
+          "key": "ex1:lc.noticia",
+          "exam": "ex1",
+          "name": "lc.noticia",
+          "short": "lc.notic",
+          "no": 6,
+          "q": 11
+        },
+        {
+          "key": "ex1:lc.vida_barrio",
+          "exam": "ex1",
+          "name": "lc.vida_barrio",
+          "short": "lc.vida_",
+          "no": 7,
+          "q": 13
+        },
+        {
+          "key": "ex1:lc.vocabulario",
+          "exam": "ex1",
+          "name": "lc.vocabulario",
+          "short": "lc.vocab",
+          "no": 8,
+          "q": 40
+        },
+        {
+          "key": "ex1:mat.cuadratica",
+          "exam": "ex1",
+          "name": "mat.cuadratica",
+          "short": "mat.cuad",
+          "no": 9,
+          "q": 31
+        },
+        {
+          "key": "ex1:mat.funcion_lineal",
+          "exam": "ex1",
+          "name": "mat.funcion_lineal",
+          "short": "mat.func",
+          "no": 10,
+          "q": 102
+        },
+        {
+          "key": "ex1:mat.pitagoras",
+          "exam": "ex1",
+          "name": "mat.pitagoras",
+          "short": "mat.pita",
+          "no": 11,
+          "q": 35
+        },
+        {
+          "key": "ex1:mat.probabilidad",
+          "exam": "ex1",
+          "name": "mat.probabilidad",
+          "short": "mat.prob",
+          "no": 12,
+          "q": 66
+        },
+        {
+          "key": "ex1:soc.economia",
+          "exam": "ex1",
+          "name": "soc.economia",
+          "short": "soc.econ",
+          "no": 13,
+          "q": 8
+        },
+        {
+          "key": "ex1:soc.electoral",
+          "exam": "ex1",
+          "name": "soc.electoral",
+          "short": "soc.elec",
+          "no": 14,
+          "q": 69
+        },
+        {
+          "key": "ex1:soc.geo_fisica",
+          "exam": "ex1",
+          "name": "soc.geo_fisica",
+          "short": "soc.geo_",
+          "no": 15,
+          "q": 71
+        },
+        {
+          "key": "ex1:soc.historia",
+          "exam": "ex1",
+          "name": "soc.historia",
+          "short": "soc.hist",
+          "no": 16,
+          "q": 13
+        },
+        {
+          "key": "ex1:soc.tutela",
+          "exam": "ex1",
+          "name": "soc.tutela",
+          "short": "soc.tute",
+          "no": 17,
+          "q": 17
+        },
+        {
+          "key": "ex1:cn.celula",
+          "exam": "ex1",
+          "name": "cn.celula",
+          "short": "cn.celul",
+          "no": 18,
+          "q": 4
+        },
+        {
+          "key": "ex1:cn.energia_transf",
+          "exam": "ex1",
+          "name": "cn.energia_transf",
+          "short": "cn.energ",
+          "no": 19,
+          "q": 1
+        },
+        {
+          "key": "ex1:cn.ph",
+          "exam": "ex1",
+          "name": "cn.ph",
+          "short": "cn.ph",
+          "no": 20,
+          "q": 3
+        },
+        {
+          "key": "ex1:cn.variables",
+          "exam": "ex1",
+          "name": "cn.variables",
+          "short": "cn.varia",
+          "no": 21,
+          "q": 3
+        },
+        {
+          "key": "ex1:ing.gramatica",
+          "exam": "ex1",
+          "name": "ing.gramatica",
+          "short": "ing.gram",
+          "no": 22,
+          "q": 36
+        },
+        {
+          "key": "ex1:ing.lectura",
+          "exam": "ex1",
+          "name": "ing.lectura",
+          "short": "ing.lect",
+          "no": 23,
+          "q": 40
+        },
+        {
+          "key": "ex1:ing.vocabulario",
+          "exam": "ex1",
+          "name": "ing.vocabulario",
+          "short": "ing.voca",
+          "no": 24,
+          "q": 138
+        },
+        {
+          "key": "ex1:lc.educacion",
+          "exam": "ex1",
+          "name": "lc.educacion",
+          "short": "lc.educa",
+          "no": 25,
+          "q": 12
+        },
+        {
+          "key": "ex1:mat.area",
+          "exam": "ex1",
+          "name": "mat.area",
+          "short": "mat.area",
+          "no": 26,
+          "q": 71
+        },
+        {
+          "key": "ex1:mat.proporcionalidad",
+          "exam": "ex1",
+          "name": "mat.proporcionalidad",
+          "short": "mat.prop",
+          "no": 27,
+          "q": 71
+        },
+        {
+          "key": "ex1:soc.acciones",
+          "exam": "ex1",
+          "name": "soc.acciones",
+          "short": "soc.acci",
+          "no": 28,
+          "q": 8
+        },
+        {
+          "key": "ex1:soc.deberes",
+          "exam": "ex1",
+          "name": "soc.deberes",
+          "short": "soc.debe",
+          "no": 29,
+          "q": 1
+        },
+        {
+          "key": "ex1:soc.elecciones",
+          "exam": "ex1",
+          "name": "soc.elecciones",
+          "short": "soc.elec",
+          "no": 30,
+          "q": 1
+        },
+        {
+          "key": "ex1:soc.participacion",
+          "exam": "ex1",
+          "name": "soc.participacion",
+          "short": "soc.part",
+          "no": 31,
+          "q": 6
+        },
+        {
+          "key": "ex1:cn.circuitos",
+          "exam": "ex1",
+          "name": "cn.circuitos",
+          "short": "cn.circu",
+          "no": 32,
+          "q": 55
+        },
+        {
+          "key": "ex1:cn.datos",
+          "exam": "ex1",
+          "name": "cn.datos",
+          "short": "cn.datos",
+          "no": 33,
+          "q": 9
+        },
+        {
+          "key": "ex1:cn.densidad",
+          "exam": "ex1",
+          "name": "cn.densidad",
+          "short": "cn.densi",
+          "no": 34,
+          "q": 134
+        },
+        {
+          "key": "ex1:cn.disoluciones",
+          "exam": "ex1",
+          "name": "cn.disoluciones",
+          "short": "cn.disol",
+          "no": 35,
+          "q": 103
+        },
+        {
+          "key": "ex1:mat.combinatoria",
+          "exam": "ex1",
+          "name": "mat.combinatoria",
+          "short": "mat.comb",
+          "no": 36,
+          "q": 30
+        },
+        {
+          "key": "ex1:mat.ecuacion_lineal",
+          "exam": "ex1",
+          "name": "mat.ecuacion_lineal",
+          "short": "mat.ecua",
+          "no": 37,
+          "q": 55
+        },
+        {
+          "key": "ex1:mat.grafica",
+          "exam": "ex1",
+          "name": "mat.grafica",
+          "short": "mat.graf",
+          "no": 38,
+          "q": 18
+        },
+        {
+          "key": "ex1:mat.interes",
+          "exam": "ex1",
+          "name": "mat.interes",
+          "short": "mat.inte",
+          "no": 39,
+          "q": 53
+        },
+        {
+          "key": "ex1:mat.mediana",
+          "exam": "ex1",
+          "name": "mat.mediana",
+          "short": "mat.medi",
+          "no": 40,
+          "q": 31
+        },
+        {
+          "key": "ex1:mat.razon",
+          "exam": "ex1",
+          "name": "mat.razon",
+          "short": "mat.razo",
+          "no": 41,
+          "q": 68
+        },
+        {
+          "key": "ex1:mat.sistema",
+          "exam": "ex1",
+          "name": "mat.sistema",
+          "short": "mat.sist",
+          "no": 42,
+          "q": 50
+        },
+        {
+          "key": "ex1:cn.cinematica",
+          "exam": "ex1",
+          "name": "cn.cinematica",
+          "short": "cn.cinem",
+          "no": 43,
+          "q": 86
+        },
+        {
+          "key": "ex1:cn.ondas",
+          "exam": "ex1",
+          "name": "cn.ondas",
+          "short": "cn.ondas",
+          "no": 44,
+          "q": 12
+        },
+        {
+          "key": "ex1:cn.presion",
+          "exam": "ex1",
+          "name": "cn.presion",
+          "short": "cn.presi",
+          "no": 45,
+          "q": 26
+        },
+        {
+          "key": "ex1:cn.suelo",
+          "exam": "ex1",
+          "name": "cn.suelo",
+          "short": "cn.suelo",
+          "no": 46,
+          "q": 1
+        },
+        {
+          "key": "ex1:lc.argumentativo",
+          "exam": "ex1",
+          "name": "lc.argumentativo",
+          "short": "lc.argum",
+          "no": 47,
+          "q": 3
+        },
+        {
+          "key": "ex1:mat.descuento",
+          "exam": "ex1",
+          "name": "mat.descuento",
+          "short": "mat.desc",
+          "no": 48,
+          "q": 111
+        },
+        {
+          "key": "ex1:mat.volumen",
+          "exam": "ex1",
+          "name": "mat.volumen",
+          "short": "mat.volu",
+          "no": 49,
+          "q": 40
+        },
+        {
+          "key": "ex1:soc.estado",
+          "exam": "ex1",
+          "name": "soc.estado",
+          "short": "soc.esta",
+          "no": 50,
+          "q": 1
+        },
+        {
+          "key": "ex1:soc.municipio",
+          "exam": "ex1",
+          "name": "soc.municipio",
+          "short": "soc.muni",
+          "no": 51,
+          "q": 64
+        },
+        {
+          "key": "ex1:soc.paz",
+          "exam": "ex1",
+          "name": "soc.paz",
+          "short": "soc.paz",
+          "no": 52,
+          "q": 1
+        },
+        {
+          "key": "ex1:cn.ecologia",
+          "exam": "ex1",
+          "name": "cn.ecologia",
+          "short": "cn.ecolo",
+          "no": 53,
+          "q": 1
+        },
+        {
+          "key": "ex1:lc.salud",
+          "exam": "ex1",
+          "name": "lc.salud",
+          "short": "lc.salud",
+          "no": 54,
+          "q": 3
+        },
+        {
+          "key": "ex1:mat.promedio",
+          "exam": "ex1",
+          "name": "mat.promedio",
+          "short": "mat.prom",
+          "no": 55,
+          "q": 69
+        },
+        {
+          "key": "ex1:mat.tabla",
+          "exam": "ex1",
+          "name": "mat.tabla",
+          "short": "mat.tabl",
+          "no": 56,
+          "q": 35
+        },
+        {
+          "key": "ex1:soc.banrep",
+          "exam": "ex1",
+          "name": "soc.banrep",
+          "short": "soc.banr",
+          "no": 57,
+          "q": 1
+        },
+        {
+          "key": "ex1:soc.integracion",
+          "exam": "ex1",
+          "name": "soc.integracion",
+          "short": "soc.inte",
+          "no": 58,
+          "q": 6
+        },
+        {
+          "key": "ex1:cn.estequiometria",
+          "exam": "ex1",
+          "name": "cn.estequiometria",
+          "short": "cn.esteq",
+          "no": 59,
+          "q": 12
+        },
+        {
+          "key": "ex1:cn.fotosintesis",
+          "exam": "ex1",
+          "name": "cn.fotosintesis",
+          "short": "cn.fotos",
+          "no": 60,
+          "q": 1
+        },
+        {
+          "key": "ex1:mat.escala",
+          "exam": "ex1",
+          "name": "mat.escala",
+          "short": "mat.esca",
+          "no": 61,
+          "q": 39
+        },
+        {
+          "key": "ex1:soc.conflicto",
+          "exam": "ex1",
+          "name": "soc.conflicto",
+          "short": "soc.conf",
+          "no": 62,
+          "q": 7
+        },
+        {
+          "key": "ex1:cn.calor",
+          "exam": "ex1",
+          "name": "cn.calor",
+          "short": "cn.calor",
+          "no": 63,
+          "q": 31
+        },
+        {
+          "key": "ex1:cn.newton",
+          "exam": "ex1",
+          "name": "cn.newton",
+          "short": "cn.newto",
+          "no": 64,
+          "q": 69
+        },
+        {
+          "key": "ex1:mat.aumento",
+          "exam": "ex1",
+          "name": "mat.aumento",
+          "short": "mat.aume",
+          "no": 65,
+          "q": 44
+        },
+        {
+          "key": "ex1:soc.control",
+          "exam": "ex1",
+          "name": "soc.control",
+          "short": "soc.cont",
+          "no": 66,
+          "q": 1
+        },
+        {
+          "key": "ex1:cn.cadena",
+          "exam": "ex1",
+          "name": "cn.cadena",
+          "short": "cn.caden",
+          "no": 67,
+          "q": 1
+        },
+        {
+          "key": "ex1:soc.ramas",
+          "exam": "ex1",
+          "name": "soc.ramas",
+          "short": "soc.rama",
+          "no": 68,
+          "q": 12
+        },
+        {
+          "key": "ex1:cn.genetica",
+          "exam": "ex1",
+          "name": "cn.genetica",
+          "short": "cn.genet",
+          "no": 69,
+          "q": 3
+        },
+        {
+          "key": "ex1:lc.carta",
+          "exam": "ex1",
+          "name": "lc.carta",
+          "short": "lc.carta",
+          "no": 70,
+          "q": 4
+        },
+        {
+          "key": "ex1:mat.progresion",
+          "exam": "ex1",
+          "name": "mat.progresion",
+          "short": "mat.prog",
+          "no": 71,
+          "q": 50
+        },
+        {
+          "key": "ex1:cn.energia",
+          "exam": "ex1",
+          "name": "cn.energia",
+          "short": "cn.energ",
+          "no": 72,
+          "q": 46
+        },
+        {
+          "key": "ex1:soc.geografia",
+          "exam": "ex1",
+          "name": "soc.geografia",
+          "short": "soc.geog",
+          "no": 73,
+          "q": 6
+        },
+        {
+          "key": "ex1:lc.oficial_lectura",
+          "exam": "ex1",
+          "name": "lc.oficial_lectura",
+          "short": "lc.ofici",
+          "no": 74,
+          "q": 49
+        },
+        {
+          "key": "ex1:mat.oficial_matematicas",
+          "exam": "ex1",
+          "name": "mat.oficial_matematicas",
+          "short": "mat.ofic",
+          "no": 75,
+          "q": 42
+        },
+        {
+          "key": "ex1:cn.oficial_ciencias",
+          "exam": "ex1",
+          "name": "cn.oficial_ciencias",
+          "short": "cn.ofici",
+          "no": 76,
+          "q": 13
+        }
+      ],
+      "subjectCount": 76,
+      "questionCount": 2436,
+      "choiceCount": 4,
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 719,
+        "2": 574,
+        "3": 587,
+        "4": 556
+      },
+      "file": "packs/col-icfes-2026_pack.json.gz",
+      "bytes": 184937,
+      "sha256": "471b80b26bb53bf3302f6ba6d1a34f78cc61941104639ea93c4eef2dda77ebac",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:20+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "col-icfes-2026_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1262844,
+      "sha256Gz": "d20c49a71458081b2e12e6e2c8d3fcfe2e48f071b730fde900f3f2b61078246a"
+    },
+    {
+      "appSlug": "pe-enam-2026",
+      "appId": "pe-enam-2026",
+      "packageId": "kr.workinvision.pe-enam-2026",
+      "title": "페루 ENAM 의사국시 2026 — Examen Nacional de Medicina",
+      "subtitle": "페루 ENAM 의사국시",
+      "tagline": "페루 ENAM 의사국시",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "pe-enam-2026",
+          "name": "ENAM 페루 의사국시",
+          "short": null,
+          "org": null,
+          "subjectCount": 10,
+          "minutes": null,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "ENAM 페루 의사국시"
+      ],
+      "subjects": [
+        {
+          "key": "pe-enam-2026:공중보건·예방",
+          "exam": "pe-enam-2026",
+          "name": "공중보건·예방",
+          "short": "공중보건·예방",
+          "no": 1,
+          "q": 153
+        },
+        {
+          "key": "pe-enam-2026:기초의학",
+          "exam": "pe-enam-2026",
+          "name": "기초의학",
+          "short": "기초의학",
+          "no": 2,
+          "q": 83
+        },
+        {
+          "key": "pe-enam-2026:내과",
+          "exam": "pe-enam-2026",
+          "name": "내과",
+          "short": "내과",
+          "no": 3,
+          "q": 928
+        },
+        {
+          "key": "pe-enam-2026:산부인과",
+          "exam": "pe-enam-2026",
+          "name": "산부인과",
+          "short": "산부인과",
+          "no": 4,
+          "q": 445
+        },
+        {
+          "key": "pe-enam-2026:소아과",
+          "exam": "pe-enam-2026",
+          "name": "소아과",
+          "short": "소아과",
+          "no": 5,
+          "q": 558
+        },
+        {
+          "key": "pe-enam-2026:연구방법",
+          "exam": "pe-enam-2026",
+          "name": "연구방법",
+          "short": "연구방법",
+          "no": 6,
+          "q": 36
+        },
+        {
+          "key": "pe-enam-2026:외과",
+          "exam": "pe-enam-2026",
+          "name": "외과",
+          "short": "외과",
+          "no": 7,
+          "q": 283
+        },
+        {
+          "key": "pe-enam-2026:응급·중환자",
+          "exam": "pe-enam-2026",
+          "name": "응급·중환자",
+          "short": "응급·중환자",
+          "no": 8,
+          "q": 189
+        },
+        {
+          "key": "pe-enam-2026:의료경영",
+          "exam": "pe-enam-2026",
+          "name": "의료경영",
+          "short": "의료경영",
+          "no": 9,
+          "q": 44
+        },
+        {
+          "key": "pe-enam-2026:의료윤리",
+          "exam": "pe-enam-2026",
+          "name": "의료윤리",
+          "short": "의료윤리",
+          "no": 10,
+          "q": 62
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 2781,
+      "choiceCount": 4,
+      "years": [
+        2010,
+        2026
+      ],
+      "roundCount": null,
+      "answerDistribution": {
+        "1": 671,
+        "2": 674,
+        "3": 674,
+        "4": 674,
+        "5": 88
+      },
+      "file": "packs/pe-enam-2026_pack.json.gz",
+      "bytes": 880703,
+      "sha256": "7c696457e2a6de10888df6fb20bb97a15e89ca94b25a321656b25be16de1b6fc",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-10T15:59:52+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "pe-enam-2026_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6879651,
+      "sha256Gz": "ed38b512f0a985ad40b72edd3925a53fa9e49166f2523bedf58bac5b15825dac"
+    }
+  ],
+  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "categoryNo": 7,
+  "basePath": "packs/",
+  "generatedBy": "tools/superapp-ingest",
+  "roundCount": 53,
+  "bundleVersion": "2.3.0",
+  "cdnProfile": "gzip"
+}
