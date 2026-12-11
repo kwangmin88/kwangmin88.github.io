@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-12-12T05:01:33+09:00",
+  "bundleVersion": "2.3.0",
+  "packsRoot": "products/superapp-packs",
+  "stage": "products/superapp-cdn-stage",
+  "packCount": 739,
+  "questionCount": 61410,
+  "jsonTotalBytes": 3171692518,
+  "jsonTotalMB": 3171.7,
+  "gzipTotalBytes": 314842490,
+  "gzipTotalMB": 314.8,
+  "gzipRatio": 0.0993,
+  "plainStagedBytes": 64282409,
+  "plainStagedMB": 64.3,
+  "plainStagedPacks": [
+    "02-oa실무인기3종-cbt",
+    "02-ttalki-jp-itpassport-fe",
+    "05-인기생활창업3종-cbt",
+    "24-딸기-드론조종자-경비지도사",
+    "aws-pro-specialty-master",
+    "complitpass",
+    "comptia-adv-cyber-pro",
+    "databricks-ai-eng-pro",
+    "enterprise-saas-pro",
+    "fr-de-cert-master",
+    "global-cybersec-pro",
+    "gongin-2026",
+    "jutaek-2026",
+    "kr-driving-2026",
+    "krmulryu-dis-2026",
+    "nomusa-2026",
+    "otr-slp-2026",
+    "psych-app-2026",
+    "railsafetymgrpass",
+    "semusa-2026",
+    "us-lactation-ibclc-pro",
+    "welfare1pass"
+  ],
+  "deployTotalBytes": 379124899,
+  "deployTotalMB": 379.1,
+  "githubPagesLimitBytes": 1000000000,
+  "fitsJson": false,
+  "fitsGzip": true,
+  "headroomBytesGB": 620.9,
+  "perCategory": {
+    "01_자격의정석": {
+      "packs": 484,
+      "jsonMB": 2126.6,
+      "gzipMB": 213.2
+    },
+    "02_공시의정석": {
+      "packs": 23,
+      "jsonMB": 40.3,
+      "gzipMB": 3.7
+    },
+    "03_수능논술의정석": {
+      "packs": 21,
+      "jsonMB": 49.8,
+      "gzipMB": 4.2
+    },
+    "04_CertAtlas_US": {
+      "packs": 77,
+      "jsonMB": 492.3,
+      "gzipMB": 48.8
+    },
+    "05_ExamPass_Asia": {
+      "packs": 29,
+      "jsonMB": 117.8,
+      "gzipMB": 11.6
+    },
+    "06_EuroCert_Master": {
+      "packs": 36,
+      "jsonMB": 112.9,
+      "gzipMB": 9.6
+    },
+    "07_GlobalPass": {
+      "packs": 20,
+      "jsonMB": 69.8,
+      "gzipMB": 8.3
+    },
+    "08_TechCert_Pro": {
+      "packs": 28,
+      "jsonMB": 118.9,
+      "gzipMB": 11.0
+    },
+    "09_LinguaPass_Global": {
+      "packs": 21,
+      "jsonMB": 43.1,
+      "gzipMB": 4.5
+    }
+  },
+  "uncompressedLimitIEC": 1073741824
+}
