@@ -1,0 +1,3037 @@
+{
+  "schemaVersion": "1.0.0",
+  "manifestType": "category_manifest",
+  "category": "02_공시의정석",
+  "displayName": "공시의 정석",
+  "designSystem": "SEED Design V3",
+  "accent": {
+    "main": "#1D4ED8",
+    "dark": "#1E40AF",
+    "soft": "#DBE6FE",
+    "tint": "#F2F6FF",
+    "onAccent": "#FFFFFF"
+  },
+  "packCount": 23,
+  "questionCount": 41622,
+  "subjectCount": 158,
+  "packs": [
+    {
+      "appSlug": "psatpass",
+      "appId": "psatpass",
+      "packageId": "kr.workinvision.psatpass",
+      "title": "PSAT 공직적격성평가 마스터",
+      "subtitle": "언어논리·자료해석·상황판단 + 헌법, 심화 145문항·기본 75문항 구성 2,100문항",
+      "tagline": "PSAT 심화·기본 4과목 5지선다 2,100문항 · 문항배점(3.5/2.5/1.5·5/4/3) 재현 모의고사",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "psat_deep",
+          "name": "PSAT 심화",
+          "short": null,
+          "org": "인사혁신처",
+          "subjectCount": 4,
+          "minutes": 295,
+          "pass": null
+        },
+        {
+          "key": "psat_basic",
+          "name": "PSAT 기본",
+          "short": null,
+          "org": "인사혁신처",
+          "subjectCount": 3,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "PSAT 심화",
+        "PSAT 기본"
+      ],
+      "subjects": [
+        {
+          "key": "psat_deep:언어논리",
+          "exam": "psat_deep",
+          "name": "언어논리",
+          "short": "언어논리",
+          "no": 1,
+          "q": 40
+        },
+        {
+          "key": "psat_deep:자료해석",
+          "exam": "psat_deep",
+          "name": "자료해석",
+          "short": "자료해석",
+          "no": 2,
+          "q": 40
+        },
+        {
+          "key": "psat_deep:상황판단",
+          "exam": "psat_deep",
+          "name": "상황판단",
+          "short": "상황판단",
+          "no": 3,
+          "q": 40
+        },
+        {
+          "key": "psat_deep:헌법",
+          "exam": "psat_deep",
+          "name": "헌법",
+          "short": "헌법",
+          "no": 4,
+          "q": 25
+        },
+        {
+          "key": "psat_basic:언어논리",
+          "exam": "psat_basic",
+          "name": "언어논리",
+          "short": "언어논리",
+          "no": 1,
+          "q": 25
+        },
+        {
+          "key": "psat_basic:자료해석",
+          "exam": "psat_basic",
+          "name": "자료해석",
+          "short": "자료해석",
+          "no": 2,
+          "q": 25
+        },
+        {
+          "key": "psat_basic:상황판단",
+          "exam": "psat_basic",
+          "name": "상황판단",
+          "short": "상황판단",
+          "no": 3,
+          "q": 25
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2027
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/psatpass_pack.json.gz",
+      "bytes": 298543,
+      "sha256": "dc5305b2128cdc364837f204d1cfa69f86c95d9d174dcb8db3986d734e577c71",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T05:27:24+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming13_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "psatpass_pack.json",
+        "sha256": "dc5305b2128cdc364837f204d1cfa69f86c95d9d174dcb8db3986d734e577c71",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3181977,
+      "sha256Gz": "e711f0b61fc6905e66f659b53ae5421290e38700661b1fdda8599cc697f06917"
+    },
+    {
+      "appSlug": "app1-police",
+      "appId": "app1-police",
+      "packageId": "kr.workinvision.superapp.app1police",
+      "title": "경찰공무원 채용시험(순경·경위)",
+      "subtitle": "헌법 · 형사법 · 경찰학",
+      "tagline": "공시의 정석 · 94문항 통합 팩",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "경찰공무원 채용시험(순경·경위)",
+          "short": "경찰",
+          "org": "경찰청",
+          "subjectCount": 3,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "경찰공무원 채용시험(순경·경위)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:헌법",
+          "exam": "ex1",
+          "name": "헌법",
+          "short": "헌법",
+          "no": 1,
+          "q": 29
+        },
+        {
+          "key": "ex1:형사법",
+          "exam": "ex1",
+          "name": "형사법",
+          "short": "형사법",
+          "no": 2,
+          "q": 35
+        },
+        {
+          "key": "ex1:경찰학",
+          "exam": "ex1",
+          "name": "경찰학",
+          "short": "경찰학",
+          "no": 3,
+          "q": 30
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 94,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 24,
+        "2": 23,
+        "3": 23,
+        "4": 23
+      },
+      "file": "packs/app1-police_pack.json.gz",
+      "bytes": 16077,
+      "sha256": "d97ea9ed5f8cf3db51db77367ef58cdb4f49982afa38db0917170fad0f82f7b4",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:17+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "app1-police_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 72718,
+      "sha256Gz": "f34cc8686b00b0704e022cabe80f7d528cb50de05055ec5ec2aeac012dbd623b"
+    },
+    {
+      "appSlug": "ncs-json",
+      "appId": "ncs-json",
+      "packageId": "kr.workinvision.superapp.ncsjson",
+      "title": "공기업 NCS 직업기초능력평가",
+      "subtitle": "의사소통능력 · 수리능력 · 문제해결능력",
+      "tagline": "공시의 정석 · 2,037문항 통합 팩",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "공기업 NCS 직업기초능력평가",
+          "short": "NCS",
+          "org": "한국산업인력공단",
+          "subjectCount": 10,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "공기업 NCS 직업기초능력평가"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:의사소통능력",
+          "exam": "ex1",
+          "name": "의사소통능력",
+          "short": "의사소통능력",
+          "no": 1,
+          "q": 215
+        },
+        {
+          "key": "ex1:수리능력",
+          "exam": "ex1",
+          "name": "수리능력",
+          "short": "수리능력",
+          "no": 2,
+          "q": 215
+        },
+        {
+          "key": "ex1:문제해결능력",
+          "exam": "ex1",
+          "name": "문제해결능력",
+          "short": "문제해결능력",
+          "no": 3,
+          "q": 215
+        },
+        {
+          "key": "ex1:자기개발능력",
+          "exam": "ex1",
+          "name": "자기개발능력",
+          "short": "자기개발능력",
+          "no": 4,
+          "q": 201
+        },
+        {
+          "key": "ex1:자원관리능력",
+          "exam": "ex1",
+          "name": "자원관리능력",
+          "short": "자원관리능력",
+          "no": 5,
+          "q": 204
+        },
+        {
+          "key": "ex1:대인관계능력",
+          "exam": "ex1",
+          "name": "대인관계능력",
+          "short": "대인관계능력",
+          "no": 6,
+          "q": 189
+        },
+        {
+          "key": "ex1:정보능력",
+          "exam": "ex1",
+          "name": "정보능력",
+          "short": "정보능력",
+          "no": 7,
+          "q": 203
+        },
+        {
+          "key": "ex1:기술능력",
+          "exam": "ex1",
+          "name": "기술능력",
+          "short": "기술능력",
+          "no": 8,
+          "q": 210
+        },
+        {
+          "key": "ex1:조직이해능력",
+          "exam": "ex1",
+          "name": "조직이해능력",
+          "short": "조직이해능력",
+          "no": 9,
+          "q": 197
+        },
+        {
+          "key": "ex1:직업윤리",
+          "exam": "ex1",
+          "name": "직업윤리",
+          "short": "직업윤리",
+          "no": 10,
+          "q": 188
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 2037,
+      "choiceCount": 4,
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "roundCount": 60,
+      "answerDistribution": {
+        "1": 506,
+        "2": 483,
+        "3": 505,
+        "4": 543
+      },
+      "file": "packs/ncs-json_pack.json.gz",
+      "bytes": 297452,
+      "sha256": "12e2b9cc9d50b66f7f84883e1743266a1566048910803ecf5db9591ec8e90454",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:17+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "ncs-json_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2555959,
+      "sha256Gz": "7a6b742c44a97dddb790d50f249071d31df3ea38b9e9c40cbb2425a0780fb032"
+    },
+    {
+      "appSlug": "gongsi-seed",
+      "appId": "gongsi-seed",
+      "packageId": "kr.workinvision.superapp.gongsiseed",
+      "title": "공시 마스터팩(시드)",
+      "subtitle": "공무원·공기업 핵심 유형",
+      "tagline": "공시의 정석 · 시드(데모) 팩",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "Gongsi Seed",
+          "short": "gongsi seed",
+          "org": "",
+          "subjectCount": 3,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "Gongsi Seed"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:국어",
+          "exam": "ex1",
+          "name": "국어",
+          "short": "국어",
+          "no": 1,
+          "q": 8
+        },
+        {
+          "key": "ex1:행정법총론",
+          "exam": "ex1",
+          "name": "행정법총론",
+          "short": "행정법총론",
+          "no": 2,
+          "q": 8
+        },
+        {
+          "key": "ex1:행정학개론",
+          "exam": "ex1",
+          "name": "행정학개론",
+          "short": "행정학개론",
+          "no": 3,
+          "q": 8
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 24,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 6,
+        "2": 6,
+        "3": 6,
+        "4": 6
+      },
+      "file": "packs/gongsi-seed_pack.json.gz",
+      "bytes": 6054,
+      "sha256": "cdbf3a01c95eeeaa695b841f1edfd7b7145ace69c6c924065d0fb406892e86b5",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:17+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "gongsi-seed_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 19381,
+      "sha256Gz": "d8946121d0dc7adba5ca1ed0ec75e28bde2dd6ee5382e08db13bdd750cd98c09"
+    },
+    {
+      "appSlug": "gongsi-5grade-diplomacy-2026",
+      "appId": "gongsi-5grade-diplomacy-2026",
+      "packageId": "kr.workinvision.gongsi5gradediplomacy2026",
+      "title": "공시의 정석 · 5급 공채·외교관후보자·입법고시 마스터",
+      "subtitle": "5급 헌법·경제학·행정법·행정학·국제정치학·국제법·외교사 2,201제",
+      "tagline": "5급·입법고시·외교관후보자 4과목 2,201문항 · 계산문항 Python 독립 검산",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "5급 공채·입법고시·외교관후보자 1차",
+          "short": "5급 1차",
+          "org": "인사혁신처·국회사무처·외교부",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "5급 공채·입법고시 2차",
+          "short": "5급 2차",
+          "org": "인사혁신처·국회사무처",
+          "subjectCount": 2,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "외교관후보자 2차",
+          "short": "외교관 2차",
+          "org": "외교부·국립외교원",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "5급 공채·입법고시·외교관후보자 1차",
+        "5급 공채·입법고시 2차",
+        "외교관후보자 2차"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:5급 헌법(핵심판례·조문)",
+          "exam": "ex1",
+          "name": "5급 헌법(핵심판례·조문)",
+          "short": "5급 헌법",
+          "no": 1,
+          "q": 585
+        },
+        {
+          "key": "ex2:거시·미시·국제경제학",
+          "exam": "ex2",
+          "name": "거시·미시·국제경제학",
+          "short": "거시·미시·국제경제학",
+          "no": 2,
+          "q": 512
+        },
+        {
+          "key": "ex2:행정법·행정학",
+          "exam": "ex2",
+          "name": "행정법·행정학",
+          "short": "행정법·행정학",
+          "no": 3,
+          "q": 541
+        },
+        {
+          "key": "ex3:국제정치학·국제법 및 외교사",
+          "exam": "ex3",
+          "name": "국제정치학·국제법 및 외교사",
+          "short": "국제정치학·국제법 및 외교사",
+          "no": 4,
+          "q": 563
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2201,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 551,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-5grade-diplomacy-2026_pack.json.gz",
+      "bytes": 144151,
+      "sha256": "442d758fdb2b495799c50401ad3bf6dbda1cf24bfa80e8287ce06fa8381c0f45",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T06:30:42+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming14_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-5grade-diplomacy-2026-pack.json",
+        "sha256": "442d758fdb2b495799c50401ad3bf6dbda1cf24bfa80e8287ce06fa8381c0f45",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1647708,
+      "sha256Gz": "f5437cfe554c4427a73cae09d65d34e9d3294490bbf42ebfa02f97ec607e1b4e"
+    },
+    {
+      "appSlug": "gongsi-audit-election-2026",
+      "appId": "gongsi-audit-election-2026",
+      "packageId": "com.workinvision.gongsiauditelection2026",
+      "title": "공시의 정석 · 감사직·선관위·지방자치 법령 마스터",
+      "subtitle": "공직선거법·감사원법·지방자치법·행정절차법 4과목 2,200제",
+      "tagline": "법령 조문·정족수·기간·벌칙까지 정리한 4과목 2,200문항",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "선거행정직 9급(선거관리위원회)",
+          "short": "선거행정직",
+          "org": "중앙선거관리위원회",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "감사직 9급(감사원·지방자치단체)",
+          "short": "감사직",
+          "org": "감사원",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "지방자치·지방행정직 9급",
+          "short": "지방자치직",
+          "org": "행정안전부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "행정직 9급·7급(행정법 각론)",
+          "short": "행정직",
+          "org": "인사혁신처",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "선거행정직 9급(선거관리위원회)",
+        "감사직 9급(감사원·지방자치단체)",
+        "지방자치·지방행정직 9급",
+        "행정직 9급·7급(행정법 각론)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:공직선거법·정당법·정치자금법",
+          "exam": "ex1",
+          "name": "공직선거법·정당법·정치자금법",
+          "short": "공직선거법",
+          "no": 1,
+          "q": 650
+        },
+        {
+          "key": "ex2:감사원법·감사론·정부회계·공공감사법",
+          "exam": "ex2",
+          "name": "감사원법·감사론·정부회계·공공감사법",
+          "short": "감사원법",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "ex3:지방자치법·지방공무원법·주민투표·주민소환법",
+          "exam": "ex3",
+          "name": "지방자치법·지방공무원법·주민투표·주민소환법",
+          "short": "지방자치법",
+          "no": 3,
+          "q": 500
+        },
+        {
+          "key": "ex4:행정기본법·행정절차법·정보공개법·부패방지·이해충돌방지법",
+          "exam": "ex4",
+          "name": "행정기본법·행정절차법·정보공개법·부패방지·이해충돌방지법",
+          "short": "행정기본법",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-audit-election-2026_pack.json.gz",
+      "bytes": 129380,
+      "sha256": "80606f6c84f9cf5e119a3100b77e2e20a3a64a71a5368b5ed7d74c586dc29dbe",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T12:52:36+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-audit-election-2026-pack.json",
+        "sha256": "80606f6c84f9cf5e119a3100b77e2e20a3a64a71a5368b5ed7d74c586dc29dbe",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1801029,
+      "sha256Gz": "7912e638b0eb8fcf96852013c175e68695a0d4bb024d6afb19a3187df7a16f52"
+    },
+    {
+      "appSlug": "gongsi-police-fire-promo-2026",
+      "appId": "gongsi-police-fire-promo-2026",
+      "packageId": "com.workinvision.gongsipolicefirepromo2026",
+      "title": "공시의 정석 · 경찰·소방 승진·간부후보 마스터",
+      "subtitle": "경찰실무종합·행정법·형법·형사소송법·범죄학·소방기본법·화재예방법·소방시설법·위험물·재난안전 2,200제",
+      "tagline": "경찰승진·경간부·소방승진·소방간부 4과목 2,200문항 · 현행 법령 조문 기반",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "경찰승진시험(경위→경감 등) 종합",
+          "short": "경찰승진 종합",
+          "org": "경찰청",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "경찰간부후보생 선발시험",
+          "short": "경찰간부후보",
+          "org": "경찰청",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "소방승진시험(소방위→소방경 등) 법규",
+          "short": "소방승진 법규",
+          "org": "소방청",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "소방간부후보생 선발시험",
+          "short": "소방간부후보",
+          "org": "소방청",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "경찰승진시험(경위→경감 등) 종합",
+        "경찰간부후보생 선발시험",
+        "소방승진시험(소방위→소방경 등) 법규",
+        "소방간부후보생 선발시험"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:경찰실무종합·행정법",
+          "exam": "ex1",
+          "name": "경찰실무종합·행정법",
+          "short": "경찰실무종합·행정법",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "ex2:형법·형사소송법·범죄학",
+          "exam": "ex2",
+          "name": "형법·형사소송법·범죄학",
+          "short": "형법·형소법·범죄학",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "ex3:소방기본법·화재예방법·소방시설법",
+          "exam": "ex3",
+          "name": "소방기본법·화재예방법·소방시설법",
+          "short": "소방관계법규",
+          "no": 3,
+          "q": 550
+        },
+        {
+          "key": "ex4:위험물·재난안전관리·현장지휘 실무",
+          "exam": "ex4",
+          "name": "위험물·재난안전관리·현장지휘 실무",
+          "short": "위험물·재난안전",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-police-fire-promo-2026_pack.json.gz",
+      "bytes": 170815,
+      "sha256": "9cf439f5a8f67e1dc8305f232a06f870035060766d35fb09a540329f8eea20f9",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T13:21:04+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-police-fire-promo-2026-pack.json",
+        "sha256": "9cf439f5a8f67e1dc8305f232a06f870035060766d35fb09a540329f8eea20f9",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2197065,
+      "sha256Gz": "5ad7c9cb72e6ecd1359b51ada307099ff758434cedc5e065a2591b005e035ef0"
+    },
+    {
+      "appSlug": "gongsi-postal-court-2026",
+      "appId": "gongsi-postal-court-2026",
+      "packageId": "kr.workinvision.gongsipostalcourt2026",
+      "title": "공시의 정석 · 계리직·법원직·국회직 마스터",
+      "subtitle": "우편·금융·컴퓨터일반·헌법·민법총칙·민사소송법 2,200제",
+      "tagline": "특수직렬 6과목 2,200문항 · 계산·조문·사례 해설",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "우정직(계리직) 9급",
+          "short": "계리직 9급",
+          "org": "우정사업본부",
+          "subjectCount": 3,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "법원직 9급 공개경쟁채용",
+          "short": "법원직 9급",
+          "org": "법원행정처",
+          "subjectCount": 3,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "국회직 8급·9급",
+          "short": "국회직 8·9급",
+          "org": "국회사무처",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "우정직(계리직) 9급",
+        "법원직 9급 공개경쟁채용",
+        "국회직 8급·9급"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:우편일반(상식·국내외우편)",
+          "exam": "ex1",
+          "name": "우편일반(상식·국내외우편)",
+          "short": "우편일반",
+          "no": 1,
+          "q": 367
+        },
+        {
+          "key": "ex1:금융일반(예금·보험)",
+          "exam": "ex1",
+          "name": "금융일반(예금·보험)",
+          "short": "금융일반",
+          "no": 2,
+          "q": 367
+        },
+        {
+          "key": "ex1:컴퓨터일반(자료구조·OS·DB·네트워크)",
+          "exam": "ex1",
+          "name": "컴퓨터일반(자료구조·OS·DB·네트워크)",
+          "short": "컴퓨터일반",
+          "no": 3,
+          "q": 367
+        },
+        {
+          "key": "ex2:헌법(기본권·통치구조)",
+          "exam": "ex2",
+          "name": "헌법(기본권·통치구조)",
+          "short": "헌법",
+          "no": 4,
+          "q": 367
+        },
+        {
+          "key": "ex3:헌법(기본권·통치구조)",
+          "exam": "ex3",
+          "name": "헌법(기본권·통치구조)",
+          "short": "헌법",
+          "no": 4,
+          "q": 367
+        },
+        {
+          "key": "ex2:민법총칙",
+          "exam": "ex2",
+          "name": "민법총칙",
+          "short": "민법총칙",
+          "no": 5,
+          "q": 366
+        },
+        {
+          "key": "ex2:민사소송법·형법기초",
+          "exam": "ex2",
+          "name": "민사소송법·형법기초",
+          "short": "민사소송법·형법기초",
+          "no": 6,
+          "q": 366
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-postal-court-2026_pack.json.gz",
+      "bytes": 130348,
+      "sha256": "81a19e0a5f3117adc093af26c783e0c60b4e5c7473b90ac4e4cf996dd19d9632",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:46:52+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming11",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-postal-court-2026-pack.json",
+        "sha256": "81a19e0a5f3117adc093af26c783e0c60b4e5c7473b90ac4e4cf996dd19d9632",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1573835,
+      "sha256Gz": "621033248a8c548443f8bb99559fcc053770cbc7737f070e43683e58ff93533f"
+    },
+    {
+      "appSlug": "gongsi-teacher-imyoung-2026",
+      "appId": "gongsi-teacher-imyoung-2026",
+      "packageId": "kr.workinvision.gongsiteacherimyoung2026",
+      "title": "공시의 정석 · 교원임용시험(교육학·유초중등) 마스터",
+      "subtitle": "교육학·초등 교육과정·유아교육개론·누리과정·발달심리·교과교육론·수업과 생활지도 2,200제",
+      "tagline": "유치원·초등·중등 교사 임용 5과목 2,200문항 · 2022 개정 교육과정·2019 개정 누리과정·상담·안전 해설",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "유치원 교사 임용 1차",
+          "short": "유치원 교사",
+          "org": "교육부·시·도교육청",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "초등 교사 임용 1차",
+          "short": "초등 교사",
+          "org": "교육부·시·도교육청",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "중등 교사 임용 1차",
+          "short": "중등 교사",
+          "org": "교육부·시·도교육청",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "유치원 교사 임용 1차",
+        "초등 교사 임용 1차",
+        "중등 교사 임용 1차"
+      ],
+      "subjects": [
+        {
+          "key": "ex3:교육학",
+          "exam": "ex3",
+          "name": "교육학",
+          "short": "교육학",
+          "no": 1,
+          "q": 560
+        },
+        {
+          "key": "ex2:초등 교육과정 및 교수학습론",
+          "exam": "ex2",
+          "name": "초등 교육과정 및 교수학습론",
+          "short": "초등 교육과정",
+          "no": 2,
+          "q": 460
+        },
+        {
+          "key": "ex1:유아교육개론 및 누리과정",
+          "exam": "ex1",
+          "name": "유아교육개론 및 누리과정",
+          "short": "유아교육개론",
+          "no": 3,
+          "q": 380
+        },
+        {
+          "key": "ex1:유아·아동 발달심리",
+          "exam": "ex1",
+          "name": "유아·아동 발달심리",
+          "short": "유아·아동 발달심리",
+          "no": 4,
+          "q": 340
+        },
+        {
+          "key": "ex3:중등 교과교육론 및 수업·생활지도",
+          "exam": "ex3",
+          "name": "중등 교과교육론 및 수업·생활지도",
+          "short": "중등 교과교육론",
+          "no": 5,
+          "q": 460
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-teacher-imyoung-2026_pack.json.gz",
+      "bytes": 170633,
+      "sha256": "164be5ba4e46e7c9790bc5338da9783a258165237ad9e86f152fb9efc170cf98",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T06:30:42+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming14_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-teacher-imyoung-2026-pack.json",
+        "sha256": "164be5ba4e46e7c9790bc5338da9783a258165237ad9e86f152fb9efc170cf98",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1817921,
+      "sha256Gz": "d173527b32e265c9a42dfb632780e4dd05bf60688eda8d70b8af9c4765b84cea"
+    },
+    {
+      "appSlug": "gongsi-edu-health-2026",
+      "appId": "gongsi-edu-health-2026",
+      "packageId": "kr.workinvision.gongsieduhealth2026",
+      "title": "공시의 정석 · 교육행정·사서·보건직 마스터",
+      "subtitle": "교육학·교육행정·행정법·자료조직·정보봉사·도서관경영·공중보건·보건행정·역학 2,200제",
+      "tagline": "교육행정·사서·보건직 3직렬 9과목 2,200문항 · 법령·기준·판례 해설",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "교육행정직 9급·7급",
+          "short": "교육행정직",
+          "org": "교육부·시·도교육청",
+          "subjectCount": 3,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "사서직 9급·7급",
+          "short": "사서직",
+          "org": "국립중앙도서관·공공도서관",
+          "subjectCount": 3,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "보건·의료기술직 9급·7급",
+          "short": "보건직",
+          "org": "보건복지부·보건소",
+          "subjectCount": 3,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "교육행정직 9급·7급",
+        "사서직 9급·7급",
+        "보건·의료기술직 9급·7급"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:교육학개론",
+          "exam": "ex1",
+          "name": "교육학개론",
+          "short": "교육학개론",
+          "no": 1,
+          "q": 260
+        },
+        {
+          "key": "ex1:교육행정·교육사회학",
+          "exam": "ex1",
+          "name": "교육행정·교육사회학",
+          "short": "교육행정·교육사회학",
+          "no": 2,
+          "q": 260
+        },
+        {
+          "key": "ex1:행정법총론(교육판례 중심)",
+          "exam": "ex1",
+          "name": "행정법총론(교육판례 중심)",
+          "short": "행정법총론",
+          "no": 3,
+          "q": 260
+        },
+        {
+          "key": "ex2:자료조직개론(목록·분류)",
+          "exam": "ex2",
+          "name": "자료조직개론(목록·분류)",
+          "short": "자료조직개론",
+          "no": 4,
+          "q": 240
+        },
+        {
+          "key": "ex2:정보봉사개론",
+          "exam": "ex2",
+          "name": "정보봉사개론",
+          "short": "정보봉사개론",
+          "no": 5,
+          "q": 240
+        },
+        {
+          "key": "ex2:도서관경영·디지털도서관",
+          "exam": "ex2",
+          "name": "도서관경영·디지털도서관",
+          "short": "도서관경영·디지털도서관",
+          "no": 6,
+          "q": 240
+        },
+        {
+          "key": "ex3:공중보건학",
+          "exam": "ex3",
+          "name": "공중보건학",
+          "short": "공중보건학",
+          "no": 7,
+          "q": 260
+        },
+        {
+          "key": "ex3:보건행정학",
+          "exam": "ex3",
+          "name": "보건행정학",
+          "short": "보건행정학",
+          "no": 8,
+          "q": 220
+        },
+        {
+          "key": "ex3:역학·감염병관리",
+          "exam": "ex3",
+          "name": "역학·감염병관리",
+          "short": "역학·감염병관리",
+          "no": 9,
+          "q": 220
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-edu-health-2026_pack.json.gz",
+      "bytes": 176935,
+      "sha256": "c5fbbfd7bc10f2cf73f369efcafbde1534cae4a4e5f8e2a75a49f2488e1372c1",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T05:27:08+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming13_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-edu-health-2026-pack.json",
+        "sha256": "c5fbbfd7bc10f2cf73f369efcafbde1534cae4a4e5f8e2a75a49f2488e1372c1",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1764797,
+      "sha256Gz": "8cfb2568052849c5ae630ec6ddedb59d4a607e9aa77331f05c0536c1b0984950"
+    },
+    {
+      "appSlug": "gongsi-correction-labor-2026",
+      "appId": "gongsi-correction-labor-2026",
+      "packageId": "kr.workinvision.gongsicorrectionlabor2026",
+      "title": "공시의 정석 · 교정·보호·고용노동·사회복지직",
+      "subtitle": "교정학·형사소송법·노동법·사회복지학·직업상담심리학 2,200제",
+      "tagline": "취약 직렬 5과목 2,200문항 · 조문·판례·사례 해설",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "교정직·보호직 9급·7급",
+          "short": "교정·보호직",
+          "org": "법무부",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "고용노동직 9급·7급",
+          "short": "고용노동직",
+          "org": "고용노동부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "사회복지직 9급",
+          "short": "사회복지직",
+          "org": "보건복지부·지방자치단체",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "교정직·보호직 9급·7급",
+        "고용노동직 9급·7급",
+        "사회복지직 9급"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:교정학개론",
+          "exam": "ex1",
+          "name": "교정학개론",
+          "short": "교정학",
+          "no": 1,
+          "q": 440
+        },
+        {
+          "key": "ex1:형사소송법개론",
+          "exam": "ex1",
+          "name": "형사소송법개론",
+          "short": "형사소송법",
+          "no": 2,
+          "q": 440
+        },
+        {
+          "key": "ex2:노동법개론",
+          "exam": "ex2",
+          "name": "노동법개론",
+          "short": "노동법",
+          "no": 3,
+          "q": 440
+        },
+        {
+          "key": "ex3:사회복지학개론",
+          "exam": "ex3",
+          "name": "사회복지학개론",
+          "short": "사회복지학",
+          "no": 4,
+          "q": 440
+        },
+        {
+          "key": "ex3:직업상담·심리학개론",
+          "exam": "ex3",
+          "name": "직업상담·심리학개론",
+          "short": "직업상담·심리학",
+          "no": 5,
+          "q": 440
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-correction-labor-2026_pack.json.gz",
+      "bytes": 133868,
+      "sha256": "187deeaa4d3e0851cacca76731ffc2f732b1c7cb37ce1fb81a5f32d0a02a6f40",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T17:04:56+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming12",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-correction-labor-2026-pack.json",
+        "sha256": "187deeaa4d3e0851cacca76731ffc2f732b1c7cb37ce1fb81a5f32d0a02a6f40",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1596415,
+      "sha256Gz": "a74d3b6a708f5fbb3316ddbac2047d9540ea855228e28d4e694354421725d553"
+    },
+    {
+      "appSlug": "gongsi-corrections-immig-2026",
+      "appId": "gongsi-corrections-immig-2026",
+      "packageId": "com.workinvision.gongsicorrectionsimmig2026",
+      "title": "공시의 정석 · 교정·보호·출입국·마약수사직 마스터",
+      "subtitle": "교정학개론·형집행법·형사정책·보호관찰·소년법·국제법개론·출입국관리법·국적법·마약류관리법 2,200제",
+      "tagline": "교정·보호·출입국·마약수사 4과목 2,200문항 · 현행 법령 조문·제도·사례 해설",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "교정직 7·9급 공개경쟁채용",
+          "short": "교정직",
+          "org": "법무부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "보호직 7·9급 공개경쟁채용",
+          "short": "보호직",
+          "org": "법무부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "출입국관리직·외무영사직 7·9급",
+          "short": "출입국·외무영사",
+          "org": "법무부·외교부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "마약수사직·출입국관리직 실무 법령",
+          "short": "마약수사·출입국 실무",
+          "org": "검찰청·법무부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "교정직 7·9급 공개경쟁채용",
+        "보호직 7·9급 공개경쟁채용",
+        "출입국관리직·외무영사직 7·9급",
+        "마약수사직·출입국관리직 실무 법령"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:교정학개론·형의 집행 및 수용자의 처우에 관한 법률",
+          "exam": "ex1",
+          "name": "교정학개론·형의 집행 및 수용자의 처우에 관한 법률",
+          "short": "교정학·형집행법",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "ex2:형사정책·보호관찰·소년법·전자장치부착법",
+          "exam": "ex2",
+          "name": "형사정책·보호관찰·소년법·전자장치부착법",
+          "short": "형사정책·보호관찰",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "ex3:국제법개론",
+          "exam": "ex3",
+          "name": "국제법개론",
+          "short": "국제법",
+          "no": 3,
+          "q": 550
+        },
+        {
+          "key": "ex4:출입국관리법·국적법·마약류관리법 실무",
+          "exam": "ex4",
+          "name": "출입국관리법·국적법·마약류관리법 실무",
+          "short": "출입국·국적·마약",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-corrections-immig-2026_pack.json.gz",
+      "bytes": 139621,
+      "sha256": "7661b8a7628aad0aa4accbd66f12636d37b46c8212a1065fbd2c2f4459f9c857",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T18:45:03+09:00",
+      "source": {
+        "folder": "local:downloads/incoming_v22",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-corrections-immig-2026-pack.json",
+        "sha256": "7661b8a7628aad0aa4accbd66f12636d37b46c8212a1065fbd2c2f4459f9c857",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1733541,
+      "sha256Gz": "5ce73fbd98074a5bdfdd59ebd7ac94a07986f72c6409c7d4369ea132ed5a53d4"
+    },
+    {
+      "appSlug": "gongsi-9grade-common-2026",
+      "appId": "gongsi-9grade-common-2026",
+      "packageId": "kr.workinvision.gongsi9grade2026",
+      "title": "공시의 정석 · 국가·지방직 9·7급 공통·행정",
+      "subtitle": "국어·영어·한국사·행정법총론·행정학개론 2,200제",
+      "tagline": "9급·7급 공통 5과목 · 2,200문항 · 실전형 해설",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "국가직 9급 공개경쟁채용",
+          "short": "국가직 9급",
+          "org": "인사혁신처",
+          "subjectCount": 5,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "지방직 9급 공개경쟁채용",
+          "short": "지방직 9급",
+          "org": "지방자치인재개발원",
+          "subjectCount": 5,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "국가·지방직 7급",
+          "short": "7급",
+          "org": "인사혁신처·지방자치인재개발원",
+          "subjectCount": 5,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "국가직 9급 공개경쟁채용",
+        "지방직 9급 공개경쟁채용",
+        "국가·지방직 7급"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:공무원 국어(어문규정·비문학·문학)",
+          "exam": "ex1",
+          "name": "공무원 국어(어문규정·비문학·문학)",
+          "short": "국어",
+          "no": 1,
+          "q": 440
+        },
+        {
+          "key": "ex1:공무원 영어(문법·어휘·독해)",
+          "exam": "ex1",
+          "name": "공무원 영어(문법·어휘·독해)",
+          "short": "영어",
+          "no": 2,
+          "q": 440
+        },
+        {
+          "key": "ex1:한국사(전근대·근현대)",
+          "exam": "ex1",
+          "name": "한국사(전근대·근현대)",
+          "short": "한국사",
+          "no": 3,
+          "q": 440
+        },
+        {
+          "key": "ex1:행정법총론",
+          "exam": "ex1",
+          "name": "행정법총론",
+          "short": "행정법",
+          "no": 4,
+          "q": 440
+        },
+        {
+          "key": "ex1:행정학개론",
+          "exam": "ex1",
+          "name": "행정학개론",
+          "short": "행정학",
+          "no": 5,
+          "q": 440
+        },
+        {
+          "key": "ex2:공무원 국어(어문규정·비문학·문학)",
+          "exam": "ex2",
+          "name": "공무원 국어(어문규정·비문학·문학)",
+          "short": "국어",
+          "no": 1,
+          "q": 440
+        },
+        {
+          "key": "ex2:공무원 영어(문법·어휘·독해)",
+          "exam": "ex2",
+          "name": "공무원 영어(문법·어휘·독해)",
+          "short": "영어",
+          "no": 2,
+          "q": 440
+        },
+        {
+          "key": "ex2:한국사(전근대·근현대)",
+          "exam": "ex2",
+          "name": "한국사(전근대·근현대)",
+          "short": "한국사",
+          "no": 3,
+          "q": 440
+        },
+        {
+          "key": "ex2:행정법총론",
+          "exam": "ex2",
+          "name": "행정법총론",
+          "short": "행정법",
+          "no": 4,
+          "q": 440
+        },
+        {
+          "key": "ex2:행정학개론",
+          "exam": "ex2",
+          "name": "행정학개론",
+          "short": "행정학",
+          "no": 5,
+          "q": 440
+        },
+        {
+          "key": "ex3:공무원 국어(어문규정·비문학·문학)",
+          "exam": "ex3",
+          "name": "공무원 국어(어문규정·비문학·문학)",
+          "short": "국어",
+          "no": 1,
+          "q": 440
+        },
+        {
+          "key": "ex3:공무원 영어(문법·어휘·독해)",
+          "exam": "ex3",
+          "name": "공무원 영어(문법·어휘·독해)",
+          "short": "영어",
+          "no": 2,
+          "q": 440
+        },
+        {
+          "key": "ex3:한국사(전근대·근현대)",
+          "exam": "ex3",
+          "name": "한국사(전근대·근현대)",
+          "short": "한국사",
+          "no": 3,
+          "q": 440
+        },
+        {
+          "key": "ex3:행정법총론",
+          "exam": "ex3",
+          "name": "행정법총론",
+          "short": "행정법",
+          "no": 4,
+          "q": 440
+        },
+        {
+          "key": "ex3:행정학개론",
+          "exam": "ex3",
+          "name": "행정학개론",
+          "short": "행정학",
+          "no": 5,
+          "q": 440
+        }
+      ],
+      "subjectCount": 15,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-9grade-common-2026_pack.json.gz",
+      "bytes": 163682,
+      "sha256": "fde2f9687027f81bce74289e9db935071362f176529ebb099e30e2a28938c57b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:46:51+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming11",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-9grade-common-2026-pack.json",
+        "sha256": "fde2f9687027f81bce74289e9db935071362f176529ebb099e30e2a28938c57b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1614293,
+      "sha256Gz": "73d941b4df56b0cc8259d70edc32a92906db2cba81b169e94f4ed2e5c0cf882a"
+    },
+    {
+      "appSlug": "gongsi-military-officer-2026",
+      "appId": "gongsi-military-officer-2026",
+      "packageId": "com.workinvision.gongsimilitaryofficer2026",
+      "title": "공시의 정석 · 군무원·장교·부사관 간부선발 마스터",
+      "subtitle": "군무원 7·9급 행정법·군사법·국방관계법령·행정학·경영학·군수관리론·국어·공문서·간부선발 지적능력·상황판단 2,200제",
+      "tagline": "군무원 7·9급 공채 3과목 + 학사장교·부사관 간부선발 1과목 2,200문항 · 현행 법령 조문 기반",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "군무원 7·9급 공개경쟁채용 필기",
+          "short": "군무원 7·9급",
+          "org": "국방부·인사혁신처",
+          "subjectCount": 3,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "학사장교·부사관 간부선발 필기",
+          "short": "간부선발",
+          "org": "각 군 본부",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "군무원 7·9급 공개경쟁채용 필기",
+        "학사장교·부사관 간부선발 필기"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:군무원 행정법·군사법·국방관계법령",
+          "exam": "ex1",
+          "name": "군무원 행정법·군사법·국방관계법령",
+          "short": "행정법·군사법",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "ex1:군무원 행정학·경영학·군수관리론",
+          "exam": "ex1",
+          "name": "군무원 행정학·경영학·군수관리론",
+          "short": "행정학·경영학·군수",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "ex1:군무원 국어·국방어문규정·공문서 실무",
+          "exam": "ex1",
+          "name": "군무원 국어·국방어문규정·공문서 실무",
+          "short": "국어·공문서",
+          "no": 3,
+          "q": 550
+        },
+        {
+          "key": "ex2:장교·부사관 간부선발 지적능력·상황판단",
+          "exam": "ex2",
+          "name": "장교·부사관 간부선발 지적능력·상황판단",
+          "short": "지적능력·상황판단",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-military-officer-2026_pack.json.gz",
+      "bytes": 174167,
+      "sha256": "e87ba687732e79be38340187330a136c00115d88faabff7368cf26e5583b5c12",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T14:29:03+09:00",
+      "source": {
+        "folder": "local:downloads/incoming20_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-military-officer-2026-pack.json",
+        "sha256": "e87ba687732e79be38340187330a136c00115d88faabff7368cf26e5583b5c12",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2024237,
+      "sha256Gz": "d5bb65df53c6b325bd75e336c895cff4fe3dfa02949b0fe82a9a8c7f1c273b15"
+    },
+    {
+      "appSlug": "gongsi-tech-civil-2026",
+      "appId": "gongsi-tech-civil-2026",
+      "packageId": "kr.workinvision.gongsitechcivil2026",
+      "title": "공시의 정석 · 기술직(전산·토목·건축·전기) 마스터",
+      "subtitle": "컴퓨터일반·정보보호론·응용역학·토목설계·건축계획·건축구조·전기이론·통신이론 2,200제",
+      "tagline": "기술직 8과목 2,200문항 · 계산·수치 문제 Python 독립 검산",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "국가직·지방직 전산직 9급",
+          "short": "전산직 9급",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "국가직·지방직 토목직 9급",
+          "short": "토목직 9급",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "국가직·지방직 건축직 9급",
+          "short": "건축직 9급",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "국가직·지방직 전기·통신직 9급",
+          "short": "전기·통신직 9급",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "국가직·지방직 전산직 9급",
+        "국가직·지방직 토목직 9급",
+        "국가직·지방직 건축직 9급",
+        "국가직·지방직 전기·통신직 9급"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:컴퓨터일반",
+          "exam": "ex1",
+          "name": "컴퓨터일반",
+          "short": "컴퓨터일반",
+          "no": 1,
+          "q": 275
+        },
+        {
+          "key": "ex1:정보보호론",
+          "exam": "ex1",
+          "name": "정보보호론",
+          "short": "정보보호론",
+          "no": 2,
+          "q": 275
+        },
+        {
+          "key": "ex2:응용역학(공시 기출형)",
+          "exam": "ex2",
+          "name": "응용역학(공시 기출형)",
+          "short": "응용역학",
+          "no": 3,
+          "q": 275
+        },
+        {
+          "key": "ex2:토목설계(철근콘크리트·강구조)",
+          "exam": "ex2",
+          "name": "토목설계(철근콘크리트·강구조)",
+          "short": "토목설계",
+          "no": 4,
+          "q": 275
+        },
+        {
+          "key": "ex3:건축계획",
+          "exam": "ex3",
+          "name": "건축계획",
+          "short": "건축계획",
+          "no": 5,
+          "q": 275
+        },
+        {
+          "key": "ex3:건축구조",
+          "exam": "ex3",
+          "name": "건축구조",
+          "short": "건축구조",
+          "no": 6,
+          "q": 275
+        },
+        {
+          "key": "ex4:전기이론·전기기기(공시형)",
+          "exam": "ex4",
+          "name": "전기이론·전기기기(공시형)",
+          "short": "전기이론·전기기기",
+          "no": 7,
+          "q": 275
+        },
+        {
+          "key": "ex4:통신이론·전자공학개론",
+          "exam": "ex4",
+          "name": "통신이론·전자공학개론",
+          "short": "통신이론·전자공학개론",
+          "no": 8,
+          "q": 275
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-tech-civil-2026_pack.json.gz",
+      "bytes": 136942,
+      "sha256": "bbc677a20386f6bbf2af823fa756445a32dde41510d93199b303c61f8dff7a75",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T05:27:08+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming13_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-tech-civil-2026-pack.json",
+        "sha256": "bbc677a20386f6bbf2af823fa756445a32dde41510d93199b303c61f8dff7a75",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1437583,
+      "sha256Gz": "508bb2003c982f5f3358ea06fcce229283152da90cd8eda6e67397b71f7d52a7"
+    },
+    {
+      "appSlug": "gongsi-tax-customs-acct-2026",
+      "appId": "gongsi-tax-customs-acct-2026",
+      "packageId": "com.workinvision.gongsitaxcustomsacct2026",
+      "title": "공시의 정석 · 세무·관세·회계·통계직 전문과목 마스터",
+      "subtitle": "세법개론·회계학·관세법개론·통계학 2,200제",
+      "tagline": "세무직·관세직·회계직·통계직 4과목 2,200문항 · 현행 법령·K-IFRS·국가회계기준 해설",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "세무직 9급·7급",
+          "short": "세무직",
+          "org": "국세청",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "관세직 9급·7급",
+          "short": "관세직",
+          "org": "관세청",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "회계직 9급·7급",
+          "short": "회계직",
+          "org": "기획재정부·감사원 등",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "통계직 9급·7급",
+          "short": "통계직",
+          "org": "통계청",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "세무직 9급·7급",
+        "관세직 9급·7급",
+        "회계직 9급·7급",
+        "통계직 9급·7급"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:세법개론(국세기본법·국세징수법·소득세·법인세·부가가치세)",
+          "exam": "ex1",
+          "name": "세법개론(국세기본법·국세징수법·소득세·법인세·부가가치세)",
+          "short": "세법개론",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "ex3:회계학(재무회계·원가관리회계·국가및지방정부회계)",
+          "exam": "ex3",
+          "name": "회계학(재무회계·원가관리회계·국가및지방정부회계)",
+          "short": "회계학",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "ex2:관세법개론(관세법·수출입통관·품목분류·FTA특례)",
+          "exam": "ex2",
+          "name": "관세법개론(관세법·수출입통관·품목분류·FTA특례)",
+          "short": "관세법개론",
+          "no": 3,
+          "q": 550
+        },
+        {
+          "key": "ex4:통계학(확률분포·추정·가설검정·회귀·조사방법론)",
+          "exam": "ex4",
+          "name": "통계학(확률분포·추정·가설검정·회귀·조사방법론)",
+          "short": "통계학",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-tax-customs-acct-2026_pack.json.gz",
+      "bytes": 159443,
+      "sha256": "7d489ba1bfe66f0e897751a46be88f70a769c65d55c46f99c89f8ebd21897624",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T15:11:59+09:00",
+      "source": {
+        "folder": "local:downloads/incoming21_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-tax-customs-acct-2026-pack.json",
+        "sha256": "7d489ba1bfe66f0e897751a46be88f70a769c65d55c46f99c89f8ebd21897624",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1908545,
+      "sha256Gz": "c301c4a4a33246249ea9d45ac3b1d9b0b7fb4e0cd3982b74a04fef52e30a640a"
+    },
+    {
+      "appSlug": "gongsi-tax-customs-2026",
+      "appId": "gongsi-tax-customs-2026",
+      "packageId": "kr.workinvision.gongsitax2026",
+      "title": "공시의 정석 · 세무·관세·회계직 마스터",
+      "subtitle": "세법개론·회계학·관세법·경제학·상법 2,200제",
+      "tagline": "국가직 세무·관세·회계직 5과목 2,200문항 · 조문·기준·계산 해설",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "세무직 9급·7급",
+          "short": "세무직",
+          "org": "국세청",
+          "subjectCount": 3,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "관세직 9급·7급",
+          "short": "관세직",
+          "org": "관세청",
+          "subjectCount": 3,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "회계·감사직 7급",
+          "short": "회계·감사직",
+          "org": "감사원·국회 등",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "세무직 9급·7급",
+        "관세직 9급·7급",
+        "회계·감사직 7급"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:세법개론(국세기본법·소득·법인·부가가치세)",
+          "exam": "ex1",
+          "name": "세법개론(국세기본법·소득·법인·부가가치세)",
+          "short": "세법개론",
+          "no": 1,
+          "q": 440
+        },
+        {
+          "key": "ex3:재무·원가회계학",
+          "exam": "ex3",
+          "name": "재무·원가회계학",
+          "short": "재무·원가회계학",
+          "no": 2,
+          "q": 440
+        },
+        {
+          "key": "ex1:재무·원가회계학",
+          "exam": "ex1",
+          "name": "재무·원가회계학",
+          "short": "재무·원가회계학",
+          "no": 2,
+          "q": 440
+        },
+        {
+          "key": "ex2:관세법개론",
+          "exam": "ex2",
+          "name": "관세법개론",
+          "short": "관세법개론",
+          "no": 3,
+          "q": 440
+        },
+        {
+          "key": "ex2:경제학",
+          "exam": "ex2",
+          "name": "경제학",
+          "short": "경제학",
+          "no": 4,
+          "q": 440
+        },
+        {
+          "key": "ex3:경제학",
+          "exam": "ex3",
+          "name": "경제학",
+          "short": "경제학",
+          "no": 4,
+          "q": 440
+        },
+        {
+          "key": "ex1:상법(회사·어음수표)",
+          "exam": "ex1",
+          "name": "상법(회사·어음수표)",
+          "short": "상법",
+          "no": 5,
+          "q": 440
+        },
+        {
+          "key": "ex2:상법(회사·어음수표)",
+          "exam": "ex2",
+          "name": "상법(회사·어음수표)",
+          "short": "상법",
+          "no": 5,
+          "q": 440
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-tax-customs-2026_pack.json.gz",
+      "bytes": 134486,
+      "sha256": "4898fd181293752b8987d7e83674562d50f75a74c8051b8a4b47874c7bc91f85",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T17:04:56+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming12",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-tax-customs-2026-pack.json",
+        "sha256": "4898fd181293752b8987d7e83674562d50f75a74c8051b8a4b47874c7bc91f85",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1750202,
+      "sha256Gz": "310f555b5592b0b47ed7d5c890407416f977f2d8c877eac1199faeaf8eb3d4f9"
+    },
+    {
+      "appSlug": "gongsi-diplomacy-immigration-2026",
+      "appId": "gongsi-diplomacy-immigration-2026",
+      "packageId": "com.workinvision.gongsidiplomacyimmigration2026",
+      "title": "공시의 정석 · 외무영사·출입국·마약·철도경찰 마스터",
+      "subtitle": "국제법·국제정치학·출입국관리법·국적법·난민법·형사법·특화 법령 2,200제",
+      "tagline": "외무영사·출입국·마약수사·철도경찰 4과목 2,200문항 · 조문·판례·사례 해설",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "외무영사직 7·9급 공개경쟁채용",
+          "short": "외무영사직",
+          "org": "외교부·인사혁신처",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "출입국관리직 9급 공개경쟁채용",
+          "short": "출입국관리직",
+          "org": "법무부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "마약수사직·철도경찰직 공개경쟁채용(형사법)",
+          "short": "마약수사·철도경찰",
+          "org": "검찰청·국토교통부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "마약수사직·철도경찰직 특화 법령·실무",
+          "short": "특화 법령·실무",
+          "org": "검찰청·국토교통부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "외무영사직 7·9급 공개경쟁채용",
+        "출입국관리직 9급 공개경쟁채용",
+        "마약수사직·철도경찰직 공개경쟁채용(형사법)",
+        "마약수사직·철도경찰직 특화 법령·실무"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:외무영사직 핵심(국제법·국제정치학)",
+          "exam": "ex1",
+          "name": "외무영사직 핵심(국제법·국제정치학)",
+          "short": "외무영사",
+          "no": 1,
+          "q": 700
+        },
+        {
+          "key": "ex2:출입국관리직 핵심(출입국관리법·국적법·난민법)",
+          "exam": "ex2",
+          "name": "출입국관리직 핵심(출입국관리법·국적법·난민법)",
+          "short": "출입국관리",
+          "no": 2,
+          "q": 600
+        },
+        {
+          "key": "ex3:마약수사·철도경찰직 형사법(형법·형사소송법)",
+          "exam": "ex3",
+          "name": "마약수사·철도경찰직 형사법(형법·형사소송법)",
+          "short": "형사법",
+          "no": 3,
+          "q": 500
+        },
+        {
+          "key": "ex4:직렬 특화 법령·실무(마약류관리법·철도안전법·사법경찰직무법)",
+          "exam": "ex4",
+          "name": "직렬 특화 법령·실무(마약류관리법·철도안전법·사법경찰직무법)",
+          "short": "특화 법령·실무",
+          "no": 4,
+          "q": 400
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-diplomacy-immigration-2026_pack.json.gz",
+      "bytes": 163656,
+      "sha256": "e8ff7c1022b3dcdaf7bfef0a8b625ed4fab373eeb6faf4bc8a7195ab5b6bd18b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:29+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-diplomacy-immigration-2026-pack.json",
+        "sha256": "e8ff7c1022b3dcdaf7bfef0a8b625ed4fab373eeb6faf4bc8a7195ab5b6bd18b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1903335,
+      "sha256Gz": "08b4493b34170cfeb2a0dc77e8c3aa730e8c9966fbbe31ede995174c728f81fb"
+    },
+    {
+      "appSlug": "gongsi-coastguard-driver-2026",
+      "appId": "gongsi-coastguard-driver-2026",
+      "packageId": "com.workinvision.gongsicoastguarddriver2026",
+      "title": "공시의 정석 · 해양경찰·운전직·방호직 마스터",
+      "subtitle": "해양경찰학·해사법규·자동차구조원리·청원경찰·경비업 2,200제",
+      "tagline": "해양·운전·방호 4과목 2,200문항 · 법령·계산·사례 해설",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "해양경찰 공무원 채용시험",
+          "short": "해양경찰",
+          "org": "해양경찰청",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "운전직 공무원 9급 공개경쟁채용",
+          "short": "운전직 9급",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "방호직 공무원·청원경찰 채용",
+          "short": "방호직·청원경찰",
+          "org": "국가기관·지방자치단체·청원주",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "해양경찰 공무원 채용시험",
+        "운전직 공무원 9급 공개경쟁채용",
+        "방호직 공무원·청원경찰 채용"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:해양경찰학개론",
+          "exam": "ex1",
+          "name": "해양경찰학개론",
+          "short": "해양경찰학개론",
+          "no": 1,
+          "q": 550
+        },
+        {
+          "key": "ex1:해사법규",
+          "exam": "ex1",
+          "name": "해사법규",
+          "short": "해사법규",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "ex2:운전직 핵심",
+          "exam": "ex2",
+          "name": "운전직 핵심",
+          "short": "운전직 핵심",
+          "no": 3,
+          "q": 550
+        },
+        {
+          "key": "ex3:방호직·청원경찰 핵심",
+          "exam": "ex3",
+          "name": "방호직·청원경찰 핵심",
+          "short": "방호직·청원경찰 핵심",
+          "no": 4,
+          "q": 550
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-coastguard-driver-2026_pack.json.gz",
+      "bytes": 164037,
+      "sha256": "50e1bbf4097908482ee28ca8e3b695285653f1a3c45118e5051da36a0fbc0d5e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:43+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-coastguard-driver-2026-pack.json",
+        "sha256": "50e1bbf4097908482ee28ca8e3b695285653f1a3c45118e5051da36a0fbc0d5e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1977235,
+      "sha256Gz": "2950d91554d7c7bb712fcdc2100e4947632bc2400cecca5897ba1bf34d515b63"
+    },
+    {
+      "appSlug": "app4-military-civil",
+      "appId": "app4-military-civil",
+      "packageId": "kr.workinvision.superapp.app4militarycivil",
+      "title": "군무원 채용시험",
+      "subtitle": "국어 · 행정법 · 행정학",
+      "tagline": "공시의 정석 · 80문항 통합 팩",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "군무원 채용시험",
+          "short": "군무원",
+          "org": "국방부",
+          "subjectCount": 4,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "군무원 채용시험"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:국어",
+          "exam": "ex1",
+          "name": "국어",
+          "short": "국어",
+          "no": 1,
+          "q": 19
+        },
+        {
+          "key": "ex1:행정법",
+          "exam": "ex1",
+          "name": "행정법",
+          "short": "행정법",
+          "no": 2,
+          "q": 22
+        },
+        {
+          "key": "ex1:행정학",
+          "exam": "ex1",
+          "name": "행정학",
+          "short": "행정학",
+          "no": 3,
+          "q": 20
+        },
+        {
+          "key": "ex1:경영학",
+          "exam": "ex1",
+          "name": "경영학",
+          "short": "경영학",
+          "no": 4,
+          "q": 19
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 80,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20
+      },
+      "file": "packs/app4-military-civil_pack.json.gz",
+      "bytes": 12208,
+      "sha256": "f6019037c2cbb64c581fab5498f4f019ab56761befd6a56168a8f703f548817d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:17+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "app4-military-civil_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 47858,
+      "sha256Gz": "62f50d69d88e6195da2ffed73447e1e74782a41e6666a4368ba36999cb00cd35"
+    },
+    {
+      "appSlug": "courtpass",
+      "appId": "courtpass",
+      "packageId": "kr.workinvision.courtpass",
+      "title": "법원직 9급 공무원 마스터: 법원사무·등기사무",
+      "subtitle": "법원사무·등기사무 8과목 200문항(2027 개정 7과목 175문항) · 4지선다 2,100문항",
+      "tagline": "법원직 9급 4법 축(민법·민사소송법·형법·형사소송법) 집중 · 과락 40% 재현 · 2027 한국사 대체 반영",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "court9_civil",
+          "name": "법원사무 직렬 1·2차 필기",
+          "short": null,
+          "org": "법원행정처",
+          "subjectCount": 8,
+          "minutes": 200,
+          "pass": "과목별 100점 환산 40점 미만 과락 · 합격선 없이 고득점자 순 선발(모집인원의 1.3~1.5배수)"
+        },
+        {
+          "key": "court9_reg",
+          "name": "등기사무 직렬 1·2차 필기",
+          "short": null,
+          "org": "법원행정처",
+          "subjectCount": 8,
+          "minutes": 200,
+          "pass": "과목별 100점 환산 40점 미만 과락 · 합격선 없이 고득점자 순 선발(모집인원의 1.3~1.5배수)"
+        },
+        {
+          "key": "court9_civil_2027",
+          "name": "법원사무 직렬 2027 개정(7과목 175문항)",
+          "short": null,
+          "org": "법원행정처",
+          "subjectCount": 7,
+          "minutes": 175,
+          "pass": "과목별 100점 환산 40점 미만 과락 · 합격선 없이 고득점자 순 선발"
+        },
+        {
+          "key": "court9_reg_2027",
+          "name": "등기사무 직렬 2027 개정(7과목 175문항)",
+          "short": null,
+          "org": "법원행정처",
+          "subjectCount": 7,
+          "minutes": 175,
+          "pass": "과목별 100점 환산 40점 미만 과락 · 합격선 없이 고득점자 순 선발"
+        }
+      ],
+      "examNames": [
+        "법원사무 직렬 1·2차 필기",
+        "등기사무 직렬 1·2차 필기",
+        "법원사무 직렬 2027 개정(7과목 175문항)",
+        "등기사무 직렬 2027 개정(7과목 175문항)"
+      ],
+      "subjects": [
+        {
+          "key": "court9_civil:헌법",
+          "exam": "court9_civil",
+          "name": "헌법",
+          "short": "법원사무 헌법",
+          "no": 1,
+          "q": 210
+        },
+        {
+          "key": "court9_civil:국어",
+          "exam": "court9_civil",
+          "name": "국어",
+          "short": "법원사무 국어",
+          "no": 2,
+          "q": 210
+        },
+        {
+          "key": "court9_civil:한국사",
+          "exam": "court9_civil",
+          "name": "한국사",
+          "short": "법원사무 한국사",
+          "no": 3,
+          "q": 210
+        },
+        {
+          "key": "court9_civil:영어",
+          "exam": "court9_civil",
+          "name": "영어",
+          "short": "법원사무 영어",
+          "no": 4,
+          "q": 210
+        },
+        {
+          "key": "court9_civil:민법",
+          "exam": "court9_civil",
+          "name": "민법",
+          "short": "법원사무 민법",
+          "no": 5,
+          "q": 260
+        },
+        {
+          "key": "court9_civil:민사소송법",
+          "exam": "court9_civil",
+          "name": "민사소송법",
+          "short": "법원사무 민사소송법",
+          "no": 6,
+          "q": 260
+        },
+        {
+          "key": "court9_civil:형법",
+          "exam": "court9_civil",
+          "name": "형법",
+          "short": "법원사무 형법",
+          "no": 7,
+          "q": 210
+        },
+        {
+          "key": "court9_civil:형사소송법",
+          "exam": "court9_civil",
+          "name": "형사소송법",
+          "short": "법원사무 형사소송법",
+          "no": 8,
+          "q": 210
+        },
+        {
+          "key": "court9_reg:헌법",
+          "exam": "court9_reg",
+          "name": "헌법",
+          "short": "등기사무 헌법",
+          "no": 1,
+          "q": 210
+        },
+        {
+          "key": "court9_reg:국어",
+          "exam": "court9_reg",
+          "name": "국어",
+          "short": "등기사무 국어",
+          "no": 2,
+          "q": 210
+        },
+        {
+          "key": "court9_reg:한국사",
+          "exam": "court9_reg",
+          "name": "한국사",
+          "short": "등기사무 한국사",
+          "no": 3,
+          "q": 210
+        },
+        {
+          "key": "court9_reg:영어",
+          "exam": "court9_reg",
+          "name": "영어",
+          "short": "등기사무 영어",
+          "no": 4,
+          "q": 210
+        },
+        {
+          "key": "court9_reg:민법",
+          "exam": "court9_reg",
+          "name": "민법",
+          "short": "등기사무 민법",
+          "no": 5,
+          "q": 260
+        },
+        {
+          "key": "court9_reg:민사소송법",
+          "exam": "court9_reg",
+          "name": "민사소송법",
+          "short": "등기사무 민사소송법",
+          "no": 6,
+          "q": 260
+        },
+        {
+          "key": "court9_reg:상법(총론·회사편)",
+          "exam": "court9_reg",
+          "name": "상법(총론·회사편)",
+          "short": "등기사무 상법(총론·회사편)",
+          "no": 7,
+          "q": 160
+        },
+        {
+          "key": "court9_reg:부동산등기법",
+          "exam": "court9_reg",
+          "name": "부동산등기법",
+          "short": "등기사무 부동산등기법",
+          "no": 8,
+          "q": 160
+        },
+        {
+          "key": "court9_civil_2027:헌법",
+          "exam": "court9_civil_2027",
+          "name": "헌법",
+          "short": "법원사무·2027 헌법",
+          "no": 1,
+          "q": 210
+        },
+        {
+          "key": "court9_civil_2027:국어",
+          "exam": "court9_civil_2027",
+          "name": "국어",
+          "short": "법원사무·2027 국어",
+          "no": 2,
+          "q": 210
+        },
+        {
+          "key": "court9_civil_2027:영어",
+          "exam": "court9_civil_2027",
+          "name": "영어",
+          "short": "법원사무·2027 영어",
+          "no": 3,
+          "q": 210
+        },
+        {
+          "key": "court9_civil_2027:민법",
+          "exam": "court9_civil_2027",
+          "name": "민법",
+          "short": "법원사무·2027 민법",
+          "no": 4,
+          "q": 260
+        },
+        {
+          "key": "court9_civil_2027:민사소송법",
+          "exam": "court9_civil_2027",
+          "name": "민사소송법",
+          "short": "법원사무·2027 민사소송법",
+          "no": 5,
+          "q": 260
+        },
+        {
+          "key": "court9_civil_2027:형법",
+          "exam": "court9_civil_2027",
+          "name": "형법",
+          "short": "법원사무·2027 형법",
+          "no": 6,
+          "q": 210
+        },
+        {
+          "key": "court9_civil_2027:형사소송법",
+          "exam": "court9_civil_2027",
+          "name": "형사소송법",
+          "short": "법원사무·2027 형사소송법",
+          "no": 7,
+          "q": 210
+        },
+        {
+          "key": "court9_reg_2027:헌법",
+          "exam": "court9_reg_2027",
+          "name": "헌법",
+          "short": "등기사무·2027 헌법",
+          "no": 1,
+          "q": 210
+        },
+        {
+          "key": "court9_reg_2027:국어",
+          "exam": "court9_reg_2027",
+          "name": "국어",
+          "short": "등기사무·2027 국어",
+          "no": 2,
+          "q": 210
+        },
+        {
+          "key": "court9_reg_2027:영어",
+          "exam": "court9_reg_2027",
+          "name": "영어",
+          "short": "등기사무·2027 영어",
+          "no": 3,
+          "q": 210
+        },
+        {
+          "key": "court9_reg_2027:민법",
+          "exam": "court9_reg_2027",
+          "name": "민법",
+          "short": "등기사무·2027 민법",
+          "no": 4,
+          "q": 260
+        },
+        {
+          "key": "court9_reg_2027:민사소송법",
+          "exam": "court9_reg_2027",
+          "name": "민사소송법",
+          "short": "등기사무·2027 민사소송법",
+          "no": 5,
+          "q": 260
+        },
+        {
+          "key": "court9_reg_2027:상법(총론·회사편)",
+          "exam": "court9_reg_2027",
+          "name": "상법(총론·회사편)",
+          "short": "등기사무·2027 상법(총론·회사편)",
+          "no": 6,
+          "q": 160
+        },
+        {
+          "key": "court9_reg_2027:부동산등기법",
+          "exam": "court9_reg_2027",
+          "name": "부동산등기법",
+          "short": "등기사무·2027 부동산등기법",
+          "no": 7,
+          "q": 160
+        }
+      ],
+      "subjectCount": 30,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2007,
+        2027
+      ],
+      "roundCount": 20,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/courtpass_pack.json.gz",
+      "bytes": 372633,
+      "sha256": "06fce86a3f6a1083844960ef2bce4b759383aa3238d486943c8d2f219890e90b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T06:30:38+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming14_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "courtpass_pack.json",
+        "sha256": "06fce86a3f6a1083844960ef2bce4b759383aa3238d486943c8d2f219890e90b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3810210,
+      "sha256Gz": "9216d3f4dfd7e8cda3877f65f2a965c2ee1eaeb91b57a240edcdb0016d8a8f4e"
+    },
+    {
+      "appSlug": "app2-fire",
+      "appId": "app2-fire",
+      "packageId": "kr.workinvision.superapp.app2fire",
+      "title": "소방공무원 채용시험",
+      "subtitle": "소방학개론 · 소방관계법규 · 행정법총론",
+      "tagline": "공시의 정석 · 86문항 통합 팩",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "소방공무원 채용시험",
+          "short": "소방",
+          "org": "소방청",
+          "subjectCount": 3,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "소방공무원 채용시험"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:소방학개론",
+          "exam": "ex1",
+          "name": "소방학개론",
+          "short": "소방학개론",
+          "no": 1,
+          "q": 30
+        },
+        {
+          "key": "ex1:소방관계법규",
+          "exam": "ex1",
+          "name": "소방관계법규",
+          "short": "소방관계법규",
+          "no": 2,
+          "q": 29
+        },
+        {
+          "key": "ex1:행정법총론",
+          "exam": "ex1",
+          "name": "행정법총론",
+          "short": "행정법총론",
+          "no": 3,
+          "q": 27
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 86,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 22,
+        "2": 22,
+        "3": 21,
+        "4": 21
+      },
+      "file": "packs/app2-fire_pack.json.gz",
+      "bytes": 12877,
+      "sha256": "b2ad47e1b53a5a3f0fb939fa44bd78a95387b056704d5e0ec2f07b18e450c15f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:17+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "app2-fire_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 59609,
+      "sha256Gz": "ed835c6bef30aea73530757eb6fc3d1c06d3abcc73772794ca07e9b5ec9025f1"
+    },
+    {
+      "appSlug": "coastguardpass",
+      "appId": "coastguardpass",
+      "packageId": "kr.workinvision.coastguardpass",
+      "title": "해양경찰 공무원 마스터",
+      "subtitle": "경위·순경 공채 2,100문항 · 4지선다 · 과목 40%·총점 60%",
+      "tagline": "해양경찰학개론·형법·형사소송법·형사법·해사법규·헌법·행정법을 한 앱에",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "cg_insp",
+          "name": "경위 공채(일반) 필기",
+          "short": null,
+          "org": "해양경찰청",
+          "subjectCount": 5,
+          "minutes": 200,
+          "pass": "매 과목 40% 이상, 전 과목 총점 60% 이상 · 고득점순 채용예정인원 2배수(3명 이하 3배수)"
+        },
+        {
+          "key": "cg_const",
+          "name": "순경 공채 필기",
+          "short": null,
+          "org": "해양경찰청",
+          "subjectCount": 4,
+          "minutes": 60,
+          "pass": "매 과목 40% 이상, 전 과목 총점 60% 이상 · 고득점순 채용예정인원 2배수(3명 이하 3배수)"
+        }
+      ],
+      "examNames": [
+        "경위 공채(일반) 필기",
+        "순경 공채 필기"
+      ],
+      "subjects": [
+        {
+          "key": "cg_insp:해양경찰학개론",
+          "exam": "cg_insp",
+          "name": "해양경찰학개론",
+          "short": "해양경찰학개",
+          "no": 1,
+          "q": 560
+        },
+        {
+          "key": "cg_insp:형법",
+          "exam": "cg_insp",
+          "name": "형법",
+          "short": "형법",
+          "no": 2,
+          "q": 200
+        },
+        {
+          "key": "cg_insp:형사소송법",
+          "exam": "cg_insp",
+          "name": "형사소송법",
+          "short": "형사소송법",
+          "no": 3,
+          "q": 200
+        },
+        {
+          "key": "cg_insp:헌법",
+          "exam": "cg_insp",
+          "name": "헌법",
+          "short": "헌법",
+          "no": 4,
+          "q": 420
+        },
+        {
+          "key": "cg_insp:행정법",
+          "exam": "cg_insp",
+          "name": "행정법",
+          "short": "행정법",
+          "no": 5,
+          "q": 160
+        },
+        {
+          "key": "cg_const:해양경찰학개론",
+          "exam": "cg_const",
+          "name": "해양경찰학개론",
+          "short": "해양경찰학개",
+          "no": 1,
+          "q": 560
+        },
+        {
+          "key": "cg_const:형사법",
+          "exam": "cg_const",
+          "name": "형사법",
+          "short": "형사법",
+          "no": 2,
+          "q": 300
+        },
+        {
+          "key": "cg_const:해사법규",
+          "exam": "cg_const",
+          "name": "해사법규",
+          "short": "해사법규",
+          "no": 3,
+          "q": 260
+        },
+        {
+          "key": "cg_const:헌법",
+          "exam": "cg_const",
+          "name": "헌법",
+          "short": "헌법",
+          "no": 4,
+          "q": 420
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2020,
+        2026
+      ],
+      "roundCount": 15,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/coastguardpass_pack.json.gz",
+      "bytes": 385698,
+      "sha256": "5556ad9834de5297053e20573846ec4de7b1828524e3faf35052e5da131f3417",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:40+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "coastguardpass_pack.json",
+        "sha256": "5556ad9834de5297053e20573846ec4de7b1828524e3faf35052e5da131f3417",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3849923,
+      "sha256Gz": "35d93bf85aba6596d744917c291ac6d476fef1b98da16557d10f53c66a944212"
+    }
+  ],
+  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "categoryNo": 2,
+  "basePath": "packs/",
+  "generatedBy": "tools/superapp-ingest",
+  "roundCount": 149,
+  "bundleVersion": "2.3.0",
+  "cdnProfile": "gzip"
+}
