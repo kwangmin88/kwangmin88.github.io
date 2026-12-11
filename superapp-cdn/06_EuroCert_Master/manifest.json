@@ -1,153 +1,4614 @@
 {
- "schemaVersion": "1.0.0",
- "manifestType": "category_manifest",
- "category": "06_EuroCert_Master",
- "displayName": "EuroCert Master",
- "designSystem": "SEED Design V3",
- "accent": {
-  "main": "#1D4ED8",
-  "dark": "#1E40AF",
-  "soft": "#DBE6FE",
-  "tint": "#F2F6FF",
-  "onAccent": "#FFFFFF"
- },
- "packCount": 12,
- "questionCount": 24506,
- "subjectCount": 109,
- "packs": [
-  {
-   "file": "packs/de-jagdschein-2026_pack.json",
-   "appSlug": "de-jagdschein-2026",
-   "title": "독일 수렵면허 Jagdschein (Jägerprüfung)",
-   "questionCount": 2968,
-   "subjects": 5,
-   "choiceCount": 4,
-   "bytes": 5002471,
-   "sha256": "a52f19e88bbe3576f99ca990655c73ea50c0472d59da3feca39d9a7a4ac36c51",
-   "sourceType": "consolidated"
+  "schemaVersion": "1.0.0",
+  "manifestType": "category_manifest",
+  "category": "06_EuroCert_Master",
+  "displayName": "EuroCert Master",
+  "designSystem": "SEED Design V3",
+  "accent": {
+    "main": "#1D4ED8",
+    "dark": "#1E40AF",
+    "soft": "#DBE6FE",
+    "tint": "#F2F6FF",
+    "onAccent": "#FFFFFF"
   },
-  {
-   "file": "packs/eu-de-tax-wp-ihk-pro_pack.json",
-   "appSlug": "eu-de-tax-wp-ihk-pro",
-   "title": "독일 세무사(Steuerberater) · IHK",
-   "questionCount": 2510,
-   "subjects": 21,
-   "choiceCount": 4,
-   "bytes": 2454560,
-   "sha256": "77ef51dc3d9d045066e4d585d0698c1ffeb464ffe2c438d853a5be5961bdf8c7",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/nlcbrtheorie_pack.json",
-   "appSlug": "nlcbrtheorie",
-   "title": "CBR Theorie-examen B 2026",
-   "questionCount": 2165,
-   "subjects": 8,
-   "choiceCount": 4,
-   "bytes": 4439527,
-   "sha256": "6f5389e8566deed68ace0393c03953fb3ea5aa9908db171aab77fc35e92150e5",
-   "sourceType": "exam_standard"
-  },
-  {
-   "file": "packs/18-ttalki-es-testdgt_pack.json",
-   "appSlug": "18-ttalki-es-testdgt",
-   "title": "스페인 운전면허(DGT) 이론",
-   "questionCount": 2100,
-   "subjects": 1,
-   "choiceCount": 3,
-   "bytes": 934643,
-   "sha256": "3eb08564d5f0cf0d72728e2baed54a21d231b60c302e2ae24eb6d85f29530d56",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/20-ttalki-de-fuehrerschein_pack.json",
-   "appSlug": "20-ttalki-de-fuehrerschein",
-   "title": "독일 운전면허(Führerschein) 이론",
-   "questionCount": 2100,
-   "subjects": 1,
-   "choiceCount": 4,
-   "bytes": 1102922,
-   "sha256": "e14221875e87562ea581f8009af191e095b495989dbaf52cf4a6201b2e0ba1ba",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/de-angelschein-2026_pack.json",
-   "appSlug": "de-angelschein-2026",
-   "title": "독일 낚시면허 Angelschein (Fischerprüfung)",
-   "questionCount": 2097,
-   "subjects": 5,
-   "choiceCount": 4,
-   "bytes": 3391900,
-   "sha256": "4c7b8cb55351c8ac31f69c9bc281d624dda785127e7efea52dd2520d40e20ed8",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/uk-driving-theory-2026_pack.json",
-   "appSlug": "uk-driving-theory-2026",
-   "title": "영국 운전면허 이론 DVSA 2026",
-   "questionCount": 2078,
-   "subjects": 12,
-   "choiceCount": 4,
-   "bytes": 3205806,
-   "sha256": "721bc3ef3bca9e6d865ac9ae97ad237915a97aff8d74fd270afde73ebca6c6ac",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/citb-hse-2026_pack.json",
-   "appSlug": "citb-hse-2026",
-   "title": "영국 CITB HSE 안전보건",
-   "questionCount": 2014,
-   "subjects": 1,
-   "choiceCount": 4,
-   "bytes": 1435147,
-   "sha256": "cad9994b896f72494c438b081fe0690f79263d057cd1ba4a2bdbfd334b55a0d7",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/uk-lifeinuk-2026_pack.json",
-   "appSlug": "uk-lifeinuk-2026",
-   "title": "영국 Life in the UK 2026 — 영주권·시민권 시험",
-   "questionCount": 2009,
-   "subjects": 10,
-   "choiceCount": 4,
-   "bytes": 2787407,
-   "sha256": "55a0359d8b4b87cbdb84b252d6387b552b8e107d0de1d034615f4ede00f8614e",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/se-korkort-2026_pack.json",
-   "appSlug": "se-korkort-2026",
-   "title": "스웨덴 운전면허(Körkort) 이론",
-   "questionCount": 2005,
-   "subjects": 43,
-   "choiceCount": 4,
-   "bytes": 1055841,
-   "sha256": "7f11443239c19b073dde998c37f54767aa9083fcd5ba727c25052a75942c2131",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/19-ttalki-fr-codedelaroute_pack.json",
-   "appSlug": "19-ttalki-fr-codedelaroute",
-   "title": "프랑스 운전면허(Code de la route)",
-   "questionCount": 2000,
-   "subjects": 1,
-   "choiceCount": 4,
-   "bytes": 1002913,
-   "sha256": "e8db30d7d36909840c24fc829ffc6fb90b977fad834ff48ebe18ca127fb139cd",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/fr-de-cert-master_pack.json",
-   "appSlug": "fr-de-cert-master",
-   "title": "독일 귀화시험(Einbürgerungstest, BAMF)",
-   "questionCount": 460,
-   "subjects": 1,
-   "choiceCount": 4,
-   "bytes": 162763,
-   "sha256": "de9970f9b7da16419f4cd6f2b1e7c3968335d85256d42517207ace129401b3d0",
-   "sourceType": "consolidated"
-  }
- ],
- "updatedAt": "2026-12-11T05:50:59+09:00",
- "bundleVersion": "1.3.0"
+  "packCount": 36,
+  "questionCount": 78337,
+  "subjectCount": 282,
+  "packs": [
+    {
+      "appSlug": "skmvsr",
+      "appId": "skmvsr",
+      "packageId": "com.workinvision.skmvsr",
+      "title": "Autoškola B 2026 — Slovensko",
+      "subtitle": "10 okruhov · 2 230 otázok · 65 značiek · 52 testov",
+      "tagline": "Pravidlá cestnej premávky, prednosť a situácie so slovenskou skúškou 40 otázok, 100 bodov a hranicou 90 bodov",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "sk-mvsr-b",
+          "name": "Teoretická skúška — skupina B (Slovensko)",
+          "short": null,
+          "org": null,
+          "subjectCount": 10,
+          "minutes": 30,
+          "pass": 90
+        }
+      ],
+      "examNames": [
+        "Teoretická skúška — skupina B (Slovensko)"
+      ],
+      "subjects": [
+        {
+          "key": "sk-mvsr-b:Pravidlá cestnej premávky",
+          "exam": "sk-mvsr-b",
+          "name": "Pravidlá cestnej premávky",
+          "short": "Pravidlá",
+          "no": 1,
+          "q": 435
+        },
+        {
+          "key": "sk-mvsr-b:Prednosť v jazde a rýchlostné obmedzenia",
+          "exam": "sk-mvsr-b",
+          "name": "Prednosť v jazde a rýchlostné obmedzenia",
+          "short": "Prednosť",
+          "no": 2,
+          "q": 200
+        },
+        {
+          "key": "sk-mvsr-b:Dopravné značky a dopravné zariadenia",
+          "exam": "sk-mvsr-b",
+          "name": "Dopravné značky a dopravné zariadenia",
+          "short": "Značky",
+          "no": 3,
+          "q": 400
+        },
+        {
+          "key": "sk-mvsr-b:Riešenie dopravných situácií",
+          "exam": "sk-mvsr-b",
+          "name": "Riešenie dopravných situácií",
+          "short": "Situácie",
+          "no": 4,
+          "q": 225
+        },
+        {
+          "key": "sk-mvsr-b:Dopravná nehoda",
+          "exam": "sk-mvsr-b",
+          "name": "Dopravná nehoda",
+          "short": "Nehoda",
+          "no": 5,
+          "q": 110
+        },
+        {
+          "key": "sk-mvsr-b:Teória vedenia vozidla",
+          "exam": "sk-mvsr-b",
+          "name": "Teória vedenia vozidla",
+          "short": "Teória",
+          "no": 6,
+          "q": 150
+        },
+        {
+          "key": "sk-mvsr-b:Doklady pri vedení vozidla",
+          "exam": "sk-mvsr-b",
+          "name": "Doklady pri vedení vozidla",
+          "short": "Doklady",
+          "no": 7,
+          "q": 110
+        },
+        {
+          "key": "sk-mvsr-b:Podmienky prevádzky vozidiel",
+          "exam": "sk-mvsr-b",
+          "name": "Podmienky prevádzky vozidiel",
+          "short": "Vozidlo",
+          "no": 8,
+          "q": 150
+        },
+        {
+          "key": "sk-mvsr-b:Zásady bezpečnej jazdy",
+          "exam": "sk-mvsr-b",
+          "name": "Zásady bezpečnej jazdy",
+          "short": "Bezpečnosť",
+          "no": 9,
+          "q": 330
+        },
+        {
+          "key": "sk-mvsr-b:Konštrukcia vozidla a údržba",
+          "exam": "sk-mvsr-b",
+          "name": "Konštrukcia vozidla a údržba",
+          "short": "Konštrukcia",
+          "no": 10,
+          "q": 120
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 2230,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 561,
+        "2": 560,
+        "3": 555,
+        "4": 554
+      },
+      "file": "packs/skmvsr_pack.json.gz",
+      "bytes": 416154,
+      "sha256": "df6019763f828a90adf36ef11a621b5d18daae432e764db1442d7d6619a0338d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T15:12:14+09:00",
+      "source": {
+        "folder": "local:downloads/incoming21_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "sk-mvsr-driving-2026-pack.json",
+        "sha256": "df6019763f828a90adf36ef11a621b5d18daae432e764db1442d7d6619a0338d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5116809,
+      "sha256Gz": "7c076748fe11738d5a71040dfa05595fa1e497304114486de55a91747b733abc"
+    },
+    {
+      "appSlug": "czetesty",
+      "appId": "czetesty",
+      "packageId": "com.workinvision.czetesty",
+      "title": "Autoškola B 2026 — Česko",
+      "subtitle": "7 okruhů · 2 300 otázek · 83 značek · 52 testů",
+      "tagline": "Pravidla provozu, bezpečná jízda a situace s českou zkouškou 25 otázek, 50 bodů a hranicí 43 bodů",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "cz-etesty-b",
+          "name": "Zkouška z předpisů o provozu na pozemních komunikacích a zdravotnické přípravy — skupina B (Česko)",
+          "short": null,
+          "org": null,
+          "subjectCount": 7,
+          "minutes": 30,
+          "pass": 43
+        }
+      ],
+      "examNames": [
+        "Zkouška z předpisů o provozu na pozemních komunikacích a zdravotnické přípravy — skupina B (Česko)"
+      ],
+      "subjects": [
+        {
+          "key": "cz-etesty-b:Pravidla provozu na pozemních komunikacích",
+          "exam": "cz-etesty-b",
+          "name": "Pravidla provozu na pozemních komunikacích",
+          "short": "Pravidla",
+          "no": 1,
+          "q": 590
+        },
+        {
+          "key": "cz-etesty-b:Zásady bezpečné jízdy",
+          "exam": "cz-etesty-b",
+          "name": "Zásady bezpečné jízdy",
+          "short": "Bezpečnost",
+          "no": 2,
+          "q": 410
+        },
+        {
+          "key": "cz-etesty-b:Dopravní značky a světelné signály",
+          "exam": "cz-etesty-b",
+          "name": "Dopravní značky a světelné signály",
+          "short": "Značky",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "cz-etesty-b:Řešení dopravních situací",
+          "exam": "cz-etesty-b",
+          "name": "Řešení dopravních situací",
+          "short": "Situace",
+          "no": 4,
+          "q": 305
+        },
+        {
+          "key": "cz-etesty-b:Podmínky provozu vozidel",
+          "exam": "cz-etesty-b",
+          "name": "Podmínky provozu vozidel",
+          "short": "Vozidlo",
+          "no": 5,
+          "q": 215
+        },
+        {
+          "key": "cz-etesty-b:Předpisy související s provozem",
+          "exam": "cz-etesty-b",
+          "name": "Předpisy související s provozem",
+          "short": "Předpisy",
+          "no": 6,
+          "q": 250
+        },
+        {
+          "key": "cz-etesty-b:Zdravotnická příprava",
+          "exam": "cz-etesty-b",
+          "name": "Zdravotnická příprava",
+          "short": "Zdravověda",
+          "no": 7,
+          "q": 170
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2300,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 578,
+        "2": 577,
+        "3": 573,
+        "4": 572
+      },
+      "file": "packs/czetesty_pack.json.gz",
+      "bytes": 435924,
+      "sha256": "ee0c705694030a2ca2059ac755df9daf84c88df6c5e0c85ffc179ab3f74a4eba",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T13:06:57+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cz-etesty-driving-2026-pack.json",
+        "sha256": "ee0c705694030a2ca2059ac755df9daf84c88df6c5e0c85ffc179ab3f74a4eba",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5082827,
+      "sha256Gz": "9bac7bdc5f71d8653c85da2ef8658e728550a478960b944316dd6856598d2220"
+    },
+    {
+      "appSlug": "hukresz",
+      "appId": "hukresz",
+      "packageId": "com.workinvision.hukresz",
+      "title": "B kategóriás jogosítvány 2026 — Magyarország",
+      "subtitle": "9 témakör · 2 220 kérdés · 70 jelzőtábla · 38 vizsga",
+      "tagline": "KRESZ-szabályok, elsőbbség és magyar viszonyok az 55 kérdéses, 75 pontos vizsgához",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "hukresz",
+          "name": "KRESZ elméleti vizsga, B kategória (Magyarország)",
+          "short": null,
+          "org": null,
+          "subjectCount": 9,
+          "minutes": 55,
+          "pass": 65
+        }
+      ],
+      "examNames": [
+        "KRESZ elméleti vizsga, B kategória (Magyarország)"
+      ],
+      "subjects": [
+        {
+          "key": "hukresz:Alapvető szabályok",
+          "exam": "hukresz",
+          "name": "Alapvető szabályok",
+          "short": "Alap",
+          "no": 1,
+          "q": 285
+        },
+        {
+          "key": "hukresz:Jelzések, táblák és fényjelzések",
+          "exam": "hukresz",
+          "name": "Jelzések, táblák és fényjelzések",
+          "short": "Jelzés",
+          "no": 2,
+          "q": 380
+        },
+        {
+          "key": "hukresz:Haladás, sebesség és manőverek",
+          "exam": "hukresz",
+          "name": "Haladás, sebesség és manőverek",
+          "short": "Haladás",
+          "no": 3,
+          "q": 265
+        },
+        {
+          "key": "hukresz:Elsőbbség és kereszteződés",
+          "exam": "hukresz",
+          "name": "Elsőbbség és kereszteződés",
+          "short": "Elsőbbség",
+          "no": 4,
+          "q": 245
+        },
+        {
+          "key": "hukresz:Megállás, várakozás és rakodás",
+          "exam": "hukresz",
+          "name": "Megállás, várakozás és rakodás",
+          "short": "Megállás",
+          "no": 5,
+          "q": 190
+        },
+        {
+          "key": "hukresz:Veszélyhelyzet, baleset és elsősegély",
+          "exam": "hukresz",
+          "name": "Veszélyhelyzet, baleset és elsősegély",
+          "short": "Veszély",
+          "no": 6,
+          "q": 275
+        },
+        {
+          "key": "hukresz:Jármű, utasok és felszerelés",
+          "exam": "hukresz",
+          "name": "Jármű, utasok és felszerelés",
+          "short": "Jármű",
+          "no": 7,
+          "q": 250
+        },
+        {
+          "key": "hukresz:Környezet és gazdaságos vezetés",
+          "exam": "hukresz",
+          "name": "Környezet és gazdaságos vezetés",
+          "short": "Környezet",
+          "no": 8,
+          "q": 150
+        },
+        {
+          "key": "hukresz:Különleges körülmények",
+          "exam": "hukresz",
+          "name": "Különleges körülmények",
+          "short": "Körülmény",
+          "no": 9,
+          "q": 180
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 2220,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 559,
+        "2": 556,
+        "3": 553,
+        "4": 552
+      },
+      "file": "packs/hukresz_pack.json.gz",
+      "bytes": 436234,
+      "sha256": "66ae6cabe0646a02055bb2e638a6ecd34c58d94f0a4ff9e2d620220f2a7fc88a",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T12:52:37+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "hu-kresz-driving-2026-pack.json",
+        "sha256": "66ae6cabe0646a02055bb2e638a6ecd34c58d94f0a4ff9e2d620220f2a7fc88a",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5400220,
+      "sha256Gz": "ada75cf2233af19e6c5d087b926601e83961fe5518376569480f587e17fa5fc3"
+    },
+    {
+      "appSlug": "eetransport",
+      "appId": "eetransport",
+      "packageId": "com.workinvision.eetransport",
+      "title": "B-kategooria teooriaeksam 2026 — Eesti",
+      "subtitle": "7 teemat · 2 170 küsimust · 64 märki · 38 eksamit",
+      "tagline": "Liiklusohutus, liiklusseadus ja Eesti olud normiga 35 õiget 40-st ning liiklusohutus 9/10",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ee-transpordiamet-driving",
+          "name": "Liiklusteooriaeksam B (Eesti)",
+          "short": null,
+          "org": null,
+          "subjectCount": 7,
+          "minutes": 30,
+          "pass": 35
+        }
+      ],
+      "examNames": [
+        "Liiklusteooriaeksam B (Eesti)"
+      ],
+      "subjects": [
+        {
+          "key": "ee-transpordiamet-driving:Liiklusohutus",
+          "exam": "ee-transpordiamet-driving",
+          "name": "Liiklusohutus",
+          "short": "Ohutus",
+          "no": 1,
+          "q": 320
+        },
+        {
+          "key": "ee-transpordiamet-driving:Liiklusseadus ja korraldus",
+          "exam": "ee-transpordiamet-driving",
+          "name": "Liiklusseadus ja korraldus",
+          "short": "Seadus",
+          "no": 2,
+          "q": 330
+        },
+        {
+          "key": "ee-transpordiamet-driving:Liiklusmärgid ja -märgised",
+          "exam": "ee-transpordiamet-driving",
+          "name": "Liiklusmärgid ja -märgised",
+          "short": "Märgid",
+          "no": 3,
+          "q": 320
+        },
+        {
+          "key": "ee-transpordiamet-driving:Eesõigus ja ristmikud",
+          "exam": "ee-transpordiamet-driving",
+          "name": "Eesõigus ja ristmikud",
+          "short": "Eesõigus",
+          "no": 4,
+          "q": 300
+        },
+        {
+          "key": "ee-transpordiamet-driving:Sõiduk ja tehnika",
+          "exam": "ee-transpordiamet-driving",
+          "name": "Sõiduk ja tehnika",
+          "short": "Sõiduk",
+          "no": 5,
+          "q": 300
+        },
+        {
+          "key": "ee-transpordiamet-driving:Juht ja juhtimisõigus",
+          "exam": "ee-transpordiamet-driving",
+          "name": "Juht ja juhtimisõigus",
+          "short": "Juht",
+          "no": 6,
+          "q": 300
+        },
+        {
+          "key": "ee-transpordiamet-driving:Erilised olud ja keskkond",
+          "exam": "ee-transpordiamet-driving",
+          "name": "Erilised olud ja keskkond",
+          "short": "Olud",
+          "no": 7,
+          "q": 300
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2170,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 543,
+        "2": 543,
+        "3": 542,
+        "4": 542
+      },
+      "file": "packs/eetransport_pack.json.gz",
+      "bytes": 414132,
+      "sha256": "b9be91bc3f760cf72679c6fa89ed7aa3da50f4bde9bf80e54df4eddb3b0bf7a8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T15:11:55+09:00",
+      "source": {
+        "folder": "local:downloads/incoming21_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "ee-transpordiamet-driving-2026-pack.json",
+        "sha256": "b9be91bc3f760cf72679c6fa89ed7aa3da50f4bde9bf80e54df4eddb3b0bf7a8",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4796775,
+      "sha256Gz": "91fc05b1219a685162c16b05c51a9caef903beb999547a5290fbd5c64c917559"
+    },
+    {
+      "appSlug": "nlcbrtheorie",
+      "appId": "nlcbrtheorie",
+      "packageId": "com.workinvision.nlcbrtheorie",
+      "title": "CBR Theorie-examen B 2026",
+      "subtitle": "8 onderwerpen 2.165 vragen + 58 borden + 36 examens",
+      "tagline": "Gevaarherkenning, verkeersregels en verkeersinzicht in één app",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "nl-cbr-driving",
+          "name": "CBR theorie-examen B",
+          "short": null,
+          "org": null,
+          "subjectCount": 8,
+          "minutes": 30,
+          "pass": 44
+        }
+      ],
+      "examNames": [
+        "CBR theorie-examen B"
+      ],
+      "subjects": [
+        {
+          "key": "nl-cbr-driving:Veilig rijden en reageren in noodsituaties",
+          "exam": "nl-cbr-driving",
+          "name": "Veilig rijden en reageren in noodsituaties",
+          "short": "Veilig rijden",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "nl-cbr-driving:Gebruik van de weg",
+          "exam": "nl-cbr-driving",
+          "name": "Gebruik van de weg",
+          "short": "Weggebruik",
+          "no": 2,
+          "q": 280
+        },
+        {
+          "key": "nl-cbr-driving:Voorrang en voor laten gaan",
+          "exam": "nl-cbr-driving",
+          "name": "Voorrang en voor laten gaan",
+          "short": "Voorrang",
+          "no": 3,
+          "q": 280
+        },
+        {
+          "key": "nl-cbr-driving:Verkeerstekens en aanwijzingen",
+          "exam": "nl-cbr-driving",
+          "name": "Verkeerstekens en aanwijzingen",
+          "short": "Verkeerstekens",
+          "no": 4,
+          "q": 320
+        },
+        {
+          "key": "nl-cbr-driving:Wetgeving",
+          "exam": "nl-cbr-driving",
+          "name": "Wetgeving",
+          "short": "Wetgeving",
+          "no": 5,
+          "q": 240
+        },
+        {
+          "key": "nl-cbr-driving:Bijzondere wegen, weggebruikers en manoeuvres",
+          "exam": "nl-cbr-driving",
+          "name": "Bijzondere wegen, weggebruikers en manoeuvres",
+          "short": "Bijzonder",
+          "no": 6,
+          "q": 285
+        },
+        {
+          "key": "nl-cbr-driving:Verantwoorde verkeersdeelname en milieubewust rijden",
+          "exam": "nl-cbr-driving",
+          "name": "Verantwoorde verkeersdeelname en milieubewust rijden",
+          "short": "Milieu",
+          "no": 7,
+          "q": 160
+        },
+        {
+          "key": "nl-cbr-driving:Voertuigkennis",
+          "exam": "nl-cbr-driving",
+          "name": "Voertuigkennis",
+          "short": "Voertuig",
+          "no": 8,
+          "q": 240
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2165,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 542,
+        "2": 541,
+        "3": 541,
+        "4": 541
+      },
+      "file": "packs/nlcbrtheorie_pack.json.gz",
+      "bytes": 247777,
+      "sha256": "6f5389e8566deed68ace0393c03953fb3ea5aa9908db171aab77fc35e92150e5",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T05:27:22+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming13_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "nl-cbr-driving-2026-pack.json",
+        "sha256": "6f5389e8566deed68ace0393c03953fb3ea5aa9908db171aab77fc35e92150e5",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4439527,
+      "sha256Gz": "b1f78638786d7915bbc55024a8d3189e5c510615da57189fd84b3dcc122daacb"
+    },
+    {
+      "appSlug": "ptimtcodigo",
+      "appId": "ptimtcodigo",
+      "packageId": "com.workinvision.ptimtcodigo",
+      "title": "Código da Estrada — Categoria B 2026",
+      "subtitle": "5 temas · 2.160 perguntas + 74 sinais + 40 provas",
+      "tagline": "Prioridades, sinais, velocidades, segurança e veículo na prova teórica do IMT",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "pt-imt-driving",
+          "name": "IMT — prova teórica da categoria B",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 30,
+          "pass": 27
+        }
+      ],
+      "examNames": [
+        "IMT — prova teórica da categoria B"
+      ],
+      "subjects": [
+        {
+          "key": "pt-imt-driving:Código da Estrada e prioridades",
+          "exam": "pt-imt-driving",
+          "name": "Código da Estrada e prioridades",
+          "short": "Prioridades",
+          "no": 1,
+          "q": 440
+        },
+        {
+          "key": "pt-imt-driving:Sinais de trânsito e marcas rodoviárias",
+          "exam": "pt-imt-driving",
+          "name": "Sinais de trânsito e marcas rodoviárias",
+          "short": "Sinais",
+          "no": 2,
+          "q": 465
+        },
+        {
+          "key": "pt-imt-driving:Velocidades, distâncias e manobras",
+          "exam": "pt-imt-driving",
+          "name": "Velocidades, distâncias e manobras",
+          "short": "Velocidade",
+          "no": 3,
+          "q": 445
+        },
+        {
+          "key": "pt-imt-driving:Segurança, álcool e infrações",
+          "exam": "pt-imt-driving",
+          "name": "Segurança, álcool e infrações",
+          "short": "Segurança",
+          "no": 4,
+          "q": 410
+        },
+        {
+          "key": "pt-imt-driving:Mecânica, ambiente e primeiros socorros",
+          "exam": "pt-imt-driving",
+          "name": "Mecânica, ambiente e primeiros socorros",
+          "short": "Veículo",
+          "no": 5,
+          "q": 400
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 542,
+        "2": 540,
+        "3": 539,
+        "4": 539
+      },
+      "file": "packs/ptimtcodigo_pack.json.gz",
+      "bytes": 216732,
+      "sha256": "a47a7b9b43f5c7bf1ec0e0c7fed2fdb8ed8a6753a5082ce1d2ca29735b4262ba",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:50+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "pt-imt-driving-2026-pack.json",
+        "sha256": "a47a7b9b43f5c7bf1ec0e0c7fed2fdb8ed8a6753a5082ce1d2ca29735b4262ba",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4135644,
+      "sha256Gz": "8c69c2ffe1c8078b2185d6742b414ad4968a1b847bbc4ad892d0f321fc4a610f"
+    },
+    {
+      "appSlug": "noforerkort",
+      "appId": "noforerkort",
+      "packageId": "com.workinvision.noforerkort",
+      "title": "Førerkort klasse B 2026 — Norge",
+      "subtitle": "7 emner · 2 215 spørsmål · 69 skilt · 38 prøver",
+      "tagline": "Trafikkregler, vikeplikt og norske forhold med normen 38 riktige av 45",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "no-forerkort",
+          "name": "Teoriprøve klasse B (Norge)",
+          "short": null,
+          "org": null,
+          "subjectCount": 7,
+          "minutes": 90,
+          "pass": 38
+        }
+      ],
+      "examNames": [
+        "Teoriprøve klasse B (Norge)"
+      ],
+      "subjects": [
+        {
+          "key": "no-forerkort:Trafikkregler og kjøring",
+          "exam": "no-forerkort",
+          "name": "Trafikkregler og kjøring",
+          "short": "Regler",
+          "no": 1,
+          "q": 380
+        },
+        {
+          "key": "no-forerkort:Vikeplikt og samspill",
+          "exam": "no-forerkort",
+          "name": "Vikeplikt og samspill",
+          "short": "Vikeplikt",
+          "no": 2,
+          "q": 365
+        },
+        {
+          "key": "no-forerkort:Skilt, oppmerking og signaler",
+          "exam": "no-forerkort",
+          "name": "Skilt, oppmerking og signaler",
+          "short": "Skilt",
+          "no": 3,
+          "q": 400
+        },
+        {
+          "key": "no-forerkort:Sikkerhet og kjøretøy",
+          "exam": "no-forerkort",
+          "name": "Sikkerhet og kjøretøy",
+          "short": "Sikkerhet",
+          "no": 4,
+          "q": 325
+        },
+        {
+          "key": "no-forerkort:Fører, førerkort og dokumenter",
+          "exam": "no-forerkort",
+          "name": "Fører, førerkort og dokumenter",
+          "short": "Fører",
+          "no": 5,
+          "q": 265
+        },
+        {
+          "key": "no-forerkort:Spesielle forhold",
+          "exam": "no-forerkort",
+          "name": "Spesielle forhold",
+          "short": "Spesial",
+          "no": 6,
+          "q": 280
+        },
+        {
+          "key": "no-forerkort:Miljø og økonomisk kjøring",
+          "exam": "no-forerkort",
+          "name": "Miljø og økonomisk kjøring",
+          "short": "Miljø",
+          "no": 7,
+          "q": 200
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2215,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 556,
+        "2": 553,
+        "3": 553,
+        "4": 553
+      },
+      "file": "packs/noforerkort_pack.json.gz",
+      "bytes": 343580,
+      "sha256": "a25eab743f73cd91b7ba877b048138a320ed4cc41f029b7f75952bfc374aa044",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:34+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "no-forerkort-2026-pack.json",
+        "sha256": "a25eab743f73cd91b7ba877b048138a320ed4cc41f029b7f75952bfc374aa044",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4185568,
+      "sha256Gz": "13d4647d69dabdfd0f81ac9fdacf4dc113e16f83caa42d6b80eeb309053d37ca"
+    },
+    {
+      "appSlug": "iedtt",
+      "appId": "iedtt",
+      "packageId": "com.workinvision.iedtt",
+      "title": "Ireland RSA Driver Theory Test 2026",
+      "subtitle": "5 areas · 2,140 questions · 63 signs · 71 mock papers",
+      "tagline": "The five RSA theory-test areas, the real 40-question format and 35 to pass",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ie-rsa-dtt-2026",
+          "name": "RSA Driver Theory Test — category B (car) and category A (motorcycle)",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 45,
+          "pass": 35
+        }
+      ],
+      "examNames": [
+        "RSA Driver Theory Test — category B (car) and category A (motorcycle)"
+      ],
+      "subjects": [
+        {
+          "key": "ie-rsa-dtt-2026:Rules of the Road",
+          "exam": "ie-rsa-dtt-2026",
+          "name": "Rules of the Road",
+          "short": "Rules",
+          "no": 1,
+          "q": 480
+        },
+        {
+          "key": "ie-rsa-dtt-2026:Risk Perception",
+          "exam": "ie-rsa-dtt-2026",
+          "name": "Risk Perception",
+          "short": "Risk",
+          "no": 2,
+          "q": 460
+        },
+        {
+          "key": "ie-rsa-dtt-2026:Eco-driving",
+          "exam": "ie-rsa-dtt-2026",
+          "name": "Eco-driving",
+          "short": "Eco",
+          "no": 3,
+          "q": 280
+        },
+        {
+          "key": "ie-rsa-dtt-2026:Hazard Awareness",
+          "exam": "ie-rsa-dtt-2026",
+          "name": "Hazard Awareness",
+          "short": "Hazard",
+          "no": 4,
+          "q": 460
+        },
+        {
+          "key": "ie-rsa-dtt-2026:Safe & Socially Responsible Driving",
+          "exam": "ie-rsa-dtt-2026",
+          "name": "Safe & Socially Responsible Driving",
+          "short": "Safe driving",
+          "no": 5,
+          "q": 460
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2140,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 535,
+        "2": 535,
+        "3": 535,
+        "4": 535
+      },
+      "file": "packs/iedtt_pack.json.gz",
+      "bytes": 214575,
+      "sha256": "0684fbae61e2540c605ce8416e737e3ad7f2cef38ebe075d332abc4c008a0383",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:44+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "ie-rsa-dtt-2026-pack.json",
+        "sha256": "0684fbae61e2540c605ce8416e737e3ad7f2cef38ebe075d332abc4c008a0383",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3852392,
+      "sha256Gz": "b215295b6de3fec4f2808196ef692ed60a1ebd8c5fb4e0f97ca57fc284cfcea0"
+    },
+    {
+      "appSlug": "dkkorekort",
+      "appId": "dkkorekort",
+      "packageId": "com.workinvision.dkkorekort",
+      "title": "Kørekort B 2026 — Danmark",
+      "subtitle": "8 emner · 2.140 spørgsmål · 74 tavler · 38 prøver",
+      "tagline": "Sikkerhed, regler og vigepligt med den danske prøve på 25 spørgsmål og højst fem fejl",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "dk-korekort",
+          "name": "Teoriprøve kategori B (Danmark)",
+          "short": null,
+          "org": null,
+          "subjectCount": 8,
+          "minutes": 25,
+          "pass": 20
+        }
+      ],
+      "examNames": [
+        "Teoriprøve kategori B (Danmark)"
+      ],
+      "subjects": [
+        {
+          "key": "dk-korekort:Sikkerhed og risikoadfærd",
+          "exam": "dk-korekort",
+          "name": "Sikkerhed og risikoadfærd",
+          "short": "Sikkerhed",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "dk-korekort:Færdselsregler og placering",
+          "exam": "dk-korekort",
+          "name": "Færdselsregler og placering",
+          "short": "Regler",
+          "no": 2,
+          "q": 325
+        },
+        {
+          "key": "dk-korekort:Vigepligt og samspil",
+          "exam": "dk-korekort",
+          "name": "Vigepligt og samspil",
+          "short": "Vigepligt",
+          "no": 3,
+          "q": 275
+        },
+        {
+          "key": "dk-korekort:Færdselstavler og signaler",
+          "exam": "dk-korekort",
+          "name": "Færdselstavler og signaler",
+          "short": "Tavler",
+          "no": 4,
+          "q": 325
+        },
+        {
+          "key": "dk-korekort:Lov, kørekort og dokumenter",
+          "exam": "dk-korekort",
+          "name": "Lov, kørekort og dokumenter",
+          "short": "Lov",
+          "no": 5,
+          "q": 305
+        },
+        {
+          "key": "dk-korekort:Særlige forhold og infrastruktur",
+          "exam": "dk-korekort",
+          "name": "Særlige forhold og infrastruktur",
+          "short": "Særligt",
+          "no": 6,
+          "q": 200
+        },
+        {
+          "key": "dk-korekort:Miljø og økonomisk kørsel",
+          "exam": "dk-korekort",
+          "name": "Miljø og økonomisk kørsel",
+          "short": "Miljø",
+          "no": 7,
+          "q": 140
+        },
+        {
+          "key": "dk-korekort:Køretøj og vedligehold",
+          "exam": "dk-korekort",
+          "name": "Køretøj og vedligehold",
+          "short": "Køretøj",
+          "no": 8,
+          "q": 210
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2140,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 538,
+        "2": 535,
+        "3": 534,
+        "4": 533
+      },
+      "file": "packs/dkkorekort_pack.json.gz",
+      "bytes": 398800,
+      "sha256": "b920d63188262eb16fc9ae6cb1ca822fc065587900514c965171293aaf3608a1",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:28+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "dk-korekort-2026-pack.json",
+        "sha256": "b920d63188262eb16fc9ae6cb1ca822fc065587900514c965171293aaf3608a1",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4807821,
+      "sha256Gz": "aaff04b640c3fd44c029201c76dbd6a38f5e5cf44eace7ada81a86ee92a83624"
+    },
+    {
+      "appSlug": "lvcsdd",
+      "appId": "lvcsdd",
+      "packageId": "com.workinvision.lvcsdd",
+      "title": "Latvijas CSDD B teorijas eksāmens 2026",
+      "subtitle": "8 tēmas · 2 130 jautājumi · 77 zīmes · 34 komplekti",
+      "tagline": "Zīmes, noteikumi un priekšroka ar eksāmenu 30 jautājumos un 27 pareizām atbildēm",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "lvcsdd",
+          "name": "CSDD B kategorijas teorijas eksāmens",
+          "short": null,
+          "org": null,
+          "subjectCount": 8,
+          "minutes": 30,
+          "pass": 27
+        }
+      ],
+      "examNames": [
+        "CSDD B kategorijas teorijas eksāmens"
+      ],
+      "subjects": [
+        {
+          "key": "lvcsdd:Ceļa zīmes, luksofori un apzīmējumi",
+          "exam": "lvcsdd",
+          "name": "Ceļa zīmes, luksofori un apzīmējumi",
+          "short": "Zīmes",
+          "no": 1,
+          "q": 540
+        },
+        {
+          "key": "lvcsdd:Satiksmes noteikumi un braukšanas kārtība",
+          "exam": "lvcsdd",
+          "name": "Satiksmes noteikumi un braukšanas kārtība",
+          "short": "Noteikumi",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "lvcsdd:Priekšroka un mazāk aizsargātie dalībnieki",
+          "exam": "lvcsdd",
+          "name": "Priekšroka un mazāk aizsargātie dalībnieki",
+          "short": "Priekšroka",
+          "no": 3,
+          "q": 175
+        },
+        {
+          "key": "lvcsdd:Droša braukšana un riski",
+          "exam": "lvcsdd",
+          "name": "Droša braukšana un riski",
+          "short": "Drošība",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "lvcsdd:Vadītāja apliecība, punkti, sodi un apdrošināšana",
+          "exam": "lvcsdd",
+          "name": "Vadītāja apliecība, punkti, sodi un apdrošināšana",
+          "short": "Likums",
+          "no": 5,
+          "q": 175
+        },
+        {
+          "key": "lvcsdd:Transportlīdzeklis un tā tehniskais stāvoklis",
+          "exam": "lvcsdd",
+          "name": "Transportlīdzeklis un tā tehniskais stāvoklis",
+          "short": "Transportlīdzeklis",
+          "no": 6,
+          "q": 175
+        },
+        {
+          "key": "lvcsdd:Automaģistrāle, tunelis, ziema un ārpus ceļa",
+          "exam": "lvcsdd",
+          "name": "Automaģistrāle, tunelis, ziema un ārpus ceļa",
+          "short": "Īpašie",
+          "no": 7,
+          "q": 175
+        },
+        {
+          "key": "lvcsdd:Ekonomiskā braukšana un vide",
+          "exam": "lvcsdd",
+          "name": "Ekonomiskā braukšana un vide",
+          "short": "Vide",
+          "no": 8,
+          "q": 170
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2130,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 534,
+        "2": 534,
+        "3": 533,
+        "4": 529
+      },
+      "file": "packs/lvcsdd_pack.json.gz",
+      "bytes": 427739,
+      "sha256": "d2bae0792fee190f1876614fcefa1a4c5073ad64732695ee3e066f2ba07db640",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T18:45:15+09:00",
+      "source": {
+        "folder": "local:downloads/incoming_v22",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lv-csdd-driving-2026-pack.json",
+        "sha256": "d2bae0792fee190f1876614fcefa1a4c5073ad64732695ee3e066f2ba07db640",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5290280,
+      "sha256Gz": "65b701123f22229806bb286200dd0e592edda37653767336c94c8f0a8cafbfd6"
+    },
+    {
+      "appSlug": "prince2pass",
+      "appId": "prince2pass",
+      "packageId": "kr.workinvision.prince2pass",
+      "title": "PRINCE2 마스터 — 국제 프로젝트관리 자격",
+      "subtitle": "Principles · Business Case · Organizing · Plans · Quality · Risk · Issues · Progress · People · Processes and Tailoring · 4지선다 3,300문항",
+      "tagline": "전 세계 100만 명 이상 인증 — Foundation 60문항·Practitioner 70문항 대비 3,300문항",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "prince2",
+          "name": "PRINCE2 7th Edition — 프로젝트관리 자격 (Foundation·Practitioner)",
+          "short": "PRINCE2",
+          "org": "PeopleCert (구 AXELOS)",
+          "subjectCount": 10,
+          "minutes": 60,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "PRINCE2 7th Edition — 프로젝트관리 자격 (Foundation·Practitioner)"
+      ],
+      "subjects": [
+        {
+          "key": "prince2:Principles",
+          "exam": "prince2",
+          "name": "Principles",
+          "short": "원칙",
+          "no": 1,
+          "q": 330
+        },
+        {
+          "key": "prince2:Business Case",
+          "exam": "prince2",
+          "name": "Business Case",
+          "short": "비즈니스 케이스",
+          "no": 2,
+          "q": 300
+        },
+        {
+          "key": "prince2:Organizing",
+          "exam": "prince2",
+          "name": "Organizing",
+          "short": "조직",
+          "no": 3,
+          "q": 330
+        },
+        {
+          "key": "prince2:Plans",
+          "exam": "prince2",
+          "name": "Plans",
+          "short": "계획",
+          "no": 4,
+          "q": 330
+        },
+        {
+          "key": "prince2:Quality",
+          "exam": "prince2",
+          "name": "Quality",
+          "short": "품질",
+          "no": 5,
+          "q": 300
+        },
+        {
+          "key": "prince2:Risk",
+          "exam": "prince2",
+          "name": "Risk",
+          "short": "리스크",
+          "no": 6,
+          "q": 330
+        },
+        {
+          "key": "prince2:Issues",
+          "exam": "prince2",
+          "name": "Issues",
+          "short": "이슈",
+          "no": 7,
+          "q": 300
+        },
+        {
+          "key": "prince2:Progress",
+          "exam": "prince2",
+          "name": "Progress",
+          "short": "진행",
+          "no": 8,
+          "q": 330
+        },
+        {
+          "key": "prince2:People",
+          "exam": "prince2",
+          "name": "People",
+          "short": "사람",
+          "no": 9,
+          "q": 300
+        },
+        {
+          "key": "prince2:Processes and Tailoring",
+          "exam": "prince2",
+          "name": "Processes and Tailoring",
+          "short": "프로세스·테일러링",
+          "no": 10,
+          "q": 450
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/prince2pass_pack.json.gz",
+      "bytes": 353407,
+      "sha256": "24e7161c695b4fb18c943528d2d5e9e2032918932a2a8b4512a051c9e6a28ef2",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T18:45:20+09:00",
+      "source": {
+        "folder": "local:downloads/incoming_v22",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "prince2pass_pack.json",
+        "sha256": "24e7161c695b4fb18c943528d2d5e9e2032918932a2a8b4512a051c9e6a28ef2",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3945066,
+      "sha256Gz": "df6d76955afcdfdeaf2d458d93fc981ced7015856be5e09e10a5f34d7e6c12ee"
+    },
+    {
+      "appSlug": "it-patente-b-2026",
+      "appId": "it-patente-b-2026",
+      "packageId": "com.workinvision.itpatenteb2026",
+      "title": "Patente B · 이탈리아 운전면허 & 시민권 마스터",
+      "subtitle": "이탈리아 Patente B 필기 3과목 2,100+문항 · Codice della Strada · CILS B1 Cittadinanza",
+      "tagline": "표지·우선권 · 속도·ZTL·벌점 · 차량·응급처치·시민권 기초 2,100+제 · 4지선다 · 한국어 해설",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex-pb",
+          "name": "이탈리아 Patente B 필기 (Codice della Strada · Cittadinanza)",
+          "short": "Patente B",
+          "org": "Ministero delle Infrastrutture e dei Trasporti (MIT)",
+          "subjectCount": 3,
+          "minutes": 0,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "이탈리아 Patente B 필기 (Codice della Strada · Cittadinanza)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-pb:도로표지판·신호·차선·우선권",
+          "exam": "ex-pb",
+          "name": "도로표지판·신호·차선·우선권",
+          "short": "표지·우선권",
+          "no": 1,
+          "q": 698
+        },
+        {
+          "key": "ex-pb:속도제한·안전거리·고속도로·ZTL·음주/벌점제",
+          "exam": "ex-pb",
+          "name": "속도제한·안전거리·고속도로·ZTL·음주/벌점제",
+          "short": "규정·ZTL",
+          "no": 2,
+          "q": 649
+        },
+        {
+          "key": "ex-pb:차량 점검·친환경 주행·응급처치 및 이탈리아 시민권 기초",
+          "exam": "ex-pb",
+          "name": "차량 점검·친환경 주행·응급처치 및 이탈리아 시민권 기초",
+          "short": "차량·시민권",
+          "no": 3,
+          "q": 802
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 2149,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 538,
+        "2": 537,
+        "3": 538,
+        "4": 536
+      },
+      "file": "packs/it-patente-b-2026_pack.json.gz",
+      "bytes": 148540,
+      "sha256": "861da6c2a6b2b0b765e58fe0f2cc07b257b8c82fd62b87248868a937a2f62c32",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:44+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "it-patente-b-2026-pack.json",
+        "sha256": "861da6c2a6b2b0b765e58fe0f2cc07b257b8c82fd62b87248868a937a2f62c32",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1682331,
+      "sha256Gz": "b7f9a4c2146d15706964ca07c24b2802d987caa50c9a3c879af444718aaf0284"
+    },
+    {
+      "appSlug": "pl-prawo-jazdy-2026",
+      "appId": "pl-prawo-jazdy-2026",
+      "packageId": "com.workinvision.plprawojazdy2026",
+      "title": "Prawo Jazdy Kat. B · 폴란드 운전면허 마스터",
+      "subtitle": "폴란드 운전면허 Kat. B 필기 3과목 2,100+문항 · Znaki drogowe · Pierwszeństwo · 중동부 유럽 공통규정",
+      "tagline": "표지·우선권 · 속도·벌점·음주 · 차량·응급처치·비네트 2,100+제 · 4지선다 · 한국어 해설·폴란드어 원어 병기",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex-plb",
+          "name": "폴란드 Prawo Jazdy Kat. B 필기 (Prawo o ruchu drogowym)",
+          "short": "Prawo Jazdy B",
+          "org": "Ministerstwo Infrastruktury · WORD (Wojewódzki Ośrodek Ruchu Drogowego)",
+          "subjectCount": 3,
+          "minutes": 0,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "폴란드 Prawo Jazdy Kat. B 필기 (Prawo o ruchu drogowym)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-plb:도로표지판·신호·교차로 우선권 (Znaki i pierwszeństwo)",
+          "exam": "ex-plb",
+          "name": "도로표지판·신호·교차로 우선권 (Znaki i pierwszeństwo)",
+          "short": "표지·우선권",
+          "no": 1,
+          "q": 700
+        },
+        {
+          "key": "ex-plb:속도제한·안전거리·고속도로·벌점제·음주규정",
+          "exam": "ex-plb",
+          "name": "속도제한·안전거리·고속도로·벌점제·음주규정",
+          "short": "규정·벌점",
+          "no": 2,
+          "q": 700
+        },
+        {
+          "key": "ex-plb:차량 구조·안전장비·응급처치 및 중동부 유럽 비네트·공통규정",
+          "exam": "ex-plb",
+          "name": "차량 구조·안전장비·응급처치 및 중동부 유럽 비네트·공통규정",
+          "short": "차량·유럽",
+          "no": 3,
+          "q": 700
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/pl-prawo-jazdy-2026_pack.json.gz",
+      "bytes": 131422,
+      "sha256": "071866f41c18ce19ac9b668553a6d2fc7950e7fa0351c0716ed639b7b9fcd47b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:47+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "pl-prawo-jazdy-2026-pack.json",
+        "sha256": "071866f41c18ce19ac9b668553a6d2fc7950e7fa0351c0716ed639b7b9fcd47b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1386491,
+      "sha256Gz": "6a147a268265207f4fcef065c37560a8f2f8362d6cdea90c89f5019ed7fd772f"
+    },
+    {
+      "appSlug": "berijbewijs",
+      "appId": "berijbewijs",
+      "packageId": "com.workinvision.berijbewijs",
+      "title": "Rijbewijs B 2026 — België",
+      "subtitle": "8 onderwerpen · 2.180 vragen · 70 borden · 38 examens",
+      "tagline": "Veilig rijden, regels en inzicht met de Belgische puntennorm van 41 op 50",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "be-rijbewijs",
+          "name": "Theorie-examen rijbewijs B (België)",
+          "short": null,
+          "org": null,
+          "subjectCount": 8,
+          "minutes": 30,
+          "pass": 41
+        }
+      ],
+      "examNames": [
+        "Theorie-examen rijbewijs B (België)"
+      ],
+      "subjects": [
+        {
+          "key": "be-rijbewijs:Veilig rijden en gevaarherkenning",
+          "exam": "be-rijbewijs",
+          "name": "Veilig rijden en gevaarherkenning",
+          "short": "Veilig rijden",
+          "no": 1,
+          "q": 305
+        },
+        {
+          "key": "be-rijbewijs:Gebruik van de openbare weg",
+          "exam": "be-rijbewijs",
+          "name": "Gebruik van de openbare weg",
+          "short": "Weggebruik",
+          "no": 2,
+          "q": 275
+        },
+        {
+          "key": "be-rijbewijs:Voorrang en voor laten gaan",
+          "exam": "be-rijbewijs",
+          "name": "Voorrang en voor laten gaan",
+          "short": "Voorrang",
+          "no": 3,
+          "q": 275
+        },
+        {
+          "key": "be-rijbewijs:Verkeerstekens en signalisatie",
+          "exam": "be-rijbewijs",
+          "name": "Verkeerstekens en signalisatie",
+          "short": "Tekens",
+          "no": 4,
+          "q": 370
+        },
+        {
+          "key": "be-rijbewijs:Wetgeving, rijbewijs en documenten",
+          "exam": "be-rijbewijs",
+          "name": "Wetgeving, rijbewijs en documenten",
+          "short": "Wetgeving",
+          "no": 5,
+          "q": 300
+        },
+        {
+          "key": "be-rijbewijs:Bijzondere situaties en infrastructuur",
+          "exam": "be-rijbewijs",
+          "name": "Bijzondere situaties en infrastructuur",
+          "short": "Bijzonder",
+          "no": 6,
+          "q": 275
+        },
+        {
+          "key": "be-rijbewijs:Milieu en zuinig rijden",
+          "exam": "be-rijbewijs",
+          "name": "Milieu en zuinig rijden",
+          "short": "Milieu",
+          "no": 7,
+          "q": 180
+        },
+        {
+          "key": "be-rijbewijs:Voertuigkennis en onderhoud",
+          "exam": "be-rijbewijs",
+          "name": "Voertuigkennis en onderhoud",
+          "short": "Voertuig",
+          "no": 8,
+          "q": 200
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2180,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 547,
+        "2": 546,
+        "3": 545,
+        "4": 542
+      },
+      "file": "packs/berijbewijs_pack.json.gz",
+      "bytes": 413414,
+      "sha256": "03a9c83ef591015b4634c48bd8cf973b7c53a03eb814bebc27b9a73e7abe65ca",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:38+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "be-rijbewijs-2026-pack.json",
+        "sha256": "03a9c83ef591015b4634c48bd8cf973b7c53a03eb814bebc27b9a73e7abe65ca",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4951910,
+      "sha256Gz": "0a8b3f94ec8cadc14fc0e0eb672e6aad4ae37bd1ed9e9d1bb326ab95f192dafa"
+    },
+    {
+      "appSlug": "tolcpass",
+      "appId": "tolcpass",
+      "packageId": "kr.workinvision.tolcpass",
+      "title": "TOLC 마스터 — 이탈리아 대학입학 시험",
+      "subtitle": "Matematica·Logica·Comprensione del testo·Conoscenze e competenze acquisite·Fisica·Chimica·Biologia·Scienze della Terra·Ragionamento verbale e numerico·Inglese · 5지선다 3,300문항",
+      "tagline": "2025년 32만4,026회 응시·23만4,590명 — 1,241개 학부과정이 쓰는 이탈리아 표준 입학시험",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "tolc",
+          "name": "TOLC — Test OnLine CISIA (이탈리아 대학 입학시험)",
+          "short": "TOLC",
+          "org": null,
+          "subjectCount": 10,
+          "minutes": 115,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "TOLC — Test OnLine CISIA (이탈리아 대학 입학시험)"
+      ],
+      "subjects": [
+        {
+          "key": "tolc:Matematica",
+          "exam": "tolc",
+          "name": "Matematica",
+          "short": "수학",
+          "no": 1,
+          "q": 500
+        },
+        {
+          "key": "tolc:Logica",
+          "exam": "tolc",
+          "name": "Logica",
+          "short": "논리",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "tolc:Comprensione del testo",
+          "exam": "tolc",
+          "name": "Comprensione del testo",
+          "short": "독해",
+          "no": 3,
+          "q": 400
+        },
+        {
+          "key": "tolc:Conoscenze e competenze acquisite",
+          "exam": "tolc",
+          "name": "Conoscenze e competenze acquisite",
+          "short": "인문 교양",
+          "no": 4,
+          "q": 250
+        },
+        {
+          "key": "tolc:Fisica",
+          "exam": "tolc",
+          "name": "Fisica",
+          "short": "물리",
+          "no": 5,
+          "q": 300
+        },
+        {
+          "key": "tolc:Chimica",
+          "exam": "tolc",
+          "name": "Chimica",
+          "short": "화학",
+          "no": 6,
+          "q": 320
+        },
+        {
+          "key": "tolc:Biologia",
+          "exam": "tolc",
+          "name": "Biologia",
+          "short": "생물",
+          "no": 7,
+          "q": 340
+        },
+        {
+          "key": "tolc:Scienze della Terra",
+          "exam": "tolc",
+          "name": "Scienze della Terra",
+          "short": "지구과학",
+          "no": 8,
+          "q": 180
+        },
+        {
+          "key": "tolc:Ragionamento verbale e numerico",
+          "exam": "tolc",
+          "name": "Ragionamento verbale e numerico",
+          "short": "언어·수리 추론",
+          "no": 9,
+          "q": 350
+        },
+        {
+          "key": "tolc:Inglese",
+          "exam": "tolc",
+          "name": "Inglese",
+          "short": "영어",
+          "no": 10,
+          "q": 310
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "choiceCount": 5,
+      "years": [
+        2023,
+        2026
+      ],
+      "roundCount": 5,
+      "answerDistribution": {
+        "1": 660,
+        "2": 660,
+        "3": 660,
+        "4": 660,
+        "5": 660
+      },
+      "file": "packs/tolcpass_pack.json.gz",
+      "bytes": 230065,
+      "sha256": "099755259b90d34bd93606ef7bed7953915046900346275448c8ec9771e7c7f1",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T18:45:26+09:00",
+      "source": {
+        "folder": "local:downloads/incoming_v22",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tolcpass_pack.json",
+        "sha256": "099755259b90d34bd93606ef7bed7953915046900346275448c8ec9771e7c7f1",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2199658,
+      "sha256Gz": "13b7434d6f748c1b4540d014f18b05aaaa93b277cc10f447a63489422ca9552c"
+    },
+    {
+      "appSlug": "ltregitra",
+      "appId": "ltregitra",
+      "packageId": "com.workinvision.ltregitra",
+      "title": "Teorijos egzaminas B 2026 — Lietuva",
+      "subtitle": "9 temos · 2 117 klausimų · 69 ženklai · 38 egzaminai",
+      "tagline": "Rizika, pirmenybė ir KET su Regitros norma: 30 klausimų, 30 minučių, 24 teisingi",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "lt-regitra",
+          "name": "Regitra teorijos egzaminas, B kategorija (Lietuva)",
+          "short": null,
+          "org": null,
+          "subjectCount": 9,
+          "minutes": 30,
+          "pass": 24
+        }
+      ],
+      "examNames": [
+        "Regitra teorijos egzaminas, B kategorija (Lietuva)"
+      ],
+      "subjects": [
+        {
+          "key": "lt-regitra:Rizikos suvokimas",
+          "exam": "lt-regitra",
+          "name": "Rizikos suvokimas",
+          "short": "Rizika",
+          "no": 1,
+          "q": 260
+        },
+        {
+          "key": "lt-regitra:Elgesio taisyklės kelyje",
+          "exam": "lt-regitra",
+          "name": "Elgesio taisyklės kelyje",
+          "short": "Kelyje",
+          "no": 2,
+          "q": 255
+        },
+        {
+          "key": "lt-regitra:Pirmenybė ir praleidimas",
+          "exam": "lt-regitra",
+          "name": "Pirmenybė ir praleidimas",
+          "short": "Pirmenybė",
+          "no": 3,
+          "q": 245
+        },
+        {
+          "key": "lt-regitra:Ženklai, ženklinimas ir šviesoforai",
+          "exam": "lt-regitra",
+          "name": "Ženklai, ženklinimas ir šviesoforai",
+          "short": "Ženklai",
+          "no": 4,
+          "q": 282
+        },
+        {
+          "key": "lt-regitra:Ypatingi keliai, eismo dalyviai ir manevrai",
+          "exam": "lt-regitra",
+          "name": "Ypatingi keliai, eismo dalyviai ir manevrai",
+          "short": "Manevrai",
+          "no": 5,
+          "q": 240
+        },
+        {
+          "key": "lt-regitra:Saugus vairavimas ir kritinės situacijos",
+          "exam": "lt-regitra",
+          "name": "Saugus vairavimas ir kritinės situacijos",
+          "short": "Sauga",
+          "no": 6,
+          "q": 245
+        },
+        {
+          "key": "lt-regitra:Atsakingas vairavimas ir aplinka",
+          "exam": "lt-regitra",
+          "name": "Atsakingas vairavimas ir aplinka",
+          "short": "Aplinka",
+          "no": 7,
+          "q": 130
+        },
+        {
+          "key": "lt-regitra:Bendrieji KET ir teisės aktų reikalavimai",
+          "exam": "lt-regitra",
+          "name": "Bendrieji KET ir teisės aktų reikalavimai",
+          "short": "Teisė",
+          "no": 8,
+          "q": 230
+        },
+        {
+          "key": "lt-regitra:Žinios apie transporto priemonę",
+          "exam": "lt-regitra",
+          "name": "Žinios apie transporto priemonę",
+          "short": "Technika",
+          "no": 9,
+          "q": 230
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 2117,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 533,
+        "2": 531,
+        "3": 527,
+        "4": 526
+      },
+      "file": "packs/ltregitra_pack.json.gz",
+      "bytes": 433084,
+      "sha256": "c86c8c580124dcdef57ab00bc15c60993bec91a72d19372e579f9b15321d4923",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T18:45:14+09:00",
+      "source": {
+        "folder": "local:downloads/incoming_v22",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lt-regitra-driving-2026-pack.json",
+        "sha256": "c86c8c580124dcdef57ab00bc15c60993bec91a72d19372e579f9b15321d4923",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5214552,
+      "sha256Gz": "83a44f3737ad4b204c705636b1e515220dda6c526529db55b6713c62bc8c76e1"
+    },
+    {
+      "appSlug": "ukgcapass",
+      "appId": "ukgcapass",
+      "packageId": "kr.workinvision.ukgcapass",
+      "title": "UK GCSE·A-Level 마스터 — 18과목",
+      "subtitle": "AQA·Pearson Edexcel·OCR 공통 출제범위 · 4지선다 2,100문항 · GCSE 9-1 / A-Level A*–E",
+      "tagline": "2025년 GCSE 577만7,020건·A-Level 82만1,875건이 응시한 영국 국가시험을 한 앱에",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ukgc",
+          "name": "UK GCSE & A-Level — AQA · Pearson Edexcel · OCR",
+          "short": null,
+          "org": null,
+          "subjectCount": 18,
+          "minutes": 105,
+          "pass": 40
+        }
+      ],
+      "examNames": [
+        "UK GCSE & A-Level — AQA · Pearson Edexcel · OCR"
+      ],
+      "subjects": [
+        {
+          "key": "ukgc:GCSE Mathematics",
+          "exam": "ukgc",
+          "name": "GCSE Mathematics",
+          "short": "Math",
+          "no": 1,
+          "q": 240
+        },
+        {
+          "key": "ukgc:GCSE English Language",
+          "exam": "ukgc",
+          "name": "GCSE English Language",
+          "short": "Eng Lang",
+          "no": 2,
+          "q": 160
+        },
+        {
+          "key": "ukgc:GCSE Biology",
+          "exam": "ukgc",
+          "name": "GCSE Biology",
+          "short": "Bio",
+          "no": 3,
+          "q": 130
+        },
+        {
+          "key": "ukgc:GCSE Chemistry",
+          "exam": "ukgc",
+          "name": "GCSE Chemistry",
+          "short": "Chem",
+          "no": 4,
+          "q": 130
+        },
+        {
+          "key": "ukgc:GCSE Physics",
+          "exam": "ukgc",
+          "name": "GCSE Physics",
+          "short": "Phys",
+          "no": 5,
+          "q": 130
+        },
+        {
+          "key": "ukgc:GCSE History",
+          "exam": "ukgc",
+          "name": "GCSE History",
+          "short": "Hist",
+          "no": 6,
+          "q": 110
+        },
+        {
+          "key": "ukgc:GCSE Geography",
+          "exam": "ukgc",
+          "name": "GCSE Geography",
+          "short": "Geo",
+          "no": 7,
+          "q": 110
+        },
+        {
+          "key": "ukgc:GCSE Computer Science",
+          "exam": "ukgc",
+          "name": "GCSE Computer Science",
+          "short": "CS",
+          "no": 8,
+          "q": 100
+        },
+        {
+          "key": "ukgc:GCSE Business",
+          "exam": "ukgc",
+          "name": "GCSE Business",
+          "short": "Bus",
+          "no": 9,
+          "q": 90
+        },
+        {
+          "key": "ukgc:GCSE Psychology",
+          "exam": "ukgc",
+          "name": "GCSE Psychology",
+          "short": "Psych",
+          "no": 10,
+          "q": 100
+        },
+        {
+          "key": "ukgc:A-Level Mathematics",
+          "exam": "ukgc",
+          "name": "A-Level Mathematics",
+          "short": "Math",
+          "no": 11,
+          "q": 160
+        },
+        {
+          "key": "ukgc:A-Level Biology",
+          "exam": "ukgc",
+          "name": "A-Level Biology",
+          "short": "Bio",
+          "no": 12,
+          "q": 110
+        },
+        {
+          "key": "ukgc:A-Level Chemistry",
+          "exam": "ukgc",
+          "name": "A-Level Chemistry",
+          "short": "Chem",
+          "no": 13,
+          "q": 110
+        },
+        {
+          "key": "ukgc:A-Level Physics",
+          "exam": "ukgc",
+          "name": "A-Level Physics",
+          "short": "Phys",
+          "no": 14,
+          "q": 110
+        },
+        {
+          "key": "ukgc:A-Level Economics",
+          "exam": "ukgc",
+          "name": "A-Level Economics",
+          "short": "Econ",
+          "no": 15,
+          "q": 110
+        },
+        {
+          "key": "ukgc:A-Level Psychology",
+          "exam": "ukgc",
+          "name": "A-Level Psychology",
+          "short": "Psych",
+          "no": 16,
+          "q": 100
+        },
+        {
+          "key": "ukgc:A-Level History",
+          "exam": "ukgc",
+          "name": "A-Level History",
+          "short": "Hist",
+          "no": 17,
+          "q": 50
+        },
+        {
+          "key": "ukgc:A-Level Business",
+          "exam": "ukgc",
+          "name": "A-Level Business",
+          "short": "Bus",
+          "no": 18,
+          "q": 50
+        }
+      ],
+      "subjectCount": 18,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2015,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/ukgcapass_pack.json.gz",
+      "bytes": 169987,
+      "sha256": "a79216f480a73bacf4909ca9eab523cd384d04830daa0aa8a338535256aa6fe9",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T15:12:16+09:00",
+      "source": {
+        "folder": "local:downloads/incoming21_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "ukgcapass_pack.json",
+        "sha256": "a79216f480a73bacf4909ca9eab523cd384d04830daa0aa8a338535256aa6fe9",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2091999,
+      "sha256Gz": "987f21cb52a454251d114ccc315fad974a3eeeab785cdfa8634140284bdf1b37"
+    },
+    {
+      "appSlug": "atfuehrerschein",
+      "appId": "atfuehrerschein",
+      "packageId": "com.workinvision.atfuehrerschein",
+      "title": "Österreich Führerschein B 2026",
+      "subtitle": "12 Themen · 2.150 Fragen · 71 Zeichen · 50 Prüfungsbögen",
+      "tagline": "Grundwissen und Modul B in der echten Form: 20 Fragen je Modul, 80 % zum Bestehen",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "at-fuehrerschein",
+          "name": "Theorieprüfung Klasse B (Grundwissen + Modul B)",
+          "short": null,
+          "org": null,
+          "subjectCount": 12,
+          "minutes": 60,
+          "pass": 32
+        }
+      ],
+      "examNames": [
+        "Theorieprüfung Klasse B (Grundwissen + Modul B)"
+      ],
+      "subjects": [
+        {
+          "key": "at-fuehrerschein:Verkehrszeichen & Signale",
+          "exam": "at-fuehrerschein",
+          "name": "Verkehrszeichen & Signale",
+          "short": "Zeichen",
+          "no": 1,
+          "q": 255
+        },
+        {
+          "key": "at-fuehrerschein:Vorrang & Kreuzungen",
+          "exam": "at-fuehrerschein",
+          "name": "Vorrang & Kreuzungen",
+          "short": "Vorrang",
+          "no": 2,
+          "q": 230
+        },
+        {
+          "key": "at-fuehrerschein:Geschwindigkeit & Abstand",
+          "exam": "at-fuehrerschein",
+          "name": "Geschwindigkeit & Abstand",
+          "short": "Tempo",
+          "no": 3,
+          "q": 190
+        },
+        {
+          "key": "at-fuehrerschein:Alkohol, Drogen & Medikamente",
+          "exam": "at-fuehrerschein",
+          "name": "Alkohol, Drogen & Medikamente",
+          "short": "Alkohol",
+          "no": 4,
+          "q": 160
+        },
+        {
+          "key": "at-fuehrerschein:Umwelt & IG-L",
+          "exam": "at-fuehrerschein",
+          "name": "Umwelt & IG-L",
+          "short": "Umwelt",
+          "no": 5,
+          "q": 160
+        },
+        {
+          "key": "at-fuehrerschein:Winter & Alpenstraßen",
+          "exam": "at-fuehrerschein",
+          "name": "Winter & Alpenstraßen",
+          "short": "Winter",
+          "no": 6,
+          "q": 165
+        },
+        {
+          "key": "at-fuehrerschein:Fahrzeugtechnik & Sicherheit",
+          "exam": "at-fuehrerschein",
+          "name": "Fahrzeugtechnik & Sicherheit",
+          "short": "Technik",
+          "no": 7,
+          "q": 180
+        },
+        {
+          "key": "at-fuehrerschein:Gefahrenlehre & Fahrtechnik",
+          "exam": "at-fuehrerschein",
+          "name": "Gefahrenlehre & Fahrtechnik",
+          "short": "Verhalten",
+          "no": 8,
+          "q": 220
+        },
+        {
+          "key": "at-fuehrerschein:Lenkberechtigung & Recht",
+          "exam": "at-fuehrerschein",
+          "name": "Lenkberechtigung & Recht",
+          "short": "Recht",
+          "no": 9,
+          "q": 180
+        },
+        {
+          "key": "at-fuehrerschein:Autobahn & Tunnel",
+          "exam": "at-fuehrerschein",
+          "name": "Autobahn & Tunnel",
+          "short": "Autobahn",
+          "no": 10,
+          "q": 120
+        },
+        {
+          "key": "at-fuehrerschein:Vignette & Maut",
+          "exam": "at-fuehrerschein",
+          "name": "Vignette & Maut",
+          "short": "Vignette",
+          "no": 11,
+          "q": 110
+        },
+        {
+          "key": "at-fuehrerschein:Klasse B: Beladung & Anhänger",
+          "exam": "at-fuehrerschein",
+          "name": "Klasse B: Beladung & Anhänger",
+          "short": "Klasse B",
+          "no": 12,
+          "q": 180
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 2150,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 540,
+        "2": 539,
+        "3": 536,
+        "4": 535
+      },
+      "file": "packs/atfuehrerschein_pack.json.gz",
+      "bytes": 241580,
+      "sha256": "d75c874b56593273b05f63ad6a08585fc3899949b5347b702413cc1b6486a5e1",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:37+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "at-fuehrerschein-2026-pack.json",
+        "sha256": "d75c874b56593273b05f63ad6a08585fc3899949b5347b702413cc1b6486a5e1",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4394883,
+      "sha256Gz": "ccd81b214c0c08b0ee8a646c937a74a4d363b93625d58e8f6c054a8458ad9787"
+    },
+    {
+      "appSlug": "gryme",
+      "appId": "gryme",
+      "packageId": "com.workinvision.gryme",
+      "title": "Ελληνική Εξέταση Θεωρίας Β 2026",
+      "subtitle": "8 θέματα · 2.115 ερωτήσεις · 71 πινακίδες · 34 θέματα",
+      "tagline": "Σήματα, κανόνες και προτεραιότητα με το θέμα των 30 ερωτήσεων και 29 για επιτυχία",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "gryme",
+          "name": "Εξέταση θεωρίας οδήγησης κατηγορίας Β (ΥΜΕ)",
+          "short": null,
+          "org": null,
+          "subjectCount": 8,
+          "minutes": 35,
+          "pass": 29
+        }
+      ],
+      "examNames": [
+        "Εξέταση θεωρίας οδήγησης κατηγορίας Β (ΥΜΕ)"
+      ],
+      "subjects": [
+        {
+          "key": "gryme:Σήματα και διαγραμμίσεις",
+          "exam": "gryme",
+          "name": "Σήματα και διαγραμμίσεις",
+          "short": "Σήματα",
+          "no": 1,
+          "q": 535
+        },
+        {
+          "key": "gryme:Κανόνες κυκλοφορίας και θέση",
+          "exam": "gryme",
+          "name": "Κανόνες κυκλοφορίας και θέση",
+          "short": "Κανόνες",
+          "no": 2,
+          "q": 355
+        },
+        {
+          "key": "gryme:Προτεραιότητα και ευάλωτοι χρήστες",
+          "exam": "gryme",
+          "name": "Προτεραιότητα και ευάλωτοι χρήστες",
+          "short": "Προτεραιότητα",
+          "no": 3,
+          "q": 175
+        },
+        {
+          "key": "gryme:Ασφαλής οδήγηση και κίνδυνοι",
+          "exam": "gryme",
+          "name": "Ασφαλής οδήγηση και κίνδυνοι",
+          "short": "Ασφάλεια",
+          "no": 4,
+          "q": 355
+        },
+        {
+          "key": "gryme:Άδεια, έγγραφα, ΣΕΣΟ και ατυχήματα",
+          "exam": "gryme",
+          "name": "Άδεια, έγγραφα, ΣΕΣΟ και ατυχήματα",
+          "short": "Νομοθεσία",
+          "no": 5,
+          "q": 195
+        },
+        {
+          "key": "gryme:Το όχημα και η συντήρησή του",
+          "exam": "gryme",
+          "name": "Το όχημα και η συντήρησή του",
+          "short": "Όχημα",
+          "no": 6,
+          "q": 175
+        },
+        {
+          "key": "gryme:Αυτοκινητόδρομος, σήραγγα, βουνό και νησί",
+          "exam": "gryme",
+          "name": "Αυτοκινητόδρομος, σήραγγα, βουνό και νησί",
+          "short": "Ειδικές",
+          "no": 7,
+          "q": 170
+        },
+        {
+          "key": "gryme:Οικονομική οδήγηση και περιβάλλον",
+          "exam": "gryme",
+          "name": "Οικονομική οδήγηση και περιβάλλον",
+          "short": "Περιβάλλον",
+          "no": 8,
+          "q": 155
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2115,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 531,
+        "2": 531,
+        "3": 530,
+        "4": 523
+      },
+      "file": "packs/gryme_pack.json.gz",
+      "bytes": 454921,
+      "sha256": "188fc84f6fb8cdb64925f3d92e946541dc4600cd6a7afac10192dde099b432de",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T13:21:04+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gr-yme-driving-2026-pack.json",
+        "sha256": "188fc84f6fb8cdb64925f3d92e946541dc4600cd6a7afac10192dde099b432de",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6700081,
+      "sha256Gz": "194ff136d22088cbc3e4ff06cd6303b9495a9fbd8fd04321311ca828a4aac267"
+    },
+    {
+      "appSlug": "fr-de-cert-master",
+      "appId": "fr-de-cert-master",
+      "packageId": "kr.workinvision.superapp.frdecertmaster",
+      "title": "독일 귀화시험(Einbürgerungstest, BAMF)",
+      "subtitle": "일반",
+      "tagline": "EuroCert Master · 460문항 통합 팩",
+      "category": "6. 유럽·연연방 자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "독일 귀화시험(Einbürgerungstest, BAMF)",
+          "short": "Einbürgerung",
+          "org": "BAMF",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "독일 귀화시험(Einbürgerungstest, BAMF)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 460
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 460,
+      "choiceCount": 4,
+      "years": [],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 115,
+        "2": 115,
+        "3": 115,
+        "4": 115
+      },
+      "file": "packs/fr-de-cert-master_pack.json.gz",
+      "bytes": 36477,
+      "sha256": "58001bcb4685737c2c94add12eed0e601286a07617f6a20eca3b1f47f2632c90",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T00:00:58+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "fr-de-cert-master_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 202244,
+      "sha256Gz": "7d6b2f780c3c677285a28f0f65100fa5b6883c2e043a73e0652d0f0f80f5a29f"
+    },
+    {
+      "appSlug": "de-angelschein-2026",
+      "appId": "de-angelschein-2026",
+      "packageId": "com.workinvision.angelschein2026",
+      "title": "독일 낚시면허 Angelschein (Fischerprüfung)",
+      "subtitle": "독일 낚시면허 Angelschein",
+      "tagline": "독일 낚시면허 Angelschein",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "de-angelschein-2026",
+          "name": "독일 낚시면허 Angelschein (Fischerprüfung)",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": null,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "독일 낚시면허 Angelschein (Fischerprüfung)"
+      ],
+      "subjects": [
+        {
+          "key": "de-angelschein-2026:Allgemeine Fischkunde",
+          "exam": "de-angelschein-2026",
+          "name": "Allgemeine Fischkunde",
+          "short": "Allgemeine Fischkunde",
+          "no": 1,
+          "q": 287
+        },
+        {
+          "key": "de-angelschein-2026:Fanggeräte und Fischereitechnik",
+          "exam": "de-angelschein-2026",
+          "name": "Fanggeräte und Fischereitechnik",
+          "short": "Fanggeräte und Fischereitechnik",
+          "no": 2,
+          "q": 427
+        },
+        {
+          "key": "de-angelschein-2026:Fischereirecht",
+          "exam": "de-angelschein-2026",
+          "name": "Fischereirecht",
+          "short": "Fischereirecht",
+          "no": 3,
+          "q": 487
+        },
+        {
+          "key": "de-angelschein-2026:Gewässer- und Fischschutz",
+          "exam": "de-angelschein-2026",
+          "name": "Gewässer- und Fischschutz",
+          "short": "Gewässer- und Fischschutz",
+          "no": 4,
+          "q": 478
+        },
+        {
+          "key": "de-angelschein-2026:Spezielle Fischkunde",
+          "exam": "de-angelschein-2026",
+          "name": "Spezielle Fischkunde",
+          "short": "Spezielle Fischkunde",
+          "no": 5,
+          "q": 418
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2097,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2026
+      ],
+      "roundCount": null,
+      "answerDistribution": {
+        "1": 525,
+        "2": 524,
+        "3": 524,
+        "4": 524
+      },
+      "file": "packs/de-angelschein-2026_pack.json.gz",
+      "bytes": 279155,
+      "sha256": "4c7b8cb55351c8ac31f69c9bc281d624dda785127e7efea52dd2520d40e20ed8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T17:04:54+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming12",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "de-angelschein-2026-pack.json",
+        "sha256": "4c7b8cb55351c8ac31f69c9bc281d624dda785127e7efea52dd2520d40e20ed8",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_QUESTION_SUBJECT",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3391900,
+      "sha256Gz": "7f3d27c52c58ba7ca56a44dd568e62b4122c8ee37cd2f040aba1fdcc3c0699aa"
+    },
+    {
+      "appSlug": "eu-de-tax-wp-ihk-pro",
+      "appId": "eu-de-tax-wp-ihk-pro",
+      "packageId": "kr.workinvision.superapp.eudetaxwpihkpro",
+      "title": "독일 세무사(Steuerberater) · IHK",
+      "subtitle": "ao · estg · kstg",
+      "tagline": "EuroCert Master · 2,510문항 통합 팩",
+      "category": "6. 유럽·연연방 자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "독일 세무사(Steuerberater) · IHK",
+          "short": "Steuerberater",
+          "org": "IHK",
+          "subjectCount": 21,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "독일 세무사(Steuerberater) · IHK"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:ao",
+          "exam": "ex1",
+          "name": "ao",
+          "short": "ao",
+          "no": 1,
+          "q": 143
+        },
+        {
+          "key": "ex1:estg",
+          "exam": "ex1",
+          "name": "estg",
+          "short": "estg",
+          "no": 2,
+          "q": 221
+        },
+        {
+          "key": "ex1:kstg",
+          "exam": "ex1",
+          "name": "kstg",
+          "short": "kstg",
+          "no": 3,
+          "q": 91
+        },
+        {
+          "key": "ex1:ustg",
+          "exam": "ex1",
+          "name": "ustg",
+          "short": "ustg",
+          "no": 4,
+          "q": 168
+        },
+        {
+          "key": "ex1:gewst",
+          "exam": "ex1",
+          "name": "gewst",
+          "short": "gewst",
+          "no": 5,
+          "q": 91
+        },
+        {
+          "key": "ex1:bilanz",
+          "exam": "ex1",
+          "name": "bilanz",
+          "short": "bilanz",
+          "no": 6,
+          "q": 157
+        },
+        {
+          "key": "ex1:erbst",
+          "exam": "ex1",
+          "name": "erbst",
+          "short": "erbst",
+          "no": 7,
+          "q": 88
+        },
+        {
+          "key": "ex1:beruf",
+          "exam": "ex1",
+          "name": "beruf",
+          "short": "beruf",
+          "no": 8,
+          "q": 68
+        },
+        {
+          "key": "ex1:hgb",
+          "exam": "ex1",
+          "name": "hgb",
+          "short": "hgb",
+          "no": 9,
+          "q": 105
+        },
+        {
+          "key": "ex1:ifrs",
+          "exam": "ex1",
+          "name": "ifrs",
+          "short": "ifrs",
+          "no": 10,
+          "q": 101
+        },
+        {
+          "key": "ex1:audit",
+          "exam": "ex1",
+          "name": "audit",
+          "short": "audit",
+          "no": 11,
+          "q": 133
+        },
+        {
+          "key": "ex1:bewertung",
+          "exam": "ex1",
+          "name": "bewertung",
+          "short": "bewertun",
+          "no": 12,
+          "q": 121
+        },
+        {
+          "key": "ex1:recht",
+          "exam": "ex1",
+          "name": "recht",
+          "short": "recht",
+          "no": 13,
+          "q": 93
+        },
+        {
+          "key": "ex1:berufsrecht",
+          "exam": "ex1",
+          "name": "berufsrecht",
+          "short": "berufsre",
+          "no": 14,
+          "q": 72
+        },
+        {
+          "key": "ex1:bwl",
+          "exam": "ex1",
+          "name": "bwl",
+          "short": "bwl",
+          "no": 15,
+          "q": 94
+        },
+        {
+          "key": "ex1:ap1",
+          "exam": "ex1",
+          "name": "ap1",
+          "short": "ap1",
+          "no": 16,
+          "q": 114
+        },
+        {
+          "key": "ex1:netz",
+          "exam": "ex1",
+          "name": "netz",
+          "short": "netz",
+          "no": 17,
+          "q": 179
+        },
+        {
+          "key": "ex1:dev",
+          "exam": "ex1",
+          "name": "dev",
+          "short": "dev",
+          "no": 18,
+          "q": 151
+        },
+        {
+          "key": "ex1:db",
+          "exam": "ex1",
+          "name": "db",
+          "short": "db",
+          "no": 19,
+          "q": 105
+        },
+        {
+          "key": "ex1:sec",
+          "exam": "ex1",
+          "name": "sec",
+          "short": "sec",
+          "no": 20,
+          "q": 104
+        },
+        {
+          "key": "ex1:pm",
+          "exam": "ex1",
+          "name": "pm",
+          "short": "pm",
+          "no": 21,
+          "q": 111
+        }
+      ],
+      "subjectCount": 21,
+      "questionCount": 2510,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 604,
+        "2": 641,
+        "3": 636,
+        "4": 629
+      },
+      "file": "packs/eu-de-tax-wp-ihk-pro_pack.json.gz",
+      "bytes": 244709,
+      "sha256": "77ef51dc3d9d045066e4d585d0698c1ffeb464ffe2c438d853a5be5961bdf8c7",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "eu-de-tax-wp-ihk-pro_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2454560,
+      "sha256Gz": "8d73cd6e2928fa32976f7d7d93e6dca1192810db5a5d2b6daf4e8110736a848d"
+    },
+    {
+      "appSlug": "de-jagdschein-2026",
+      "appId": "de-jagdschein-2026",
+      "packageId": "com.workinvision.jagdschein2026",
+      "title": "독일 수렵면허 Jagdschein (Jägerprüfung)",
+      "subtitle": "독일 수렵면허 Jagdschein",
+      "tagline": "독일 수렵면허 Jagdschein",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "de-jagdschein-2026",
+          "name": "독일 수렵면허 Jagdschein (Jägerprüfung)",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": null,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "독일 수렵면허 Jagdschein (Jägerprüfung)"
+      ],
+      "subjects": [
+        {
+          "key": "de-jagdschein-2026:Jagdbetrieb, Jagdhunde und Jagdhandwerk",
+          "exam": "de-jagdschein-2026",
+          "name": "Jagdbetrieb, Jagdhunde und Jagdhandwerk",
+          "short": "Jagdbetrieb, Jagdhunde und Jagdhandwerk",
+          "no": 1,
+          "q": 701
+        },
+        {
+          "key": "de-jagdschein-2026:Jagdrecht",
+          "exam": "de-jagdschein-2026",
+          "name": "Jagdrecht",
+          "short": "Jagdrecht",
+          "no": 2,
+          "q": 619
+        },
+        {
+          "key": "de-jagdschein-2026:Natur- und Landschaftsschutz",
+          "exam": "de-jagdschein-2026",
+          "name": "Natur- und Landschaftsschutz",
+          "short": "Natur- und Landschaftsschutz",
+          "no": 3,
+          "q": 553
+        },
+        {
+          "key": "de-jagdschein-2026:Waffenrecht und Waffenkunde",
+          "exam": "de-jagdschein-2026",
+          "name": "Waffenrecht und Waffenkunde",
+          "short": "Waffenrecht und Waffenkunde",
+          "no": 4,
+          "q": 596
+        },
+        {
+          "key": "de-jagdschein-2026:Wildbiologie und Wildkrankheiten",
+          "exam": "de-jagdschein-2026",
+          "name": "Wildbiologie und Wildkrankheiten",
+          "short": "Wildbiologie und Wildkrankheiten",
+          "no": 5,
+          "q": 499
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2968,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2026
+      ],
+      "roundCount": null,
+      "answerDistribution": {
+        "1": 742,
+        "2": 742,
+        "3": 742,
+        "4": 742
+      },
+      "file": "packs/de-jagdschein-2026_pack.json.gz",
+      "bytes": 400234,
+      "sha256": "a52f19e88bbe3576f99ca990655c73ea50c0472d59da3feca39d9a7a4ac36c51",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T17:04:55+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming12",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "de-jagdschein-2026-pack.json",
+        "sha256": "a52f19e88bbe3576f99ca990655c73ea50c0472d59da3feca39d9a7a4ac36c51",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_QUESTION_SUBJECT",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5002471,
+      "sha256Gz": "db0f8775e6927a9a9cd25d99910d1d7959a81353cf575ff228ff17f6fa66c34c"
+    },
+    {
+      "appSlug": "20-ttalki-de-fuehrerschein",
+      "appId": "20-ttalki-de-fuehrerschein",
+      "packageId": "kr.workinvision.superapp.20ttalkidefuehrerschein",
+      "title": "독일 운전면허(Führerschein) 이론",
+      "subtitle": "일반",
+      "tagline": "EuroCert Master · 2,100문항 통합 팩",
+      "category": "6. 유럽·연연방 자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "독일 운전면허(Führerschein) 이론",
+          "short": "Führerschein",
+          "org": "TÜV",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "독일 운전면허(Führerschein) 이론"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 2100
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 20,
+      "answerDistribution": {
+        "1": 532,
+        "2": 506,
+        "3": 529,
+        "4": 533
+      },
+      "file": "packs/20-ttalki-de-fuehrerschein_pack.json.gz",
+      "bytes": 146610,
+      "sha256": "e14221875e87562ea581f8009af191e095b495989dbaf52cf4a6201b2e0ba1ba",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "20-ttalki-de-fuehrerschein_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1102922,
+      "sha256Gz": "07f6b62c107705d9ab878290f3222e52e89765f64c3d7cb974469f99c0a7bad6"
+    },
+    {
+      "appSlug": "euro-baltics-adriatic-driving-2026",
+      "appId": "euro-baltics-adriatic-driving-2026",
+      "packageId": "com.workinvision.eurobalticsadriaticdriving2026",
+      "title": "발트3국·아드리아 6국 운전면허 마스터 (에스토니아·라트비아·리투아니아·크로아티아·슬로베니아·슬로바키아)",
+      "subtitle": "에스토니아 Transpordiamet · 라트비아 CSDD · 리투아니아 Regitra · 크로아티아 HAK · 슬로베니아 AMZS/AVP · 슬로바키아 MV SR 4과목 2,100+문항",
+      "tagline": "에스토니아 0.2‰·겨울 타이어 12~3월, 라트비아 벌점 16점·겨울 4 mm, 리투아니아 초보 2년 제한·0.0‰, 크로아티아 38문항 108점, 슬로베니아 40문항 143점·비네트, 슬로바키아 0.0‰·전자 비네트까지 4지선다 2,100+제",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex-ee-lv-b",
+          "name": "에스토니아·라트비아 B 카테고리 운전면허 이론 (Transpordiamet·CSDD)",
+          "short": "에스토니아·라트비아 B",
+          "org": "Transpordiamet · CSDD",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 35,
+            "of": 40
+          }
+        },
+        {
+          "key": "ex-lt-b",
+          "name": "리투아니아 B 카테고리 운전면허 이론 (Regitra)",
+          "short": "리투아니아 Regitra B",
+          "org": "Regitra",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 24,
+            "of": 30
+          }
+        },
+        {
+          "key": "ex-hr-si-b",
+          "name": "크로아티아·슬로베니아 B 카테고리 운전면허 이론 (HAK·AMZS/AVP)",
+          "short": "크로아티아·슬로베니아 B",
+          "org": "HAK · AMZS/AVP",
+          "subjectCount": 1,
+          "minutes": 45,
+          "pass": {
+            "score": 108,
+            "of": 120
+          }
+        },
+        {
+          "key": "ex-sk-b",
+          "name": "슬로바키아 B 카테고리 운전면허 이론 (Ministerstvo vnútra SR)",
+          "short": "슬로바키아 MV SR B",
+          "org": "Ministerstvo vnútra SR",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 90,
+            "of": 100
+          }
+        }
+      ],
+      "examNames": [
+        "에스토니아·라트비아 B 카테고리 운전면허 이론 (Transpordiamet·CSDD)",
+        "리투아니아 B 카테고리 운전면허 이론 (Regitra)",
+        "크로아티아·슬로베니아 B 카테고리 운전면허 이론 (HAK·AMZS/AVP)",
+        "슬로바키아 B 카테고리 운전면허 이론 (Ministerstvo vnútra SR)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-ee-lv-b:에스토니아·라트비아 B 카테고리 운전면허 이론 (Transpordiamet·CSDD)",
+          "exam": "ex-ee-lv-b",
+          "name": "에스토니아·라트비아 B 카테고리 운전면허 이론 (Transpordiamet·CSDD)",
+          "short": "에스토니아·라트비아 B",
+          "no": 1,
+          "q": 550
+        },
+        {
+          "key": "ex-lt-b:리투아니아 B 카테고리 운전면허 이론 (Regitra)",
+          "exam": "ex-lt-b",
+          "name": "리투아니아 B 카테고리 운전면허 이론 (Regitra)",
+          "short": "리투아니아 Regitra B",
+          "no": 2,
+          "q": 500
+        },
+        {
+          "key": "ex-hr-si-b:크로아티아·슬로베니아 B 카테고리 운전면허 이론 (HAK·AMZS/AVP)",
+          "exam": "ex-hr-si-b",
+          "name": "크로아티아·슬로베니아 B 카테고리 운전면허 이론 (HAK·AMZS/AVP)",
+          "short": "크로아티아·슬로베니아 B",
+          "no": 3,
+          "q": 550
+        },
+        {
+          "key": "ex-sk-b:슬로바키아 B 카테고리 운전면허 이론 (Ministerstvo vnútra SR)",
+          "exam": "ex-sk-b",
+          "name": "슬로바키아 B 카테고리 운전면허 이론 (Ministerstvo vnútra SR)",
+          "short": "슬로바키아 MV SR B",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/euro-baltics-adriatic-driving-2026_pack.json.gz",
+      "bytes": 175431,
+      "sha256": "b4cbe9acfb4c11f1fc12183c44d7403de1a80b1fc8e80e0d000568fd813938ab",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T14:28:59+09:00",
+      "source": {
+        "folder": "local:downloads/incoming20_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-baltics-adriatic-driving-2026-pack.json",
+        "sha256": "b4cbe9acfb4c11f1fc12183c44d7403de1a80b1fc8e80e0d000568fd813938ab",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1634657,
+      "sha256Gz": "c88116d42c1a477d4f8b0f38be1e801f2ac4d0aafb81fd4c374aedea12d9613f"
+    },
+    {
+      "appSlug": "nordic-no-dk-fi-driving-2026",
+      "appId": "nordic-no-dk-fi-driving-2026",
+      "packageId": "com.workinvision.nordicnodkfidriving2026",
+      "title": "북유럽 3국 운전면허 마스터 (노르웨이·덴마크·핀란드)",
+      "subtitle": "노르웨이 Klasse B · 덴마크 Teoriprøve · 핀란드 Ajokortti B 3과목 2,100+문항",
+      "tagline": "노르웨이 prikkbelastning·터널·트램, 덴마크 klip·자전거 우선, 핀란드 겨울 타이어·순록·엘크까지 4지선다 2,100+제",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex-no-b",
+          "name": "노르웨이 Statens vegvesen Klasse B 이론 (Trafikkskilt · Vegtrafikkloven)",
+          "short": "노르웨이 Klasse B",
+          "org": "Statens vegvesen",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 38
+          }
+        },
+        {
+          "key": "ex-dk-b",
+          "name": "덴마크 Teoriprøve kategori B (Færdselsloven)",
+          "short": "덴마크 Teoriprøve B",
+          "org": "Færdselsstyrelsen",
+          "subjectCount": 1,
+          "minutes": 25,
+          "pass": {
+            "score": 20
+          }
+        },
+        {
+          "key": "ex-fi-b",
+          "name": "핀란드 Traficom Ajokortti B (Tieliikennelaki)",
+          "short": "핀란드 Ajokortti B",
+          "org": "Traficom · Ajovarma",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 11
+          }
+        }
+      ],
+      "examNames": [
+        "노르웨이 Statens vegvesen Klasse B 이론 (Trafikkskilt · Vegtrafikkloven)",
+        "덴마크 Teoriprøve kategori B (Færdselsloven)",
+        "핀란드 Traficom Ajokortti B (Tieliikennelaki)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-no-b:노르웨이 Statens vegvesen Klasse B 이론 (Trafikkskilt · Vegtrafikkloven)",
+          "exam": "ex-no-b",
+          "name": "노르웨이 Statens vegvesen Klasse B 이론 (Trafikkskilt · Vegtrafikkloven)",
+          "short": "노르웨이 Klasse B",
+          "no": 1,
+          "q": 708
+        },
+        {
+          "key": "ex-dk-b:덴마크 Teoriprøve kategori B (Færdselsloven)",
+          "exam": "ex-dk-b",
+          "name": "덴마크 Teoriprøve kategori B (Færdselsloven)",
+          "short": "덴마크 Teoriprøve B",
+          "no": 2,
+          "q": 703
+        },
+        {
+          "key": "ex-fi-b:핀란드 Traficom Ajokortti B (Tieliikennelaki)",
+          "exam": "ex-fi-b",
+          "name": "핀란드 Traficom Ajokortti B (Tieliikennelaki)",
+          "short": "핀란드 Ajokortti B",
+          "no": 3,
+          "q": 704
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 2115,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 529,
+        "2": 529,
+        "3": 529,
+        "4": 528
+      },
+      "file": "packs/nordic-no-dk-fi-driving-2026_pack.json.gz",
+      "bytes": 166425,
+      "sha256": "be2a174f2799f4de59ddac7b3daac3b8cba41c426f89510c9bbdd944e57476c4",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:34+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "nordic-no-dk-fi-driving-2026-pack.json",
+        "sha256": "be2a174f2799f4de59ddac7b3daac3b8cba41c426f89510c9bbdd944e57476c4",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1445587,
+      "sha256Gz": "996b3618aeb499eb37e5fefc0c62021bb8d2ec04c304615fdaf98e9c108da5f5"
+    },
+    {
+      "appSlug": "se-korkort-2026",
+      "appId": "se-korkort-2026",
+      "packageId": "kr.workinvision.superapp.sekorkort2026",
+      "title": "스웨덴 운전면허(Körkort) 이론",
+      "subtitle": "hastighet · vajningsplikt · omkorning",
+      "tagline": "EuroCert Master · 2,005문항 통합 팩",
+      "category": "6. 유럽·연연방 자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "스웨덴 운전면허(Körkort) 이론",
+          "short": "Körkort",
+          "org": "Transportstyrelsen",
+          "subjectCount": 43,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "스웨덴 운전면허(Körkort) 이론"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:hastighet",
+          "exam": "ex1",
+          "name": "hastighet",
+          "short": "hastighe",
+          "no": 1,
+          "q": 87
+        },
+        {
+          "key": "ex1:vajningsplikt",
+          "exam": "ex1",
+          "name": "vajningsplikt",
+          "short": "vajnings",
+          "no": 2,
+          "q": 63
+        },
+        {
+          "key": "ex1:omkorning",
+          "exam": "ex1",
+          "name": "omkorning",
+          "short": "omkornin",
+          "no": 3,
+          "q": 58
+        },
+        {
+          "key": "ex1:korfaltsbyte",
+          "exam": "ex1",
+          "name": "korfaltsbyte",
+          "short": "korfalts",
+          "no": 4,
+          "q": 16
+        },
+        {
+          "key": "ex1:parkering",
+          "exam": "ex1",
+          "name": "parkering",
+          "short": "parkerin",
+          "no": 5,
+          "q": 62
+        },
+        {
+          "key": "ex1:signaler",
+          "exam": "ex1",
+          "name": "signaler",
+          "short": "signaler",
+          "no": 6,
+          "q": 8
+        },
+        {
+          "key": "ex1:vagmarken",
+          "exam": "ex1",
+          "name": "vagmarken",
+          "short": "vagmarke",
+          "no": 7,
+          "q": 20
+        },
+        {
+          "key": "ex1:gang-cykel",
+          "exam": "ex1",
+          "name": "gang-cykel",
+          "short": "gang-cyk",
+          "no": 8,
+          "q": 17
+        },
+        {
+          "key": "ex1:motortrafik",
+          "exam": "ex1",
+          "name": "motortrafik",
+          "short": "motortra",
+          "no": 9,
+          "q": 19
+        },
+        {
+          "key": "ex1:ovrigt",
+          "exam": "ex1",
+          "name": "ovrigt",
+          "short": "ovrigt",
+          "no": 10,
+          "q": 86
+        },
+        {
+          "key": "ex1:alkohol",
+          "exam": "ex1",
+          "name": "alkohol",
+          "short": "alkohol",
+          "no": 11,
+          "q": 78
+        },
+        {
+          "key": "ex1:trotthet",
+          "exam": "ex1",
+          "name": "trotthet",
+          "short": "trotthet",
+          "no": 12,
+          "q": 69
+        },
+        {
+          "key": "ex1:distraktion",
+          "exam": "ex1",
+          "name": "distraktion",
+          "short": "distrakt",
+          "no": 13,
+          "q": 24
+        },
+        {
+          "key": "ex1:balte-barn",
+          "exam": "ex1",
+          "name": "balte-barn",
+          "short": "balte-ba",
+          "no": 14,
+          "q": 76
+        },
+        {
+          "key": "ex1:morker",
+          "exam": "ex1",
+          "name": "morker",
+          "short": "morker",
+          "no": 15,
+          "q": 71
+        },
+        {
+          "key": "ex1:vader-halka",
+          "exam": "ex1",
+          "name": "vader-halka",
+          "short": "vader-ha",
+          "no": 16,
+          "q": 30
+        },
+        {
+          "key": "ex1:olycka",
+          "exam": "ex1",
+          "name": "olycka",
+          "short": "olycka",
+          "no": 17,
+          "q": 28
+        },
+        {
+          "key": "ex1:riskgrupper",
+          "exam": "ex1",
+          "name": "riskgrupper",
+          "short": "riskgrup",
+          "no": 18,
+          "q": 25
+        },
+        {
+          "key": "ex1:dack",
+          "exam": "ex1",
+          "name": "dack",
+          "short": "dack",
+          "no": 19,
+          "q": 77
+        },
+        {
+          "key": "ex1:bromsar",
+          "exam": "ex1",
+          "name": "bromsar",
+          "short": "bromsar",
+          "no": 20,
+          "q": 69
+        },
+        {
+          "key": "ex1:belysning",
+          "exam": "ex1",
+          "name": "belysning",
+          "short": "belysnin",
+          "no": 21,
+          "q": 63
+        },
+        {
+          "key": "ex1:motor-vatskor",
+          "exam": "ex1",
+          "name": "motor-vatskor",
+          "short": "motor-va",
+          "no": 22,
+          "q": 25
+        },
+        {
+          "key": "ex1:instrument",
+          "exam": "ex1",
+          "name": "instrument",
+          "short": "instrume",
+          "no": 23,
+          "q": 20
+        },
+        {
+          "key": "ex1:manovrering",
+          "exam": "ex1",
+          "name": "manovrering",
+          "short": "manovrer",
+          "no": 24,
+          "q": 74
+        },
+        {
+          "key": "ex1:backning-parkering",
+          "exam": "ex1",
+          "name": "backning-parkering",
+          "short": "backning",
+          "no": 25,
+          "q": 20
+        },
+        {
+          "key": "ex1:last-sakerhet",
+          "exam": "ex1",
+          "name": "last-sakerhet",
+          "short": "last-sak",
+          "no": 26,
+          "q": 25
+        },
+        {
+          "key": "ex1:underhall",
+          "exam": "ex1",
+          "name": "underhall",
+          "short": "underhal",
+          "no": 27,
+          "q": 28
+        },
+        {
+          "key": "ex1:utslapp",
+          "exam": "ex1",
+          "name": "utslapp",
+          "short": "utslapp",
+          "no": 28,
+          "q": 74
+        },
+        {
+          "key": "ex1:bransle-ecodriving",
+          "exam": "ex1",
+          "name": "bransle-ecodriving",
+          "short": "bransle-",
+          "no": 29,
+          "q": 85
+        },
+        {
+          "key": "ex1:el-laddning",
+          "exam": "ex1",
+          "name": "el-laddning",
+          "short": "el-laddn",
+          "no": 30,
+          "q": 74
+        },
+        {
+          "key": "ex1:miljozon",
+          "exam": "ex1",
+          "name": "miljozon",
+          "short": "miljozon",
+          "no": 31,
+          "q": 53
+        },
+        {
+          "key": "ex1:buller",
+          "exam": "ex1",
+          "name": "buller",
+          "short": "buller",
+          "no": 32,
+          "q": 26
+        },
+        {
+          "key": "ex1:avfall",
+          "exam": "ex1",
+          "name": "avfall",
+          "short": "avfall",
+          "no": 33,
+          "q": 25
+        },
+        {
+          "key": "ex1:dack-miljo",
+          "exam": "ex1",
+          "name": "dack-miljo",
+          "short": "dack-mil",
+          "no": 34,
+          "q": 20
+        },
+        {
+          "key": "ex1:planering",
+          "exam": "ex1",
+          "name": "planering",
+          "short": "planerin",
+          "no": 35,
+          "q": 25
+        },
+        {
+          "key": "ex1:syn",
+          "exam": "ex1",
+          "name": "syn",
+          "short": "syn",
+          "no": 36,
+          "q": 75
+        },
+        {
+          "key": "ex1:horsel",
+          "exam": "ex1",
+          "name": "horsel",
+          "short": "horsel",
+          "no": 37,
+          "q": 15
+        },
+        {
+          "key": "ex1:halsa",
+          "exam": "ex1",
+          "name": "halsa",
+          "short": "halsa",
+          "no": 38,
+          "q": 74
+        },
+        {
+          "key": "ex1:lakemedel",
+          "exam": "ex1",
+          "name": "lakemedel",
+          "short": "lakemede",
+          "no": 39,
+          "q": 20
+        },
+        {
+          "key": "ex1:alder-erfarenhet",
+          "exam": "ex1",
+          "name": "alder-erfarenhet",
+          "short": "alder-er",
+          "no": 40,
+          "q": 16
+        },
+        {
+          "key": "ex1:stress-trotthet",
+          "exam": "ex1",
+          "name": "stress-trotthet",
+          "short": "stress-t",
+          "no": 41,
+          "q": 25
+        },
+        {
+          "key": "ex1:attityd",
+          "exam": "ex1",
+          "name": "attityd",
+          "short": "attityd",
+          "no": 42,
+          "q": 84
+        },
+        {
+          "key": "ex1:korkort-regler",
+          "exam": "ex1",
+          "name": "korkort-regler",
+          "short": "korkort-",
+          "no": 43,
+          "q": 76
+        }
+      ],
+      "subjectCount": 43,
+      "questionCount": 2005,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 10,
+      "answerDistribution": {
+        "1": 499,
+        "2": 499,
+        "3": 513,
+        "4": 494
+      },
+      "file": "packs/se-korkort-2026_pack.json.gz",
+      "bytes": 156534,
+      "sha256": "7f11443239c19b073dde998c37f54767aa9083fcd5ba727c25052a75942c2131",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "se-korkort-2026_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1055841,
+      "sha256Gz": "cf5d784e4b20c45611a3503b724ba038e8f039e9655a64ed053f68779a1dad28"
+    },
+    {
+      "appSlug": "18-ttalki-es-testdgt",
+      "appId": "18-ttalki-es-testdgt",
+      "packageId": "kr.workinvision.superapp.18ttalkiestestdgt",
+      "title": "스페인 운전면허(DGT) 이론",
+      "subtitle": "일반",
+      "tagline": "EuroCert Master · 2,100문항 통합 팩",
+      "category": "6. 유럽·연연방 자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "스페인 운전면허(DGT) 이론",
+          "short": "DGT",
+          "org": "DGT",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "스페인 운전면허(DGT) 이론"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 2100
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 2100,
+      "choiceCount": 3,
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 20,
+      "answerDistribution": {
+        "1": 700,
+        "2": 700,
+        "3": 700
+      },
+      "file": "packs/18-ttalki-es-testdgt_pack.json.gz",
+      "bytes": 133532,
+      "sha256": "3eb08564d5f0cf0d72728e2baed54a21d231b60c302e2ae24eb6d85f29530d56",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "18-ttalki-es-testdgt_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 934643,
+      "sha256Gz": "9f8d583358d465526facaf71f1be17645063e132e504193ad15d9c4b8d12883c"
+    },
+    {
+      "appSlug": "citb-hse-2026",
+      "appId": "citb-hse-2026",
+      "packageId": "kr.workinvision.superapp.citbhse2026",
+      "title": "영국 CITB HSE 안전보건",
+      "subtitle": "일반",
+      "tagline": "EuroCert Master · 2,014문항 통합 팩",
+      "category": "6. 유럽·연연방 자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "영국 CITB HSE 안전보건",
+          "short": "CITB HSE",
+          "org": "CITB",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "영국 CITB HSE 안전보건"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 2014
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 2014,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 50,
+      "answerDistribution": {
+        "1": 483,
+        "2": 499,
+        "3": 524,
+        "4": 508
+      },
+      "file": "packs/citb-hse-2026_pack.json.gz",
+      "bytes": 195502,
+      "sha256": "cad9994b896f72494c438b081fe0690f79263d057cd1ba4a2bdbfd334b55a0d7",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "citb-hse-2026_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1435147,
+      "sha256Gz": "7ba8c2dd2189270be92190a66103b09ad7ee8012dfca060946cfe7f0f9a44778"
+    },
+    {
+      "appSlug": "uk-lifeinuk-2026",
+      "appId": "uk-lifeinuk-2026",
+      "packageId": "kr.workinvision.uk-lifeinuk-2026",
+      "title": "영국 Life in the UK 2026 — 영주권·시민권 시험",
+      "subtitle": "영국 Life in the UK 영주권",
+      "tagline": "영국 Life in the UK 영주권",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "uk-lifeinuk-2026",
+          "name": "Life in the UK 시험",
+          "short": null,
+          "org": null,
+          "subjectCount": 10,
+          "minutes": null,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Life in the UK 시험"
+      ],
+      "subjects": [
+        {
+          "key": "uk-lifeinuk-2026:교육·보건·복지",
+          "exam": "uk-lifeinuk-2026",
+          "name": "교육·보건·복지",
+          "short": "교육·보건·복지",
+          "no": 1,
+          "q": 83
+        },
+        {
+          "key": "uk-lifeinuk-2026:권리와 시민",
+          "exam": "uk-lifeinuk-2026",
+          "name": "권리와 시민",
+          "short": "권리와 시민",
+          "no": 2,
+          "q": 172
+        },
+        {
+          "key": "uk-lifeinuk-2026:길고 찬란한 역사",
+          "exam": "uk-lifeinuk-2026",
+          "name": "길고 찬란한 역사",
+          "short": "길고 찬란한 역사",
+          "no": 3,
+          "q": 387
+        },
+        {
+          "key": "uk-lifeinuk-2026:법과 법원",
+          "exam": "uk-lifeinuk-2026",
+          "name": "법과 법원",
+          "short": "법과 법원",
+          "no": 4,
+          "q": 105
+        },
+        {
+          "key": "uk-lifeinuk-2026:사회와 문화",
+          "exam": "uk-lifeinuk-2026",
+          "name": "사회와 문화",
+          "short": "사회와 문화",
+          "no": 5,
+          "q": 329
+        },
+        {
+          "key": "uk-lifeinuk-2026:영국 정부·법률·역할",
+          "exam": "uk-lifeinuk-2026",
+          "name": "영국 정부·법률·역할",
+          "short": "영국 정부·법률·역할",
+          "no": 6,
+          "q": 363
+        },
+        {
+          "key": "uk-lifeinuk-2026:영국의 가치와 원칙",
+          "exam": "uk-lifeinuk-2026",
+          "name": "영국의 가치와 원칙",
+          "short": "영국의 가치와 원칙",
+          "no": 7,
+          "q": 67
+        },
+        {
+          "key": "uk-lifeinuk-2026:왕실과 상징",
+          "exam": "uk-lifeinuk-2026",
+          "name": "왕실과 상징",
+          "short": "왕실과 상징",
+          "no": 8,
+          "q": 49
+        },
+        {
+          "key": "uk-lifeinuk-2026:일·돈·생활",
+          "exam": "uk-lifeinuk-2026",
+          "name": "일·돈·생활",
+          "short": "일·돈·생활",
+          "no": 9,
+          "q": 106
+        },
+        {
+          "key": "uk-lifeinuk-2026:지리와 4개국",
+          "exam": "uk-lifeinuk-2026",
+          "name": "지리와 4개국",
+          "short": "지리와 4개국",
+          "no": 10,
+          "q": 348
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 2009,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2026
+      ],
+      "roundCount": null,
+      "answerDistribution": {
+        "1": 503,
+        "2": 502,
+        "3": 502,
+        "4": 502
+      },
+      "file": "packs/uk-lifeinuk-2026_pack.json.gz",
+      "bytes": 252729,
+      "sha256": "55a0359d8b4b87cbdb84b252d6387b552b8e107d0de1d034615f4ede00f8614e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:47:13+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming11",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "uk-lifeinuk-2026-pack.json",
+        "sha256": "55a0359d8b4b87cbdb84b252d6387b552b8e107d0de1d034615f4ede00f8614e",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_QUESTION_SUBJECT",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2787407,
+      "sha256Gz": "853716fc403f955b69d4721b3bcc6b072351874c1918ec19731cb692da9eb2aa"
+    },
+    {
+      "appSlug": "siapass",
+      "appId": "siapass",
+      "packageId": "kr.workinvision.siapass",
+      "title": "영국 SIA 민간경비 마스터 — 도어 슈퍼바이저·경비원·CCTV",
+      "subtitle": "Level 2 자격 6과목 · 2,100문항 · 4지선다 대비",
+      "tagline": "SIA 면허에 필요한 Level 2 세 자격의 필기 시험을 한 앱에 — 합격 기준까지 그대로",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "sia",
+          "name": "SIA Licence-linked Level 2 Awards (Door Supervisor · Security Officer · CCTV)",
+          "short": null,
+          "org": null,
+          "subjectCount": 6,
+          "minutes": 110,
+          "pass": 70
+        }
+      ],
+      "examNames": [
+        "SIA Licence-linked Level 2 Awards (Door Supervisor · Security Officer · CCTV)"
+      ],
+      "subjects": [
+        {
+          "key": "sia:Principles of Working in the Private Security Industry",
+          "exam": "sia",
+          "name": "Principles of Working in the Private Security Industry",
+          "short": "PSSI",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "sia:Principles of Working as a Door Supervisor",
+          "exam": "sia",
+          "name": "Principles of Working as a Door Supervisor",
+          "short": "Door",
+          "no": 2,
+          "q": 450
+        },
+        {
+          "key": "sia:Principles of Working as a Security Officer",
+          "exam": "sia",
+          "name": "Principles of Working as a Security Officer",
+          "short": "Guard",
+          "no": 3,
+          "q": 400
+        },
+        {
+          "key": "sia:Application of Conflict Management",
+          "exam": "sia",
+          "name": "Application of Conflict Management",
+          "short": "Conflict",
+          "no": 4,
+          "q": 250
+        },
+        {
+          "key": "sia:Application of Physical Intervention Skills",
+          "exam": "sia",
+          "name": "Application of Physical Intervention Skills",
+          "short": "Intervention",
+          "no": 5,
+          "q": 150
+        },
+        {
+          "key": "sia:Principles and Practices of Working as a CCTV Operator",
+          "exam": "sia",
+          "name": "Principles and Practices of Working as a CCTV Operator",
+          "short": "CCTV",
+          "no": 6,
+          "q": 250
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2025,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/siapass_pack.json.gz",
+      "bytes": 230363,
+      "sha256": "d25ec176ec7dd88cb16f3966db4dbe8a68942bb881053345da937da5c56089e3",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T12:52:52+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "siapass_pack.json",
+        "sha256": "d25ec176ec7dd88cb16f3966db4dbe8a68942bb881053345da937da5c56089e3",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2441703,
+      "sha256Gz": "225d3b13ab8a8cd00bfad4f4d4358da58e40246d666ab74b41c763126159ca14"
+    },
+    {
+      "appSlug": "uk-driving-theory-2026",
+      "appId": "uk-driving-theory-2026",
+      "packageId": "kr.workinvision.uk-driving-theory-2026",
+      "title": "영국 운전면허 이론 DVSA 2026",
+      "subtitle": "영국 운전면허 이론 DVSA",
+      "tagline": "영국 운전면허 이론 DVSA",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "uk-driving-theory-2026",
+          "name": "영국 DVSA 자동차 이론시험",
+          "short": null,
+          "org": null,
+          "subjectCount": 12,
+          "minutes": null,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "영국 DVSA 자동차 이론시험"
+      ],
+      "subjects": [
+        {
+          "key": "uk-driving-theory-2026:Essential Documents",
+          "exam": "uk-driving-theory-2026",
+          "name": "Essential Documents",
+          "short": "Essential Documents",
+          "no": 1,
+          "q": 134
+        },
+        {
+          "key": "uk-driving-theory-2026:Incidents, Accidents and Emergencies",
+          "exam": "uk-driving-theory-2026",
+          "name": "Incidents, Accidents and Emergencies",
+          "short": "Incidents, Accidents and Emergencies",
+          "no": 2,
+          "q": 82
+        },
+        {
+          "key": "uk-driving-theory-2026:Road and Traffic Signs",
+          "exam": "uk-driving-theory-2026",
+          "name": "Road and Traffic Signs",
+          "short": "Road and Traffic Signs",
+          "no": 3,
+          "q": 64
+        },
+        {
+          "key": "uk-driving-theory-2026:고속도로",
+          "exam": "uk-driving-theory-2026",
+          "name": "고속도로",
+          "short": "고속도로",
+          "no": 4,
+          "q": 94
+        },
+        {
+          "key": "uk-driving-theory-2026:교차로·회전교차로·횡단",
+          "exam": "uk-driving-theory-2026",
+          "name": "교차로·회전교차로·횡단",
+          "short": "교차로·회전교차로·횡단",
+          "no": 5,
+          "q": 227
+        },
+        {
+          "key": "uk-driving-theory-2026:도로 응급처치",
+          "exam": "uk-driving-theory-2026",
+          "name": "도로 응급처치",
+          "short": "도로 응급처치",
+          "no": 6,
+          "q": 55
+        },
+        {
+          "key": "uk-driving-theory-2026:악천후·야간 주행",
+          "exam": "uk-driving-theory-2026",
+          "name": "악천후·야간 주행",
+          "short": "악천후·야간 주행",
+          "no": 7,
+          "q": 248
+        },
+        {
+          "key": "uk-driving-theory-2026:운전 적합성",
+          "exam": "uk-driving-theory-2026",
+          "name": "운전 적합성",
+          "short": "운전 적합성",
+          "no": 8,
+          "q": 225
+        },
+        {
+          "key": "uk-driving-theory-2026:일반 주행·관찰",
+          "exam": "uk-driving-theory-2026",
+          "name": "일반 주행·관찰",
+          "short": "일반 주행·관찰",
+          "no": 9,
+          "q": 439
+        },
+        {
+          "key": "uk-driving-theory-2026:정차·주차",
+          "exam": "uk-driving-theory-2026",
+          "name": "정차·주차",
+          "short": "정차·주차",
+          "no": 10,
+          "q": 97
+        },
+        {
+          "key": "uk-driving-theory-2026:차량 안전·점검·적재",
+          "exam": "uk-driving-theory-2026",
+          "name": "차량 안전·점검·적재",
+          "short": "차량 안전·점검·적재",
+          "no": 11,
+          "q": 135
+        },
+        {
+          "key": "uk-driving-theory-2026:취약 도로 이용자·공유 공간",
+          "exam": "uk-driving-theory-2026",
+          "name": "취약 도로 이용자·공유 공간",
+          "short": "취약 도로 이용자·공유 공간",
+          "no": 12,
+          "q": 278
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 2078,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2026
+      ],
+      "roundCount": null,
+      "answerDistribution": {
+        "1": 522,
+        "2": 520,
+        "3": 519,
+        "4": 517
+      },
+      "file": "packs/uk-driving-theory-2026_pack.json.gz",
+      "bytes": 405785,
+      "sha256": "721bc3ef3bca9e6d865ac9ae97ad237915a97aff8d74fd270afde73ebca6c6ac",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-10T17:05:02+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming12",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "uk-driving-theory-2026-pack.json",
+        "sha256": "721bc3ef3bca9e6d865ac9ae97ad237915a97aff8d74fd270afde73ebca6c6ac",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_QUESTION_SUBJECT",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3205806,
+      "sha256Gz": "8f465d874d6036094b897c5fe7caff5a63ef86b817875428b4aef4be1bbda316"
+    },
+    {
+      "appSlug": "euro-drone-adr-gdpr-2026",
+      "appId": "euro-drone-adr-gdpr-2026",
+      "packageId": "com.workinvision.eurodroneadrgdpr2026",
+      "title": "유럽 EASA 드론·ADR 위험물·GDPR·RYA 해상 마스터",
+      "subtitle": "EASA Open A1/A3·A2 · ADR 위험물 도로운송 · GDPR/CIPP/E · RYA Day Skipper 4과목 2,100문항",
+      "tagline": "A1·A2·A3 거리와 C0~C4 클래스, UN 번호와 터널 제한 코드 A~E, 6대 적법근거와 72시간 침해통지, COLREGs·IALA-A·12분법 조석 계산까지 4지선다 2,100제",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex-drone",
+          "name": "EASA Open 카테고리 드론 조종자격 (A1/A3·A2)",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": 75
+        },
+        {
+          "key": "ex-adr",
+          "name": "ADR 위험물 도로운송 운전자 교육",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": 0
+        },
+        {
+          "key": "ex-gdpr",
+          "name": "IAPP CIPP/E (Certified Information Privacy Professional/Europe)",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": 300
+        },
+        {
+          "key": "ex-rya",
+          "name": "RYA Day Skipper 이론 과정",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "EASA Open 카테고리 드론 조종자격 (A1/A3·A2)",
+        "ADR 위험물 도로운송 운전자 교육",
+        "IAPP CIPP/E (Certified Information Privacy Professional/Europe)",
+        "RYA Day Skipper 이론 과정"
+      ],
+      "subjects": [
+        {
+          "key": "ex-drone:EASA 유럽 드론 조종자격 (Open A1/A2/A3·C0~C4)",
+          "exam": "ex-drone",
+          "name": "EASA 유럽 드론 조종자격 (Open A1/A2/A3·C0~C4)",
+          "short": "EASA 드론",
+          "no": 1,
+          "q": 550
+        },
+        {
+          "key": "ex-adr:ADR 유럽 위험물 도로운송 (UN·9등급·터널코드)",
+          "exam": "ex-adr",
+          "name": "ADR 유럽 위험물 도로운송 (UN·9등급·터널코드)",
+          "short": "ADR 위험물",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "ex-gdpr:GDPR·EU 디지털 규제 (CIPP/E)",
+          "exam": "ex-gdpr",
+          "name": "GDPR·EU 디지털 규제 (CIPP/E)",
+          "short": "GDPR·CIPP/E",
+          "no": 3,
+          "q": 550
+        },
+        {
+          "key": "ex-rya:RYA Day Skipper·EU 해상안전 (COLREGs·IALA-A·조석)",
+          "exam": "ex-rya",
+          "name": "RYA Day Skipper·EU 해상안전 (COLREGs·IALA-A·조석)",
+          "short": "RYA 해상안전",
+          "no": 4,
+          "q": 450
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/euro-drone-adr-gdpr-2026_pack.json.gz",
+      "bytes": 158856,
+      "sha256": "1fd3a20a3fa5bd097f30c44490bf150d83ba8e69bf0b32ec6fac51c5946fa0aa",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T15:11:56+09:00",
+      "source": {
+        "folder": "local:downloads/incoming21_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-drone-adr-gdpr-2026-pack.json",
+        "sha256": "1fd3a20a3fa5bd097f30c44490bf150d83ba8e69bf0b32ec6fac51c5946fa0aa",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1209590,
+      "sha256Gz": "6d32906ee0068591a5fb98577501513bc574d9185d6a8e976d5569adc045e8d5"
+    },
+    {
+      "appSlug": "euro-central-east-driving-2026",
+      "appId": "euro-central-east-driving-2026",
+      "packageId": "com.workinvision.eurocentraleastdriving2026",
+      "title": "중동부·남유럽 4국 운전면허 마스터 (체코·헝가리·루마니아·그리스)",
+      "subtitle": "체코 Autoškola · 헝가리 KRESZ · 루마니아 DRPCIV · 그리스 ΚΟΚ 4과목 2,100+문항",
+      "tagline": "체코 벌점 12점·전자 비네트, 헝가리 벌점 18점·트램 우선, 루마니아 초보 표시판·로비네타, 그리스 ΣΕΣΟ 25점·도심 30 km/h까지 4지선다 2,100+제",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex-cz-b",
+          "name": "체코 Autoškola skupina B (Zákon o silničním provozu 361/2000)",
+          "short": "체코 Autoškola B",
+          "org": "Ministerstvo dopravy ČR · eTesty",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 43
+          }
+        },
+        {
+          "key": "ex-hu-b",
+          "name": "헝가리 KRESZ B kategória (1/1975. KPM–BM rendelet)",
+          "short": "헝가리 KRESZ B",
+          "org": "KAV Közlekedési Alkalmassági és Vizsgaközpont",
+          "subjectCount": 1,
+          "minutes": 55,
+          "pass": {
+            "score": 65
+          }
+        },
+        {
+          "key": "ex-ro-b",
+          "name": "루마니아 DRPCIV Categoria B (OUG 195/2002 — Codul rutier)",
+          "short": "루마니아 DRPCIV B",
+          "org": "DRPCIV / DGPCI",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 22
+          }
+        },
+        {
+          "key": "ex-gr-b",
+          "name": "그리스 ΚΟΚ B 카테고리 (Κώδικας Οδικής Κυκλοφορίας, ν. 5209/2025)",
+          "short": "그리스 ΚΟΚ B",
+          "org": "Υπουργείο Υποδομών και Μεταφορών",
+          "subjectCount": 1,
+          "minutes": 35,
+          "pass": {
+            "score": 29
+          }
+        }
+      ],
+      "examNames": [
+        "체코 Autoškola skupina B (Zákon o silničním provozu 361/2000)",
+        "헝가리 KRESZ B kategória (1/1975. KPM–BM rendelet)",
+        "루마니아 DRPCIV Categoria B (OUG 195/2002 — Codul rutier)",
+        "그리스 ΚΟΚ B 카테고리 (Κώδικας Οδικής Κυκλοφορίας, ν. 5209/2025)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-cz-b:체코 Autoškola skupina B (Zákon o silničním provozu 361/2000)",
+          "exam": "ex-cz-b",
+          "name": "체코 Autoškola skupina B (Zákon o silničním provozu 361/2000)",
+          "short": "체코 Autoškola B",
+          "no": 1,
+          "q": 550
+        },
+        {
+          "key": "ex-hu-b:헝가리 KRESZ B kategória (1/1975. KPM–BM rendelet)",
+          "exam": "ex-hu-b",
+          "name": "헝가리 KRESZ B kategória (1/1975. KPM–BM rendelet)",
+          "short": "헝가리 KRESZ B",
+          "no": 2,
+          "q": 525
+        },
+        {
+          "key": "ex-ro-b:루마니아 DRPCIV Categoria B (OUG 195/2002 — Codul rutier)",
+          "exam": "ex-ro-b",
+          "name": "루마니아 DRPCIV Categoria B (OUG 195/2002 — Codul rutier)",
+          "short": "루마니아 DRPCIV B",
+          "no": 3,
+          "q": 525
+        },
+        {
+          "key": "ex-gr-b:그리스 ΚΟΚ B 카테고리 (Κώδικας Οδικής Κυκλοφορίας, ν. 5209/2025)",
+          "exam": "ex-gr-b",
+          "name": "그리스 ΚΟΚ B 카테고리 (Κώδικας Οδικής Κυκλοφορίας, ν. 5209/2025)",
+          "short": "그리스 ΚΟΚ B",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/euro-central-east-driving-2026_pack.json.gz",
+      "bytes": 151493,
+      "sha256": "bfcb5c1a9b3f17304da1a6b88f305bd7e1271525799b8d4608c80271c21a8f15",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T12:52:33+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-central-east-driving-2026-pack.json",
+        "sha256": "bfcb5c1a9b3f17304da1a6b88f305bd7e1271525799b8d4608c80271c21a8f15",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1614385,
+      "sha256Gz": "ac4251dda9051210c153593bb8648865fdedb536e0ff5bfb505819d2caf98ceb"
+    },
+    {
+      "appSlug": "civiquepass",
+      "appId": "civiquepass",
+      "packageId": "kr.workinvision.civiquepass",
+      "title": "프랑스 시민통합시험 마스터 — Examen civique",
+      "subtitle": "2026년 의무화 · 40문항 45분 · 5개 주제 4지선다",
+      "tagline": "장기체류증·영주권·귀화에 필수, 프랑스 시민통합시험 40문항을 2,100문항으로",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "civique",
+          "name": "Examen civique (CSP · CR · naturalisation)",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 45,
+          "pass": 32
+        }
+      ],
+      "examNames": [
+        "Examen civique (CSP · CR · naturalisation)"
+      ],
+      "subjects": [
+        {
+          "key": "civique:Principes et valeurs de la République",
+          "exam": "civique",
+          "name": "Principes et valeurs de la République",
+          "short": "Valeurs",
+          "no": 1,
+          "q": 578
+        },
+        {
+          "key": "civique:Système institutionnel et politique",
+          "exam": "civique",
+          "name": "Système institutionnel et politique",
+          "short": "Institutions",
+          "no": 2,
+          "q": 315
+        },
+        {
+          "key": "civique:Droits et devoirs",
+          "exam": "civique",
+          "name": "Droits et devoirs",
+          "short": "Droits",
+          "no": 3,
+          "q": 577
+        },
+        {
+          "key": "civique:Histoire, géographie et culture",
+          "exam": "civique",
+          "name": "Histoire, géographie et culture",
+          "short": "Histoire",
+          "no": 4,
+          "q": 420
+        },
+        {
+          "key": "civique:Vivre dans la société française",
+          "exam": "civique",
+          "name": "Vivre dans la société française",
+          "short": "Société",
+          "no": 5,
+          "q": 210
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/civiquepass_pack.json.gz",
+      "bytes": 212839,
+      "sha256": "412ee4bcf87d47546412ecebc95753e75203633e1d50d4f201a580bf84664359",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T13:06:55+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "civiquepass_pack.json",
+        "sha256": "412ee4bcf87d47546412ecebc95753e75203633e1d50d4f201a580bf84664359",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2311877,
+      "sha256Gz": "466e80f5ed343de879f55f73d8bb876dd7df698fe8bd6c830b925acc2c26c668"
+    },
+    {
+      "appSlug": "19-ttalki-fr-codedelaroute",
+      "appId": "19-ttalki-fr-codedelaroute",
+      "packageId": "kr.workinvision.superapp.19ttalkifrcodedelaroute",
+      "title": "프랑스 운전면허(Code de la route)",
+      "subtitle": "일반",
+      "tagline": "EuroCert Master · 2,000문항 통합 팩",
+      "category": "6. 유럽·연연방 자격",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "프랑스 운전면허(Code de la route)",
+          "short": "Code",
+          "org": "Sécurité routière",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "프랑스 운전면허(Code de la route)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 2000
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 2000,
+      "choiceCount": 4,
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 20,
+      "answerDistribution": {
+        "1": 500,
+        "2": 500,
+        "3": 500,
+        "4": 500
+      },
+      "file": "packs/19-ttalki-fr-codedelaroute_pack.json.gz",
+      "bytes": 145463,
+      "sha256": "e8db30d7d36909840c24fc829ffc6fb90b977fad834ff48ebe18ca127fb139cd",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "19-ttalki-fr-codedelaroute_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1002913,
+      "sha256Gz": "a8ea8f2244a26e4ccc7c4f8c6fd8aad9dc5cc15a267870955d0fbaa24877b22b"
+    }
+  ],
+  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "categoryNo": 6,
+  "basePath": "packs/",
+  "generatedBy": "tools/superapp-ingest",
+  "roundCount": 147,
+  "bundleVersion": "2.3.0",
+  "cdnProfile": "gzip"
 }

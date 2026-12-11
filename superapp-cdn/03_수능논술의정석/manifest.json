@@ -1,142 +1,2345 @@
 {
- "schemaVersion": "1.0.0",
- "manifestType": "category_manifest",
- "category": "03_수능논술의정석",
- "displayName": "수능논술의 정석",
- "designSystem": "SEED Design V3",
- "accent": {
-  "main": "#1D4ED8",
-  "dark": "#1E40AF",
-  "soft": "#DBE6FE",
-  "tint": "#F2F6FF",
-  "onAccent": "#FFFFFF"
- },
- "packCount": 11,
- "questionCount": 21024,
- "subjectCount": 69,
- "packs": [
-  {
-   "file": "packs/kgedpass_pack.json",
-   "appSlug": "kgedpass",
-   "title": "검정고시 마스터: 초졸·중졸·고졸",
-   "questionCount": 2100,
-   "subjects": 24,
-   "choiceCount": 4,
-   "bytes": 2799925,
-   "sha256": "1509a4b624de602d35b9e6c24f5e6fb8a7fef41bc0de20d0ac57e666b80806e2",
-   "sourceType": "official_curriculum"
+  "schemaVersion": "1.0.0",
+  "manifestType": "category_manifest",
+  "category": "03_수능논술의정석",
+  "displayName": "수능논술의 정석",
+  "designSystem": "SEED Design V3",
+  "accent": {
+    "main": "#1D4ED8",
+    "dark": "#1E40AF",
+    "soft": "#DBE6FE",
+    "tint": "#F2F6FF",
+    "onAccent": "#FFFFFF"
   },
-  {
-   "file": "packs/leetpass_pack.json",
-   "appSlug": "leetpass",
-   "title": "LEET 법학적성시험 마스터",
-   "questionCount": 2100,
-   "subjects": 2,
-   "choiceCount": 5,
-   "bytes": 3761478,
-   "sha256": "f9eff555dba4432935da16915912355581c1963e767a95254110a35c57d39593",
-   "sourceType": "official_curriculum"
-  },
-  {
-   "file": "packs/suneung-english-essay-2026_pack.json",
-   "appSlug": "suneung-english-essay-2026",
-   "title": "수능 영어 · 대학별 논술/구술 마스터",
-   "questionCount": 2100,
-   "subjects": 4,
-   "choiceCount": 5,
-   "bytes": 2012083,
-   "sha256": "7f020f6cb87497b044750702299d21b6d839385f3977b8fce4e803b01dcad5b6",
-   "sourceType": "original_curriculum_aligned"
-  },
-  {
-   "file": "packs/suneung-history-essay-2026_pack.json",
-   "appSlug": "suneung-history-essay-2026",
-   "title": "수능 한국사 · 심층면접·의학논술 마스터",
-   "questionCount": 2100,
-   "subjects": 4,
-   "choiceCount": 5,
-   "bytes": 3059762,
-   "sha256": "351babb0ace7930350bf89b1f803d4118ae8b9debd3f259400d3545261796f60",
-   "sourceType": "original_curriculum_aligned"
-  },
-  {
-   "file": "packs/suneung-korean-2026_pack.json",
-   "appSlug": "suneung-korean-2026",
-   "title": "수능 국어 마스터 · 독서·문학·화작·언매",
-   "questionCount": 2100,
-   "subjects": 4,
-   "choiceCount": 5,
-   "bytes": 3334744,
-   "sha256": "f311d17d024747bbada5a2e991a6ceaafd5285eed875607756a2c96193374490",
-   "sourceType": "original_curriculum_aligned"
-  },
-  {
-   "file": "packs/suneung-math-2026_pack.json",
-   "appSlug": "suneung-math-2026",
-   "title": "수능 수학 마스터 · 수I·수II·확통·미적·기하",
-   "questionCount": 2100,
-   "subjects": 5,
-   "choiceCount": 5,
-   "bytes": 964739,
-   "sha256": "2e7b8c143aa8bbec829f8afb4eb83b0cf8568bc6d7c573b70a0d992b5b400b5e",
-   "sourceType": "original_curriculum_aligned"
-  },
-  {
-   "file": "packs/suneung-sci2-lang-2026_pack.json",
-   "appSlug": "suneung-sci2-lang-2026",
-   "title": "수능 과탐Ⅱ · 제2외국어/한문 마스터",
-   "questionCount": 2100,
-   "subjects": 9,
-   "choiceCount": 5,
-   "bytes": 1430431,
-   "sha256": "4d76bf5a58cf0834162253ee52a652e2d9c672add6b823699113588b2577056b",
-   "sourceType": "original_curriculum_aligned"
-  },
-  {
-   "file": "packs/suneung-science-inquiry-2026_pack.json",
-   "appSlug": "suneung-science-inquiry-2026",
-   "title": "수능 과학탐구 마스터 · 물I·화I·생I·지I",
-   "questionCount": 2100,
-   "subjects": 4,
-   "choiceCount": 5,
-   "bytes": 1409666,
-   "sha256": "56bf6d6504b12164f109093f7206c6658235c341cf4766830402e73810244dc1",
-   "sourceType": "original_curriculum_aligned"
-  },
-  {
-   "file": "packs/suneung-soc2-essay-2026_pack.json",
-   "appSlug": "suneung-soc2-essay-2026",
-   "title": "수능 사탐Ⅱ(세계지리·세계사·동아시아사·경제) · 수리논술 마스터",
-   "questionCount": 2100,
-   "subjects": 5,
-   "choiceCount": 5,
-   "bytes": 2436892,
-   "sha256": "533c26862f776030923f8d1a9a2d5928842f422c9651a042f0b93c13955e529f",
-   "sourceType": "original_curriculum_aligned"
-  },
-  {
-   "file": "packs/suneung-social-inquiry-2026_pack.json",
-   "appSlug": "suneung-social-inquiry-2026",
-   "title": "수능 사회탐구 마스터 · 생윤·윤사·한지·사문·정법",
-   "questionCount": 2100,
-   "subjects": 5,
-   "choiceCount": 5,
-   "bytes": 2633785,
-   "sha256": "eccea23abbf5a130e72ff5238fa5d362f5fd14c99a6eef7b0a4dd28c017cc804",
-   "sourceType": "original_curriculum_aligned"
-  },
-  {
-   "file": "packs/suneung-seed_pack.json",
-   "appSlug": "suneung-seed",
-   "title": "수능 마스터팩(시드)",
-   "questionCount": 24,
-   "subjects": 3,
-   "choiceCount": 5,
-   "bytes": 19137,
-   "sha256": "b4163e1a4b4981a9270cd783d6b2a811e1e283ec7a4c4d90f9ae2ab0a17d7f88",
-   "sourceType": "authored_seed"
-  }
- ],
- "updatedAt": "2026-12-11T05:50:59+09:00",
- "bundleVersion": "1.3.0"
+  "packCount": 21,
+  "questionCount": 42039,
+  "subjectCount": 114,
+  "packs": [
+    {
+      "appSlug": "suneung-2028-integrated-2026",
+      "appId": "suneung-2028-integrated-2026",
+      "packageId": "kr.workinvision.suneung2028integrated2026",
+      "title": "2028 대입개편 통합사회·통합과학·공통국어·공통수학 마스터",
+      "subtitle": "2028학년도 수능(2022 개정 교육과정) 4개 과목 2,100제",
+      "tagline": "통합사회·통합과학·공통국어·공통수학1·2 4과목 2,100제 · 5지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "ex2028",
+          "name": "2028학년도 대학수학능력시험(2022 개정 교육과정 적용)",
+          "short": "2028 수능",
+          "org": "한국교육과정평가원",
+          "subjectCount": 4,
+          "minutes": 40,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "2028학년도 대학수학능력시험(2022 개정 교육과정 적용)"
+      ],
+      "subjects": [
+        {
+          "key": "ex2028:통합사회",
+          "exam": "ex2028",
+          "name": "통합사회",
+          "short": "통합사회",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "ex2028:통합과학",
+          "exam": "ex2028",
+          "name": "통합과학",
+          "short": "통합과학",
+          "no": 2,
+          "q": 525
+        },
+        {
+          "key": "ex2028:공통국어",
+          "exam": "ex2028",
+          "name": "공통국어",
+          "short": "공통국어",
+          "no": 3,
+          "q": 525
+        },
+        {
+          "key": "ex2028:공통수학1·2",
+          "exam": "ex2028",
+          "name": "공통수학1·2",
+          "short": "공통수학",
+          "no": 4,
+          "q": 525
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2028
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-2028-integrated-2026_pack.json.gz",
+      "bytes": 128281,
+      "sha256": "7ca1ba767352eac7e17a6bab689fd674d50250fa9c2fc711d65b37eb6a94758d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T06:30:56+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming14_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-2028-integrated-2026-pack.json",
+        "sha256": "7ca1ba767352eac7e17a6bab689fd674d50250fa9c2fc711d65b37eb6a94758d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1771940,
+      "sha256Gz": "7620681f0eebfc784f88e08923d2e29dbbd069c49bf036f51aa005017183e88d"
+    },
+    {
+      "appSlug": "leetpass",
+      "appId": "leetpass",
+      "packageId": "kr.workinvision.leetpass",
+      "title": "LEET 법학적성시험 마스터",
+      "subtitle": "언어이해 900 · 추리논증 1,200 = 2,100문항",
+      "tagline": "LEET 언어이해 30문항·추리논증 40문항 구성 기반 5지선다 2,100문항 · 표준점수·백분위 환산",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "leet",
+          "name": "법학적성시험(LEET)",
+          "short": null,
+          "org": "법학전문대학원협의회",
+          "subjectCount": 2,
+          "minutes": 195,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "법학적성시험(LEET)"
+      ],
+      "subjects": [
+        {
+          "key": "leet:언어이해",
+          "exam": "leet",
+          "name": "언어이해",
+          "short": "언어이해",
+          "no": 1,
+          "q": 30
+        },
+        {
+          "key": "leet:추리논증",
+          "exam": "leet",
+          "name": "추리논증",
+          "short": "추리논증",
+          "no": 2,
+          "q": 40
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2009,
+        2026
+      ],
+      "roundCount": 18,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/leetpass_pack.json.gz",
+      "bytes": 388200,
+      "sha256": "f9eff555dba4432935da16915912355581c1963e767a95254110a35c57d39593",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T05:27:12+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming13_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "leetpass_pack.json",
+        "sha256": "f9eff555dba4432935da16915912355581c1963e767a95254110a35c57d39593",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3761478,
+      "sha256Gz": "3905332214728b4d7697847cb6f04e77aa18930552c7944e4f30b91a81c7ad7d"
+    },
+    {
+      "appSlug": "kgedpass",
+      "appId": "kgedpass",
+      "packageId": "kr.workinvision.kgedpass",
+      "title": "검정고시 마스터: 초졸·중졸·고졸",
+      "subtitle": "고졸 9과목·중졸 8과목·초졸 7과목 2,100문항",
+      "tagline": "검정고시 초졸·중졸·고졸 4지선다 2,100문항 · 과목별 100점·평균 60점 합격 판정",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "ged_high",
+          "name": "고졸 검정고시",
+          "short": null,
+          "org": "한국교육과정평가원·시·도교육청",
+          "subjectCount": 9,
+          "minutes": 240,
+          "pass": "전 과목 평균 60점 이상 (과락 폐지, 과목별 60점 이상 과목합격 인정)"
+        },
+        {
+          "key": "ged_mid",
+          "name": "중졸 검정고시",
+          "short": null,
+          "org": "한국교육과정평가원·시·도교육청",
+          "subjectCount": 8,
+          "minutes": 210,
+          "pass": "전 과목 평균 60점 이상 (과락 폐지, 과목별 60점 이상 과목합격 인정)"
+        },
+        {
+          "key": "ged_elem",
+          "name": "초졸 검정고시",
+          "short": null,
+          "org": "한국교육과정평가원·시·도교육청",
+          "subjectCount": 7,
+          "minutes": 120,
+          "pass": "전 과목 평균 60점 이상 (과락 폐지, 과목별 60점 이상 과목합격 인정)"
+        }
+      ],
+      "examNames": [
+        "고졸 검정고시",
+        "중졸 검정고시",
+        "초졸 검정고시"
+      ],
+      "subjects": [
+        {
+          "key": "ged_high:국어",
+          "exam": "ged_high",
+          "name": "국어",
+          "short": "고졸 국어",
+          "no": 1,
+          "q": 25
+        },
+        {
+          "key": "ged_high:수학",
+          "exam": "ged_high",
+          "name": "수학",
+          "short": "고졸 수학",
+          "no": 2,
+          "q": 20
+        },
+        {
+          "key": "ged_high:영어",
+          "exam": "ged_high",
+          "name": "영어",
+          "short": "고졸 영어",
+          "no": 3,
+          "q": 25
+        },
+        {
+          "key": "ged_high:사회",
+          "exam": "ged_high",
+          "name": "사회",
+          "short": "고졸 사회",
+          "no": 4,
+          "q": 25
+        },
+        {
+          "key": "ged_high:과학",
+          "exam": "ged_high",
+          "name": "과학",
+          "short": "고졸 과학",
+          "no": 5,
+          "q": 25
+        },
+        {
+          "key": "ged_high:한국사",
+          "exam": "ged_high",
+          "name": "한국사",
+          "short": "고졸 한국사",
+          "no": 6,
+          "q": 25
+        },
+        {
+          "key": "ged_high:도덕",
+          "exam": "ged_high",
+          "name": "도덕",
+          "short": "고졸 도덕",
+          "no": 7,
+          "q": 25
+        },
+        {
+          "key": "ged_high:기술·가정",
+          "exam": "ged_high",
+          "name": "기술·가정",
+          "short": "고졸 기술·가정",
+          "no": 8,
+          "q": 25
+        },
+        {
+          "key": "ged_high:미술",
+          "exam": "ged_high",
+          "name": "미술",
+          "short": "고졸 미술",
+          "no": 9,
+          "q": 25
+        },
+        {
+          "key": "ged_mid:국어",
+          "exam": "ged_mid",
+          "name": "국어",
+          "short": "중졸 국어",
+          "no": 1,
+          "q": 25
+        },
+        {
+          "key": "ged_mid:수학",
+          "exam": "ged_mid",
+          "name": "수학",
+          "short": "중졸 수학",
+          "no": 2,
+          "q": 20
+        },
+        {
+          "key": "ged_mid:영어",
+          "exam": "ged_mid",
+          "name": "영어",
+          "short": "중졸 영어",
+          "no": 3,
+          "q": 25
+        },
+        {
+          "key": "ged_mid:사회",
+          "exam": "ged_mid",
+          "name": "사회",
+          "short": "중졸 사회",
+          "no": 4,
+          "q": 25
+        },
+        {
+          "key": "ged_mid:과학",
+          "exam": "ged_mid",
+          "name": "과학",
+          "short": "중졸 과학",
+          "no": 5,
+          "q": 25
+        },
+        {
+          "key": "ged_mid:도덕",
+          "exam": "ged_mid",
+          "name": "도덕",
+          "short": "중졸 도덕",
+          "no": 6,
+          "q": 25
+        },
+        {
+          "key": "ged_mid:기술·가정",
+          "exam": "ged_mid",
+          "name": "기술·가정",
+          "short": "중졸 기술·가정",
+          "no": 7,
+          "q": 25
+        },
+        {
+          "key": "ged_mid:정보",
+          "exam": "ged_mid",
+          "name": "정보",
+          "short": "중졸 정보",
+          "no": 8,
+          "q": 25
+        },
+        {
+          "key": "ged_elem:국어",
+          "exam": "ged_elem",
+          "name": "국어",
+          "short": "초졸 국어",
+          "no": 1,
+          "q": 20
+        },
+        {
+          "key": "ged_elem:사회",
+          "exam": "ged_elem",
+          "name": "사회",
+          "short": "초졸 사회",
+          "no": 2,
+          "q": 20
+        },
+        {
+          "key": "ged_elem:수학",
+          "exam": "ged_elem",
+          "name": "수학",
+          "short": "초졸 수학",
+          "no": 3,
+          "q": 20
+        },
+        {
+          "key": "ged_elem:과학",
+          "exam": "ged_elem",
+          "name": "과학",
+          "short": "초졸 과학",
+          "no": 4,
+          "q": 20
+        },
+        {
+          "key": "ged_elem:도덕",
+          "exam": "ged_elem",
+          "name": "도덕",
+          "short": "초졸 도덕",
+          "no": 5,
+          "q": 20
+        },
+        {
+          "key": "ged_elem:실과",
+          "exam": "ged_elem",
+          "name": "실과",
+          "short": "초졸 실과",
+          "no": 6,
+          "q": 20
+        },
+        {
+          "key": "ged_elem:영어",
+          "exam": "ged_elem",
+          "name": "영어",
+          "short": "초졸 영어",
+          "no": 7,
+          "q": 20
+        }
+      ],
+      "subjectCount": 24,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        1945,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/kgedpass_pack.json.gz",
+      "bytes": 249924,
+      "sha256": "1509a4b624de602d35b9e6c24f5e6fb8a7fef41bc0de20d0ac57e666b80806e2",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T05:27:10+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming13_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "kgedpass_pack.json",
+        "sha256": "1509a4b624de602d35b9e6c24f5e6fb8a7fef41bc0de20d0ac57e666b80806e2",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2799925,
+      "sha256Gz": "ea21b8ade4438a16b3620508b58e268268f30667db7829f1409c7f40f78472c4"
+    },
+    {
+      "appSlug": "goippass",
+      "appId": "goippass",
+      "packageId": "kr.workinvision.goippass",
+      "title": "고입 마스터 — 중학 내신·특목고·자사고·영재고",
+      "subtitle": "중학 국·수·영·과·사·역 + 영재고·과학고 지필 + 외고·국제고 면접 · 4지선다 2,100문항",
+      "tagline": "2026학년도 특목·자사고 3만3,683명 지원, 전국 중학생 133만8,750명의 내신까지",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "goip",
+          "name": "고입 — 특목고·자사고·영재고 (중학 내신 포함)",
+          "short": null,
+          "org": null,
+          "subjectCount": 6,
+          "minutes": 100,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "고입 — 특목고·자사고·영재고 (중학 내신 포함)"
+      ],
+      "subjects": [
+        {
+          "key": "goip:국어",
+          "exam": "goip",
+          "name": "국어",
+          "short": "국어",
+          "no": 1,
+          "q": 280
+        },
+        {
+          "key": "goip:수학",
+          "exam": "goip",
+          "name": "수학",
+          "short": "수학",
+          "no": 2,
+          "q": 420
+        },
+        {
+          "key": "goip:영어",
+          "exam": "goip",
+          "name": "영어",
+          "short": "영어",
+          "no": 3,
+          "q": 400
+        },
+        {
+          "key": "goip:과학",
+          "exam": "goip",
+          "name": "과학",
+          "short": "과학",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "goip:사회·역사",
+          "exam": "goip",
+          "name": "사회·역사",
+          "short": "사·역",
+          "no": 5,
+          "q": 250
+        },
+        {
+          "key": "goip:창의·면접",
+          "exam": "goip",
+          "name": "창의·면접",
+          "short": "창의",
+          "no": 6,
+          "q": 400
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2015,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/goippass_pack.json.gz",
+      "bytes": 196228,
+      "sha256": "60f23a73205edb0313a807a1aac77e6b7d7fee2bd53af87913f34d0fefaa8404",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T15:11:59+09:00",
+      "source": {
+        "folder": "local:downloads/incoming21_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "goippass_pack.json",
+        "sha256": "60f23a73205edb0313a807a1aac77e6b7d7fee2bd53af87913f34d0fefaa8404",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1998015,
+      "sha256Gz": "c08fc80e8323c3fdab3f8c22f5952e274c64412ee839db8034ffafd1fcb92e0a"
+    },
+    {
+      "appSlug": "suneung-humanities-science-essay-2026",
+      "appId": "suneung-humanities-science-essay-2026",
+      "packageId": "com.workinvision.suneunghumanitiesscienceessay2026",
+      "title": "대입 인문·과학·약술형 논술 마스터",
+      "subtitle": "인문사회 논술·자연계 과학논술·약술형 논술 3과목 2,100제",
+      "tagline": "제시문 비교·비판·도표·통계 해석 700 + 물리·화학·생명·지구 융합 추론 700 + 약술형 국어·수학 700 · 4지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "hse-2026",
+          "name": "대입 인문·과학·약술형 논술(2026)",
+          "short": "대입 논술",
+          "org": "대학별 논술 출제 기조 · 2022 개정 교육과정",
+          "subjectCount": 3,
+          "minutes": 180,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "대입 인문·과학·약술형 논술(2026)"
+      ],
+      "subjects": [
+        {
+          "key": "hse-2026:인문사회 논술",
+          "exam": "hse-2026",
+          "name": "인문사회 논술",
+          "short": "인문",
+          "no": 1,
+          "q": 700
+        },
+        {
+          "key": "hse-2026:자연계 과학논술",
+          "exam": "hse-2026",
+          "name": "자연계 과학논술",
+          "short": "과학",
+          "no": 2,
+          "q": 700
+        },
+        {
+          "key": "hse-2026:약술형 논술",
+          "exam": "hse-2026",
+          "name": "약술형 논술",
+          "short": "약술",
+          "no": 3,
+          "q": 700
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/suneung-humanities-science-essay-2026_pack.json.gz",
+      "bytes": 174112,
+      "sha256": "7f4cab496af72eb85703fe69c8c36847257105fe52d8b454379a046ad2689a17",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:40+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-humanities-science-essay-2026-pack.json",
+        "sha256": "7f4cab496af72eb85703fe69c8c36847257105fe52d8b454379a046ad2689a17",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1928092,
+      "sha256Gz": "9a8fc56ec42cb57c426632570e45ca38a3a0084d3e7721916d5f78feb6672700"
+    },
+    {
+      "appSlug": "suneung-interview-aptitude-2026",
+      "appId": "suneung-interview-aptitude-2026",
+      "packageId": "com.workinvision.suneunginterviewaptitude2026",
+      "title": "대입 학종·제시문 구술면접 마스터",
+      "subtitle": "학생부종합·제시문 구술면접 인문·경제·공학·생명윤리 4과목 2,100제",
+      "tagline": "인문·사회·철학 550 + 경제·경영·법학·정책 550 + 공학·컴퓨터·AI 500 + 생명과학·환경·ESG 500 · 4지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "iv2026",
+          "name": "2026학년도 대학별 학생부종합·제시문 구술면접",
+          "short": "대입 구술면접",
+          "org": "대학별 학종·제시문 면접 출제 기조 · 2022 개정 교육과정",
+          "subjectCount": 4,
+          "minutes": 60,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "2026학년도 대학별 학생부종합·제시문 구술면접"
+      ],
+      "subjects": [
+        {
+          "key": "iv2026:인문·사회·철학 제시문 구술면접",
+          "exam": "iv2026",
+          "name": "인문·사회·철학 제시문 구술면접",
+          "short": "인문사회 구술",
+          "no": 1,
+          "q": 550
+        },
+        {
+          "key": "iv2026:경제·경영·법학·정책 제시문 구술면접",
+          "exam": "iv2026",
+          "name": "경제·경영·법학·정책 제시문 구술면접",
+          "short": "경제법정책 구술",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "iv2026:공학·컴퓨터·AI·데이터 과학 구술면접",
+          "exam": "iv2026",
+          "name": "공학·컴퓨터·AI·데이터 과학 구술면접",
+          "short": "공학·AI 구술",
+          "no": 3,
+          "q": 500
+        },
+        {
+          "key": "iv2026:생명과학·환경·ESG·융합 시사 토론",
+          "exam": "iv2026",
+          "name": "생명과학·환경·ESG·융합 시사 토론",
+          "short": "생명·환경·ESG 토론",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/suneung-interview-aptitude-2026_pack.json.gz",
+      "bytes": 242335,
+      "sha256": "18c065a8f47f5507b4f0fec529523af3847675f3d23381d49f7e494a0a7f7c37",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T13:21:12+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-interview-aptitude-2026-pack.json",
+        "sha256": "18c065a8f47f5507b4f0fec529523af3847675f3d23381d49f7e494a0a7f7c37",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3467378,
+      "sha256Gz": "25e1bea8e8387edc69e783f75c15d93c26a335a931eeb15fc3a455fdb9d6c99a"
+    },
+    {
+      "appSlug": "cadetpass",
+      "appId": "cadetpass",
+      "packageId": "kr.workinvision.cadetpass",
+      "title": "사관학교·경찰대 1차 마스터",
+      "subtitle": "사관 국어30·영어30·수학30 / 경찰대 국어45·영어45·수학25, 5지선다 2,100문항",
+      "tagline": "사관학교 4개교 공동출제·경찰대 자체출제 2개 시험 모드 · 과목별 350문항 · 배수 선발 판정",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "sa",
+          "name": "사관학교 1차 학과시험",
+          "short": null,
+          "org": "육군·해군·공군·국군간호사관학교 (4개교 공동출제)",
+          "subjectCount": 3,
+          "minutes": 200,
+          "pass": null
+        },
+        {
+          "key": "pa",
+          "name": "경찰대학 1차 학과시험",
+          "short": null,
+          "org": "경찰대학 (자체출제)",
+          "subjectCount": 3,
+          "minutes": 200,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "사관학교 1차 학과시험",
+        "경찰대학 1차 학과시험"
+      ],
+      "subjects": [
+        {
+          "key": "sa:국어",
+          "exam": "sa",
+          "name": "국어",
+          "short": "국어",
+          "no": 1,
+          "q": 700
+        },
+        {
+          "key": "sa:영어",
+          "exam": "sa",
+          "name": "영어",
+          "short": "영어",
+          "no": 2,
+          "q": 700
+        },
+        {
+          "key": "sa:수학",
+          "exam": "sa",
+          "name": "수학",
+          "short": "수학",
+          "no": 3,
+          "q": 700
+        },
+        {
+          "key": "pa:국어",
+          "exam": "pa",
+          "name": "국어",
+          "short": "국어",
+          "no": 1,
+          "q": 700
+        },
+        {
+          "key": "pa:영어",
+          "exam": "pa",
+          "name": "영어",
+          "short": "영어",
+          "no": 2,
+          "q": 700
+        },
+        {
+          "key": "pa:수학",
+          "exam": "pa",
+          "name": "수학",
+          "short": "수학",
+          "no": 3,
+          "q": 700
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2017,
+        2027
+      ],
+      "roundCount": 10,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/cadetpass_pack.json.gz",
+      "bytes": 397279,
+      "sha256": "7ba6998a81cac2be3e1e89698c3e80af546442cfd48a4322e9253cfca1610078",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T06:30:37+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming14_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cadetpass_pack.json",
+        "sha256": "7ba6998a81cac2be3e1e89698c3e80af546442cfd48a4322e9253cfca1610078",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3553221,
+      "sha256Gz": "5f8000cf75e4b102ba3ef7fd3fc0cb0d6ec1bc50792c4d9a5ceaf7f97af47a04"
+    },
+    {
+      "appSlug": "suneung-sci1-soc1-2026",
+      "appId": "suneung-sci1-soc1-2026",
+      "packageId": "kr.workinvision.suneungsci1soc12026",
+      "title": "수능 과탐Ⅰ·사탐Ⅰ 마스터",
+      "subtitle": "수능 과탐Ⅰ 4과목·사탐Ⅰ 4과목 2,100제",
+      "tagline": "물리학Ⅰ·화학Ⅰ·생명과학Ⅰ·지구과학Ⅰ과 생활과 윤리·사회·문화·한국지리·세계사 2,100제 · 4지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "sci1",
+          "name": "수능 과학탐구Ⅰ 영역",
+          "short": "과학탐구Ⅰ",
+          "org": "한국교육과정평가원 출제 기준(2022 개정 교육과정)",
+          "subjectCount": 4,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "soc1",
+          "name": "수능 사회탐구Ⅰ 영역",
+          "short": "사회탐구Ⅰ",
+          "org": "한국교육과정평가원 출제 기준(2022 개정 교육과정)",
+          "subjectCount": 4,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "수능 과학탐구Ⅰ 영역",
+        "수능 사회탐구Ⅰ 영역"
+      ],
+      "subjects": [
+        {
+          "key": "sci1:물리학Ⅰ",
+          "exam": "sci1",
+          "name": "물리학Ⅰ",
+          "short": "물리Ⅰ",
+          "no": 1,
+          "q": 275
+        },
+        {
+          "key": "sci1:화학Ⅰ",
+          "exam": "sci1",
+          "name": "화학Ⅰ",
+          "short": "화학Ⅰ",
+          "no": 2,
+          "q": 275
+        },
+        {
+          "key": "sci1:생명과학Ⅰ",
+          "exam": "sci1",
+          "name": "생명과학Ⅰ",
+          "short": "생명Ⅰ",
+          "no": 3,
+          "q": 275
+        },
+        {
+          "key": "sci1:지구과학Ⅰ",
+          "exam": "sci1",
+          "name": "지구과학Ⅰ",
+          "short": "지구Ⅰ",
+          "no": 4,
+          "q": 275
+        },
+        {
+          "key": "soc1:생활과 윤리",
+          "exam": "soc1",
+          "name": "생활과 윤리",
+          "short": "생윤",
+          "no": 5,
+          "q": 250
+        },
+        {
+          "key": "soc1:사회·문화",
+          "exam": "soc1",
+          "name": "사회·문화",
+          "short": "사문",
+          "no": 6,
+          "q": 250
+        },
+        {
+          "key": "soc1:한국지리",
+          "exam": "soc1",
+          "name": "한국지리",
+          "short": "한지",
+          "no": 7,
+          "q": 250
+        },
+        {
+          "key": "soc1:세계사",
+          "exam": "soc1",
+          "name": "세계사",
+          "short": "세계사",
+          "no": 8,
+          "q": 250
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/suneung-sci1-soc1-2026_pack.json.gz",
+      "bytes": 136010,
+      "sha256": "669300f57efe6553741a8d614405947257ed48de394fcf17b50b5400a478bc0e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T15:12:14+09:00",
+      "source": {
+        "folder": "local:downloads/incoming21_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-sci1-soc1-2026-pack.json",
+        "sha256": "669300f57efe6553741a8d614405947257ed48de394fcf17b50b5400a478bc0e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1773469,
+      "sha256Gz": "9b8c3c22d9911662b166e1879420e8ac3f280d99b69955ab1c19c1ec22d5a23f"
+    },
+    {
+      "appSlug": "suneung-sci2-lang-2026",
+      "appId": "suneung-sci2-lang-2026",
+      "packageId": "kr.workinvision.suneungsci2lang2026",
+      "title": "수능 과탐Ⅱ · 제2외국어/한문 마스터",
+      "subtitle": "수능 과학탐구Ⅱ 4과목 · 제2외국어/한문 5과목 2,100제",
+      "tagline": "물리Ⅱ·화학Ⅱ·생명Ⅱ·지구Ⅱ와 일본어·중국어·프랑스어·스페인어·한문 2,100제 · 5지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "sci2",
+          "name": "수능 과학탐구Ⅱ 영역",
+          "short": "과학탐구Ⅱ",
+          "org": "한국교육과정평가원 출제 기준(2022 개정 교육과정)",
+          "subjectCount": 4,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "lang2",
+          "name": "수능 제2외국어/한문 영역",
+          "short": "제2외국어/한문",
+          "org": "한국교육과정평가원 출제 기준(2022 개정 교육과정)",
+          "subjectCount": 5,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "수능 과학탐구Ⅱ 영역",
+        "수능 제2외국어/한문 영역"
+      ],
+      "subjects": [
+        {
+          "key": "sci2:물리학Ⅱ",
+          "exam": "sci2",
+          "name": "물리학Ⅱ",
+          "short": "물리Ⅱ",
+          "no": 1,
+          "q": 300
+        },
+        {
+          "key": "sci2:화학Ⅱ",
+          "exam": "sci2",
+          "name": "화학Ⅱ",
+          "short": "화학Ⅱ",
+          "no": 2,
+          "q": 300
+        },
+        {
+          "key": "sci2:생명과학Ⅱ",
+          "exam": "sci2",
+          "name": "생명과학Ⅱ",
+          "short": "생명Ⅱ",
+          "no": 3,
+          "q": 300
+        },
+        {
+          "key": "sci2:지구과학Ⅱ",
+          "exam": "sci2",
+          "name": "지구과학Ⅱ",
+          "short": "지구Ⅱ",
+          "no": 4,
+          "q": 300
+        },
+        {
+          "key": "lang2:일본어Ⅰ",
+          "exam": "lang2",
+          "name": "일본어Ⅰ",
+          "short": "일본어Ⅰ",
+          "no": 5,
+          "q": 180
+        },
+        {
+          "key": "lang2:중국어Ⅰ",
+          "exam": "lang2",
+          "name": "중국어Ⅰ",
+          "short": "중국어Ⅰ",
+          "no": 6,
+          "q": 180
+        },
+        {
+          "key": "lang2:프랑스어Ⅰ",
+          "exam": "lang2",
+          "name": "프랑스어Ⅰ",
+          "short": "프랑스어Ⅰ",
+          "no": 7,
+          "q": 180
+        },
+        {
+          "key": "lang2:스페인어Ⅰ",
+          "exam": "lang2",
+          "name": "스페인어Ⅰ",
+          "short": "스페인어Ⅰ",
+          "no": 8,
+          "q": 180
+        },
+        {
+          "key": "lang2:한문Ⅰ",
+          "exam": "lang2",
+          "name": "한문Ⅰ",
+          "short": "한문Ⅰ",
+          "no": 9,
+          "q": 180
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-sci2-lang-2026_pack.json.gz",
+      "bytes": 133006,
+      "sha256": "4d76bf5a58cf0834162253ee52a652e2d9c672add6b823699113588b2577056b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T05:27:30+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming13_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-sci2-lang-2026-pack.json",
+        "sha256": "4d76bf5a58cf0834162253ee52a652e2d9c672add6b823699113588b2577056b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1430431,
+      "sha256Gz": "74e654ea7666f2f24842600d1ce33380d12409c684b6f4a654e5c9c4a885a864"
+    },
+    {
+      "appSlug": "suneung-science-inquiry-2026",
+      "appId": "suneung-science-inquiry-2026",
+      "packageId": "kr.workinvision.suneungscience2026",
+      "title": "수능 과학탐구 마스터 · 물I·화I·생I·지I",
+      "subtitle": "대학수학능력시험 과학탐구 4과목 2,100제",
+      "tagline": "물리학I·화학I·생명과학I·지구과학I 4과목 2,100제 실전 훈련 · 5지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "sci",
+          "name": "수능 과학탐구 영역",
+          "short": "과학탐구",
+          "org": "한국교육과정평가원 출제 기준",
+          "subjectCount": 4,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "수능 과학탐구 영역"
+      ],
+      "subjects": [
+        {
+          "key": "sci:물리학I",
+          "exam": "sci",
+          "name": "물리학I",
+          "short": "물리학I",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "sci:화학I",
+          "exam": "sci",
+          "name": "화학I",
+          "short": "화학I",
+          "no": 2,
+          "q": 525
+        },
+        {
+          "key": "sci:생명과학I",
+          "exam": "sci",
+          "name": "생명과학I",
+          "short": "생명과학I",
+          "no": 3,
+          "q": 525
+        },
+        {
+          "key": "sci:지구과학I",
+          "exam": "sci",
+          "name": "지구과학I",
+          "short": "지구과학I",
+          "no": 4,
+          "q": 525
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-science-inquiry-2026_pack.json.gz",
+      "bytes": 110532,
+      "sha256": "56bf6d6504b12164f109093f7206c6658235c341cf4766830402e73810244dc1",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T17:05:00+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming12",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-science-inquiry-2026-pack.json",
+        "sha256": "56bf6d6504b12164f109093f7206c6658235c341cf4766830402e73810244dc1",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1409666,
+      "sha256Gz": "a20ab250fbb62ada76961cfd71d2b6f13a0d1da94978a1a476295198f27da81b"
+    },
+    {
+      "appSlug": "suneung-final-mock-2026",
+      "appId": "suneung-final-mock-2026",
+      "packageId": "com.workinvision.suneungfinalmock2026",
+      "title": "수능 국·영·수·한국사 파이널 총정리 마스터",
+      "subtitle": "국어 문학·독서 525 + 수학 615 + 영어 450 + 한국사 525 = 2,115문항",
+      "tagline": "수능 파이널 실전 총정리 — 고전·현대 문학 작품 30선과 독서 제재 10편, sympy 전건 검산 수학 615문항, 영어 지문 45편 어법·빈칸·순서·삽입, 한국사 사료·연표 525문항 · 5지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "sfm-2026",
+          "name": "2026학년도 수능 대비 파이널 총정리(국·영·수·한국사)",
+          "short": "수능 파이널",
+          "org": "한국교육과정평가원 출제 원리 · EBS 연계 주제 기반 자체 제작",
+          "subjectCount": 4,
+          "minutes": 420,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "2026학년도 수능 대비 파이널 총정리(국·영·수·한국사)"
+      ],
+      "subjects": [
+        {
+          "key": "sfm-2026:국어 파이널",
+          "exam": "sfm-2026",
+          "name": "국어 파이널",
+          "short": "국어",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "sfm-2026:수학 파이널",
+          "exam": "sfm-2026",
+          "name": "수학 파이널",
+          "short": "수학",
+          "no": 2,
+          "q": 615
+        },
+        {
+          "key": "sfm-2026:영어 파이널",
+          "exam": "sfm-2026",
+          "name": "영어 파이널",
+          "short": "영어",
+          "no": 3,
+          "q": 450
+        },
+        {
+          "key": "sfm-2026:한국사 파이널",
+          "exam": "sfm-2026",
+          "name": "한국사 파이널",
+          "short": "한국사",
+          "no": 4,
+          "q": 525
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2115,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 423,
+        "2": 423,
+        "3": 423,
+        "4": 423,
+        "5": 423
+      },
+      "file": "packs/suneung-final-mock-2026_pack.json.gz",
+      "bytes": 218161,
+      "sha256": "d6b35163e5c089fdc11ce71a6f5f52080821a22050734df6b36932236d34d939",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T04:47:51+09:00",
+      "source": {
+        "folder": "local:downloads/incoming22_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-final-mock-2026-pack.json",
+        "sha256": "d6b35163e5c089fdc11ce71a6f5f52080821a22050734df6b36932236d34d939",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2938455,
+      "sha256Gz": "ad85fbe95889afd71efc69b312018e850212905bb12604e7289ee0487757c0a3"
+    },
+    {
+      "appSlug": "suneung-korean-2026",
+      "appId": "suneung-korean-2026",
+      "packageId": "kr.workinvision.suneungkorean2026",
+      "title": "수능 국어 마스터 · 독서·문학·화작·언매",
+      "subtitle": "대학수학능력시험 국어 영역 4개 파트 2,100제",
+      "tagline": "독서·문학·화법과 작문·언어와 매체 4개 파트 실전 2,100제 · 5지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "ko-common",
+          "name": "수능 국어 공통(독서·문학)",
+          "short": "공통",
+          "org": "한국교육과정평가원 출제 기준",
+          "subjectCount": 2,
+          "minutes": 60,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ko-hwabeop",
+          "name": "화법과 작문",
+          "short": "화작",
+          "org": "한국교육과정평가원 출제 기준",
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ko-eonmae",
+          "name": "언어와 매체",
+          "short": "언매",
+          "org": "한국교육과정평가원 출제 기준",
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "수능 국어 공통(독서·문학)",
+        "화법과 작문",
+        "언어와 매체"
+      ],
+      "subjects": [
+        {
+          "key": "ko-common:독서(인문·사회·과학·기술)",
+          "exam": "ko-common",
+          "name": "독서(인문·사회·과학·기술)",
+          "short": "독서",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "ko-common:문학(현대시·고전시가·현대소설·고전소설)",
+          "exam": "ko-common",
+          "name": "문학(현대시·고전시가·현대소설·고전소설)",
+          "short": "문학",
+          "no": 2,
+          "q": 525
+        },
+        {
+          "key": "ko-hwabeop:화법과 작문",
+          "exam": "ko-hwabeop",
+          "name": "화법과 작문",
+          "short": "화작",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "ko-eonmae:언어와 매체",
+          "exam": "ko-eonmae",
+          "name": "언어와 매체",
+          "short": "언매",
+          "no": 1,
+          "q": 525
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 6,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-korean-2026_pack.json.gz",
+      "bytes": 274526,
+      "sha256": "f311d17d024747bbada5a2e991a6ceaafd5285eed875607756a2c96193374490",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:47:11+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming11",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-korean-2026-pack.json",
+        "sha256": "f311d17d024747bbada5a2e991a6ceaafd5285eed875607756a2c96193374490",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3334744,
+      "sha256Gz": "741d08b31656a1f0837519c45d6b6dfb091ae2561788be4928e28ef8959ac8ee"
+    },
+    {
+      "appSlug": "suneung-killer-reading-2026",
+      "appId": "suneung-killer-reading-2026",
+      "packageId": "com.workinvision.suneungkillerreading2026",
+      "title": "수능 국어·영어 킬러 독해·추론 마스터",
+      "subtitle": "국어 독서 고난도 추론 1,050 + 영어 킬러 빈칸·순서·삽입·요약 1,050",
+      "tagline": "인문·사회경제·과학기술·법학 장문 제시문과 <보기> 적용 1,050 + 학술 지문 빈칸·문장 배열·삽입·요약문 완성 1,050 · 5지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "skr-2026",
+          "name": "수능 국어·영어 킬러 독해·추론(2026)",
+          "short": "수능 킬러",
+          "org": "한국교육과정평가원 출제 원리 · EBS 연계 주제",
+          "subjectCount": 2,
+          "minutes": 120,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "수능 국어·영어 킬러 독해·추론(2026)"
+      ],
+      "subjects": [
+        {
+          "key": "skr-2026:국어 독서 고난도 추론",
+          "exam": "skr-2026",
+          "name": "국어 독서 고난도 추론",
+          "short": "국어독서",
+          "no": 1,
+          "q": 1050
+        },
+        {
+          "key": "skr-2026:영어 킬러 독해 심화",
+          "exam": "skr-2026",
+          "name": "영어 킬러 독해 심화",
+          "short": "영어킬러",
+          "no": 2,
+          "q": 1050
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-killer-reading-2026_pack.json.gz",
+      "bytes": 346970,
+      "sha256": "19660fb214e0b7c4866e641d9c615798cf52008663ca53f11cf073c8eaac92e8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T12:52:53+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-killer-reading-2026-pack.json",
+        "sha256": "19660fb214e0b7c4866e641d9c615798cf52008663ca53f11cf073c8eaac92e8",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4083315,
+      "sha256Gz": "57a54775e0d26d9d538c4598fd87df992ae74dd3b51e5b655c84166a345be5b1"
+    },
+    {
+      "appSlug": "suneung-seed",
+      "appId": "suneung-seed",
+      "packageId": "kr.workinvision.superapp.suneungseed",
+      "title": "수능 마스터팩(시드)",
+      "subtitle": "국어 독서·수학·영어 독해",
+      "tagline": "수능논술의 정석 · 시드(데모) 팩",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "Suneung Seed",
+          "short": "suneung seed",
+          "org": "",
+          "subjectCount": 3,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "Suneung Seed"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:국어 독서",
+          "exam": "ex1",
+          "name": "국어 독서",
+          "short": "국어 독서",
+          "no": 1,
+          "q": 8
+        },
+        {
+          "key": "ex1:수학",
+          "exam": "ex1",
+          "name": "수학",
+          "short": "수학",
+          "no": 2,
+          "q": 8
+        },
+        {
+          "key": "ex1:영어 독해",
+          "exam": "ex1",
+          "name": "영어 독해",
+          "short": "영어 독해",
+          "no": 3,
+          "q": 8
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 24,
+      "choiceCount": 5,
+      "years": [
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 5,
+        "2": 5,
+        "3": 5,
+        "4": 5,
+        "5": 4
+      },
+      "file": "packs/suneung-seed_pack.json.gz",
+      "bytes": 6655,
+      "sha256": "b4163e1a4b4981a9270cd783d6b2a811e1e283ec7a4c4d90f9ae2ab0a17d7f88",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:17+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "suneung-seed_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 19137,
+      "sha256Gz": "e2a735488e58661d44ae07b5aca1d6d1307f7f4993a9de308fc9372c75b824be"
+    },
+    {
+      "appSlug": "suneung-soc2-essay-2026",
+      "appId": "suneung-soc2-essay-2026",
+      "packageId": "kr.workinvision.suneungsoc2essay2026",
+      "title": "수능 사탐Ⅱ(세계지리·세계사·동아시아사·경제) · 수리논술 마스터",
+      "subtitle": "세계지리·세계사·동아시아사·경제 4과목 + 대학별 수리·과학논술 2,100제",
+      "tagline": "수능 사탐Ⅱ 미편입 4과목 1,600제 + 논증·추론·확률·미적분 논제형 수리논술 500제 · 5지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "soc2-2026",
+          "name": "수능 사회탐구 Ⅱ · 대학별 수리논술",
+          "short": "사탐Ⅱ·수리논술",
+          "org": "한국교육과정평가원 출제 기준 · 대학별 논술 출제 기조",
+          "subjectCount": 5,
+          "minutes": 150,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "수능 사회탐구 Ⅱ · 대학별 수리논술"
+      ],
+      "subjects": [
+        {
+          "key": "soc2-2026:세계지리",
+          "exam": "soc2-2026",
+          "name": "세계지리",
+          "short": "세계지리",
+          "no": 1,
+          "q": 400
+        },
+        {
+          "key": "soc2-2026:세계사",
+          "exam": "soc2-2026",
+          "name": "세계사",
+          "short": "세계사",
+          "no": 2,
+          "q": 400
+        },
+        {
+          "key": "soc2-2026:동아시아사",
+          "exam": "soc2-2026",
+          "name": "동아시아사",
+          "short": "동아시아사",
+          "no": 3,
+          "q": 400
+        },
+        {
+          "key": "soc2-2026:경제",
+          "exam": "soc2-2026",
+          "name": "경제",
+          "short": "경제",
+          "no": 4,
+          "q": 400
+        },
+        {
+          "key": "soc2-2026:수리·과학논술",
+          "exam": "soc2-2026",
+          "name": "수리·과학논술",
+          "short": "수리논술",
+          "no": 5,
+          "q": 500
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-soc2-essay-2026_pack.json.gz",
+      "bytes": 159433,
+      "sha256": "533c26862f776030923f8d1a9a2d5928842f422c9651a042f0b93c13955e529f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T05:27:30+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming13_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-soc2-essay-2026-pack.json",
+        "sha256": "533c26862f776030923f8d1a9a2d5928842f422c9651a042f0b93c13955e529f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2436892,
+      "sha256Gz": "9ee4437143e275592b51139c7df61a3dc36b9bd8b5203d4ec4505438bff57b43"
+    },
+    {
+      "appSlug": "suneung-social-inquiry-2026",
+      "appId": "suneung-social-inquiry-2026",
+      "packageId": "kr.workinvision.suneungsocial2026",
+      "title": "수능 사회탐구 마스터 · 생윤·윤사·한지·사문·정법",
+      "subtitle": "대학수학능력시험 사회탐구 5과목 2,100제",
+      "tagline": "생활과 윤리·윤리와 사상·한국지리·사회·문화·정치와 법 5과목 실전 2,100제 · 5지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "sa-2026",
+          "name": "수능 사회탐구 영역",
+          "short": "사탐",
+          "org": "한국교육과정평가원 출제 기준",
+          "subjectCount": 5,
+          "minutes": 150,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "수능 사회탐구 영역"
+      ],
+      "subjects": [
+        {
+          "key": "sa-2026:생활과 윤리",
+          "exam": "sa-2026",
+          "name": "생활과 윤리",
+          "short": "생윤",
+          "no": 1,
+          "q": 420
+        },
+        {
+          "key": "sa-2026:윤리와 사상",
+          "exam": "sa-2026",
+          "name": "윤리와 사상",
+          "short": "윤사",
+          "no": 2,
+          "q": 420
+        },
+        {
+          "key": "sa-2026:한국지리",
+          "exam": "sa-2026",
+          "name": "한국지리",
+          "short": "한지",
+          "no": 3,
+          "q": 420
+        },
+        {
+          "key": "sa-2026:사회·문화",
+          "exam": "sa-2026",
+          "name": "사회·문화",
+          "short": "사문",
+          "no": 4,
+          "q": 420
+        },
+        {
+          "key": "sa-2026:정치와 법",
+          "exam": "sa-2026",
+          "name": "정치와 법",
+          "short": "정법",
+          "no": 5,
+          "q": 420
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-social-inquiry-2026_pack.json.gz",
+      "bytes": 196743,
+      "sha256": "eccea23abbf5a130e72ff5238fa5d362f5fd14c99a6eef7b0a4dd28c017cc804",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T17:05:01+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming12",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-social-inquiry-2026-pack.json",
+        "sha256": "eccea23abbf5a130e72ff5238fa5d362f5fd14c99a6eef7b0a4dd28c017cc804",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2633785,
+      "sha256Gz": "67c5a074365dba362f4a4def62c1baf530c17a34b82cfaaa59611cd7b8409913"
+    },
+    {
+      "appSlug": "suneung-math-2026",
+      "appId": "suneung-math-2026",
+      "packageId": "kr.workinvision.suneungmath2026",
+      "title": "수능 수학 마스터 · 수I·수II·확통·미적·기하",
+      "subtitle": "대학수학능력시험 수학 영역 5개 과목 2,100제",
+      "tagline": "수능·논술의 정석 · 수학 5개 과목 2,100제 실전 문항",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "수능 수학 공통(수학I·수학II)",
+          "short": "수학 공통",
+          "org": "한국교육과정평가원",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "확률과 통계",
+          "short": "확통",
+          "org": "한국교육과정평가원",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "미적분",
+          "short": "미적분",
+          "org": "한국교육과정평가원",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "기하",
+          "short": "기하",
+          "org": "한국교육과정평가원",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "수능 수학 공통(수학I·수학II)",
+        "확률과 통계",
+        "미적분",
+        "기하"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:수학I(지수·로그·삼각함수·수열)",
+          "exam": "ex1",
+          "name": "수학I(지수·로그·삼각함수·수열)",
+          "short": "수학I",
+          "no": 1,
+          "q": 420
+        },
+        {
+          "key": "ex1:수학II(극한·미분·적분)",
+          "exam": "ex1",
+          "name": "수학II(극한·미분·적분)",
+          "short": "수학II",
+          "no": 2,
+          "q": 420
+        },
+        {
+          "key": "ex2:확률과 통계",
+          "exam": "ex2",
+          "name": "확률과 통계",
+          "short": "확통",
+          "no": 3,
+          "q": 420
+        },
+        {
+          "key": "ex3:미적분",
+          "exam": "ex3",
+          "name": "미적분",
+          "short": "미적분",
+          "no": 4,
+          "q": 420
+        },
+        {
+          "key": "ex4:기하",
+          "exam": "ex4",
+          "name": "기하",
+          "short": "기하",
+          "no": 5,
+          "q": 420
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-math-2026_pack.json.gz",
+      "bytes": 87950,
+      "sha256": "2e7b8c143aa8bbec829f8afb4eb83b0cf8568bc6d7c573b70a0d992b5b400b5e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:47:11+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming11",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-math-2026-pack.json",
+        "sha256": "2e7b8c143aa8bbec829f8afb4eb83b0cf8568bc6d7c573b70a0d992b5b400b5e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 964739,
+      "sha256Gz": "f86c1e36ab5e341e4f9c542d6190f9aa1faa65eac5ff8593c320042c7f092eaf"
+    },
+    {
+      "appSlug": "suneung-english-essay-2026",
+      "appId": "suneung-english-essay-2026",
+      "packageId": "kr.workinvision.suneungenglishessay2026",
+      "title": "수능 영어 · 대학별 논술/구술 마스터",
+      "subtitle": "수능 영어(어법·빈칸·순서·삽입) 및 인문·수리논술·구술면접 2,100제",
+      "tagline": "수능 영어 4개 유형 + 인문·수리 논술·구술 2,100제 · 5지선다 실전 훈련",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "eng",
+          "name": "수능 영어 영역",
+          "short": "수능 영어",
+          "org": "한국교육과정평가원 출제 기준",
+          "subjectCount": 2,
+          "minutes": 70,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "essay_h",
+          "name": "대입 인문·사회 논술/구술",
+          "short": "인문논술",
+          "org": "주요 대학 논술·구술 전형 유형",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "essay_s",
+          "name": "대입 수리·자연 논술/구술",
+          "short": "수리논술",
+          "org": "주요 대학 수리논술·심층구술 전형 유형",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "수능 영어 영역",
+        "대입 인문·사회 논술/구술",
+        "대입 수리·자연 논술/구술"
+      ],
+      "subjects": [
+        {
+          "key": "eng:영어 어법·어휘",
+          "exam": "eng",
+          "name": "영어 어법·어휘",
+          "short": "어법·어휘",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "eng:영어 빈칸추론·간접쓰기(순서·삽입)",
+          "exam": "eng",
+          "name": "영어 빈칸추론·간접쓰기(순서·삽입)",
+          "short": "빈칸·순서·삽입",
+          "no": 2,
+          "q": 525
+        },
+        {
+          "key": "essay_h:인문·사회 논술 및 제시문 구술",
+          "exam": "essay_h",
+          "name": "인문·사회 논술 및 제시문 구술",
+          "short": "인문논술·구술",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "essay_s:수리·자연 논술 및 심층구술",
+          "exam": "essay_s",
+          "name": "수리·자연 논술 및 심층구술",
+          "short": "수리논술·구술",
+          "no": 1,
+          "q": 525
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2017,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-english-essay-2026_pack.json.gz",
+      "bytes": 234929,
+      "sha256": "7f020f6cb87497b044750702299d21b6d839385f3977b8fce4e803b01dcad5b6",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:47:10+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming11",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-english-essay-2026-pack.json",
+        "sha256": "7f020f6cb87497b044750702299d21b6d839385f3977b8fce4e803b01dcad5b6",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2012083,
+      "sha256Gz": "e11398e1dad8fdc4ba0deee180f0569b07181cc3127b953305f391e9b8af696a"
+    },
+    {
+      "appSlug": "suneung-high-difficulty-2026",
+      "appId": "suneung-high-difficulty-2026",
+      "packageId": "com.workinvision.suneunghighdifficulty2026",
+      "title": "수능 준킬러·킬러 종합 마스터",
+      "subtitle": "영어 빈칸·순서·삽입·어법 600 · 국어 언어와매체·화작 500 · 수학Ⅰ·Ⅱ·미적분 500 · 확률과통계·기하·실전전략 500",
+      "tagline": "수능 고난도 4과목 2,100문항 · 4지선다 · 수학 전 문항 sympy 검산 · 자체 제작",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "2026학년도 대학수학능력시험 대비 실전",
+          "short": "수능 실전",
+          "org": "한국교육과정평가원 출제 기준 참고",
+          "subjectCount": 4,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "2026학년도 대학수학능력시험 대비 실전"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:수능 영어 고난도",
+          "exam": "ex1",
+          "name": "수능 영어 고난도",
+          "short": "영어 고난도",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "ex1:수능 국어 언어와매체·화작 심화",
+          "exam": "ex1",
+          "name": "수능 국어 언어와매체·화작 심화",
+          "short": "국어 언매·화작",
+          "no": 2,
+          "q": 500
+        },
+        {
+          "key": "ex1:수능 수학Ⅰ·Ⅱ·미적분",
+          "exam": "ex1",
+          "name": "수능 수학Ⅰ·Ⅱ·미적분",
+          "short": "수학Ⅰ·Ⅱ·미적",
+          "no": 3,
+          "q": 500
+        },
+        {
+          "key": "ex1:수능 확률과통계·기하·실전전략",
+          "exam": "ex1",
+          "name": "수능 확률과통계·기하·실전전략",
+          "short": "확통·기하·전략",
+          "no": 4,
+          "q": 500
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/suneung-high-difficulty-2026_pack.json.gz",
+      "bytes": 152646,
+      "sha256": "23bded5099c79724fc740f7423332b6ff1603c8250136da8cec09e11054f857c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T14:29:13+09:00",
+      "source": {
+        "folder": "local:downloads/incoming20_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-high-difficulty-2026-pack.json",
+        "sha256": "23bded5099c79724fc740f7423332b6ff1603c8250136da8cec09e11054f857c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1716286,
+      "sha256Gz": "242d7102cfdf769300383623a0d853a3829dc2182fa36ecce3f9687a5f866845"
+    },
+    {
+      "appSlug": "suneung-history-essay-2026",
+      "appId": "suneung-history-essay-2026",
+      "packageId": "kr.workinvision.suneunghistoryessay2026",
+      "title": "수능 한국사 · 심층면접·의학논술 마스터",
+      "subtitle": "수능 필수 한국사 및 인문·자연·의학 MMI 심층구술 2,100제",
+      "tagline": "수능 한국사(전근대·근현대) · 인문·사회 제시문 분석 · 자연·공학 원리 적용 · 의학·약학 MMI 의료윤리 4과목 2,100제 · 5지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "csat-korean-history",
+          "name": "수능 한국사 영역(필수)",
+          "short": "한국사",
+          "org": "한국교육과정평가원 출제 기준",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "univ-deep-interview",
+          "name": "대입 심층구술면접",
+          "short": "심층면접",
+          "org": "주요 대학 인문·자연 심층면접 출제 기조",
+          "subjectCount": 2,
+          "minutes": 60,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "med-pharm-mmi",
+          "name": "의학·약학 MMI 인성·윤리 구술",
+          "short": "MMI",
+          "org": "의학전문대학원·약학대학 MMI 출제 기조",
+          "subjectCount": 1,
+          "minutes": 45,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "수능 한국사 영역(필수)",
+        "대입 심층구술면접",
+        "의학·약학 MMI 인성·윤리 구술"
+      ],
+      "subjects": [
+        {
+          "key": "csat-korean-history:수능 한국사(전근대·근현대)",
+          "exam": "csat-korean-history",
+          "name": "수능 한국사(전근대·근현대)",
+          "short": "한국사",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "univ-deep-interview:인문·사회 심층면접 제시문 분석",
+          "exam": "univ-deep-interview",
+          "name": "인문·사회 심층면접 제시문 분석",
+          "short": "인사면접",
+          "no": 2,
+          "q": 525
+        },
+        {
+          "key": "univ-deep-interview:자연·공학 심층면접 원리·적용",
+          "exam": "univ-deep-interview",
+          "name": "자연·공학 심층면접 원리·적용",
+          "short": "자연면접",
+          "no": 3,
+          "q": 525
+        },
+        {
+          "key": "med-pharm-mmi:의학·약학 MMI 의료윤리·딜레마 구술",
+          "exam": "med-pharm-mmi",
+          "name": "의학·약학 MMI 의료윤리·딜레마 구술",
+          "short": "MMI",
+          "no": 4,
+          "q": 525
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-history-essay-2026_pack.json.gz",
+      "bytes": 216319,
+      "sha256": "351babb0ace7930350bf89b1f803d4118ae8b9debd3f259400d3545261796f60",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T17:05:00+09:00",
+      "source": {
+        "folder": "local:/workspace/downloads/incoming12",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-history-essay-2026-pack.json",
+        "sha256": "351babb0ace7930350bf89b1f803d4118ae8b9debd3f259400d3545261796f60",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3059762,
+      "sha256Gz": "36f4d55856a05cf64d6254c6a5045a86e9ae4d40a3aef954b65c12ae8007c2ac"
+    },
+    {
+      "appSlug": "suneung-med-mmi-interview-2026",
+      "appId": "suneung-med-mmi-interview-2026",
+      "packageId": "com.workinvision.suneungmedmmiinterview2026",
+      "title": "의·치·한·수·약 MMI·제시문 면접 마스터",
+      "subtitle": "수시 MMI 다중미니면접 · 과학·윤리 제시문 면접 2,100제",
+      "tagline": "의료윤리·생명과학 제시문·보건정책·의사소통 4개 영역 2,100제 · 4지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "med",
+          "name": "의·치·한·수·약 수시 MMI·제시문 면접",
+          "short": "의치한수약 면접",
+          "org": "전국 의·치·한·수·약학과 수시 면접 출제 경향",
+          "subjectCount": 4,
+          "minutes": 60,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "의·치·한·수·약 수시 MMI·제시문 면접"
+      ],
+      "subjects": [
+        {
+          "key": "med:의료윤리·생명윤리",
+          "exam": "med",
+          "name": "의료윤리·생명윤리",
+          "short": "의료윤리",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "med:의학·약학·생명과학 제시문",
+          "exam": "med",
+          "name": "의학·약학·생명과학 제시문",
+          "short": "제시문 해석",
+          "no": 2,
+          "q": 600
+        },
+        {
+          "key": "med:보건의료정책·AI 의료·공중보건",
+          "exam": "med",
+          "name": "보건의료정책·AI 의료·공중보건",
+          "short": "보건정책",
+          "no": 3,
+          "q": 450
+        },
+        {
+          "key": "med:의사소통·공감·팀워크 MMI",
+          "exam": "med",
+          "name": "의사소통·공감·팀워크 MMI",
+          "short": "의사소통",
+          "no": 4,
+          "q": 450
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/suneung-med-mmi-interview-2026_pack.json.gz",
+      "bytes": 160446,
+      "sha256": "11c8c2469c43fd55734c372e6e249193a6f3701064318df0658c3845f66113db",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:50+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-med-mmi-interview-2026-pack.json",
+        "sha256": "11c8c2469c43fd55734c372e6e249193a6f3701064318df0658c3845f66113db",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2721013,
+      "sha256Gz": "0f0066970333cad702527f2eae7660299719fc8894302938f28da642c0dec2d2"
+    }
+  ],
+  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "categoryNo": 3,
+  "basePath": "packs/",
+  "generatedBy": "tools/superapp-ingest",
+  "roundCount": 60,
+  "bundleVersion": "2.3.0",
+  "cdnProfile": "gzip"
 }

@@ -1,120 +1,4997 @@
 {
- "schemaVersion": "1.0.0",
- "manifestType": "category_manifest",
- "category": "08_TechCert_Pro",
- "displayName": "TechCert Pro",
- "designSystem": "SEED Design V3",
- "accent": {
-  "main": "#1D4ED8",
-  "dark": "#1E40AF",
-  "soft": "#DBE6FE",
-  "tint": "#F2F6FF",
-  "onAccent": "#FFFFFF"
- },
- "packCount": 9,
- "questionCount": 22942,
- "subjectCount": 126,
- "packs": [
-  {
-   "file": "packs/linux-infra-master-pro_pack.json",
-   "appSlug": "linux-infra-master-pro",
-   "title": "Linux · 서버 인프라(RHCE·LPIC)",
-   "questionCount": 2989,
-   "subjects": 25,
-   "choiceCount": 4,
-   "bytes": 2039949,
-   "sha256": "7bf3dfba30985ce7b2cac10da3245fcabd528567f2f2a9b7b5235ccb3effd865",
-   "sourceType": "consolidated"
+  "schemaVersion": "1.0.0",
+  "manifestType": "category_manifest",
+  "category": "08_TechCert_Pro",
+  "displayName": "TechCert Pro",
+  "designSystem": "SEED Design V3",
+  "accent": {
+    "main": "#1D4ED8",
+    "dark": "#1E40AF",
+    "soft": "#DBE6FE",
+    "tint": "#F2F6FF",
+    "onAccent": "#FFFFFF"
   },
-  {
-   "file": "packs/cisco-net-pro_pack.json",
-   "appSlug": "cisco-net-pro",
-   "title": "Cisco CCNA · CCNP",
-   "questionCount": 2900,
-   "subjects": 16,
-   "choiceCount": 4,
-   "bytes": 2122834,
-   "sha256": "b2e73999d550a586e5bd326e63ef70b12b6af506399f1dd48c67ed503e0262cd",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/enterprise-saas-pro_pack.json",
-   "appSlug": "enterprise-saas-pro",
-   "title": "SaaS · 엔터프라이즈 아키텍처",
-   "questionCount": 2717,
-   "subjects": 1,
-   "choiceCount": 4,
-   "bytes": 1648122,
-   "sha256": "9b4a6c2bf5df83e492e41930e558b60a2f5c04884d30621caf0e84eb68ad7952",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/comptia-adv-cyber-pro_pack.json",
-   "appSlug": "comptia-adv-cyber-pro",
-   "title": "CompTIA Security+ · CySA+",
-   "questionCount": 2676,
-   "subjects": 1,
-   "choiceCount": 4,
-   "bytes": 1429988,
-   "sha256": "aa89669acb5bb104219f22b1b61e21559b6ac288277db97d0e9e94289fe3dcff",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/global-cybersec-pro_pack.json",
-   "appSlug": "global-cybersec-pro",
-   "title": "글로벌 정보보안(CISSP·CISM)",
-   "questionCount": 2631,
-   "subjects": 1,
-   "choiceCount": 4,
-   "bytes": 1444408,
-   "sha256": "58b73c437514167817b986b51c105a5a5910ba1ba34e339b57c125043173f3bd",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/aws-pro-specialty-master_pack.json",
-   "appSlug": "aws-pro-specialty-master",
-   "title": "AWS Professional · Specialty",
-   "questionCount": 2445,
-   "subjects": 1,
-   "choiceCount": 4,
-   "bytes": 1799626,
-   "sha256": "9454a92a7fa4af1863222c29ff6168d9fbe355111e0e0e7d4a911513b25fea05",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/databricks-ai-eng-pro_pack.json",
-   "appSlug": "databricks-ai-eng-pro",
-   "title": "Databricks AI Engineering",
-   "questionCount": 2378,
-   "subjects": 1,
-   "choiceCount": 4,
-   "bytes": 2009471,
-   "sha256": "b0e02d8871f3ac76b8a4e6f653f53c57319b469994255ed0a2c4e627b67a9085",
-   "sourceType": "consolidated"
-  },
-  {
-   "file": "packs/global-cissp-cism-2026_pack.json",
-   "appSlug": "global-cissp-cism-2026",
-   "title": "국제 CISSP·CISM 정보보안",
-   "questionCount": 2106,
-   "subjects": 72,
-   "choiceCount": 4,
-   "bytes": 3927591,
-   "sha256": "1d7b9c73b9f21883096816655bb4523351df1262405fb83f37731ebce7b15f40",
-   "sourceType": "CISSP 2024-04-15 출제 개요(ISC2) · CISM 4개 직무 영역(ISACA) 및 NIST·ISO·OWASP 공개 표준"
-  },
-  {
-   "file": "packs/officeautocad_pack.json",
-   "appSlug": "officeautocad",
-   "title": "사무자동화산업기사 + 전산응용건축제도기능사 통합",
-   "questionCount": 2100,
-   "subjects": 8,
-   "choiceCount": 4,
-   "bytes": 5574401,
-   "sha256": "9bfde28c282e191f613dfb3f2963c5b8bc14d97fe8b07ba8a38cb5af324fb43b",
-   "sourceType": "출제기준·표준 규격 기반 자체 제작(exam_equivalent)"
-  }
- ],
- "updatedAt": "2026-12-11T05:50:59+09:00",
- "bundleVersion": "1.3.0"
+  "packCount": 28,
+  "questionCount": 64024,
+  "subjectCount": 365,
+  "packs": [
+    {
+      "appSlug": "aws-pro-specialty-master",
+      "appId": "aws-pro-specialty-master",
+      "packageId": "kr.workinvision.superapp.awsprospecialtymaster",
+      "title": "AWS Professional · Specialty",
+      "subtitle": "일반",
+      "tagline": "TechCert Pro · 2,445문항 통합 팩",
+      "category": "8. 글로벌 IT·보안",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "AWS Professional · Specialty",
+          "short": "AWS Pro",
+          "org": "AWS",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "AWS Professional · Specialty"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 2445
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 2445,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 683,
+        "2": 568,
+        "3": 607,
+        "4": 587
+      },
+      "file": "packs/aws-pro-specialty-master_pack.json.gz",
+      "bytes": 182226,
+      "sha256": "897d3755d4b965cecfd4632c769fe62a3fc3c94bc737a10cec88f95971a985cd",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T00:00:59+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "aws-pro-specialty-master_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2013025,
+      "sha256Gz": "81aeb7bdabc65e4d40852aa73180b30cf1801f4565621a078da0914ddb853afe"
+    },
+    {
+      "appSlug": "cehpass",
+      "appId": "cehpass",
+      "packageId": "kr.workinvision.cehpass",
+      "title": "CEH 마스터 — EC-Council 공인 윤리적 해커",
+      "subtitle": "9개 도메인 · 125문항·4시간 4지선다 대비",
+      "tagline": "CEH v13 블루프린트 9개 도메인을 2,100문항으로 — 정찰부터 클라우드 공격까지",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ceh",
+          "name": "EC-Council Certified Ethical Hacker (312-50) Knowledge Exam",
+          "short": null,
+          "org": null,
+          "subjectCount": 9,
+          "minutes": 240,
+          "pass": 70
+        }
+      ],
+      "examNames": [
+        "EC-Council Certified Ethical Hacker (312-50) Knowledge Exam"
+      ],
+      "subjects": [
+        {
+          "key": "ceh:Information Security and Ethical Hacking Overview",
+          "exam": "ceh",
+          "name": "Information Security and Ethical Hacking Overview",
+          "short": "Overview",
+          "no": 1,
+          "q": 126
+        },
+        {
+          "key": "ceh:Reconnaissance Techniques",
+          "exam": "ceh",
+          "name": "Reconnaissance Techniques",
+          "short": "Recon",
+          "no": 2,
+          "q": 357
+        },
+        {
+          "key": "ceh:System Hacking Phases and Attack Techniques",
+          "exam": "ceh",
+          "name": "System Hacking Phases and Attack Techniques",
+          "short": "System",
+          "no": 3,
+          "q": 315
+        },
+        {
+          "key": "ceh:Network and Perimeter Hacking",
+          "exam": "ceh",
+          "name": "Network and Perimeter Hacking",
+          "short": "Network",
+          "no": 4,
+          "q": 504
+        },
+        {
+          "key": "ceh:Web Application Hacking",
+          "exam": "ceh",
+          "name": "Web Application Hacking",
+          "short": "Web",
+          "no": 5,
+          "q": 294
+        },
+        {
+          "key": "ceh:Wireless Network Hacking",
+          "exam": "ceh",
+          "name": "Wireless Network Hacking",
+          "short": "Wireless",
+          "no": 6,
+          "q": 105
+        },
+        {
+          "key": "ceh:Mobile Platform, IoT, and OT Hacking",
+          "exam": "ceh",
+          "name": "Mobile Platform, IoT, and OT Hacking",
+          "short": "Mobile/IoT",
+          "no": 7,
+          "q": 210
+        },
+        {
+          "key": "ceh:Cloud Computing",
+          "exam": "ceh",
+          "name": "Cloud Computing",
+          "short": "Cloud",
+          "no": 8,
+          "q": 105
+        },
+        {
+          "key": "ceh:Cryptography",
+          "exam": "ceh",
+          "name": "Cryptography",
+          "short": "Crypto",
+          "no": 9,
+          "q": 84
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2025,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/cehpass_pack.json.gz",
+      "bytes": 264331,
+      "sha256": "cf8e5fae0ce33aa69f9fd10c2bd9ed98372a73ba91225464e5732b2ef2c5c608",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T12:52:26+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cehpass_pack.json",
+        "sha256": "cf8e5fae0ce33aa69f9fd10c2bd9ed98372a73ba91225464e5732b2ef2c5c608",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2560079,
+      "sha256Gz": "f28400c84a8a7d185348f17756edcb293857d35758f45308afa3db4ced3717d8"
+    },
+    {
+      "appSlug": "criscpass",
+      "appId": "criscpass",
+      "packageId": "kr.workinvision.criscpass",
+      "title": "CRISC 마스터 — ISACA IT리스크",
+      "subtitle": "4도메인 2,100문항 · 4지선다 · 150문항 240분 대비",
+      "tagline": "거버넌스·리스크 평가·대응·기술보안을 ISACA ECO 2025 구조 그대로",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "crisc",
+          "name": "ISACA CRISC (Certified in Risk and Information Systems Control)",
+          "short": null,
+          "org": null,
+          "subjectCount": 4,
+          "minutes": 240,
+          "pass": 450
+        }
+      ],
+      "examNames": [
+        "ISACA CRISC (Certified in Risk and Information Systems Control)"
+      ],
+      "subjects": [
+        {
+          "key": "crisc:1. Governance",
+          "exam": "crisc",
+          "name": "1. Governance",
+          "short": "거버넌스",
+          "no": 1,
+          "q": 546
+        },
+        {
+          "key": "crisc:2. Risk Assessment",
+          "exam": "crisc",
+          "name": "2. Risk Assessment",
+          "short": "리스크평가",
+          "no": 1,
+          "q": 462
+        },
+        {
+          "key": "crisc:3. Risk Response and Reporting",
+          "exam": "crisc",
+          "name": "3. Risk Response and Reporting",
+          "short": "대응·보고",
+          "no": 1,
+          "q": 672
+        },
+        {
+          "key": "crisc:4. Technology and Security",
+          "exam": "crisc",
+          "name": "4. Technology and Security",
+          "short": "기술·보안",
+          "no": 1,
+          "q": 420
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/criscpass_pack.json.gz",
+      "bytes": 205185,
+      "sha256": "024548c53421dc5be6bf31a15c2f697f77d02fddfdf4361b3820d6b5c56c1e02",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:39+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "criscpass_pack.json",
+        "sha256": "024548c53421dc5be6bf31a15c2f697f77d02fddfdf4361b3820d6b5c56c1e02",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3101861,
+      "sha256Gz": "b0f3b8bbaf9375064cd1cd3f25d38d3fd01d597192df26b808378a8996bcc4fe"
+    },
+    {
+      "appSlug": "cisco-net-pro",
+      "appId": "cisco-net-pro",
+      "packageId": "kr.workinvision.superapp.cisconetpro",
+      "title": "Cisco CCNA · CCNP",
+      "subtitle": "auto · ipc · ips",
+      "tagline": "TechCert Pro · 2,900문항 통합 팩",
+      "category": "8. 글로벌 IT·보안",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "Cisco CCNA · CCNP",
+          "short": "CCNA·CCNP",
+          "org": "Cisco",
+          "subjectCount": 16,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "Cisco CCNA · CCNP"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:auto",
+          "exam": "ex1",
+          "name": "auto",
+          "short": "auto",
+          "no": 1,
+          "q": 94
+        },
+        {
+          "key": "ex1:ipc",
+          "exam": "ex1",
+          "name": "ipc",
+          "short": "ipc",
+          "no": 2,
+          "q": 332
+        },
+        {
+          "key": "ex1:ips",
+          "exam": "ex1",
+          "name": "ips",
+          "short": "ips",
+          "no": 3,
+          "q": 135
+        },
+        {
+          "key": "ex1:na",
+          "exam": "ex1",
+          "name": "na",
+          "short": "na",
+          "no": 4,
+          "q": 175
+        },
+        {
+          "key": "ex1:nf",
+          "exam": "ex1",
+          "name": "nf",
+          "short": "nf",
+          "no": 5,
+          "q": 247
+        },
+        {
+          "key": "ex1:sec",
+          "exam": "ex1",
+          "name": "sec",
+          "short": "sec",
+          "no": 6,
+          "q": 167
+        },
+        {
+          "key": "ex1:isec",
+          "exam": "ex1",
+          "name": "isec",
+          "short": "isec",
+          "no": 7,
+          "q": 159
+        },
+        {
+          "key": "ex1:isvc",
+          "exam": "ex1",
+          "name": "isvc",
+          "short": "isvc",
+          "no": 8,
+          "q": 189
+        },
+        {
+          "key": "ex1:l3",
+          "exam": "ex1",
+          "name": "l3",
+          "short": "l3",
+          "no": 9,
+          "q": 293
+        },
+        {
+          "key": "ex1:vpn",
+          "exam": "ex1",
+          "name": "vpn",
+          "short": "vpn",
+          "no": 10,
+          "q": 109
+        },
+        {
+          "key": "ex1:arch",
+          "exam": "ex1",
+          "name": "arch",
+          "short": "arch",
+          "no": 11,
+          "q": 130
+        },
+        {
+          "key": "ex1:assur",
+          "exam": "ex1",
+          "name": "assur",
+          "short": "assur",
+          "no": 12,
+          "q": 94
+        },
+        {
+          "key": "ex1:eauto",
+          "exam": "ex1",
+          "name": "eauto",
+          "short": "eauto",
+          "no": 13,
+          "q": 134
+        },
+        {
+          "key": "ex1:esec",
+          "exam": "ex1",
+          "name": "esec",
+          "short": "esec",
+          "no": 14,
+          "q": 195
+        },
+        {
+          "key": "ex1:infra",
+          "exam": "ex1",
+          "name": "infra",
+          "short": "infra",
+          "no": 15,
+          "q": 340
+        },
+        {
+          "key": "ex1:virt",
+          "exam": "ex1",
+          "name": "virt",
+          "short": "virt",
+          "no": 16,
+          "q": 107
+        }
+      ],
+      "subjectCount": 16,
+      "questionCount": 2900,
+      "choiceCount": 4,
+      "years": [],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 775,
+        "2": 716,
+        "3": 686,
+        "4": 723
+      },
+      "file": "packs/cisco-net-pro_pack.json.gz",
+      "bytes": 321840,
+      "sha256": "b2e73999d550a586e5bd326e63ef70b12b6af506399f1dd48c67ed503e0262cd",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:20+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "cisco-net-pro_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2122834,
+      "sha256Gz": "90bd6db137a453d404078688004fedd2951acb1d351cf3eb347968ef68e54cfb"
+    },
+    {
+      "appSlug": "comptia-adv-cyber-pro",
+      "appId": "comptia-adv-cyber-pro",
+      "packageId": "kr.workinvision.superapp.comptiaadvcyberpro",
+      "title": "CompTIA Security+ · CySA+",
+      "subtitle": "일반",
+      "tagline": "TechCert Pro · 2,676문항 통합 팩",
+      "category": "8. 글로벌 IT·보안",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "CompTIA Security+ · CySA+",
+          "short": "CompTIA",
+          "org": "CompTIA",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "CompTIA Security+ · CySA+"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 2676
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 2676,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 704,
+        "2": 639,
+        "3": 664,
+        "4": 669
+      },
+      "file": "packs/comptia-adv-cyber-pro_pack.json.gz",
+      "bytes": 177287,
+      "sha256": "f1267dd1526206e29071035ee99e69265b9a7c3d4c88816ab9f2be51b1a7afb7",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T00:01:00+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "comptia-adv-cyber-pro_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1664427,
+      "sha256Gz": "c22dfa83929e5544ad32350f98c14ad9c5331b3c56de87ba6d0d3cfe2b6eb572"
+    },
+    {
+      "appSlug": "databricks-ai-eng-pro",
+      "appId": "databricks-ai-eng-pro",
+      "packageId": "kr.workinvision.superapp.databricksaiengpro",
+      "title": "Databricks AI Engineering",
+      "subtitle": "일반",
+      "tagline": "TechCert Pro · 2,378문항 통합 팩",
+      "category": "8. 글로벌 IT·보안",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "Databricks AI Engineering",
+          "short": "Databricks",
+          "org": "Databricks",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "Databricks AI Engineering"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 2378
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 2378,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 639,
+        "2": 569,
+        "3": 583,
+        "4": 587
+      },
+      "file": "packs/databricks-ai-eng-pro_pack.json.gz",
+      "bytes": 191814,
+      "sha256": "fa23eb6b595f6899ef0474c183927d5ed078105e6f17fdd179a668f990dc68e2",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T00:01:00+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "databricks-ai-eng-pro_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2221932,
+      "sha256Gz": "d42709d8748f6d261b22f47e2a412321e4538dbd05cd4738d48f07b832a4055a"
+    },
+    {
+      "appSlug": "githubcertpro",
+      "appId": "githubcertpro",
+      "packageId": "com.workinvision.githubcertpro",
+      "title": "GitHub Certifications 2026",
+      "subtitle": "2,210 questions · 75-question mock papers · 51 code labs",
+      "tagline": "GitHub Foundations, Actions and Administration with Copilot and InnerSource practice: Git and GitHub basics, workflows and runners, permissions and branch governance, security features and audit",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "certs",
+          "name": "GitHub Certifications Practice Exam",
+          "short": null,
+          "org": null,
+          "subjectCount": 4,
+          "minutes": 120,
+          "pass": 49
+        }
+      ],
+      "examNames": [
+        "GitHub Certifications Practice Exam"
+      ],
+      "subjects": [
+        {
+          "key": "certs:Git & GitHub Basics",
+          "exam": "certs",
+          "name": "Git & GitHub Basics",
+          "short": "Basics",
+          "no": 1,
+          "q": 610
+        },
+        {
+          "key": "certs:GitHub Actions",
+          "exam": "certs",
+          "name": "GitHub Actions",
+          "short": "Actions",
+          "no": 2,
+          "q": 725
+        },
+        {
+          "key": "certs:Administration & Security",
+          "exam": "certs",
+          "name": "Administration & Security",
+          "short": "Admin · security",
+          "no": 3,
+          "q": 565
+        },
+        {
+          "key": "certs:Copilot & InnerSource",
+          "exam": "certs",
+          "name": "Copilot & InnerSource",
+          "short": "Copilot · InnerSource",
+          "no": 4,
+          "q": 310
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2210,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 555,
+        "2": 553,
+        "3": 551,
+        "4": 551
+      },
+      "file": "packs/githubcertpro_pack.json.gz",
+      "bytes": 275186,
+      "sha256": "ade905e9bb947f83865ebd799391c9af66437c95185c93c658fa7db8f82ad455",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T14:29:02+09:00",
+      "source": {
+        "folder": "local:downloads/incoming20_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-github-certs-2026-pack.json",
+        "sha256": "ade905e9bb947f83865ebd799391c9af66437c95185c93c658fa7db8f82ad455",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4669739,
+      "sha256Gz": "3e9bda442be6b56e2acd8f1b5236fafdad96763c78f49ef8f60c8dd8c73d7950"
+    },
+    {
+      "appSlug": "gcpcloudpro",
+      "appId": "gcpcloudpro",
+      "packageId": "com.workinvision.gcpcloudpro",
+      "title": "Google Cloud ACE & PCA 2026",
+      "subtitle": "2 certifications · 2,105 questions · 36 commands · 50 papers",
+      "tagline": "Associate Cloud Engineer and Professional Cloud Architect, with gcloud and Terraform command drills",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ace",
+          "name": "Associate Cloud Engineer",
+          "short": null,
+          "org": null,
+          "subjectCount": 6,
+          "minutes": 120,
+          "pass": 35
+        },
+        {
+          "key": "pca",
+          "name": "Professional Cloud Architect",
+          "short": null,
+          "org": null,
+          "subjectCount": 6,
+          "minutes": 120,
+          "pass": 35
+        }
+      ],
+      "examNames": [
+        "Associate Cloud Engineer",
+        "Professional Cloud Architect"
+      ],
+      "subjects": [
+        {
+          "key": "ace:IAM, Identity & Resource Hierarchy",
+          "exam": "ace",
+          "name": "IAM, Identity & Resource Hierarchy",
+          "short": "IAM",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ace:VPC, Networking & Load Balancing",
+          "exam": "ace",
+          "name": "VPC, Networking & Load Balancing",
+          "short": "Network",
+          "no": 2,
+          "q": 355
+        },
+        {
+          "key": "ace:Compute Engine, GKE & Cloud Run",
+          "exam": "ace",
+          "name": "Compute Engine, GKE & Cloud Run",
+          "short": "Compute",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ace:Cloud Storage & Databases",
+          "exam": "ace",
+          "name": "Cloud Storage & Databases",
+          "short": "Storage",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "ace:BigQuery, Pub/Sub & Dataflow",
+          "exam": "ace",
+          "name": "BigQuery, Pub/Sub & Dataflow",
+          "short": "Data",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ace:Operations, Billing & Infrastructure as Code",
+          "exam": "ace",
+          "name": "Operations, Billing & Infrastructure as Code",
+          "short": "Ops",
+          "no": 6,
+          "q": 350
+        },
+        {
+          "key": "pca:IAM, Identity & Resource Hierarchy",
+          "exam": "pca",
+          "name": "IAM, Identity & Resource Hierarchy",
+          "short": "IAM",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "pca:VPC, Networking & Load Balancing",
+          "exam": "pca",
+          "name": "VPC, Networking & Load Balancing",
+          "short": "Network",
+          "no": 2,
+          "q": 355
+        },
+        {
+          "key": "pca:Compute Engine, GKE & Cloud Run",
+          "exam": "pca",
+          "name": "Compute Engine, GKE & Cloud Run",
+          "short": "Compute",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "pca:Cloud Storage & Databases",
+          "exam": "pca",
+          "name": "Cloud Storage & Databases",
+          "short": "Storage",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "pca:BigQuery, Pub/Sub & Dataflow",
+          "exam": "pca",
+          "name": "BigQuery, Pub/Sub & Dataflow",
+          "short": "Data",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "pca:Operations, Billing & Infrastructure as Code",
+          "exam": "pca",
+          "name": "Operations, Billing & Infrastructure as Code",
+          "short": "Ops",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 2105,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 529,
+        "2": 529,
+        "3": 524,
+        "4": 523
+      },
+      "file": "packs/gcpcloudpro_pack.json.gz",
+      "bytes": 284551,
+      "sha256": "86854a80c9467eb251a1ac1b211ec43c7dd2cadd9b84095583fc8fff75db6c50",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:44+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gcp-cloud-architect-2026-pack.json",
+        "sha256": "86854a80c9467eb251a1ac1b211ec43c7dd2cadd9b84095583fc8fff75db6c50",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5450832,
+      "sha256Gz": "9cd47f7e7ac8811ee77494a6d4ae25dcbc02b3edfc1c51e4d188f122bf902dd9"
+    },
+    {
+      "appSlug": "itil4pro",
+      "appId": "itil4pro",
+      "packageId": "com.workinvision.itil4pro",
+      "title": "ITIL 4 Foundation 2026",
+      "subtitle": "2,175 questions · 40-question mock papers · 36 case drills",
+      "tagline": "PeopleCert ITIL 4 Foundation across the seven syllabus learning outcomes, with the service value system, the six chain activities and fifteen practices in detail",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "foundation",
+          "name": "ITIL 4 Foundation",
+          "short": null,
+          "org": null,
+          "subjectCount": 7,
+          "minutes": 60,
+          "pass": 26
+        }
+      ],
+      "examNames": [
+        "ITIL 4 Foundation"
+      ],
+      "subjects": [
+        {
+          "key": "foundation:Key Concepts of Service Management",
+          "exam": "foundation",
+          "name": "Key Concepts of Service Management",
+          "short": "Key concepts",
+          "no": 1,
+          "q": 330
+        },
+        {
+          "key": "foundation:The ITIL Guiding Principles",
+          "exam": "foundation",
+          "name": "The ITIL Guiding Principles",
+          "short": "Principles",
+          "no": 2,
+          "q": 310
+        },
+        {
+          "key": "foundation:The Four Dimensions of Service Management",
+          "exam": "foundation",
+          "name": "The Four Dimensions of Service Management",
+          "short": "Dimensions",
+          "no": 3,
+          "q": 305
+        },
+        {
+          "key": "foundation:The ITIL Service Value System",
+          "exam": "foundation",
+          "name": "The ITIL Service Value System",
+          "short": "Value system",
+          "no": 4,
+          "q": 300
+        },
+        {
+          "key": "foundation:Service Value Chain Activities",
+          "exam": "foundation",
+          "name": "Service Value Chain Activities",
+          "short": "Value chain",
+          "no": 5,
+          "q": 300
+        },
+        {
+          "key": "foundation:Purpose and Key Terms of 15 Practices",
+          "exam": "foundation",
+          "name": "Purpose and Key Terms of 15 Practices",
+          "short": "15 practices",
+          "no": 6,
+          "q": 300
+        },
+        {
+          "key": "foundation:Seven Practices in Detail",
+          "exam": "foundation",
+          "name": "Seven Practices in Detail",
+          "short": "7 in detail",
+          "no": 7,
+          "q": 330
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2175,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 546,
+        "2": 545,
+        "3": 542,
+        "4": 542
+      },
+      "file": "packs/itil4pro_pack.json.gz",
+      "bytes": 270340,
+      "sha256": "13eb0a6b38b5fd42f85a71df3062fccf81b7c15d27319d89766bb53030da8876",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T12:52:35+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-itil4-foundation-2026-pack.json",
+        "sha256": "13eb0a6b38b5fd42f85a71df3062fccf81b7c15d27319d89766bb53030da8876",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4946766,
+      "sha256Gz": "ffb6fdb7cd0ef16319aa1c0782fa881339d5da7d1677ee31b6b791aaf076242c"
+    },
+    {
+      "appSlug": "k8s-cncf-master-2026",
+      "appId": "k8s-cncf-master-2026",
+      "packageId": "com.workinvision.k8scncfmaster2026",
+      "title": "Kubernetes & Cloud Native 마스터 (CKA·CKAD·CKS·KCNA)",
+      "subtitle": "4개 자격 통합 2,100문항",
+      "tagline": "TechCert Pro · Kubernetes CNCF 2,100문항 마스터 팩",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "CKA — Certified Kubernetes Administrator",
+          "short": "CKA",
+          "org": "CNCF / Linux Foundation",
+          "subjectCount": 5,
+          "minutes": 120,
+          "pass": {
+            "score": 66
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "CKAD — Certified Kubernetes Application Developer",
+          "short": "CKAD",
+          "org": "CNCF / Linux Foundation",
+          "subjectCount": 5,
+          "minutes": 120,
+          "pass": {
+            "score": 66
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "CKS — Certified Kubernetes Security Specialist",
+          "short": "CKS",
+          "org": "CNCF / Linux Foundation",
+          "subjectCount": 6,
+          "minutes": 120,
+          "pass": {
+            "score": 67
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "KCNA — Kubernetes and Cloud Native Associate",
+          "short": "KCNA",
+          "org": "CNCF / Linux Foundation",
+          "subjectCount": 4,
+          "minutes": 90,
+          "pass": {
+            "score": 75
+          }
+        }
+      ],
+      "examNames": [
+        "CKA — Certified Kubernetes Administrator",
+        "CKAD — Certified Kubernetes Application Developer",
+        "CKS — Certified Kubernetes Security Specialist",
+        "KCNA — Kubernetes and Cloud Native Associate"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:클러스터 아키텍처·설치·구성",
+          "exam": "ex1",
+          "name": "클러스터 아키텍처·설치·구성",
+          "short": "클러스터 아키텍처·설치·구성",
+          "no": 1,
+          "q": 135
+        },
+        {
+          "key": "ex1:워크로드·스케줄링",
+          "exam": "ex1",
+          "name": "워크로드·스케줄링",
+          "short": "워크로드·스케줄링",
+          "no": 2,
+          "q": 150
+        },
+        {
+          "key": "ex1:네트워킹",
+          "exam": "ex1",
+          "name": "네트워킹",
+          "short": "네트워킹",
+          "no": 3,
+          "q": 115
+        },
+        {
+          "key": "ex1:스토리지",
+          "exam": "ex1",
+          "name": "스토리지",
+          "short": "스토리지",
+          "no": 4,
+          "q": 105
+        },
+        {
+          "key": "ex1:트러블슈팅",
+          "exam": "ex1",
+          "name": "트러블슈팅",
+          "short": "트러블슈팅",
+          "no": 5,
+          "q": 95
+        },
+        {
+          "key": "ex2:애플리케이션 설계·빌드",
+          "exam": "ex2",
+          "name": "애플리케이션 설계·빌드",
+          "short": "애플리케이션 설계·빌드",
+          "no": 1,
+          "q": 108
+        },
+        {
+          "key": "ex2:애플리케이션 배포",
+          "exam": "ex2",
+          "name": "애플리케이션 배포",
+          "short": "애플리케이션 배포",
+          "no": 2,
+          "q": 130
+        },
+        {
+          "key": "ex2:관찰성·유지보수",
+          "exam": "ex2",
+          "name": "관찰성·유지보수",
+          "short": "관찰성·유지보수",
+          "no": 3,
+          "q": 107
+        },
+        {
+          "key": "ex2:서비스·네트워킹",
+          "exam": "ex2",
+          "name": "서비스·네트워킹",
+          "short": "서비스·네트워킹",
+          "no": 4,
+          "q": 78
+        },
+        {
+          "key": "ex2:환경 구성·보안",
+          "exam": "ex2",
+          "name": "환경 구성·보안",
+          "short": "환경 구성·보안",
+          "no": 5,
+          "q": 77
+        },
+        {
+          "key": "ex3:클러스터 설정·강화",
+          "exam": "ex3",
+          "name": "클러스터 설정·강화",
+          "short": "클러스터 설정·강화",
+          "no": 1,
+          "q": 90
+        },
+        {
+          "key": "ex3:클러스터 하드닝(RBAC·etcd·API)",
+          "exam": "ex3",
+          "name": "클러스터 하드닝(RBAC·etcd·API)",
+          "short": "클러스터 하드닝(RBAC·etc…",
+          "no": 2,
+          "q": 101
+        },
+        {
+          "key": "ex3:시스템 하드닝(호스트·런타임)",
+          "exam": "ex3",
+          "name": "시스템 하드닝(호스트·런타임)",
+          "short": "시스템 하드닝(호스트·런타임)",
+          "no": 3,
+          "q": 85
+        },
+        {
+          "key": "ex3:마이크로서비스 취약점 최소화",
+          "exam": "ex3",
+          "name": "마이크로서비스 취약점 최소화",
+          "short": "마이크로서비스 취약점 최소화",
+          "no": 4,
+          "q": 78
+        },
+        {
+          "key": "ex3:공급망 보안",
+          "exam": "ex3",
+          "name": "공급망 보안",
+          "short": "공급망 보안",
+          "no": 5,
+          "q": 76
+        },
+        {
+          "key": "ex3:모니터링·런타임 탐지",
+          "exam": "ex3",
+          "name": "모니터링·런타임 탐지",
+          "short": "모니터링·런타임 탐지",
+          "no": 6,
+          "q": 70
+        },
+        {
+          "key": "ex4:클라우드 네이티브 아키텍처",
+          "exam": "ex4",
+          "name": "클라우드 네이티브 아키텍처",
+          "short": "클라우드 네이티브 아키텍처",
+          "no": 1,
+          "q": 131
+        },
+        {
+          "key": "ex4:컨테이너 오케스트레이션",
+          "exam": "ex4",
+          "name": "컨테이너 오케스트레이션",
+          "short": "컨테이너 오케스트레이션",
+          "no": 2,
+          "q": 119
+        },
+        {
+          "key": "ex4:Kubernetes API·오브젝트",
+          "exam": "ex4",
+          "name": "Kubernetes API·오브젝트",
+          "short": "Kubernetes API·오브…",
+          "no": 3,
+          "q": 120
+        },
+        {
+          "key": "ex4:관찰성·GitOps·CNCF 생태계",
+          "exam": "ex4",
+          "name": "관찰성·GitOps·CNCF 생태계",
+          "short": "관찰성·GitOps·CNCF 생…",
+          "no": 4,
+          "q": 130
+        }
+      ],
+      "subjectCount": 20,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/k8s-cncf-master-2026_pack.json.gz",
+      "bytes": 187013,
+      "sha256": "a7924842e852506e0eb51a01991526c7a159439724d43d30e57d12974cab3b86",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:45+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "k8s-cncf-master-2026-pack.json",
+        "sha256": "a7924842e852506e0eb51a01991526c7a159439724d43d30e57d12974cab3b86",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1820889,
+      "sha256Gz": "aa2b976453d6b58ec4d3100377f051f2904f41838946fc71aeed560c4b7b0167"
+    },
+    {
+      "appSlug": "linux-infra-master-pro",
+      "appId": "linux-infra-master-pro",
+      "packageId": "kr.workinvision.superapp.linuxinframasterpro",
+      "title": "Linux · 서버 인프라(RHCE·LPIC)",
+      "subtitle": "auto · sec · sys",
+      "tagline": "TechCert Pro · 2,989문항 통합 팩",
+      "category": "8. 글로벌 IT·보안",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "Linux · 서버 인프라(RHCE·LPIC)",
+          "short": "Linux",
+          "org": "LPI",
+          "subjectCount": 25,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "Linux · 서버 인프라(RHCE·LPIC)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:auto",
+          "exam": "ex1",
+          "name": "auto",
+          "short": "auto",
+          "no": 1,
+          "q": 169
+        },
+        {
+          "key": "ex1:sec",
+          "exam": "ex1",
+          "name": "sec",
+          "short": "sec",
+          "no": 2,
+          "q": 265
+        },
+        {
+          "key": "ex1:sys",
+          "exam": "ex1",
+          "name": "sys",
+          "short": "sys",
+          "no": 3,
+          "q": 282
+        },
+        {
+          "key": "ex1:ts",
+          "exam": "ex1",
+          "name": "ts",
+          "short": "ts",
+          "no": 4,
+          "q": 414
+        },
+        {
+          "key": "ex1:admin",
+          "exam": "ex1",
+          "name": "admin",
+          "short": "admin",
+          "no": 5,
+          "q": 74
+        },
+        {
+          "key": "ex1:arch",
+          "exam": "ex1",
+          "name": "arch",
+          "short": "arch",
+          "no": 6,
+          "q": 52
+        },
+        {
+          "key": "ex1:dev",
+          "exam": "ex1",
+          "name": "dev",
+          "short": "dev",
+          "no": 7,
+          "q": 90
+        },
+        {
+          "key": "ex1:gnu",
+          "exam": "ex1",
+          "name": "gnu",
+          "short": "gnu",
+          "no": 8,
+          "q": 166
+        },
+        {
+          "key": "ex1:inst",
+          "exam": "ex1",
+          "name": "inst",
+          "short": "inst",
+          "no": 9,
+          "q": 69
+        },
+        {
+          "key": "ex1:net",
+          "exam": "ex1",
+          "name": "net",
+          "short": "net",
+          "no": 10,
+          "q": 84
+        },
+        {
+          "key": "ex1:sh",
+          "exam": "ex1",
+          "name": "sh",
+          "short": "sh",
+          "no": 11,
+          "q": 45
+        },
+        {
+          "key": "ex1:svc",
+          "exam": "ex1",
+          "name": "svc",
+          "short": "svc",
+          "no": 12,
+          "q": 69
+        },
+        {
+          "key": "ex1:ui",
+          "exam": "ex1",
+          "name": "ui",
+          "short": "ui",
+          "no": 13,
+          "q": 28
+        },
+        {
+          "key": "ex1:deploy",
+          "exam": "ex1",
+          "name": "deploy",
+          "short": "deploy",
+          "no": 14,
+          "q": 105
+        },
+        {
+          "key": "ex1:fs",
+          "exam": "ex1",
+          "name": "fs",
+          "short": "fs",
+          "no": 15,
+          "q": 90
+        },
+        {
+          "key": "ex1:network",
+          "exam": "ex1",
+          "name": "network",
+          "short": "network",
+          "no": 16,
+          "q": 75
+        },
+        {
+          "key": "ex1:operate",
+          "exam": "ex1",
+          "name": "operate",
+          "short": "operate",
+          "no": 17,
+          "q": 105
+        },
+        {
+          "key": "ex1:security",
+          "exam": "ex1",
+          "name": "security",
+          "short": "security",
+          "no": 18,
+          "q": 60
+        },
+        {
+          "key": "ex1:shell",
+          "exam": "ex1",
+          "name": "shell",
+          "short": "shell",
+          "no": 19,
+          "q": 60
+        },
+        {
+          "key": "ex1:storage",
+          "exam": "ex1",
+          "name": "storage",
+          "short": "storage",
+          "no": 20,
+          "q": 87
+        },
+        {
+          "key": "ex1:tools",
+          "exam": "ex1",
+          "name": "tools",
+          "short": "tools",
+          "no": 21,
+          "q": 90
+        },
+        {
+          "key": "ex1:users",
+          "exam": "ex1",
+          "name": "users",
+          "short": "users",
+          "no": 22,
+          "q": 75
+        },
+        {
+          "key": "ex1:adm",
+          "exam": "ex1",
+          "name": "adm",
+          "short": "adm",
+          "no": 23,
+          "q": 181
+        },
+        {
+          "key": "ex1:hw",
+          "exam": "ex1",
+          "name": "hw",
+          "short": "hw",
+          "no": 24,
+          "q": 112
+        },
+        {
+          "key": "ex1:sdr",
+          "exam": "ex1",
+          "name": "sdr",
+          "short": "sdr",
+          "no": 25,
+          "q": 142
+        }
+      ],
+      "subjectCount": 25,
+      "questionCount": 2989,
+      "choiceCount": 4,
+      "years": [],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 765,
+        "2": 813,
+        "3": 703,
+        "4": 708
+      },
+      "file": "packs/linux-infra-master-pro_pack.json.gz",
+      "bytes": 280453,
+      "sha256": "7bf3dfba30985ce7b2cac10da3245fcabd528567f2f2a9b7b5235ccb3effd865",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-10T15:49:20+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "linux-infra-master-pro_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2039949,
+      "sha256Gz": "75f510ba962d08d97a20be38956514df8748705fb1d4ef26d36088d5b299a3c7"
+    },
+    {
+      "appSlug": "oraclejavasql",
+      "appId": "oraclejavasql",
+      "packageId": "com.workinvision.oraclejavasql",
+      "title": "Oracle Java OCP & SQL 2026",
+      "subtitle": "2 credentials · 2,115 questions · 36 snippets · 50 papers",
+      "tagline": "OCP Java SE 17/21 and Oracle Database SQL, with code-result drills and the real pass marks",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "java",
+          "name": "Oracle Certified Professional: Java SE 17 / 21 Developer",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 90,
+          "pass": 34
+        },
+        {
+          "key": "sql",
+          "name": "Oracle Database SQL Certified Associate",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": 49
+        }
+      ],
+      "examNames": [
+        "Oracle Certified Professional: Java SE 17 / 21 Developer",
+        "Oracle Database SQL Certified Associate"
+      ],
+      "subjects": [
+        {
+          "key": "java:Java Basics & Core APIs",
+          "exam": "java",
+          "name": "Java Basics & Core APIs",
+          "short": "Basics",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "java:OOP, Records & Pattern Matching",
+          "exam": "java",
+          "name": "OOP, Records & Pattern Matching",
+          "short": "OOP",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "java:Generics, Collections & Stream API",
+          "exam": "java",
+          "name": "Generics, Collections & Stream API",
+          "short": "Collections",
+          "no": 3,
+          "q": 345
+        },
+        {
+          "key": "java:Exceptions, Modules, JDBC & NIO.2",
+          "exam": "java",
+          "name": "Exceptions, Modules, JDBC & NIO.2",
+          "short": "Exceptions & IO",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "java:Concurrency, Virtual Threads & Localization",
+          "exam": "java",
+          "name": "Concurrency, Virtual Threads & Localization",
+          "short": "Concurrency",
+          "no": 5,
+          "q": 345
+        },
+        {
+          "key": "sql:Oracle Database SQL (1Z0-071)",
+          "exam": "sql",
+          "name": "Oracle Database SQL (1Z0-071)",
+          "short": "Oracle SQL",
+          "no": 6,
+          "q": 375
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2115,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 532,
+        "2": 530,
+        "3": 527,
+        "4": 526
+      },
+      "file": "packs/oraclejavasql_pack.json.gz",
+      "bytes": 233185,
+      "sha256": "c0a5eb579392ef8b62358c2b6421f07c15668fd866bf3cbfa588ede3710b20be",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:47+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "oracle-java-sql-2026-pack.json",
+        "sha256": "c0a5eb579392ef8b62358c2b6421f07c15668fd866bf3cbfa588ede3710b20be",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4218606,
+      "sha256Gz": "34fd41976fd9f7b9bf1176e9c90055d13057aa00fcfda8069b3f93fa371440f3"
+    },
+    {
+      "appSlug": "tech-pmp-agile-sre-2026",
+      "appId": "tech-pmp-agile-sre-2026",
+      "packageId": "com.workinvision.techpmpagilesre2026",
+      "title": "PMP·Scrum·PRINCE2·SRE 프로젝트 리더십 마스터",
+      "subtitle": "4개 자격 통합 2,100문항",
+      "tagline": "TechCert Pro · PMP·PSM·PRINCE2 7·SRE 2,100문항 프로젝트·신뢰성 마스터 팩",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "PMP® 자격 (PMBOK® 7판·애자일 실무)",
+          "short": "PMP",
+          "org": "Project Management Institute (PMI)",
+          "subjectCount": 4,
+          "minutes": 230,
+          "pass": {
+            "score": 61
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "PSM I·II 스크럼 마스터 (Scrum Guide 2020·SAFe 6.0·칸반)",
+          "short": "PSM I·II",
+          "org": "Scrum.org · Scaled Agile · Kanban University",
+          "subjectCount": 6,
+          "minutes": 60,
+          "pass": {
+            "score": 85
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "PRINCE2® 7th Edition (Foundation·Practitioner)",
+          "short": "PRINCE2 7",
+          "org": "PeopleCert / AXELOS",
+          "subjectCount": 5,
+          "minutes": 60,
+          "pass": {
+            "score": 55
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "SRE & Observability 엔지니어링 (Google SRE·Prometheus·OpenTelemetry·ArgoCD)",
+          "short": "SRE·Observability",
+          "org": "Google SRE · CNCF",
+          "subjectCount": 5,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "PMP® 자격 (PMBOK® 7판·애자일 실무)",
+        "PSM I·II 스크럼 마스터 (Scrum Guide 2020·SAFe 6.0·칸반)",
+        "PRINCE2® 7th Edition (Foundation·Practitioner)",
+        "SRE & Observability 엔지니어링 (Google SRE·Prometheus·OpenTelemetry·ArgoCD)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:측정·EVM·애자일 지표",
+          "exam": "ex1",
+          "name": "측정·EVM·애자일 지표",
+          "short": "측정·EVM·애자일 지표",
+          "no": 1,
+          "q": 243
+        },
+        {
+          "key": "ex1:프로세스·계획",
+          "exam": "ex1",
+          "name": "프로세스·계획",
+          "short": "프로세스·계획",
+          "no": 2,
+          "q": 120
+        },
+        {
+          "key": "ex1:사람·팀 리더십",
+          "exam": "ex1",
+          "name": "사람·팀 리더십",
+          "short": "사람·팀 리더십",
+          "no": 3,
+          "q": 120
+        },
+        {
+          "key": "ex1:비즈니스 환경·거버넌스",
+          "exam": "ex1",
+          "name": "비즈니스 환경·거버넌스",
+          "short": "비즈니스 환경·거버넌스",
+          "no": 4,
+          "q": 117
+        },
+        {
+          "key": "ex2:스크럼 역할·책무",
+          "exam": "ex2",
+          "name": "스크럼 역할·책무",
+          "short": "스크럼 역할·책무",
+          "no": 1,
+          "q": 87
+        },
+        {
+          "key": "ex2:스크럼 이벤트",
+          "exam": "ex2",
+          "name": "스크럼 이벤트",
+          "short": "스크럼 이벤트",
+          "no": 2,
+          "q": 84
+        },
+        {
+          "key": "ex2:산출물·약속",
+          "exam": "ex2",
+          "name": "산출물·약속",
+          "short": "산출물·약속",
+          "no": 3,
+          "q": 84
+        },
+        {
+          "key": "ex2:스크럼 이론·가치",
+          "exam": "ex2",
+          "name": "스크럼 이론·가치",
+          "short": "스크럼 이론·가치",
+          "no": 4,
+          "q": 84
+        },
+        {
+          "key": "ex2:스케일링·SAFe",
+          "exam": "ex2",
+          "name": "스케일링·SAFe",
+          "short": "스케일링·SAFe",
+          "no": 5,
+          "q": 84
+        },
+        {
+          "key": "ex2:칸반·플로우",
+          "exam": "ex2",
+          "name": "칸반·플로우",
+          "short": "칸반·플로우",
+          "no": 6,
+          "q": 77
+        },
+        {
+          "key": "ex3:7프로세스",
+          "exam": "ex3",
+          "name": "7프로세스",
+          "short": "7프로세스",
+          "no": 1,
+          "q": 105
+        },
+        {
+          "key": "ex3:7실무",
+          "exam": "ex3",
+          "name": "7실무",
+          "short": "7실무",
+          "no": 2,
+          "q": 102
+        },
+        {
+          "key": "ex3:7원칙",
+          "exam": "ex3",
+          "name": "7원칙",
+          "short": "7원칙",
+          "no": 3,
+          "q": 102
+        },
+        {
+          "key": "ex3:역할·관리산출물",
+          "exam": "ex3",
+          "name": "역할·관리산출물",
+          "short": "역할·관리산출물",
+          "no": 4,
+          "q": 99
+        },
+        {
+          "key": "ex3:거버넌스·테일러링",
+          "exam": "ex3",
+          "name": "거버넌스·테일러링",
+          "short": "거버넌스·테일러링",
+          "no": 5,
+          "q": 92
+        },
+        {
+          "key": "ex4:SLI·SLO·에러버짓",
+          "exam": "ex4",
+          "name": "SLI·SLO·에러버짓",
+          "short": "SLI·SLO·에러버짓",
+          "no": 1,
+          "q": 179
+        },
+        {
+          "key": "ex4:관측성·모니터링",
+          "exam": "ex4",
+          "name": "관측성·모니터링",
+          "short": "관측성·모니터링",
+          "no": 2,
+          "q": 96
+        },
+        {
+          "key": "ex4:신뢰성 운영·인시던트",
+          "exam": "ex4",
+          "name": "신뢰성 운영·인시던트",
+          "short": "신뢰성 운영·인시던트",
+          "no": 3,
+          "q": 87
+        },
+        {
+          "key": "ex4:GitOps·Argo CD·Kubernetes",
+          "exam": "ex4",
+          "name": "GitOps·Argo CD·Kubernetes",
+          "short": "GitOps·Argo CD·Kubernetes",
+          "no": 4,
+          "q": 81
+        },
+        {
+          "key": "ex4:성능·회복탄력성",
+          "exam": "ex4",
+          "name": "성능·회복탄력성",
+          "short": "성능·회복탄력성",
+          "no": 5,
+          "q": 57
+        }
+      ],
+      "subjectCount": 20,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/tech-pmp-agile-sre-2026_pack.json.gz",
+      "bytes": 259109,
+      "sha256": "3f52844e9ae0154e94ceccee48956969896e91fdb4c77b78e0696fd6c09c90c1",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T04:47:53+09:00",
+      "source": {
+        "folder": "local:downloads/incoming22_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-pmp-agile-sre-2026-pack.json",
+        "sha256": "3f52844e9ae0154e94ceccee48956969896e91fdb4c77b78e0696fd6c09c90c1",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1818611,
+      "sha256Gz": "50f594993fbfbd41c967f98b96668447ccfc21a9f0e696c9a836a1b891f4500e"
+    },
+    {
+      "appSlug": "panwsecpro",
+      "appId": "panwsecpro",
+      "packageId": "com.workinvision.panwsecpro",
+      "title": "Palo Alto Networks PCNSA · PCNSE 2026",
+      "subtitle": "2,160 questions · PCNSA 50-item and PCNSE 75-item mock papers · 46 CLI and packet-flow labs",
+      "tagline": "Palo Alto Networks PCNSA and PCNSE across six PAN-OS domains: architecture, zones and routing, policy with App-ID and Content-ID, NAT and decryption, Panorama, HA and VPN, and troubleshooting",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "pcnsa",
+          "name": "Palo Alto Networks PCNSA",
+          "short": null,
+          "org": null,
+          "subjectCount": 6,
+          "minutes": 80,
+          "pass": 35
+        },
+        {
+          "key": "pcnse",
+          "name": "Palo Alto Networks PCNSE",
+          "short": null,
+          "org": null,
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": 53
+        }
+      ],
+      "examNames": [
+        "Palo Alto Networks PCNSA",
+        "Palo Alto Networks PCNSE"
+      ],
+      "subjects": [
+        {
+          "key": "pcnsa:NGFW Core Architecture & Single-Pass Parallel Processing",
+          "exam": "pcnsa",
+          "name": "NGFW Core Architecture & Single-Pass Parallel Processing",
+          "short": "Architecture",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "pcnsa:Security Zones, Interfaces & Virtual Routers",
+          "exam": "pcnsa",
+          "name": "Security Zones, Interfaces & Virtual Routers",
+          "short": "Zones & routing",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "pcnsa:Security Policy, App-ID, User-ID & Content-ID",
+          "exam": "pcnsa",
+          "name": "Security Policy, App-ID, User-ID & Content-ID",
+          "short": "Policy & App-ID",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "pcnsa:NAT & Decryption",
+          "exam": "pcnsa",
+          "name": "NAT & Decryption",
+          "short": "NAT & decryption",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "pcnsa:Panorama, High Availability & VPN",
+          "exam": "pcnsa",
+          "name": "Panorama, High Availability & VPN",
+          "short": "Panorama, HA & VPN",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "pcnsa:Troubleshooting, Packet Flow & CLI",
+          "exam": "pcnsa",
+          "name": "Troubleshooting, Packet Flow & CLI",
+          "short": "Troubleshooting",
+          "no": 6,
+          "q": 360
+        },
+        {
+          "key": "pcnse:NGFW Core Architecture & Single-Pass Parallel Processing",
+          "exam": "pcnse",
+          "name": "NGFW Core Architecture & Single-Pass Parallel Processing",
+          "short": "Architecture",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "pcnse:Security Zones, Interfaces & Virtual Routers",
+          "exam": "pcnse",
+          "name": "Security Zones, Interfaces & Virtual Routers",
+          "short": "Zones & routing",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "pcnse:Security Policy, App-ID, User-ID & Content-ID",
+          "exam": "pcnse",
+          "name": "Security Policy, App-ID, User-ID & Content-ID",
+          "short": "Policy & App-ID",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "pcnse:NAT & Decryption",
+          "exam": "pcnse",
+          "name": "NAT & Decryption",
+          "short": "NAT & decryption",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "pcnse:Panorama, High Availability & VPN",
+          "exam": "pcnse",
+          "name": "Panorama, High Availability & VPN",
+          "short": "Panorama, HA & VPN",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "pcnse:Troubleshooting, Packet Flow & CLI",
+          "exam": "pcnse",
+          "name": "Troubleshooting, Packet Flow & CLI",
+          "short": "Troubleshooting",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/panwsecpro_pack.json.gz",
+      "bytes": 266612,
+      "sha256": "2997b6896b372ad695e1ccb89cc4003a4437f6143d51b4a7775315dbd9d7449d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T14:29:03+09:00",
+      "source": {
+        "folder": "local:downloads/incoming20_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-paloalto-pcnsa-pcnse-2026-pack.json",
+        "sha256": "2997b6896b372ad695e1ccb89cc4003a4437f6143d51b4a7775315dbd9d7449d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4993212,
+      "sha256Gz": "40d68d954990429dc0f533041d619ce75567c354cd15f46435842941ed66c917"
+    },
+    {
+      "appSlug": "enterprise-saas-pro",
+      "appId": "enterprise-saas-pro",
+      "packageId": "kr.workinvision.superapp.enterprisesaaspro",
+      "title": "SaaS · 엔터프라이즈 아키텍처",
+      "subtitle": "일반",
+      "tagline": "TechCert Pro · 2,717문항 통합 팩",
+      "category": "8. 글로벌 IT·보안",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "SaaS · 엔터프라이즈 아키텍처",
+          "short": "SaaS Pro",
+          "org": "—",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "SaaS · 엔터프라이즈 아키텍처"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 2717
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 2717,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 695,
+        "2": 699,
+        "3": 679,
+        "4": 644
+      },
+      "file": "packs/enterprise-saas-pro_pack.json.gz",
+      "bytes": 183971,
+      "sha256": "1ca5d653e714b75e31cc583bb03063f2130268866c71935c538744a3381c776f",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T00:01:00+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "enterprise-saas-pro_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1890274,
+      "sha256Gz": "3848c20c072546317c05b48441c5986c1154c143f3cc40d31286b53d13d36592"
+    },
+    {
+      "appSlug": "tfvaultpro",
+      "appId": "tfvaultpro",
+      "packageId": "com.workinvision.tfvaultpro",
+      "title": "Terraform & Vault Associate 2026",
+      "subtitle": "2 certifications · 2,160 questions · 60 commands · 68 papers",
+      "tagline": "HashiCorp Terraform Associate (003) and Vault Associate (003), with HCL, Terraform CLI and Vault CLI command drills",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "terraform",
+          "name": "HashiCorp Terraform Associate (003)",
+          "short": null,
+          "org": null,
+          "subjectCount": 6,
+          "minutes": 60,
+          "pass": 40
+        },
+        {
+          "key": "vault",
+          "name": "HashiCorp Vault Associate (003)",
+          "short": null,
+          "org": null,
+          "subjectCount": 6,
+          "minutes": 60,
+          "pass": 40
+        }
+      ],
+      "examNames": [
+        "HashiCorp Terraform Associate (003)",
+        "HashiCorp Vault Associate (003)"
+      ],
+      "subjects": [
+        {
+          "key": "terraform:IaC Concepts & Terraform Purpose",
+          "exam": "terraform",
+          "name": "IaC Concepts & Terraform Purpose",
+          "short": "IaC",
+          "no": 1,
+          "q": 180
+        },
+        {
+          "key": "terraform:Terraform CLI Workflow",
+          "exam": "terraform",
+          "name": "Terraform CLI Workflow",
+          "short": "CLI",
+          "no": 2,
+          "q": 180
+        },
+        {
+          "key": "terraform:HCL Configuration Language",
+          "exam": "terraform",
+          "name": "HCL Configuration Language",
+          "short": "HCL",
+          "no": 3,
+          "q": 180
+        },
+        {
+          "key": "terraform:State Management",
+          "exam": "terraform",
+          "name": "State Management",
+          "short": "State",
+          "no": 4,
+          "q": 180
+        },
+        {
+          "key": "terraform:Modules & Provider Ecosystem",
+          "exam": "terraform",
+          "name": "Modules & Provider Ecosystem",
+          "short": "Modules",
+          "no": 5,
+          "q": 180
+        },
+        {
+          "key": "terraform:HCP Terraform, Policy & Collaboration",
+          "exam": "terraform",
+          "name": "HCP Terraform, Policy & Collaboration",
+          "short": "HCP",
+          "no": 6,
+          "q": 180
+        },
+        {
+          "key": "vault:Vault Architecture & Operations",
+          "exam": "vault",
+          "name": "Vault Architecture & Operations",
+          "short": "Arch",
+          "no": 7,
+          "q": 180
+        },
+        {
+          "key": "vault:Authentication Methods & Identity",
+          "exam": "vault",
+          "name": "Authentication Methods & Identity",
+          "short": "Auth",
+          "no": 8,
+          "q": 180
+        },
+        {
+          "key": "vault:Policies, Tokens & Access Control",
+          "exam": "vault",
+          "name": "Policies, Tokens & Access Control",
+          "short": "Policy",
+          "no": 9,
+          "q": 180
+        },
+        {
+          "key": "vault:KV & Static Secrets Engines",
+          "exam": "vault",
+          "name": "KV & Static Secrets Engines",
+          "short": "KV",
+          "no": 10,
+          "q": 180
+        },
+        {
+          "key": "vault:Dynamic Secrets & Leases",
+          "exam": "vault",
+          "name": "Dynamic Secrets & Leases",
+          "short": "Dynamic",
+          "no": 11,
+          "q": 180
+        },
+        {
+          "key": "vault:Encryption as a Service",
+          "exam": "vault",
+          "name": "Encryption as a Service",
+          "short": "Encrypt",
+          "no": 12,
+          "q": 180
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/tfvaultpro_pack.json.gz",
+      "bytes": 262130,
+      "sha256": "26084487f9ac713e6864ce4ef5a2d4b8c3593b68d6585bd61c3e7ff796e96c4d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:30:25+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_final",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "hashicorp-terraform-vault-2026-pack.json",
+        "sha256": "26084487f9ac713e6864ce4ef5a2d4b8c3593b68d6585bd61c3e7ff796e96c4d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5275257,
+      "sha256Gz": "852ed6a728d2207e89ec5a867369da8913b168deb7af4badc694facb02e54d0c"
+    },
+    {
+      "appSlug": "usbrewingdistillingpro",
+      "appId": "usbrewingdistillingpro",
+      "packageId": "com.workinvision.usbrewingdistillingpro",
+      "title": "US Brewing, Distilling & Beverage Ops Pro",
+      "subtitle": "IBD Brewing · IBD Distilling · Cicerone & TTB",
+      "tagline": "양조·증류·음료 3개 자격 · 12개 영역 · 2,150문항 · 실무 랩 18종",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ibd_brewing",
+          "name": "IBD General Certificate in Brewing & Packaging",
+          "short": "IBD Brewing",
+          "org": "IBD General Certificate in Brewing & Packaging",
+          "subjectCount": 4,
+          "minutes": 150,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "ibd_distilling",
+          "name": "IBD General Certificate in Distilling & Spirits",
+          "short": "IBD Distilling",
+          "org": "IBD General Certificate in Distilling & Spirits",
+          "subjectCount": 4,
+          "minutes": 120,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "cicerone_ttb",
+          "name": "Certified Cicerone & TTB Compliance",
+          "short": "Cicerone & TTB",
+          "org": "Certified Cicerone & TTB Compliance",
+          "subjectCount": 4,
+          "minutes": 120,
+          "pass": {
+            "percent": 70
+          }
+        }
+      ],
+      "examNames": [
+        "IBD General Certificate in Brewing & Packaging",
+        "IBD General Certificate in Distilling & Spirits",
+        "Certified Cicerone & TTB Compliance"
+      ],
+      "subjects": [
+        {
+          "key": "ibd_brewing:Malt, Hops, Water & Yeast",
+          "exam": "ibd_brewing",
+          "name": "Malt, Hops, Water & Yeast",
+          "short": "Malt, Hops, Water & Yeast",
+          "no": 1,
+          "q": 200
+        },
+        {
+          "key": "ibd_brewing:Mashing, Lautering, Boiling & Cooling",
+          "exam": "ibd_brewing",
+          "name": "Mashing, Lautering, Boiling & Cooling",
+          "short": "Mashing, Lautering, Boiling & Cooling",
+          "no": 2,
+          "q": 200
+        },
+        {
+          "key": "ibd_brewing:Fermentation, Maturation & Filtration",
+          "exam": "ibd_brewing",
+          "name": "Fermentation, Maturation & Filtration",
+          "short": "Fermentation, Maturation & Filtration",
+          "no": 3,
+          "q": 200
+        },
+        {
+          "key": "ibd_brewing:Packaging, Dissolved Oxygen & CIP Hygiene",
+          "exam": "ibd_brewing",
+          "name": "Packaging, Dissolved Oxygen & CIP Hygiene",
+          "short": "Packaging, Dissolved Oxygen & CIP Hygiene",
+          "no": 4,
+          "q": 200
+        },
+        {
+          "key": "ibd_distilling:Wash Preparation & Fermentation",
+          "exam": "ibd_distilling",
+          "name": "Wash Preparation & Fermentation",
+          "short": "Wash Preparation & Fermentation",
+          "no": 1,
+          "q": 175
+        },
+        {
+          "key": "ibd_distilling:Pot & Column Distillation Engineering",
+          "exam": "ibd_distilling",
+          "name": "Pot & Column Distillation Engineering",
+          "short": "Pot & Column Distillation Engineering",
+          "no": 2,
+          "q": 175
+        },
+        {
+          "key": "ibd_distilling:Cut Points, Spirit Character & Quality",
+          "exam": "ibd_distilling",
+          "name": "Cut Points, Spirit Character & Quality",
+          "short": "Cut Points, Spirit Character & Quality",
+          "no": 3,
+          "q": 175
+        },
+        {
+          "key": "ibd_distilling:Oak Maturation, Blending & Spirit Categories",
+          "exam": "ibd_distilling",
+          "name": "Oak Maturation, Blending & Spirit Categories",
+          "short": "Oak Maturation, Blending & Spirit Categories",
+          "no": 4,
+          "q": 175
+        },
+        {
+          "key": "cicerone_ttb:Beer Styles, Sensory & Off-Flavours",
+          "exam": "cicerone_ttb",
+          "name": "Beer Styles, Sensory & Off-Flavours",
+          "short": "Beer Styles, Sensory & Off-Flavours",
+          "no": 1,
+          "q": 163
+        },
+        {
+          "key": "cicerone_ttb:Draft Systems, Serving & Glassware",
+          "exam": "cicerone_ttb",
+          "name": "Draft Systems, Serving & Glassware",
+          "short": "Draft Systems, Serving & Glassware",
+          "no": 2,
+          "q": 163
+        },
+        {
+          "key": "cicerone_ttb:TTB Labeling, COLA & Excise Tax",
+          "exam": "cicerone_ttb",
+          "name": "TTB Labeling, COLA & Excise Tax",
+          "short": "TTB Labeling, COLA & Excise Tax",
+          "no": 3,
+          "q": 162
+        },
+        {
+          "key": "cicerone_ttb:Safety, Hazardous Materials & Facility Compliance",
+          "exam": "cicerone_ttb",
+          "name": "Safety, Hazardous Materials & Facility Compliance",
+          "short": "Safety, Hazardous Materials & Facility Compliance",
+          "no": 4,
+          "q": 162
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 2150,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 538,
+        "2": 538,
+        "3": 537,
+        "4": 537
+      },
+      "file": "packs/usbrewingdistillingpro_pack.json.gz",
+      "bytes": 652603,
+      "sha256": "1ba468e634a5a525cbda4a41507a010c16e0778d27c0617a399ad795ea428da7",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:51+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-brewing-distilling-pro-pack.json",
+        "sha256": "1ba468e634a5a525cbda4a41507a010c16e0778d27c0617a399ad795ea428da7",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SUBJECT_KEY",
+          "N_SUBJECT_SHORT_TYPE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5460358,
+      "sha256Gz": "9955637dce74f7511c6fd3f4a18efa595dc33df8dee0ed4572d66bc8f12f166c"
+    },
+    {
+      "appSlug": "usbroadcastavpro",
+      "appId": "usbroadcastavpro",
+      "packageId": "com.workinvision.usbroadcastavpro",
+      "title": "US Broadcast, AV & Live Production Pro",
+      "subtitle": "AVIXA CTS · CTS-D · CTS-I · SBE CBT · CBRE · ETCP 리거·공연 전기기사",
+      "tagline": "AV·방송·공연 3개 자격 · 14개 영역 · 15개 시험지 · 실무 랩 19종",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "avixa",
+          "name": "AVIXA CTS · CTS-D · CTS-I",
+          "short": "CTS",
+          "org": "AVIXA (Audiovisual and Integrated Experience Association)",
+          "subjectCount": 5,
+          "minutes": 150,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "sbe",
+          "name": "SBE CBT · CBRE",
+          "short": "SBE",
+          "org": "Society of Broadcast Engineers (SBE)",
+          "subjectCount": 5,
+          "minutes": 180,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "etcp",
+          "name": "ETCP Rigger · Entertainment Electrician",
+          "short": "ETCP",
+          "org": "Entertainment Technician Certification Program (ETCP), ESTA",
+          "subjectCount": 4,
+          "minutes": 180,
+          "pass": {
+            "percent": 70
+          }
+        }
+      ],
+      "examNames": [
+        "AVIXA CTS · CTS-D · CTS-I",
+        "SBE CBT · CBRE",
+        "ETCP Rigger · Entertainment Electrician"
+      ],
+      "subjects": [
+        {
+          "key": "avixa:Audio Systems, Acoustics & Intelligibility",
+          "exam": "avixa",
+          "name": "Audio Systems, Acoustics & Intelligibility",
+          "short": "Audio & acoustics",
+          "no": 1,
+          "q": 178
+        },
+        {
+          "key": "avixa:Displays, Projection & Image Quality",
+          "exam": "avixa",
+          "name": "Displays, Projection & Image Quality",
+          "short": "Display & projection",
+          "no": 2,
+          "q": 180
+        },
+        {
+          "key": "avixa:Networked AV, Signal Transport & Control",
+          "exam": "avixa",
+          "name": "Networked AV, Signal Transport & Control",
+          "short": "Networked AV",
+          "no": 3,
+          "q": 178
+        },
+        {
+          "key": "avixa:Systems Design, Documentation & Project Delivery",
+          "exam": "avixa",
+          "name": "Systems Design, Documentation & Project Delivery",
+          "short": "Design & documentation",
+          "no": 4,
+          "q": 178
+        },
+        {
+          "key": "avixa:Installation, Commissioning & Service",
+          "exam": "avixa",
+          "name": "Installation, Commissioning & Service",
+          "short": "Install & commission",
+          "no": 5,
+          "q": 178
+        },
+        {
+          "key": "sbe:RF, Antennas & Transmission Lines",
+          "exam": "sbe",
+          "name": "RF, Antennas & Transmission Lines",
+          "short": "RF & transmission",
+          "no": 1,
+          "q": 154
+        },
+        {
+          "key": "sbe:SDI, IP Transport & SMPTE ST 2110",
+          "exam": "sbe",
+          "name": "SDI, IP Transport & SMPTE ST 2110",
+          "short": "Transport",
+          "no": 2,
+          "q": 154
+        },
+        {
+          "key": "sbe:Timing, Sync & Timecode",
+          "exam": "sbe",
+          "name": "Timing, Sync & Timecode",
+          "short": "Timing & sync",
+          "no": 3,
+          "q": 154
+        },
+        {
+          "key": "sbe:Digital TV & Radio Transmission",
+          "exam": "sbe",
+          "name": "Digital TV & Radio Transmission",
+          "short": "Transmission",
+          "no": 4,
+          "q": 150
+        },
+        {
+          "key": "sbe:FCC Rules, Licensing & Facility Safety",
+          "exam": "sbe",
+          "name": "FCC Rules, Licensing & Facility Safety",
+          "short": "Rules & facility",
+          "no": 5,
+          "q": 154
+        },
+        {
+          "key": "etcp:Rigging Systems, Hardware & Loads",
+          "exam": "etcp",
+          "name": "Rigging Systems, Hardware & Loads",
+          "short": "Rigging & loads",
+          "no": 1,
+          "q": 153
+        },
+        {
+          "key": "etcp:Stage Power, Distribution & Grounding",
+          "exam": "etcp",
+          "name": "Stage Power, Distribution & Grounding",
+          "short": "Power & grounding",
+          "no": 2,
+          "q": 153
+        },
+        {
+          "key": "etcp:DMX512, sACN & Show Control",
+          "exam": "etcp",
+          "name": "DMX512, sACN & Show Control",
+          "short": "Control",
+          "no": 3,
+          "q": 158
+        },
+        {
+          "key": "etcp:Venue Safety, Inspection & Show Operations",
+          "exam": "etcp",
+          "name": "Venue Safety, Inspection & Show Operations",
+          "short": "Venue safety",
+          "no": 4,
+          "q": 158
+        }
+      ],
+      "subjectCount": 14,
+      "questionCount": 2280,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2026
+      ],
+      "roundCount": 15,
+      "answerDistribution": {
+        "1": 577,
+        "2": 575,
+        "3": 564,
+        "4": 564
+      },
+      "file": "packs/usbroadcastavpro_pack.json.gz",
+      "bytes": 493283,
+      "sha256": "f184de8c7e718e8236781a3b49ef25d8ae44ca288f144bc0c94dd1286d259e88",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T06:30:57+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming14_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-broadcast-av-pro-pack.json",
+        "sha256": "f184de8c7e718e8236781a3b49ef25d8ae44ca288f144bc0c94dd1286d259e88",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_PER_SUBJECT",
+          "N_SUBJECT_KEY",
+          "N_SUBJECT_SHORT_TYPE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6320608,
+      "sha256Gz": "b9c73ec5444cd04e65aedb027c71b3181b40d69029f832ed212b00924c0b4fb5"
+    },
+    {
+      "appSlug": "uscorrosioncoatingpro",
+      "appId": "uscorrosioncoatingpro",
+      "packageId": "com.workinvision.uscorrosioncoatingpro",
+      "title": "US Corrosion, Coatings & Cathodic Protection Pro",
+      "subtitle": "AMPP CIP · AMPP CP · Corrosion science",
+      "tagline": "부식·도장·음극 보호 3개 트랙 · 13개 영역 · 2,196문항 · 실무 랩 18종",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "cip",
+          "name": "AMPP/NACE CIP — Coating Inspector Program (Levels 1 & 2)",
+          "short": "CIP",
+          "org": "AMPP/NACE CIP",
+          "subjectCount": 5,
+          "minutes": 180,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "cp",
+          "name": "AMPP/NACE CP — Cathodic Protection (Levels 1 & 2)",
+          "short": "CP",
+          "org": "AMPP/NACE CP",
+          "subjectCount": 4,
+          "minutes": 165,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "crs",
+          "name": "Corrosion Science, Metallurgy & Materials Selection",
+          "short": "Corrosion science",
+          "org": "Corrosion Science, Metallurgy & Materials Selection",
+          "subjectCount": 4,
+          "minutes": 120,
+          "pass": {
+            "percent": 70
+          }
+        }
+      ],
+      "examNames": [
+        "AMPP/NACE CIP — Coating Inspector Program (Levels 1 & 2)",
+        "AMPP/NACE CP — Cathodic Protection (Levels 1 & 2)",
+        "Corrosion Science, Metallurgy & Materials Selection"
+      ],
+      "subjects": [
+        {
+          "key": "cip:Surface Preparation & Standards",
+          "exam": "cip",
+          "name": "Surface Preparation & Standards",
+          "short": "Surface Preparation & Standards",
+          "no": 1,
+          "q": 162
+        },
+        {
+          "key": "cip:Surface Profile & Cleanliness Assessment",
+          "exam": "cip",
+          "name": "Surface Profile & Cleanliness Assessment",
+          "short": "Surface Profile & Cleanliness Assessment",
+          "no": 2,
+          "q": 162
+        },
+        {
+          "key": "cip:Environmental Conditions & Cure",
+          "exam": "cip",
+          "name": "Environmental Conditions & Cure",
+          "short": "Environmental Conditions & Cure",
+          "no": 3,
+          "q": 162
+        },
+        {
+          "key": "cip:Application, Wet Film & Dry Film",
+          "exam": "cip",
+          "name": "Application, Wet Film & Dry Film",
+          "short": "Application, Wet Film & Dry Film",
+          "no": 4,
+          "q": 162
+        },
+        {
+          "key": "cip:Inspection, Holiday Testing & Defects",
+          "exam": "cip",
+          "name": "Inspection, Holiday Testing & Defects",
+          "short": "Inspection, Holiday Testing & Defects",
+          "no": 5,
+          "q": 162
+        },
+        {
+          "key": "cp:Corrosion Cell, Potentials & Polarization",
+          "exam": "cp",
+          "name": "Corrosion Cell, Potentials & Polarization",
+          "short": "Corrosion Cell, Potentials & Polarization",
+          "no": 1,
+          "q": 180
+        },
+        {
+          "key": "cp:Sacrificial Anode Systems",
+          "exam": "cp",
+          "name": "Sacrificial Anode Systems",
+          "short": "Sacrificial Anode Systems",
+          "no": 2,
+          "q": 180
+        },
+        {
+          "key": "cp:Impressed Current Systems",
+          "exam": "cp",
+          "name": "Impressed Current Systems",
+          "short": "Impressed Current Systems",
+          "no": 3,
+          "q": 180
+        },
+        {
+          "key": "cp:Criteria, Surveys & Interference",
+          "exam": "cp",
+          "name": "Criteria, Surveys & Interference",
+          "short": "Criteria, Surveys & Interference",
+          "no": 4,
+          "q": 180
+        },
+        {
+          "key": "crs:Uniform, Galvanic & Concentration-Cell Corrosion",
+          "exam": "crs",
+          "name": "Uniform, Galvanic & Concentration-Cell Corrosion",
+          "short": "Uniform, Galvanic & Concentration-Cell Corrosion",
+          "no": 1,
+          "q": 162
+        },
+        {
+          "key": "crs:Pitting, Crevice & Microbiological Corrosion",
+          "exam": "crs",
+          "name": "Pitting, Crevice & Microbiological Corrosion",
+          "short": "Pitting, Crevice & Microbiological Corrosion",
+          "no": 2,
+          "q": 162
+        },
+        {
+          "key": "crs:Environment-Assisted Cracking & High Temperature",
+          "exam": "crs",
+          "name": "Environment-Assisted Cracking & High Temperature",
+          "short": "Environment-Assisted Cracking & High Temperature",
+          "no": 3,
+          "q": 180
+        },
+        {
+          "key": "crs:Materials Selection, Inhibitors & Monitoring",
+          "exam": "crs",
+          "name": "Materials Selection, Inhibitors & Monitoring",
+          "short": "Materials Selection, Inhibitors & Monitoring",
+          "no": 4,
+          "q": 162
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 2196,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 548,
+        "4": 548
+      },
+      "file": "packs/uscorrosioncoatingpro_pack.json.gz",
+      "bytes": 587865,
+      "sha256": "6e8168084be3c0707fb42bba5a8e9c211e32e2d39671f6d96692caf665b2891a",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T11:09:41+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming17_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-corrosion-coating-pro-pack.json",
+        "sha256": "6e8168084be3c0707fb42bba5a8e9c211e32e2d39671f6d96692caf665b2891a",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SUBJECT_KEY",
+          "N_SUBJECT_SHORT_TYPE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5198811,
+      "sha256Gz": "0dd1a8105292b9fd2dd109ba8ee21efed5950114dac93dabf7f74701cf4b83e8"
+    },
+    {
+      "appSlug": "usihergoradpro",
+      "appId": "usihergoradpro",
+      "packageId": "com.workinvision.usihergoradpro",
+      "title": "US Industrial Hygiene, Ergonomics & Radiation Pro",
+      "subtitle": "BGC CIH · BCPE CPE/CHFP/CUXP · ABHP CHP · NRRPT",
+      "tagline": "산업위생·인간공학·방사선 3개 자격 · 14개 영역 · 15개 시험지 · 실무 랩 18종",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "cih",
+          "name": "BGC Certified Industrial Hygienist (CIH)",
+          "short": "CIH",
+          "org": "Board for Global EHS Credentialing (BGC), formerly the American Board of Industrial Hygiene",
+          "subjectCount": 6,
+          "minutes": 300,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "cpe",
+          "name": "BCPE Certified Professional Ergonomist (CPE · CHFP · CUXP)",
+          "short": "CPE",
+          "org": "Board of Certification in Professional Ergonomics (BCPE)",
+          "subjectCount": 4,
+          "minutes": 180,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "chp",
+          "name": "ABHP CHP & NRRPT Radiation Protection",
+          "short": "CHP",
+          "org": "American Board of Health Physics (ABHP) and the National Registry of Radiation Protection Technologists (NRRPT)",
+          "subjectCount": 4,
+          "minutes": 180,
+          "pass": {
+            "percent": 63
+          }
+        }
+      ],
+      "examNames": [
+        "BGC Certified Industrial Hygienist (CIH)",
+        "BCPE Certified Professional Ergonomist (CPE · CHFP · CUXP)",
+        "ABHP CHP & NRRPT Radiation Protection"
+      ],
+      "subjects": [
+        {
+          "key": "cih:Toxicology, Epidemiology & Occupational Exposure Limits",
+          "exam": "cih",
+          "name": "Toxicology, Epidemiology & Occupational Exposure Limits",
+          "short": "Tox & OELs",
+          "no": 1,
+          "q": 163
+        },
+        {
+          "key": "cih:Air Sampling, Analytical Methods & Exposure Assessment",
+          "exam": "cih",
+          "name": "Air Sampling, Analytical Methods & Exposure Assessment",
+          "short": "Sampling",
+          "no": 2,
+          "q": 164
+        },
+        {
+          "key": "cih:Industrial Ventilation, Hoods & Duct Design",
+          "exam": "cih",
+          "name": "Industrial Ventilation, Hoods & Duct Design",
+          "short": "Ventilation",
+          "no": 3,
+          "q": 163
+        },
+        {
+          "key": "cih:Noise, Vibration & Thermal Environment",
+          "exam": "cih",
+          "name": "Noise, Vibration & Thermal Environment",
+          "short": "Noise & thermal",
+          "no": 4,
+          "q": 168
+        },
+        {
+          "key": "cih:Respiratory Protection & Personal Protective Equipment",
+          "exam": "cih",
+          "name": "Respiratory Protection & Personal Protective Equipment",
+          "short": "RPE & PPE",
+          "no": 5,
+          "q": 159
+        },
+        {
+          "key": "cih:Controls, Programmes, Law & Professional Ethics",
+          "exam": "cih",
+          "name": "Controls, Programmes, Law & Professional Ethics",
+          "short": "Controls & ethics",
+          "no": 6,
+          "q": 157
+        },
+        {
+          "key": "cpe:Anthropometry & Workspace Design",
+          "exam": "cpe",
+          "name": "Anthropometry & Workspace Design",
+          "short": "Anthropometry",
+          "no": 1,
+          "q": 159
+        },
+        {
+          "key": "cpe:Biomechanics, Manual Handling & MSD Risk Assessment",
+          "exam": "cpe",
+          "name": "Biomechanics, Manual Handling & MSD Risk Assessment",
+          "short": "Biomechanics & MSD",
+          "no": 2,
+          "q": 163
+        },
+        {
+          "key": "cpe:Cognitive Engineering & Human–System Interface",
+          "exam": "cpe",
+          "name": "Cognitive Engineering & Human–System Interface",
+          "short": "Cognitive & HSI",
+          "no": 3,
+          "q": 163
+        },
+        {
+          "key": "cpe:Fatigue, Shift Work & Work Organisation",
+          "exam": "cpe",
+          "name": "Fatigue, Shift Work & Work Organisation",
+          "short": "Fatigue & shifts",
+          "no": 4,
+          "q": 157
+        },
+        {
+          "key": "chp:Atomic Nucleus, Radioactivity & Decay",
+          "exam": "chp",
+          "name": "Atomic Nucleus, Radioactivity & Decay",
+          "short": "Nuclear & decay",
+          "no": 1,
+          "q": 163
+        },
+        {
+          "key": "chp:Radiation Detection, Measurement & Dosimetry",
+          "exam": "chp",
+          "name": "Radiation Detection, Measurement & Dosimetry",
+          "short": "Detection & dosimetry",
+          "no": 2,
+          "q": 162
+        },
+        {
+          "key": "chp:External Exposure, Shielding & ALARA",
+          "exam": "chp",
+          "name": "External Exposure, Shielding & ALARA",
+          "short": "Shielding & ALARA",
+          "no": 3,
+          "q": 163
+        },
+        {
+          "key": "chp:Internal Exposure, Contamination Control & 10 CFR 20",
+          "exam": "chp",
+          "name": "Internal Exposure, Contamination Control & 10 CFR 20",
+          "short": "Internal & CFR 20",
+          "no": 4,
+          "q": 167
+        }
+      ],
+      "subjectCount": 14,
+      "questionCount": 2271,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2026
+      ],
+      "roundCount": 15,
+      "answerDistribution": {
+        "1": 572,
+        "2": 570,
+        "3": 569,
+        "4": 560
+      },
+      "file": "packs/usihergoradpro_pack.json.gz",
+      "bytes": 500177,
+      "sha256": "98f5d3acc2f0b2de59a72f242340f207f8ab30ef6b27f2d0aa3b6faea137de8c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:53+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ih-ergo-rad-pro-pack.json",
+        "sha256": "98f5d3acc2f0b2de59a72f242340f207f8ab30ef6b27f2d0aa3b6faea137de8c",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_APP_SLUG_MISMATCH",
+          "N_PER_SUBJECT",
+          "N_SUBJECT_KEY",
+          "N_SUBJECT_SHORT_TYPE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6763080,
+      "sha256Gz": "7a1b391c14c922a283b8909691687a5cec2c846d81439f86585605ab62cebbc1"
+    },
+    {
+      "appSlug": "uslocksmithpro",
+      "appId": "uslocksmithpro",
+      "packageId": "com.workinvision.uslocksmithpro",
+      "title": "US Locksmith, Physical Security & Access Control Pro",
+      "subtitle": "ALOA CRL / CPL / CML · Safes & Automotive · Access Control",
+      "tagline": "자물쇠·금고·출입 통제 3개 트랙 · 12개 영역 · 2,160문항 · 실무 랩 18종",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "aloa",
+          "name": "ALOA CRL / CPL / CML — Mechanical Locks & Master Keying",
+          "short": "ALOA CRL / CPL / CML",
+          "org": null,
+          "subjectCount": 4,
+          "minutes": null,
+          "pass": null
+        },
+        {
+          "key": "safe",
+          "name": "Safes, Vaults & Automotive Transponders",
+          "short": "Safes & Automotive",
+          "org": null,
+          "subjectCount": 4,
+          "minutes": null,
+          "pass": null
+        },
+        {
+          "key": "eac",
+          "name": "Electronic Access Control, NFPA 80/101 & Door Hardware",
+          "short": "Access Control & Hardware",
+          "org": null,
+          "subjectCount": 4,
+          "minutes": null,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "ALOA CRL / CPL / CML — Mechanical Locks & Master Keying",
+        "Safes, Vaults & Automotive Transponders",
+        "Electronic Access Control, NFPA 80/101 & Door Hardware"
+      ],
+      "subjects": [
+        {
+          "key": "aloa:Pin Tumblers, Keyways & Cylinder Service",
+          "exam": "aloa",
+          "name": "Pin Tumblers, Keyways & Cylinder Service",
+          "short": null,
+          "no": null,
+          "q": 200
+        },
+        {
+          "key": "aloa:Master Keying & Key Progression",
+          "exam": "aloa",
+          "name": "Master Keying & Key Progression",
+          "short": null,
+          "no": null,
+          "q": 200
+        },
+        {
+          "key": "aloa:Wafer, Disc, Lever & Specialty Locks",
+          "exam": "aloa",
+          "name": "Wafer, Disc, Lever & Specialty Locks",
+          "short": null,
+          "no": null,
+          "q": 200
+        },
+        {
+          "key": "aloa:Non-Destructive Entry, Key Control & Ethics",
+          "exam": "aloa",
+          "name": "Non-Destructive Entry, Key Control & Ethics",
+          "short": null,
+          "no": null,
+          "q": 200
+        },
+        {
+          "key": "safe:Dial Combination Locks & Safe Mechanisms",
+          "exam": "safe",
+          "name": "Dial Combination Locks & Safe Mechanisms",
+          "short": null,
+          "no": null,
+          "q": 175
+        },
+        {
+          "key": "safe:Safe Ratings, Boltwork & Electronic Locks",
+          "exam": "safe",
+          "name": "Safe Ratings, Boltwork & Electronic Locks",
+          "short": null,
+          "no": null,
+          "q": 175
+        },
+        {
+          "key": "safe:Automotive Transponders & Immobilisers",
+          "exam": "safe",
+          "name": "Automotive Transponders & Immobilisers",
+          "short": null,
+          "no": null,
+          "q": 175
+        },
+        {
+          "key": "safe:Automotive Entry, Decoding & Ownership Checks",
+          "exam": "safe",
+          "name": "Automotive Entry, Decoding & Ownership Checks",
+          "short": null,
+          "no": null,
+          "q": 175
+        },
+        {
+          "key": "eac:Door Hardware Grades & Mechanical Hardware",
+          "exam": "eac",
+          "name": "Door Hardware Grades & Mechanical Hardware",
+          "short": null,
+          "no": null,
+          "q": 165
+        },
+        {
+          "key": "eac:Electrified Hardware & Lock Power",
+          "exam": "eac",
+          "name": "Electrified Hardware & Lock Power",
+          "short": null,
+          "no": null,
+          "q": 165
+        },
+        {
+          "key": "eac:Credentials, Readers & Controllers",
+          "exam": "eac",
+          "name": "Credentials, Readers & Controllers",
+          "short": null,
+          "no": null,
+          "q": 165
+        },
+        {
+          "key": "eac:Fire Doors, Egress & Accessibility",
+          "exam": "eac",
+          "name": "Fire Doors, Egress & Accessibility",
+          "short": null,
+          "no": null,
+          "q": 165
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/uslocksmithpro_pack.json.gz",
+      "bytes": 1295410,
+      "sha256": "642e24f282ec596df602c1a8acd1252ce102b17a9c0bf8657785fcf1c3397b69",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T14:29:16+09:00",
+      "source": {
+        "folder": "local:downloads/incoming20_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-locksmith-security-pro-pack.json",
+        "sha256": "642e24f282ec596df602c1a8acd1252ce102b17a9c0bf8657785fcf1c3397b69",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SUBJECT_DOMAIN",
+          "N_QUESTION_SUBJECT",
+          "N_UNITS_FORMAT",
+          "N_SUBJECT_SHORT_TYPE",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 8392452,
+      "sha256Gz": "f4d4c75270536e9c2a04702af5b7718c747396299bbc884a739b25d2a52b9b5b"
+    },
+    {
+      "appSlug": "uspesttermitepro",
+      "appId": "uspesttermitepro",
+      "packageId": "com.workinvision.uspesttermitepro",
+      "title": "US Pest Control, Termite & Fumigation Pro",
+      "subtitle": "ESA ACE · State Structural Pest Core · Termite/WDO & Structural Fumigation",
+      "tagline": "방제·흰개미·훈증 3개 자격 · 13개 영역 · 2,150문항 · 실무 랩 17종",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ace",
+          "name": "ESA ACE — Associate Certified Entomologist",
+          "short": "ESA ACE",
+          "org": "ESA ACE",
+          "subjectCount": 5,
+          "minutes": 180,
+          "pass": {
+            "percent": 75
+          }
+        },
+        {
+          "key": "state_core",
+          "name": "State Structural Pest Core & General Pest",
+          "short": "State Core",
+          "org": "State Structural Pest Core & General Pest",
+          "subjectCount": 4,
+          "minutes": 180,
+          "pass": {
+            "percent": 75
+          }
+        },
+        {
+          "key": "termite_fum",
+          "name": "Termite, WDO & Structural Fumigation",
+          "short": "Termite & Fumigation",
+          "org": "Termite, WDO & Structural Fumigation",
+          "subjectCount": 4,
+          "minutes": 165,
+          "pass": {
+            "percent": 75
+          }
+        }
+      ],
+      "examNames": [
+        "ESA ACE — Associate Certified Entomologist",
+        "State Structural Pest Core & General Pest",
+        "Termite, WDO & Structural Fumigation"
+      ],
+      "subjects": [
+        {
+          "key": "ace:Arthropod Classification, Anatomy & Metamorphosis",
+          "exam": "ace",
+          "name": "Arthropod Classification, Anatomy & Metamorphosis",
+          "short": "Arthropod Classification, Anatomy & Metamorphosis",
+          "no": 1,
+          "q": 150
+        },
+        {
+          "key": "ace:Ecology, Behavior & Life History",
+          "exam": "ace",
+          "name": "Ecology, Behavior & Life History",
+          "short": "Ecology, Behavior & Life History",
+          "no": 2,
+          "q": 150
+        },
+        {
+          "key": "ace:IPM Principles & Program Design",
+          "exam": "ace",
+          "name": "IPM Principles & Program Design",
+          "short": "IPM Principles & Program Design",
+          "no": 3,
+          "q": 150
+        },
+        {
+          "key": "ace:Insecticides, IRAC Mode of Action & Resistance",
+          "exam": "ace",
+          "name": "Insecticides, IRAC Mode of Action & Resistance",
+          "short": "Insecticides, IRAC Mode of Action & Resistance",
+          "no": 4,
+          "q": 150
+        },
+        {
+          "key": "ace:Environmental, Human & Pollinator Safety",
+          "exam": "ace",
+          "name": "Environmental, Human & Pollinator Safety",
+          "short": "Environmental, Human & Pollinator Safety",
+          "no": 5,
+          "q": 150
+        },
+        {
+          "key": "state_core:FIFRA, Label Law & Recordkeeping",
+          "exam": "state_core",
+          "name": "FIFRA, Label Law & Recordkeeping",
+          "short": "FIFRA, Label Law & Recordkeeping",
+          "no": 1,
+          "q": 175
+        },
+        {
+          "key": "state_core:PPE, Signal Words & Applicator Safety",
+          "exam": "state_core",
+          "name": "PPE, Signal Words & Applicator Safety",
+          "short": "PPE, Signal Words & Applicator Safety",
+          "no": 2,
+          "q": 175
+        },
+        {
+          "key": "state_core:General Structural Pests",
+          "exam": "state_core",
+          "name": "General Structural Pests",
+          "short": "General Structural Pests",
+          "no": 3,
+          "q": 175
+        },
+        {
+          "key": "state_core:Equipment, Calibration & Application",
+          "exam": "state_core",
+          "name": "Equipment, Calibration & Application",
+          "short": "Equipment, Calibration & Application",
+          "no": 4,
+          "q": 175
+        },
+        {
+          "key": "termite_fum:Termite Biology, Ecology & WDO Inspection",
+          "exam": "termite_fum",
+          "name": "Termite Biology, Ecology & WDO Inspection",
+          "short": "Termite Biology, Ecology & WDO Inspection",
+          "no": 1,
+          "q": 175
+        },
+        {
+          "key": "termite_fum:Soil Treatments, Trenching & Termiticides",
+          "exam": "termite_fum",
+          "name": "Soil Treatments, Trenching & Termiticides",
+          "short": "Soil Treatments, Trenching & Termiticides",
+          "no": 2,
+          "q": 175
+        },
+        {
+          "key": "termite_fum:Bait Systems, Wood Treatments & Localized Options",
+          "exam": "termite_fum",
+          "name": "Bait Systems, Wood Treatments & Localized Options",
+          "short": "Bait Systems, Wood Treatments & Localized Options",
+          "no": 3,
+          "q": 175
+        },
+        {
+          "key": "termite_fum:Structural Fumigation, Aeration & Clearance",
+          "exam": "termite_fum",
+          "name": "Structural Fumigation, Aeration & Clearance",
+          "short": "Structural Fumigation, Aeration & Clearance",
+          "no": 4,
+          "q": 175
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 2150,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 538,
+        "2": 538,
+        "3": 537,
+        "4": 537
+      },
+      "file": "packs/uspesttermitepro_pack.json.gz",
+      "bytes": 605366,
+      "sha256": "152a0439a178d8a180aaaa04bb733583f6e61c622c4e64fd3b1a66529d7050e8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T09:17:52+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming16_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-pest-termite-pro-pack.json",
+        "sha256": "152a0439a178d8a180aaaa04bb733583f6e61c622c4e64fd3b1a66529d7050e8",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SUBJECT_KEY",
+          "N_SUBJECT_SHORT_TYPE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5349564,
+      "sha256Gz": "c6efecb10e5ae8b1647c1817874a3a4643ca878151d27b2ee9e5e7cf7a7fb508"
+    },
+    {
+      "appSlug": "ussolarenergypro",
+      "appId": "ussolarenergypro",
+      "packageId": "com.workinvision.ussolarenergypro",
+      "title": "US Solar, Storage & Energy Pro",
+      "subtitle": "NABCEP PVIP · PVDS · ESIP · AEE CEM · BPI 건물 에너지 분석",
+      "tagline": "태양광·저장·건물 에너지 3개 자격 · 15개 영역 · 14개 시험지 · 실무 랩 20종",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "nabcep_pv",
+          "name": "NABCEP PV Installation & Design (PVIP · PVDS)",
+          "short": "PVIP",
+          "org": "North American Board of Certified Energy Practitioners (NABCEP)",
+          "subjectCount": 6,
+          "minutes": 240,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "esip",
+          "name": "NABCEP Energy Storage (ESIP) & Microgrids",
+          "short": "ESIP",
+          "org": "North American Board of Certified Energy Practitioners (NABCEP)",
+          "subjectCount": 4,
+          "minutes": 240,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "energy",
+          "name": "AEE CEM · BPI Building Energy Analyst",
+          "short": "CEM",
+          "org": "Association of Energy Engineers (AEE) and Building Performance Institute (BPI)",
+          "subjectCount": 5,
+          "minutes": 240,
+          "pass": {
+            "percent": 70
+          }
+        }
+      ],
+      "examNames": [
+        "NABCEP PV Installation & Design (PVIP · PVDS)",
+        "NABCEP Energy Storage (ESIP) & Microgrids",
+        "AEE CEM · BPI Building Energy Analyst"
+      ],
+      "subjects": [
+        {
+          "key": "nabcep_pv:Solar Resource, Site Assessment & Shading",
+          "exam": "nabcep_pv",
+          "name": "Solar Resource, Site Assessment & Shading",
+          "short": "Solar resource & shading",
+          "no": 1,
+          "q": 159
+        },
+        {
+          "key": "nabcep_pv:Modules, IV Curves & Array Sizing",
+          "exam": "nabcep_pv",
+          "name": "Modules, IV Curves & Array Sizing",
+          "short": "Modules & array",
+          "no": 2,
+          "q": 154
+        },
+        {
+          "key": "nabcep_pv:Inverters, String Sizing & Temperature Correction",
+          "exam": "nabcep_pv",
+          "name": "Inverters, String Sizing & Temperature Correction",
+          "short": "Inverters & string sizing",
+          "no": 3,
+          "q": 145
+        },
+        {
+          "key": "nabcep_pv:NEC 690/705 Wiring, Grounding & Rapid Shutdown",
+          "exam": "nabcep_pv",
+          "name": "NEC 690/705 Wiring, Grounding & Rapid Shutdown",
+          "short": "Code & wiring",
+          "no": 4,
+          "q": 145
+        },
+        {
+          "key": "nabcep_pv:Racking, Structural Loads & Installation Safety",
+          "exam": "nabcep_pv",
+          "name": "Racking, Structural Loads & Installation Safety",
+          "short": "Racking & safety",
+          "no": 5,
+          "q": 150
+        },
+        {
+          "key": "nabcep_pv:Commissioning, Monitoring & O&M",
+          "exam": "nabcep_pv",
+          "name": "Commissioning, Monitoring & O&M",
+          "short": "Commission & O&M",
+          "no": 6,
+          "q": 150
+        },
+        {
+          "key": "esip:Battery Chemistry, Cells & BMS",
+          "exam": "esip",
+          "name": "Battery Chemistry, Cells & BMS",
+          "short": "Cells & BMS",
+          "no": 1,
+          "q": 154
+        },
+        {
+          "key": "esip:NEC 706, ESS Installation & Fire Safety",
+          "exam": "esip",
+          "name": "NEC 706, ESS Installation & Fire Safety",
+          "short": "Code & fire safety",
+          "no": 2,
+          "q": 145
+        },
+        {
+          "key": "esip:Hybrid & AC/DC Coupling, Backup Sizing & Surge",
+          "exam": "esip",
+          "name": "Hybrid & AC/DC Coupling, Backup Sizing & Surge",
+          "short": "Coupling & backup",
+          "no": 3,
+          "q": 151
+        },
+        {
+          "key": "esip:Microgrids, Controls & Grid Interaction",
+          "exam": "esip",
+          "name": "Microgrids, Controls & Grid Interaction",
+          "short": "Microgrid & grid",
+          "no": 4,
+          "q": 150
+        },
+        {
+          "key": "energy:Energy Auditing, Baselines & Metering",
+          "exam": "energy",
+          "name": "Energy Auditing, Baselines & Metering",
+          "short": "Audit & baseline",
+          "no": 1,
+          "q": 150
+        },
+        {
+          "key": "energy:Building Envelope, Air Sealing & Thermal Analysis",
+          "exam": "energy",
+          "name": "Building Envelope, Air Sealing & Thermal Analysis",
+          "short": "Envelope & thermal",
+          "no": 2,
+          "q": 150
+        },
+        {
+          "key": "energy:HVAC, Lighting, Motors & Controls",
+          "exam": "energy",
+          "name": "HVAC, Lighting, Motors & Controls",
+          "short": "Systems & controls",
+          "no": 3,
+          "q": 154
+        },
+        {
+          "key": "energy:Power Factor, Demand & Utility Rate Analysis",
+          "exam": "energy",
+          "name": "Power Factor, Demand & Utility Rate Analysis",
+          "short": "Rates & power factor",
+          "no": 4,
+          "q": 154
+        },
+        {
+          "key": "energy:Measurement & Verification, ROI & Life-Cycle Cost",
+          "exam": "energy",
+          "name": "Measurement & Verification, ROI & Life-Cycle Cost",
+          "short": "M&V & economics",
+          "no": 5,
+          "q": 154
+        }
+      ],
+      "subjectCount": 15,
+      "questionCount": 2265,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2026
+      ],
+      "roundCount": 15,
+      "answerDistribution": {
+        "1": 574,
+        "2": 571,
+        "3": 561,
+        "4": 559
+      },
+      "file": "packs/ussolarenergypro_pack.json.gz",
+      "bytes": 504414,
+      "sha256": "51dd3019e4eefd5ee37e73893e7f904ac949d270428635afb1541ebe24bcde02",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T07:38:54+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming15_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-solar-energy-pro-pack.json",
+        "sha256": "51dd3019e4eefd5ee37e73893e7f904ac949d270428635afb1541ebe24bcde02",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_PER_SUBJECT",
+          "N_SUBJECT_KEY",
+          "N_SUBJECT_SHORT_TYPE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6818085,
+      "sha256Gz": "63e3442a1a28dceef091be97b517de497f445023b7ec8baf7cf234008c6c5a3c"
+    },
+    {
+      "appSlug": "usstationaryboilerpro",
+      "appId": "usstationaryboilerpro",
+      "packageId": "com.workinvision.usstationaryboilerpro",
+      "title": "US Stationary Engineer, Boiler & Steam Plant Ops Pro",
+      "subtitle": "NIULPE / ASOPE · ASME Code · Water, Turbine & Chiller",
+      "tagline": "동력기사·ASME 규정·증기 플랜트 3개 트랙 · 12개 영역 · 2,160문항 · 실무 랩 18종",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "niulpe",
+          "name": "NIULPE / ASOPE Stationary Engineer — Low & High Pressure",
+          "short": "NIULPE / ASOPE",
+          "org": "NIULPE / ASOPE Stationary Engineer",
+          "subjectCount": 4,
+          "minutes": 210,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "asme",
+          "name": "ASME Boiler & Pressure Vessel Code — Sections I, IV, VI, VII and VIII",
+          "short": "ASME Code",
+          "org": "ASME Boiler & Pressure Vessel Code",
+          "subjectCount": 4,
+          "minutes": 180,
+          "pass": {
+            "percent": 70
+          }
+        },
+        {
+          "key": "plant",
+          "name": "Boiler Water Chemistry, Turbines & Chiller Plant — Operations",
+          "short": "Water, Turbine & Chiller",
+          "org": "Boiler Water Chemistry, Turbines & Chiller Plant",
+          "subjectCount": 4,
+          "minutes": 180,
+          "pass": {
+            "percent": 70
+          }
+        }
+      ],
+      "examNames": [
+        "NIULPE / ASOPE Stationary Engineer — Low & High Pressure",
+        "ASME Boiler & Pressure Vessel Code — Sections I, IV, VI, VII and VIII",
+        "Boiler Water Chemistry, Turbines & Chiller Plant — Operations"
+      ],
+      "subjects": [
+        {
+          "key": "niulpe:Boiler Startup, Shutdown & Operating Control",
+          "exam": "niulpe",
+          "name": "Boiler Startup, Shutdown & Operating Control",
+          "short": "Boiler Startup, Shutdown & Operating Control",
+          "no": 1,
+          "q": 200
+        },
+        {
+          "key": "niulpe:Blowdown, Water Level & Safety Devices",
+          "exam": "niulpe",
+          "name": "Blowdown, Water Level & Safety Devices",
+          "short": "Blowdown, Water Level & Safety Devices",
+          "no": 2,
+          "q": 200
+        },
+        {
+          "key": "niulpe:Combustion, Fuels & Burner Management",
+          "exam": "niulpe",
+          "name": "Combustion, Fuels & Burner Management",
+          "short": "Combustion, Fuels & Burner Management",
+          "no": 3,
+          "q": 200
+        },
+        {
+          "key": "niulpe:Steam Distribution, Traps, Condensate & Deaerator",
+          "exam": "niulpe",
+          "name": "Steam Distribution, Traps, Condensate & Deaerator",
+          "short": "Steam Distribution, Traps, Condensate & Deaerator",
+          "no": 4,
+          "q": 200
+        },
+        {
+          "key": "asme:ASME Section I — Power Boilers",
+          "exam": "asme",
+          "name": "ASME Section I — Power Boilers",
+          "short": "ASME Section I — Power Boilers",
+          "no": 1,
+          "q": 175
+        },
+        {
+          "key": "asme:ASME Section IV — Heating Boilers",
+          "exam": "asme",
+          "name": "ASME Section IV — Heating Boilers",
+          "short": "ASME Section IV — Heating Boilers",
+          "no": 2,
+          "q": 175
+        },
+        {
+          "key": "asme:Sections VI & VII — Care, Operation and Repairs",
+          "exam": "asme",
+          "name": "Sections VI & VII — Care, Operation and Repairs",
+          "short": "Sections VI & VII — Care, Operation and Repairs",
+          "no": 3,
+          "q": 175
+        },
+        {
+          "key": "asme:Section VIII & NBIC — Vessels, Repairs and Stamps",
+          "exam": "asme",
+          "name": "Section VIII & NBIC — Vessels, Repairs and Stamps",
+          "short": "Section VIII & NBIC — Vessels, Repairs and Stamps",
+          "no": 4,
+          "q": 175
+        },
+        {
+          "key": "plant:Boiler Water Chemistry & Treatment",
+          "exam": "plant",
+          "name": "Boiler Water Chemistry & Treatment",
+          "short": "Boiler Water Chemistry & Treatment",
+          "no": 1,
+          "q": 165
+        },
+        {
+          "key": "plant:Steam Turbines & Governing",
+          "exam": "plant",
+          "name": "Steam Turbines & Governing",
+          "short": "Steam Turbines & Governing",
+          "no": 2,
+          "q": 165
+        },
+        {
+          "key": "plant:Chillers, Cooling Towers & Refrigeration",
+          "exam": "plant",
+          "name": "Chillers, Cooling Towers & Refrigeration",
+          "short": "Chillers, Cooling Towers & Refrigeration",
+          "no": 3,
+          "q": 165
+        },
+        {
+          "key": "plant:Plant Maths, Pumps & Instrumentation",
+          "exam": "plant",
+          "name": "Plant Maths, Pumps & Instrumentation",
+          "short": "Plant Maths, Pumps & Instrumentation",
+          "no": 4,
+          "q": 165
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/usstationaryboilerpro_pack.json.gz",
+      "bytes": 1494836,
+      "sha256": "a171fb4bb597a3f4604553ed6cc92dc2330799ee86c5fa46cdf1d2d732dbf987",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T13:21:17+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming18_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-stationary-boiler-pro-pack.json",
+        "sha256": "a171fb4bb597a3f4604553ed6cc92dc2330799ee86c5fa46cdf1d2d732dbf987",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SUBJECT_KEY",
+          "N_SUBJECT_SHORT_TYPE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 11832867,
+      "sha256Gz": "969ed9e7fab4823f3421fb57fd3aee56ddbcb3aa0491e682341bcd6b38968f19"
+    },
+    {
+      "appSlug": "dbtpro",
+      "appId": "dbtpro",
+      "packageId": "com.workinvision.dbtpro",
+      "title": "dbt Analytics Engineering 2026",
+      "subtitle": "2,125 questions · 65-question 120-minute mock papers · 42 SQL/Jinja/YAML code labs",
+      "tagline": "dbt Analytics Engineering Certification across the eight exam areas, with incremental strategy, testing, deployment, mesh and semantic layer drills",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "certification",
+          "name": "Professional Certification",
+          "short": null,
+          "org": null,
+          "subjectCount": 8,
+          "minutes": 120,
+          "pass": 43
+        }
+      ],
+      "examNames": [
+        "Professional Certification"
+      ],
+      "subjects": [
+        {
+          "key": "certification:Developing dbt Models",
+          "exam": "certification",
+          "name": "Developing dbt Models",
+          "short": "Models",
+          "no": 1,
+          "q": 270
+        },
+        {
+          "key": "certification:Debugging Data Modeling Errors",
+          "exam": "certification",
+          "name": "Debugging Data Modeling Errors",
+          "short": "Debugging",
+          "no": 2,
+          "q": 265
+        },
+        {
+          "key": "certification:Monitoring Pipelines and Tests",
+          "exam": "certification",
+          "name": "Monitoring Pipelines and Tests",
+          "short": "Monitoring",
+          "no": 3,
+          "q": 265
+        },
+        {
+          "key": "certification:Implementing Tests and Documentation",
+          "exam": "certification",
+          "name": "Implementing Tests and Documentation",
+          "short": "Testing & docs",
+          "no": 4,
+          "q": 265
+        },
+        {
+          "key": "certification:Deploying dbt Jobs",
+          "exam": "certification",
+          "name": "Deploying dbt Jobs",
+          "short": "Deployment",
+          "no": 5,
+          "q": 265
+        },
+        {
+          "key": "certification:Documentation and Exposures",
+          "exam": "certification",
+          "name": "Documentation and Exposures",
+          "short": "Docs & exposures",
+          "no": 6,
+          "q": 265
+        },
+        {
+          "key": "certification:Governance, Semantic Layer and Mesh",
+          "exam": "certification",
+          "name": "Governance, Semantic Layer and Mesh",
+          "short": "Governance",
+          "no": 7,
+          "q": 265
+        },
+        {
+          "key": "certification:Git and the dbt Command Line",
+          "exam": "certification",
+          "name": "Git and the dbt Command Line",
+          "short": "Git & CLI",
+          "no": 8,
+          "q": 265
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2125,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 537,
+        "2": 530,
+        "3": 529,
+        "4": 529
+      },
+      "file": "packs/dbtpro_pack.json.gz",
+      "bytes": 271583,
+      "sha256": "9edc40139e666dd2a1a1dc3e4cb92bfd7e3f609d6ac9199efa15a051a3bddf4f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T14:29:01+09:00",
+      "source": {
+        "folder": "local:downloads/incoming20_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-dbt-analytics-2026-pack.json",
+        "sha256": "9edc40139e666dd2a1a1dc3e4cb92bfd7e3f609d6ac9199efa15a051a3bddf4f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4587159,
+      "sha256Gz": "ad23ea3884b3b5e090231a96da6f2dc79f4eb09c72c162e59d12e9e8647abbda"
+    },
+    {
+      "appSlug": "global-cissp-cism-2026",
+      "appId": "global-cissp-cism-2026",
+      "packageId": "kr.workinvision.global-cissp-cism-2026",
+      "title": "국제 CISSP·CISM 정보보안",
+      "subtitle": null,
+      "tagline": null,
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "global-cissp-cism-2026",
+          "name": "국제 CISSP·CISM 정보보안",
+          "short": null,
+          "org": null,
+          "subjectCount": 72,
+          "minutes": null,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "국제 CISSP·CISM 정보보안"
+      ],
+      "subjects": [
+        {
+          "key": "global-cissp-cism-2026:Access control models and authorization logic",
+          "exam": "global-cissp-cism-2026",
+          "name": "Access control models and authorization logic",
+          "short": "Access control models and authorization logic",
+          "no": 1,
+          "q": 22
+        },
+        {
+          "key": "global-cissp-cism-2026:Acquisition, open-source and supply chain security",
+          "exam": "global-cissp-cism-2026",
+          "name": "Acquisition, open-source and supply chain security",
+          "short": "Acquisition, open-source and supply chain security",
+          "no": 2,
+          "q": 20
+        },
+        {
+          "key": "global-cissp-cism-2026:Application vulnerabilities and OWASP risks",
+          "exam": "global-cissp-cism-2026",
+          "name": "Application vulnerabilities and OWASP risks",
+          "short": "Application vulnerabilities and OWASP risks",
+          "no": 3,
+          "q": 27
+        },
+        {
+          "key": "global-cissp-cism-2026:Assessment strategy, audit and control testing",
+          "exam": "global-cissp-cism-2026",
+          "name": "Assessment strategy, audit and control testing",
+          "short": "Assessment strategy, audit and control testing",
+          "no": 4,
+          "q": 47
+        },
+        {
+          "key": "global-cissp-cism-2026:Asset identification, ownership and classification",
+          "exam": "global-cissp-cism-2026",
+          "name": "Asset identification, ownership and classification",
+          "short": "Asset identification, ownership and classification",
+          "no": 5,
+          "q": 22
+        },
+        {
+          "key": "global-cissp-cism-2026:Asset retention, media and secure disposal",
+          "exam": "global-cissp-cism-2026",
+          "name": "Asset retention, media and secure disposal",
+          "short": "Asset retention, media and secure disposal",
+          "no": 6,
+          "q": 24
+        },
+        {
+          "key": "global-cissp-cism-2026:Authentication factors, MFA and biometrics",
+          "exam": "global-cissp-cism-2026",
+          "name": "Authentication factors, MFA and biometrics",
+          "short": "Authentication factors, MFA and biometrics",
+          "no": 7,
+          "q": 64
+        },
+        {
+          "key": "global-cissp-cism-2026:Awareness, training and security culture",
+          "exam": "global-cissp-cism-2026",
+          "name": "Awareness, training and security culture",
+          "short": "Awareness, training and security culture",
+          "no": 8,
+          "q": 48
+        },
+        {
+          "key": "global-cissp-cism-2026:Backup, disaster recovery and continuity operations",
+          "exam": "global-cissp-cism-2026",
+          "name": "Backup, disaster recovery and continuity operations",
+          "short": "Backup, disaster recovery and continuity operations",
+          "no": 9,
+          "q": 74
+        },
+        {
+          "key": "global-cissp-cism-2026:Business continuity and disaster recovery linkage",
+          "exam": "global-cissp-cism-2026",
+          "name": "Business continuity and disaster recovery linkage",
+          "short": "Business continuity and disaster recovery linkage",
+          "no": 10,
+          "q": 10
+        },
+        {
+          "key": "global-cissp-cism-2026:Business continuity, personnel security and awareness",
+          "exam": "global-cissp-cism-2026",
+          "name": "Business continuity, personnel security and awareness",
+          "short": "Business continuity, personnel security and awareness",
+          "no": 11,
+          "q": 34
+        },
+        {
+          "key": "global-cissp-cism-2026:Change, patch and release management",
+          "exam": "global-cissp-cism-2026",
+          "name": "Change, patch and release management",
+          "short": "Change, patch and release management",
+          "no": 12,
+          "q": 20
+        },
+        {
+          "key": "global-cissp-cism-2026:Cloud networking, SDN and traffic encapsulation",
+          "exam": "global-cissp-cism-2026",
+          "name": "Cloud networking, SDN and traffic encapsulation",
+          "short": "Cloud networking, SDN and traffic encapsulation",
+          "no": 13,
+          "q": 17
+        },
+        {
+          "key": "global-cissp-cism-2026:Compliance, assurance and audit relationship",
+          "exam": "global-cissp-cism-2026",
+          "name": "Compliance, assurance and audit relationship",
+          "short": "Compliance, assurance and audit relationship",
+          "no": 14,
+          "q": 10
+        },
+        {
+          "key": "global-cissp-cism-2026:Containment, eradication and recovery",
+          "exam": "global-cissp-cism-2026",
+          "name": "Containment, eradication and recovery",
+          "short": "Containment, eradication and recovery",
+          "no": 15,
+          "q": 23
+        },
+        {
+          "key": "global-cissp-cism-2026:Control cost-benefit and risk awareness",
+          "exam": "global-cissp-cism-2026",
+          "name": "Control cost-benefit and risk awareness",
+          "short": "Control cost-benefit and risk awareness",
+          "no": 16,
+          "q": 15
+        },
+        {
+          "key": "global-cissp-cism-2026:Control frameworks, standards and metrics of control",
+          "exam": "global-cissp-cism-2026",
+          "name": "Control frameworks, standards and metrics of control",
+          "short": "Control frameworks, standards and metrics of control",
+          "no": 17,
+          "q": 31
+        },
+        {
+          "key": "global-cissp-cism-2026:Crisis communication, legal and regulatory notification",
+          "exam": "global-cissp-cism-2026",
+          "name": "Crisis communication, legal and regulatory notification",
+          "short": "Crisis communication, legal and regulatory notification",
+          "no": 18,
+          "q": 33
+        },
+        {
+          "key": "global-cissp-cism-2026:Cryptographic foundations and symmetric ciphers",
+          "exam": "global-cissp-cism-2026",
+          "name": "Cryptographic foundations and symmetric ciphers",
+          "short": "Cryptographic foundations and symmetric ciphers",
+          "no": 19,
+          "q": 47
+        },
+        {
+          "key": "global-cissp-cism-2026:Data classification, lifecycle and handling",
+          "exam": "global-cissp-cism-2026",
+          "name": "Data classification, lifecycle and handling",
+          "short": "Data classification, lifecycle and handling",
+          "no": 20,
+          "q": 30
+        },
+        {
+          "key": "global-cissp-cism-2026:Data governance roles, masking and DLP",
+          "exam": "global-cissp-cism-2026",
+          "name": "Data governance roles, masking and DLP",
+          "short": "Data governance roles, masking and DLP",
+          "no": 21,
+          "q": 20
+        },
+        {
+          "key": "global-cissp-cism-2026:Data security controls at rest, in motion and in use",
+          "exam": "global-cissp-cism-2026",
+          "name": "Data security controls at rest, in motion and in use",
+          "short": "Data security controls at rest, in motion and in use",
+          "no": 22,
+          "q": 32
+        },
+        {
+          "key": "global-cissp-cism-2026:Detection, triage, classification and escalation",
+          "exam": "global-cissp-cism-2026",
+          "name": "Detection, triage, classification and escalation",
+          "short": "Detection, triage, classification and escalation",
+          "no": 23,
+          "q": 62
+        },
+        {
+          "key": "global-cissp-cism-2026:Governance framework, board and executive accountability",
+          "exam": "global-cissp-cism-2026",
+          "name": "Governance framework, board and executive accountability",
+          "short": "Governance framework, board and executive accountability",
+          "no": 24,
+          "q": 10
+        },
+        {
+          "key": "global-cissp-cism-2026:Hashing, digital signatures and PKI",
+          "exam": "global-cissp-cism-2026",
+          "name": "Hashing, digital signatures and PKI",
+          "short": "Hashing, digital signatures and PKI",
+          "no": 25,
+          "q": 30
+        },
+        {
+          "key": "global-cissp-cism-2026:IAM monitoring, assurance and reviews",
+          "exam": "global-cissp-cism-2026",
+          "name": "IAM monitoring, assurance and reviews",
+          "short": "IAM monitoring, assurance and reviews",
+          "no": 26,
+          "q": 23
+        },
+        {
+          "key": "global-cissp-cism-2026:Identification, authentication and authorization",
+          "exam": "global-cissp-cism-2026",
+          "name": "Identification, authentication and authorization",
+          "short": "Identification, authentication and authorization",
+          "no": 27,
+          "q": 10
+        },
+        {
+          "key": "global-cissp-cism-2026:Identity lifecycle, federation and single sign-on",
+          "exam": "global-cissp-cism-2026",
+          "name": "Identity lifecycle, federation and single sign-on",
+          "short": "Identity lifecycle, federation and single sign-on",
+          "no": 28,
+          "q": 31
+        },
+        {
+          "key": "global-cissp-cism-2026:Incident response and digital forensics",
+          "exam": "global-cissp-cism-2026",
+          "name": "Incident response and digital forensics",
+          "short": "Incident response and digital forensics",
+          "no": 29,
+          "q": 46
+        },
+        {
+          "key": "global-cissp-cism-2026:Incident response plan, team and playbooks",
+          "exam": "global-cissp-cism-2026",
+          "name": "Incident response plan, team and playbooks",
+          "short": "Incident response plan, team and playbooks",
+          "no": 30,
+          "q": 28
+        },
+        {
+          "key": "global-cissp-cism-2026:Key management and cryptographic attacks",
+          "exam": "global-cissp-cism-2026",
+          "name": "Key management and cryptographic attacks",
+          "short": "Key management and cryptographic attacks",
+          "no": 31,
+          "q": 25
+        },
+        {
+          "key": "global-cissp-cism-2026:Legal, regulatory and contractual requirements",
+          "exam": "global-cissp-cism-2026",
+          "name": "Legal, regulatory and contractual requirements",
+          "short": "Legal, regulatory and contractual requirements",
+          "no": 32,
+          "q": 15
+        },
+        {
+          "key": "global-cissp-cism-2026:Logging, monitoring and security metrics",
+          "exam": "global-cissp-cism-2026",
+          "name": "Logging, monitoring and security metrics",
+          "short": "Logging, monitoring and security metrics",
+          "no": 33,
+          "q": 27
+        },
+        {
+          "key": "global-cissp-cism-2026:Monitoring, malware response and automation",
+          "exam": "global-cissp-cism-2026",
+          "name": "Monitoring, malware response and automation",
+          "short": "Monitoring, malware response and automation",
+          "no": 34,
+          "q": 20
+        },
+        {
+          "key": "global-cissp-cism-2026:Network attacks, monitoring and segmentation",
+          "exam": "global-cissp-cism-2026",
+          "name": "Network attacks, monitoring and segmentation",
+          "short": "Network attacks, monitoring and segmentation",
+          "no": 35,
+          "q": 47
+        },
+        {
+          "key": "global-cissp-cism-2026:Network devices, firewalls and network access control",
+          "exam": "global-cissp-cism-2026",
+          "name": "Network devices, firewalls and network access control",
+          "short": "Network devices, firewalls and network access control",
+          "no": 36,
+          "q": 24
+        },
+        {
+          "key": "global-cissp-cism-2026:Network models, addressing and transmission media",
+          "exam": "global-cissp-cism-2026",
+          "name": "Network models, addressing and transmission media",
+          "short": "Network models, addressing and transmission media",
+          "no": 37,
+          "q": 39
+        },
+        {
+          "key": "global-cissp-cism-2026:Operations foundations, configuration and asset management",
+          "exam": "global-cissp-cism-2026",
+          "name": "Operations foundations, configuration and asset management",
+          "short": "Operations foundations, configuration and asset management",
+          "no": 38,
+          "q": 10
+        },
+        {
+          "key": "global-cissp-cism-2026:Organizational structures, roles and RACI",
+          "exam": "global-cissp-cism-2026",
+          "name": "Organizational structures, roles and RACI",
+          "short": "Organizational structures, roles and RACI",
+          "no": 39,
+          "q": 20
+        },
+        {
+          "key": "global-cissp-cism-2026:Penetration testing and red team operations",
+          "exam": "global-cissp-cism-2026",
+          "name": "Penetration testing and red team operations",
+          "short": "Penetration testing and red team operations",
+          "no": 40,
+          "q": 17
+        },
+        {
+          "key": "global-cissp-cism-2026:Performance measurement, metrics and maturity",
+          "exam": "global-cissp-cism-2026",
+          "name": "Performance measurement, metrics and maturity",
+          "short": "Performance measurement, metrics and maturity",
+          "no": 41,
+          "q": 50
+        },
+        {
+          "key": "global-cissp-cism-2026:Physical, environmental and embedded security",
+          "exam": "global-cissp-cism-2026",
+          "name": "Physical, environmental and embedded security",
+          "short": "Physical, environmental and embedded security",
+          "no": 42,
+          "q": 32
+        },
+        {
+          "key": "global-cissp-cism-2026:Physical, environmental and personnel operations",
+          "exam": "global-cissp-cism-2026",
+          "name": "Physical, environmental and personnel operations",
+          "short": "Physical, environmental and personnel operations",
+          "no": 43,
+          "q": 16
+        },
+        {
+          "key": "global-cissp-cism-2026:Policy, standards, procedures and guidelines",
+          "exam": "global-cissp-cism-2026",
+          "name": "Policy, standards, procedures and guidelines",
+          "short": "Policy, standards, procedures and guidelines",
+          "no": 44,
+          "q": 32
+        },
+        {
+          "key": "global-cissp-cism-2026:Post-incident review, evidence and lessons learned",
+          "exam": "global-cissp-cism-2026",
+          "name": "Post-incident review, evidence and lessons learned",
+          "short": "Post-incident review, evidence and lessons learned",
+          "no": 45,
+          "q": 38
+        },
+        {
+          "key": "global-cissp-cism-2026:Privacy, PII and data protection",
+          "exam": "global-cissp-cism-2026",
+          "name": "Privacy, PII and data protection",
+          "short": "Privacy, PII and data protection",
+          "no": 46,
+          "q": 14
+        },
+        {
+          "key": "global-cissp-cism-2026:Privileged access and account management",
+          "exam": "global-cissp-cism-2026",
+          "name": "Privileged access and account management",
+          "short": "Privileged access and account management",
+          "no": 47,
+          "q": 34
+        },
+        {
+          "key": "global-cissp-cism-2026:Program strategy, roadmap and business case",
+          "exam": "global-cissp-cism-2026",
+          "name": "Program strategy, roadmap and business case",
+          "short": "Program strategy, roadmap and business case",
+          "no": 48,
+          "q": 30
+        },
+        {
+          "key": "global-cissp-cism-2026:Protocols, services and secure channels",
+          "exam": "global-cissp-cism-2026",
+          "name": "Protocols, services and secure channels",
+          "short": "Protocols, services and secure channels",
+          "no": 49,
+          "q": 35
+        },
+        {
+          "key": "global-cissp-cism-2026:Remote access, VPN and wireless security",
+          "exam": "global-cissp-cism-2026",
+          "name": "Remote access, VPN and wireless security",
+          "short": "Remote access, VPN and wireless security",
+          "no": 50,
+          "q": 20
+        },
+        {
+          "key": "global-cissp-cism-2026:Reporting, remediation tracking and improvement",
+          "exam": "global-cissp-cism-2026",
+          "name": "Reporting, remediation tracking and improvement",
+          "short": "Reporting, remediation tracking and improvement",
+          "no": 51,
+          "q": 25
+        },
+        {
+          "key": "global-cissp-cism-2026:Resources, budget, staffing and vendor management",
+          "exam": "global-cissp-cism-2026",
+          "name": "Resources, budget, staffing and vendor management",
+          "short": "Resources, budget, staffing and vendor management",
+          "no": 52,
+          "q": 41
+        },
+        {
+          "key": "global-cissp-cism-2026:Risk analysis and evaluation methods",
+          "exam": "global-cissp-cism-2026",
+          "name": "Risk analysis and evaluation methods",
+          "short": "Risk analysis and evaluation methods",
+          "no": 53,
+          "q": 23
+        },
+        {
+          "key": "global-cissp-cism-2026:Risk analysis, treatment and monitoring",
+          "exam": "global-cissp-cism-2026",
+          "name": "Risk analysis, treatment and monitoring",
+          "short": "Risk analysis, treatment and monitoring",
+          "no": 54,
+          "q": 114
+        },
+        {
+          "key": "global-cissp-cism-2026:Risk appetite, tolerance and governance reporting",
+          "exam": "global-cissp-cism-2026",
+          "name": "Risk appetite, tolerance and governance reporting",
+          "short": "Risk appetite, tolerance and governance reporting",
+          "no": 55,
+          "q": 20
+        },
+        {
+          "key": "global-cissp-cism-2026:Risk identification, classification and context",
+          "exam": "global-cissp-cism-2026",
+          "name": "Risk identification, classification and context",
+          "short": "Risk identification, classification and context",
+          "no": 56,
+          "q": 15
+        },
+        {
+          "key": "global-cissp-cism-2026:Risk register, monitoring and reporting",
+          "exam": "global-cissp-cism-2026",
+          "name": "Risk register, monitoring and reporting",
+          "short": "Risk register, monitoring and reporting",
+          "no": 57,
+          "q": 15
+        },
+        {
+          "key": "global-cissp-cism-2026:Risk treatment, acceptance and residual risk",
+          "exam": "global-cissp-cism-2026",
+          "name": "Risk treatment, acceptance and residual risk",
+          "short": "Risk treatment, acceptance and residual risk",
+          "no": 58,
+          "q": 32
+        },
+        {
+          "key": "global-cissp-cism-2026:Sampling, evidence and test design",
+          "exam": "global-cissp-cism-2026",
+          "name": "Sampling, evidence and test design",
+          "short": "Sampling, evidence and test design",
+          "no": 59,
+          "q": 17
+        },
+        {
+          "key": "global-cissp-cism-2026:Secure design, threat modelling and design review",
+          "exam": "global-cissp-cism-2026",
+          "name": "Secure design, threat modelling and design review",
+          "short": "Secure design, threat modelling and design review",
+          "no": 60,
+          "q": 15
+        },
+        {
+          "key": "global-cissp-cism-2026:Secure development lifecycle and DevSecOps",
+          "exam": "global-cissp-cism-2026",
+          "name": "Secure development lifecycle and DevSecOps",
+          "short": "Secure development lifecycle and DevSecOps",
+          "no": 61,
+          "q": 35
+        },
+        {
+          "key": "global-cissp-cism-2026:Security architecture and design principles",
+          "exam": "global-cissp-cism-2026",
+          "name": "Security architecture and design principles",
+          "short": "Security architecture and design principles",
+          "no": 62,
+          "q": 24
+        },
+        {
+          "key": "global-cissp-cism-2026:Security architecture and technology enablement",
+          "exam": "global-cissp-cism-2026",
+          "name": "Security architecture and technology enablement",
+          "short": "Security architecture and technology enablement",
+          "no": 63,
+          "q": 15
+        },
+        {
+          "key": "global-cissp-cism-2026:Security concepts, ISC2 ethics and control types",
+          "exam": "global-cissp-cism-2026",
+          "name": "Security concepts, ISC2 ethics and control types",
+          "short": "Security concepts, ISC2 ethics and control types",
+          "no": 64,
+          "q": 47
+        },
+        {
+          "key": "global-cissp-cism-2026:Security governance, policy and frameworks",
+          "exam": "global-cissp-cism-2026",
+          "name": "Security governance, policy and frameworks",
+          "short": "Security governance, policy and frameworks",
+          "no": 65,
+          "q": 23
+        },
+        {
+          "key": "global-cissp-cism-2026:Security models and evaluation criteria",
+          "exam": "global-cissp-cism-2026",
+          "name": "Security models and evaluation criteria",
+          "short": "Security models and evaluation criteria",
+          "no": 66,
+          "q": 37
+        },
+        {
+          "key": "global-cissp-cism-2026:Security testing, code review and SAST/DAST",
+          "exam": "global-cissp-cism-2026",
+          "name": "Security testing, code review and SAST/DAST",
+          "short": "Security testing, code review and SAST/DAST",
+          "no": 67,
+          "q": 41
+        },
+        {
+          "key": "global-cissp-cism-2026:Software security governance and maturity",
+          "exam": "global-cissp-cism-2026",
+          "name": "Software security governance and maturity",
+          "short": "Software security governance and maturity",
+          "no": 68,
+          "q": 15
+        },
+        {
+          "key": "global-cissp-cism-2026:Strategy alignment, value delivery and reporting",
+          "exam": "global-cissp-cism-2026",
+          "name": "Strategy alignment, value delivery and reporting",
+          "short": "Strategy alignment, value delivery and reporting",
+          "no": 69,
+          "q": 20
+        },
+        {
+          "key": "global-cissp-cism-2026:Third-party, vendor and supply chain risk",
+          "exam": "global-cissp-cism-2026",
+          "name": "Third-party, vendor and supply chain risk",
+          "short": "Third-party, vendor and supply chain risk",
+          "no": 70,
+          "q": 33
+        },
+        {
+          "key": "global-cissp-cism-2026:Threat modelling and supply chain risk",
+          "exam": "global-cissp-cism-2026",
+          "name": "Threat modelling and supply chain risk",
+          "short": "Threat modelling and supply chain risk",
+          "no": 71,
+          "q": 19
+        },
+        {
+          "key": "global-cissp-cism-2026:Vulnerability assessment and management",
+          "exam": "global-cissp-cism-2026",
+          "name": "Vulnerability assessment and management",
+          "short": "Vulnerability assessment and management",
+          "no": 72,
+          "q": 25
+        }
+      ],
+      "subjectCount": 72,
+      "questionCount": 2106,
+      "choiceCount": 4,
+      "years": null,
+      "roundCount": null,
+      "answerDistribution": {
+        "1": 527,
+        "2": 527,
+        "3": 526,
+        "4": 526
+      },
+      "file": "packs/global-cissp-cism-2026_pack.json.gz",
+      "bytes": 434999,
+      "sha256": "1d7b9c73b9f21883096816655bb4523351df1262405fb83f37731ebce7b15f40",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-11T05:27:08+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming13_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-cissp-cism-2026-pack.json",
+        "sha256": "1d7b9c73b9f21883096816655bb4523351df1262405fb83f37731ebce7b15f40",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_QUESTION_SUBJECT",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3927591,
+      "sha256Gz": "0c3d953d89e3cec22aa829ea00468c93f7113e2eee64a258af1bd047d5675233"
+    },
+    {
+      "appSlug": "global-cybersec-pro",
+      "appId": "global-cybersec-pro",
+      "packageId": "kr.workinvision.superapp.globalcybersecpro",
+      "title": "글로벌 정보보안(CISSP·CISM)",
+      "subtitle": "일반",
+      "tagline": "TechCert Pro · 2,631문항 통합 팩",
+      "category": "8. 글로벌 IT·보안",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "글로벌 정보보안(CISSP·CISM)",
+          "short": "CISSP",
+          "org": "ISC2",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "글로벌 정보보안(CISSP·CISM)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일반",
+          "exam": "ex1",
+          "name": "일반",
+          "short": "일반",
+          "no": 1,
+          "q": 2631
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 2631,
+      "choiceCount": 4,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 672,
+        "2": 644,
+        "3": 623,
+        "4": 692
+      },
+      "file": "packs/global-cybersec-pro_pack.json.gz",
+      "bytes": 171379,
+      "sha256": "ecbd2f2b958676ede096e3f8d77cffa1b361dfdabff9f81749a973c9b4a179a6",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T00:01:00+09:00",
+      "source": {
+        "folder": "local:consolidation-v1.0",
+        "fileName": "global-cybersec-pro_pack.json"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1656754,
+      "sha256Gz": "3ffe25794663aab689f7efcb5e9f336e4541fc5014aa36476926a483597caa2f"
+    },
+    {
+      "appSlug": "tech-data-lakehouse-2026",
+      "appId": "tech-data-lakehouse-2026",
+      "packageId": "com.workinvision.techdatalakehouse2026",
+      "title": "데이터 레이크하우스 마스터 (Snowflake·Databricks·dbt·Airflow)",
+      "subtitle": "4개 자격·기술 통합 2,100문항",
+      "tagline": "TechCert Pro · Snowflake·Databricks·dbt·Airflow 2,100문항 데이터 엔지니어링 마스터 팩",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "Snowflake SnowPro Core (COF-C02)",
+          "short": "SnowPro Core",
+          "org": "Snowflake",
+          "subjectCount": 9,
+          "minutes": 115,
+          "pass": {
+            "score": 750
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "Databricks Certified Data Engineer (Associate·Professional)",
+          "short": "Databricks DE",
+          "org": "Databricks",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "dbt Analytics Engineering Certification",
+          "short": "dbt Analytics Engineering",
+          "org": "dbt Labs",
+          "subjectCount": 7,
+          "minutes": 120,
+          "pass": {
+            "score": 65
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "Apache Airflow & Spark 분산 데이터 파이프라인",
+          "short": "Airflow·Spark",
+          "org": "Apache Software Foundation",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "Snowflake SnowPro Core (COF-C02)",
+        "Databricks Certified Data Engineer (Associate·Professional)",
+        "dbt Analytics Engineering Certification",
+        "Apache Airflow & Spark 분산 데이터 파이프라인"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:아키텍처",
+          "exam": "ex1",
+          "name": "아키텍처",
+          "short": "아키텍처",
+          "no": 1,
+          "q": 87
+        },
+        {
+          "key": "ex1:보안·RBAC",
+          "exam": "ex1",
+          "name": "보안·RBAC",
+          "short": "보안·RBAC",
+          "no": 2,
+          "q": 87
+        },
+        {
+          "key": "ex1:가상 웨어하우스",
+          "exam": "ex1",
+          "name": "가상 웨어하우스",
+          "short": "가상 웨어하우스",
+          "no": 3,
+          "q": 84
+        },
+        {
+          "key": "ex1:데이터 로딩",
+          "exam": "ex1",
+          "name": "데이터 로딩",
+          "short": "데이터 로딩",
+          "no": 4,
+          "q": 81
+        },
+        {
+          "key": "ex1:스토리지·클러스터링",
+          "exam": "ex1",
+          "name": "스토리지·클러스터링",
+          "short": "스토리지·클러스터링",
+          "no": 5,
+          "q": 72
+        },
+        {
+          "key": "ex1:Time Travel·클로닝",
+          "exam": "ex1",
+          "name": "Time Travel·클로닝",
+          "short": "Time Travel·클로닝",
+          "no": 6,
+          "q": 66
+        },
+        {
+          "key": "ex1:반정형 데이터",
+          "exam": "ex1",
+          "name": "반정형 데이터",
+          "short": "반정형 데이터",
+          "no": 7,
+          "q": 60
+        },
+        {
+          "key": "ex1:성능 최적화",
+          "exam": "ex1",
+          "name": "성능 최적화",
+          "short": "성능 최적화",
+          "no": 8,
+          "q": 35
+        },
+        {
+          "key": "ex1:스트림·태스크·공유",
+          "exam": "ex1",
+          "name": "스트림·태스크·공유",
+          "short": "스트림·태스크·공유",
+          "no": 9,
+          "q": 28
+        },
+        {
+          "key": "ex2:Delta Lake",
+          "exam": "ex2",
+          "name": "Delta Lake",
+          "short": "Delta Lake",
+          "no": 1,
+          "q": 111
+        },
+        {
+          "key": "ex2:레이크하우스·거버넌스",
+          "exam": "ex2",
+          "name": "레이크하우스·거버넌스",
+          "short": "레이크하우스·거버넌스",
+          "no": 2,
+          "q": 102
+        },
+        {
+          "key": "ex2:Structured Streaming",
+          "exam": "ex2",
+          "name": "Structured Streaming",
+          "short": "Structured Streaming",
+          "no": 3,
+          "q": 96
+        },
+        {
+          "key": "ex2:성능·클러스터",
+          "exam": "ex2",
+          "name": "성능·클러스터",
+          "short": "성능·클러스터",
+          "no": 4,
+          "q": 85
+        },
+        {
+          "key": "ex2:Medallion·모델링",
+          "exam": "ex2",
+          "name": "Medallion·모델링",
+          "short": "Medallion·모델링",
+          "no": 5,
+          "q": 78
+        },
+        {
+          "key": "ex2:데이터 수집·DLT",
+          "exam": "ex2",
+          "name": "데이터 수집·DLT",
+          "short": "데이터 수집·DLT",
+          "no": 6,
+          "q": 78
+        },
+        {
+          "key": "ex3:프로젝트·모델",
+          "exam": "ex3",
+          "name": "프로젝트·모델",
+          "short": "프로젝트·모델",
+          "no": 1,
+          "q": 96
+        },
+        {
+          "key": "ex3:테스트·문서·계약",
+          "exam": "ex3",
+          "name": "테스트·문서·계약",
+          "short": "테스트·문서·계약",
+          "no": 2,
+          "q": 90
+        },
+        {
+          "key": "ex3:선택자·DAG",
+          "exam": "ex3",
+          "name": "선택자·DAG",
+          "short": "선택자·DAG",
+          "no": 3,
+          "q": 78
+        },
+        {
+          "key": "ex3:증분 모델",
+          "exam": "ex3",
+          "name": "증분 모델",
+          "short": "증분 모델",
+          "no": 4,
+          "q": 78
+        },
+        {
+          "key": "ex3:Jinja·매크로·패키지",
+          "exam": "ex3",
+          "name": "Jinja·매크로·패키지",
+          "short": "Jinja·매크로·패키지",
+          "no": 5,
+          "q": 66
+        },
+        {
+          "key": "ex3:스냅샷·시드·분석",
+          "exam": "ex3",
+          "name": "스냅샷·시드·분석",
+          "short": "스냅샷·시드·분석",
+          "no": 6,
+          "q": 60
+        },
+        {
+          "key": "ex3:CI/CD·환경",
+          "exam": "ex3",
+          "name": "CI/CD·환경",
+          "short": "CI/CD·환경",
+          "no": 7,
+          "q": 32
+        },
+        {
+          "key": "ex4:DAG·오퍼레이터",
+          "exam": "ex4",
+          "name": "DAG·오퍼레이터",
+          "short": "DAG·오퍼레이터",
+          "no": 1,
+          "q": 90
+        },
+        {
+          "key": "ex4:운영·연결",
+          "exam": "ex4",
+          "name": "운영·연결",
+          "short": "운영·연결",
+          "no": 2,
+          "q": 90
+        },
+        {
+          "key": "ex4:스케줄러·익스큐터",
+          "exam": "ex4",
+          "name": "스케줄러·익스큐터",
+          "short": "스케줄러·익스큐터",
+          "no": 3,
+          "q": 75
+        },
+        {
+          "key": "ex4:셔플·조인·파티셔닝",
+          "exam": "ex4",
+          "name": "셔플·조인·파티셔닝",
+          "short": "셔플·조인·파티셔닝",
+          "no": 4,
+          "q": 75
+        },
+        {
+          "key": "ex4:Spark 아키텍처",
+          "exam": "ex4",
+          "name": "Spark 아키텍처",
+          "short": "Spark 아키텍처",
+          "no": 5,
+          "q": 66
+        },
+        {
+          "key": "ex4:튜닝·메모리·포맷",
+          "exam": "ex4",
+          "name": "튜닝·메모리·포맷",
+          "short": "튜닝·메모리·포맷",
+          "no": 6,
+          "q": 54
+        }
+      ],
+      "subjectCount": 28,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/tech-data-lakehouse-2026_pack.json.gz",
+      "bytes": 139421,
+      "sha256": "96244d876d04650660cb39e11ba4688d8170ad55cbfd33346af6fb9b729afdb8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-11T14:29:13+09:00",
+      "source": {
+        "folder": "local:downloads/incoming20_full",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-data-lakehouse-2026-pack.json",
+        "sha256": "96244d876d04650660cb39e11ba4688d8170ad55cbfd33346af6fb9b729afdb8",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1761880,
+      "sha256Gz": "2b6a1abb07aaa4ebc8bbd032331017efc55024974361d650145841576463d0a7"
+    }
+  ],
+  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "categoryNo": 8,
+  "basePath": "packs/",
+  "generatedBy": "tools/superapp-ingest",
+  "roundCount": 61,
+  "bundleVersion": "2.3.0",
+  "cdnProfile": "gzip"
 }
