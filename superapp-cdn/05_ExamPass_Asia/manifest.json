@@ -11,10 +11,218 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 46,
-  "questionCount": 158145,
-  "subjectCount": 429,
+  "packCount": 50,
+  "questionCount": 170145,
+  "subjectCount": 450,
   "packs": [
+    {
+      "appSlug": "clatpass",
+      "appId": "clatpass",
+      "packageId": "kr.workinvision.clatpass",
+      "title": "CLAT 마스터 — 인도 법학 입학시험(UG) 5개 과목",
+      "subtitle": "English Language · Current Affairs, including General Knowledge · Legal Reasoning · Logical Reasoning · Quantitative Techniques",
+      "tagline": "Consortium of NLUs의 UG-CLAT 5개 과목 120문항 구성을 그대로 옮긴 3,300문항 — 영어 24 · 시사·상식 28 · 법적 추론 30 · 논리 추론 26 · 수리 12, 오답 -0.25 감점 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "clat-ug",
+          "name": "Common Law Admission Test (CLAT) — Undergraduate (UG) — Consortium of National Law Universities",
+          "short": "CLAT (UG)",
+          "org": "Consortium of National Law Universities (Consortium of NLUs), India",
+          "subjectCount": 5,
+          "minutes": 120,
+          "pass": {
+            "published": false,
+            "items": "120문항 · 120분",
+            "negative": 0.25
+          }
+        }
+      ],
+      "examNames": [
+        "Common Law Admission Test (CLAT) — Undergraduate (UG) — Consortium of National Law Universities"
+      ],
+      "subjects": [
+        {
+          "key": "clat-ug:English Language",
+          "exam": "clat-ug",
+          "name": "English Language",
+          "short": "영어",
+          "no": 1,
+          "q": 660
+        },
+        {
+          "key": "clat-ug:Current Affairs, including General Knowledge",
+          "exam": "clat-ug",
+          "name": "Current Affairs, including General Knowledge",
+          "short": "시사·상식",
+          "no": 2,
+          "q": 770
+        },
+        {
+          "key": "clat-ug:Legal Reasoning",
+          "exam": "clat-ug",
+          "name": "Legal Reasoning",
+          "short": "법적 추론",
+          "no": 3,
+          "q": 825
+        },
+        {
+          "key": "clat-ug:Logical Reasoning",
+          "exam": "clat-ug",
+          "name": "Logical Reasoning",
+          "short": "논리 추론",
+          "no": 4,
+          "q": 715
+        },
+        {
+          "key": "clat-ug:Quantitative Techniques",
+          "exam": "clat-ug",
+          "name": "Quantitative Techniques",
+          "short": "수리",
+          "no": 5,
+          "q": 330
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/clatpass_pack.json.gz",
+      "bytes": 587234,
+      "sha256": "6ea607dc10dc8053d65bdc50e84235c5e7b37b32da9584d363a32959f09bd63f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:31:54+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "clatpass_pack.json",
+        "sha256": "6ea607dc10dc8053d65bdc50e84235c5e7b37b32da9584d363a32959f09bd63f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4188363,
+      "sha256Gz": "9d9d57fc7ea4645dc4db1ab0b60225fdb1f52524f5e6560801378e3b650ebd66"
+    },
+    {
+      "appSlug": "cscpass",
+      "appId": "cscpass",
+      "packageId": "kr.workinvision.cscpass",
+      "title": "CSC 공무원시험 마스터 — 필리핀 CSE-PPT Professional",
+      "subtitle": "Verbal Ability · Numerical Ability · Analytical Ability · General Information — 4개 하위검사 · 4지선다 3,300문항",
+      "tagline": "필리핀 공무위원회(CSC) Career Service Examination – Pen and Paper Test, Professional Level — 4개 하위검사 3,300문항 · general rating 80.00 기준",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "csc-cse-ppt",
+          "name": "Career Service Examination – Pen and Paper Test (CSE-PPT), Professional Level",
+          "short": "CSC CSE-PPT",
+          "org": "Civil Service Commission (CSC), Republic of the Philippines",
+          "subjectCount": 4,
+          "minutes": 190,
+          "pass": {
+            "rating": 80.0,
+            "scale": 100,
+            "items": "170문항(채점 150 + 적성·인적사항 20) · 3시간 10분"
+          }
+        }
+      ],
+      "examNames": [
+        "Career Service Examination – Pen and Paper Test (CSE-PPT), Professional Level"
+      ],
+      "subjects": [
+        {
+          "key": "csc-cse-ppt:Verbal Ability",
+          "exam": "csc-cse-ppt",
+          "name": "Verbal Ability",
+          "short": "언어",
+          "no": 1,
+          "q": 825
+        },
+        {
+          "key": "csc-cse-ppt:Numerical Ability",
+          "exam": "csc-cse-ppt",
+          "name": "Numerical Ability",
+          "short": "수리",
+          "no": 2,
+          "q": 825
+        },
+        {
+          "key": "csc-cse-ppt:Analytical Ability",
+          "exam": "csc-cse-ppt",
+          "name": "Analytical Ability",
+          "short": "분석",
+          "no": 3,
+          "q": 825
+        },
+        {
+          "key": "csc-cse-ppt:General Information",
+          "exam": "csc-cse-ppt",
+          "name": "General Information",
+          "short": "일반상식",
+          "no": 4,
+          "q": 825
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/cscpass_pack.json.gz",
+      "bytes": 423285,
+      "sha256": "607305fc1e08a5e9772669859b53302e55233a2ff222a920bf29ea7fb243fa78",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T06:18:28+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming40_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cscpass_pack.json",
+        "sha256": "607305fc1e08a5e9772669859b53302e55233a2ff222a920bf29ea7fb243fa78",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4082548,
+      "sha256Gz": "5fd806100edd86fdfdf101adcf4e23fdda87408f9a4d1ac95d151347878960a5"
+    },
     {
       "appSlug": "ctetpass",
       "appId": "ctetpass",
@@ -555,6 +763,145 @@
       "encoding": "gzip",
       "bytesRaw": 1093377,
       "sha256Gz": "9436b8d15860fe0ecb0140b244adeb887e68ee2f9dbd4fa88518f365f2442108"
+    },
+    {
+      "appSlug": "jp-hoikushi-2026",
+      "appId": "jp-hoikushi-2026",
+      "packageId": "kr.workinvision.jp-hoikushi-2026",
+      "title": "ExamPass Asia · 일본 보육사(保育士) 국가시험 마스터",
+      "subtitle": "保育原理 · 教育原理 · 社会的養護 · 子ども家庭福祉 · 社会福祉 · 保育の心理学 · 子どもの保健 · 子どもの食と栄養 · 保育実習理論 9과목 2,100문항 · 5지선다",
+      "tagline": "일본 보육사 국가시험 필기 9과목을 보육지침의 원리, 아동권리와 사회적 양호, 발달이론과 관찰 사례, 감염증·응급처치, 이유식과 알레르기, 음악·조형 기초까지 2,100제로 훈련하는 통합 대비 팩",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "hk",
+          "name": "保育士試験(필기) — 일본 보육사 국가시험",
+          "short": "保育士",
+          "org": "일반사단법인 전국보육사양성협의회(전국保育士養成協議会) · 후생노동성 위탁 지정시험기관",
+          "subjectCount": 9,
+          "minutes": 480,
+          "pass": {
+            "score": 60,
+            "perSubject": 60
+          }
+        }
+      ],
+      "examNames": [
+        "保育士試験(필기) — 일본 보육사 국가시험"
+      ],
+      "subjects": [
+        {
+          "key": "hk:保育原理(보육원리)",
+          "exam": "hk",
+          "name": "保育原理(보육원리)",
+          "short": "보육원리",
+          "no": 1,
+          "q": 242
+        },
+        {
+          "key": "hk:教育原理(교육원리)",
+          "exam": "hk",
+          "name": "教育原理(교육원리)",
+          "short": "교육원리",
+          "no": 2,
+          "q": 220
+        },
+        {
+          "key": "hk:社会的養護(사회적 양호)",
+          "exam": "hk",
+          "name": "社会的養護(사회적 양호)",
+          "short": "사회적 양호",
+          "no": 3,
+          "q": 220
+        },
+        {
+          "key": "hk:子ども家庭福祉(아동가정복지)",
+          "exam": "hk",
+          "name": "子ども家庭福祉(아동가정복지)",
+          "short": "아동가정복지",
+          "no": 4,
+          "q": 244
+        },
+        {
+          "key": "hk:社会福祉(사회복지)",
+          "exam": "hk",
+          "name": "社会福祉(사회복지)",
+          "short": "사회복지",
+          "no": 5,
+          "q": 236
+        },
+        {
+          "key": "hk:保育の心理学(보육심리학)",
+          "exam": "hk",
+          "name": "保育の心理学(보육심리학)",
+          "short": "보육심리학",
+          "no": 6,
+          "q": 238
+        },
+        {
+          "key": "hk:子どもの保健(아동보건)",
+          "exam": "hk",
+          "name": "子どもの保健(아동보건)",
+          "short": "아동보건",
+          "no": 7,
+          "q": 232
+        },
+        {
+          "key": "hk:子どもの食と栄養(아동식사와 영양)",
+          "exam": "hk",
+          "name": "子どもの食と栄養(아동식사와 영양)",
+          "short": "아동식사와 영양",
+          "no": 8,
+          "q": 232
+        },
+        {
+          "key": "hk:保育実習理論(보육실습이론)",
+          "exam": "hk",
+          "name": "保育実習理論(보육실습이론)",
+          "short": "보육실습이론",
+          "no": 9,
+          "q": 236
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 14,
+      "answerDistribution": {
+        "1": 424,
+        "2": 422,
+        "3": 419,
+        "4": 418,
+        "5": 417
+      },
+      "file": "packs/jp-hoikushi-2026_pack.json.gz",
+      "bytes": 429677,
+      "sha256": "d19b77ac2eb2eaf3e9d40e4464de6381020e3938897d5fed93680895ba6546f5",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T06:18:33+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming40_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "jp-hoikushi-2026-pack.json",
+        "sha256": "d19b77ac2eb2eaf3e9d40e4464de6381020e3938897d5fed93680895ba6546f5",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4701425,
+      "sha256Gz": "c84d276e1b23537d123772cd27f1f921259c5a6545732f394eba8d86f40dc992"
     },
     {
       "appSlug": "asia-jp-medical-pharma-nurse-2026",
@@ -2080,6 +2427,99 @@
       "encoding": "gzip",
       "bytesRaw": 5968867,
       "sha256Gz": "e9961d3b59bb3e07747ae433ec49c0109ccb4b741b6321dd39594b079698a763"
+    },
+    {
+      "appSlug": "rrbntpcpass",
+      "appId": "rrbntpcpass",
+      "packageId": "kr.workinvision.rrbntpcpass",
+      "title": "RRB NTPC 마스터 — 인도 철도 비기술직 공채시험 (CBT 1·2)",
+      "subtitle": "Mathematics · General Intelligence and Reasoning · General Awareness",
+      "tagline": "RRB NTPC 공고 기준 1단계 CBT(100문항·90분)와 2단계 CBT(120문항·90분)를 그대로 옮긴 4지선다 3,300문항 — 일반상식 1,320 · 수학 990 · 추리 990, 오답 1/3 감점 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "rrb-ntpc",
+          "name": "Railway Recruitment Board — Non-Technical Popular Categories (NTPC), 1st and 2nd Stage Computer Based Tests — Railway Recruitment Boards, Ministry of Railways, India",
+          "short": "RRB NTPC",
+          "org": "Railway Recruitment Boards (RRBs), Ministry of Railways, Government of India",
+          "subjectCount": 3,
+          "minutes": 90,
+          "pass": {
+            "published": true,
+            "items": "1단계 100문항·90분 · 2단계 120문항·90분",
+            "negative": 0.3333,
+            "minPercent": {
+              "UR": 40,
+              "EWS": 40,
+              "OBC-NCL": 30,
+              "SC": 30,
+              "ST": 25
+            }
+          }
+        }
+      ],
+      "examNames": [
+        "Railway Recruitment Board — Non-Technical Popular Categories (NTPC), 1st and 2nd Stage Computer Based Tests — Railway Recruitment Boards, Ministry of Railways, India"
+      ],
+      "subjects": [
+        {
+          "key": "rrb-ntpc:Mathematics",
+          "exam": "rrb-ntpc",
+          "name": "Mathematics",
+          "short": "수학",
+          "no": 1,
+          "q": 990
+        },
+        {
+          "key": "rrb-ntpc:General Intelligence and Reasoning",
+          "exam": "rrb-ntpc",
+          "name": "General Intelligence and Reasoning",
+          "short": "추리",
+          "no": 2,
+          "q": 990
+        },
+        {
+          "key": "rrb-ntpc:General Awareness",
+          "exam": "rrb-ntpc",
+          "name": "General Awareness",
+          "short": "일반상식",
+          "no": 3,
+          "q": 1320
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/rrbntpcpass_pack.json.gz",
+      "bytes": 361756,
+      "sha256": "80fee787321e736749aa2b3ad06f8163fcf704684673aca73065f65c04bdef6a",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T08:12:21+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380c",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "rrbntpcpass_pack.json",
+        "sha256": "80fee787321e736749aa2b3ad06f8163fcf704684673aca73065f65c04bdef6a",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2479664,
+      "sha256Gz": "09079cdf2bcf6a3472884bdaa0ebd11a4a34236d44aab7ccc3daa0a3d755f887"
     },
     {
       "appSlug": "jpkikenbutsu4",
@@ -6761,11 +7201,11 @@
       "sha256Gz": "661d678807a08ce50dce8596261d3cbf594e50f79385cf2326198afd42c94363"
     }
   ],
-  "updatedAt": "2026-12-13T05:33:08+09:00",
+  "updatedAt": "2026-12-13T08:12:28+09:00",
   "categoryNo": 5,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 609,
-  "bundleVersion": "3.6.0",
+  "roundCount": 628,
+  "bundleVersion": "3.8.0",
   "cdnProfile": "gzip"
 }
