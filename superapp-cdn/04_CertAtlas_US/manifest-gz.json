@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 120,
-  "questionCount": 349774,
-  "subjectCount": 1222,
+  "packCount": 136,
+  "questionCount": 399924,
+  "subjectCount": 1328,
   "packs": [
     {
       "appSlug": "aicpa-2026",
@@ -894,6 +894,128 @@
       "sha256Gz": "bf882185fd81de7c19d2de14e0da61c2255daac3869e05476740bc20beaa3854"
     },
     {
+      "appSlug": "medassistpass",
+      "appId": "medassistpass",
+      "packageId": "kr.workinvision.medassistpass",
+      "title": "CMA (AAMA) 마스터 — 미국 의료보조사 인증시험 8개 섹션",
+      "subtitle": "Clinical Workflow: Patient Intake and Discharge · Safety and Infection Control · Procedures/Examinations · Pharmacology · Legal and Ethical Issues · Communication · Insurance Basics · Scheduling Appointments and Health Information Management",
+      "tagline": "AAMA CMA (AAMA) Certification Exam Content Outline 8개 섹션 3,300문항 — Clinical 59% · General 21% · Administrative 20%(2027년 6월까지 시행 기준)",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "cma-aama",
+          "name": "Certified Medical Assistant (CMA (AAMA)) Certification Examination",
+          "short": "CMA (AAMA)",
+          "org": "American Association of Medical Assistants (AAMA) Certifying Board, USA",
+          "subjectCount": 8,
+          "minutes": 160,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Medical Assistant (CMA (AAMA)) Certification Examination"
+      ],
+      "subjects": [
+        {
+          "key": "cma-aama:Clinical Workflow: Patient Intake and Discharge",
+          "exam": "cma-aama",
+          "name": "Clinical Workflow: Patient Intake and Discharge",
+          "short": "진료 흐름·접수/퇴원",
+          "no": 1,
+          "q": 487
+        },
+        {
+          "key": "cma-aama:Safety and Infection Control",
+          "exam": "cma-aama",
+          "name": "Safety and Infection Control",
+          "short": "안전·감염관리",
+          "no": 2,
+          "q": 486
+        },
+        {
+          "key": "cma-aama:Procedures/Examinations",
+          "exam": "cma-aama",
+          "name": "Procedures/Examinations",
+          "short": "검사·처치",
+          "no": 3,
+          "q": 487
+        },
+        {
+          "key": "cma-aama:Pharmacology",
+          "exam": "cma-aama",
+          "name": "Pharmacology",
+          "short": "약리",
+          "no": 4,
+          "q": 487
+        },
+        {
+          "key": "cma-aama:Legal and Ethical Issues",
+          "exam": "cma-aama",
+          "name": "Legal and Ethical Issues",
+          "short": "법·윤리",
+          "no": 5,
+          "q": 347
+        },
+        {
+          "key": "cma-aama:Communication",
+          "exam": "cma-aama",
+          "name": "Communication",
+          "short": "의사소통",
+          "no": 6,
+          "q": 346
+        },
+        {
+          "key": "cma-aama:Insurance Basics",
+          "exam": "cma-aama",
+          "name": "Insurance Basics",
+          "short": "보험 기초",
+          "no": 7,
+          "q": 330
+        },
+        {
+          "key": "cma-aama:Scheduling Appointments and Health Information Management",
+          "exam": "cma-aama",
+          "name": "Scheduling Appointments and Health Information Management",
+          "short": "예약·의무기록",
+          "no": 8,
+          "q": 330
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/medassistpass_pack.json.gz",
+      "bytes": 1077316,
+      "sha256": "59c4ef902908a7e34ee8a4df753dbcccf088cf87b027511a890e44e6e836d753",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:32:12+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "medassistpass_pack.json",
+        "sha256": "59c4ef902908a7e34ee8a4df753dbcccf088cf87b027511a890e44e6e836d753",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5201752,
+      "sha256Gz": "2db2189974409bf52ffa9a989da1344501bf7da9bb9dd3a23784d19f7531b7ff"
+    },
+    {
       "appSlug": "us-cma-2026",
       "appId": "us-cma-2026",
       "packageId": "kr.workinvision.us-cma-2026",
@@ -1559,6 +1681,568 @@
       "encoding": "gzip",
       "bytesRaw": 2795332,
       "sha256Gz": "ffbe485b7b6ec542dba8c7eb624243441955dd4126bfeda2abd7751589e59858"
+    },
+    {
+      "appSlug": "us-cmmc-nist800171-2026",
+      "appId": "us-cmmc-nist800171-2026",
+      "packageId": "kr.workinvision.us-cmmc-nist800171-2026",
+      "title": "CertAtlas US · 미국 방산 사이버보안 CMMC·NIST 800-171·800-172·DFARS 마스터",
+      "subtitle": "CMMC 거버넌스 8단원 · 800-171 통제 I·II 16단원 · SC·SI·레벨3 8단원 · 평가·스코핑 8단원 5과목 2,152문항 · 4지선다",
+      "tagline": "연방계약정보(FCI)와 통제 정보(CUI)를 지키는 길 — 레벨 1~3 구조와 32 CFR 170 규정, 800-171 개정2 110개 통제, 800-172 강화 요구사항 24개, DFARS 사고 보고, SPRS 점수와 시정계획, CUI 표시까지 한 흐름으로 정리했습니다",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "CMMC 프로그램·거버넌스·자격(FCI·CUI·레벨·32 CFR 170·생태계·CCP/CCA)",
+          "short": "CMMC 거버넌스",
+          "org": "미 국방부 정보최고책임자(DoW CIO) · 인정기구(CAICO/ISACA)",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "NIST SP 800-171 접근·교육·감사·구성·인증(AC·AT·AU·CM·IA 54개 요구사항)",
+          "short": "800-171 통제 I",
+          "org": "NIST · 미 국방부(DFARS 252.204-7012)",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "NIST SP 800-171 사고·유지·매체·물리·인사·위험·평가(IR·MA·MP·PE·PS·RA·CA)",
+          "short": "800-171 통제 II",
+          "org": "NIST · 미 국방부(DFARS 252.204-7012)",
+          "subjectCount": 1,
+          "minutes": 85,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "NIST SP 800-171 통신·무결성·800-172 레벨3(SC·SI 23개 + 강화 24개)",
+          "short": "800-171·L3 통제",
+          "org": "NIST · 미 국방부(DCMA DIBCAC)",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "CMMC 평가·스코핑·SPRS·POA&M·CUI 실무(레벨2·3 범위·점수·시정·표시)",
+          "short": "평가·스코핑",
+          "org": "미 국방부 CIO · C3PAO · DCMA DIBCAC · NARA(CUI)",
+          "subjectCount": 1,
+          "minutes": 85,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "CMMC 프로그램·거버넌스·자격(FCI·CUI·레벨·32 CFR 170·생태계·CCP/CCA)",
+        "NIST SP 800-171 접근·교육·감사·구성·인증(AC·AT·AU·CM·IA 54개 요구사항)",
+        "NIST SP 800-171 사고·유지·매체·물리·인사·위험·평가(IR·MA·MP·PE·PS·RA·CA)",
+        "NIST SP 800-171 통신·무결성·800-172 레벨3(SC·SI 23개 + 강화 24개)",
+        "CMMC 평가·스코핑·SPRS·POA&M·CUI 실무(레벨2·3 범위·점수·시정·표시)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:CMMC 프로그램·거버넌스·자격(FCI·CUI·레벨·32 CFR 170·생태계·CCP/CCA)",
+          "exam": "ex1",
+          "name": "CMMC 프로그램·거버넌스·자격(FCI·CUI·레벨·32 CFR 170·생태계·CCP/CCA)",
+          "short": "CMMC 거버넌스",
+          "no": 1,
+          "q": 456
+        },
+        {
+          "key": "ex2:NIST SP 800-171 접근·교육·감사·구성·인증(AC·AT·AU·CM·IA 54개 요구사항)",
+          "exam": "ex2",
+          "name": "NIST SP 800-171 접근·교육·감사·구성·인증(AC·AT·AU·CM·IA 54개 요구사항)",
+          "short": "800-171 통제 I",
+          "no": 1,
+          "q": 476
+        },
+        {
+          "key": "ex3:NIST SP 800-171 사고·유지·매체·물리·인사·위험·평가(IR·MA·MP·PE·PS·RA·CA)",
+          "exam": "ex3",
+          "name": "NIST SP 800-171 사고·유지·매체·물리·인사·위험·평가(IR·MA·MP·PE·PS·RA·CA)",
+          "short": "800-171 통제 II",
+          "no": 1,
+          "q": 404
+        },
+        {
+          "key": "ex4:NIST SP 800-171 통신·무결성·800-172 레벨3(SC·SI 23개 + 강화 24개)",
+          "exam": "ex4",
+          "name": "NIST SP 800-171 통신·무결성·800-172 레벨3(SC·SI 23개 + 강화 24개)",
+          "short": "800-171·L3 통제",
+          "no": 1,
+          "q": 408
+        },
+        {
+          "key": "ex5:CMMC 평가·스코핑·SPRS·POA&M·CUI 실무(레벨2·3 범위·점수·시정·표시)",
+          "exam": "ex5",
+          "name": "CMMC 평가·스코핑·SPRS·POA&M·CUI 실무(레벨2·3 범위·점수·시정·표시)",
+          "short": "평가·스코핑",
+          "no": 1,
+          "q": 408
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2152,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 538,
+        "2": 538,
+        "3": 538,
+        "4": 538
+      },
+      "file": "packs/us-cmmc-nist800171-2026_pack.json.gz",
+      "bytes": 395577,
+      "sha256": "0fb630c1a86b7bec0ec5977e144d8c863f5f35221f1c9a8a7e023566f515b18d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:53:20+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380b",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-cmmc-nist800171-2026-pack.json",
+        "sha256": "0fb630c1a86b7bec0ec5977e144d8c863f5f35221f1c9a8a7e023566f515b18d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4104679,
+      "sha256Gz": "95188ccb3808729fe71364a9816196aa0e4197d53c3b4b63a094f3347c973e89"
+    },
+    {
+      "appSlug": "us-aswb-nce-counseling-2026",
+      "appId": "us-aswb-nce-counseling-2026",
+      "packageId": "kr.workinvision.us-aswb-nce-counseling-2026",
+      "title": "CertAtlas US · 미국 사회복지사 면허(ASWB Masters·Clinical) · 국가상담사(NCE·NCMHCE) 마스터",
+      "subtitle": "ASWB Masters 9단원 · ASWB Clinical 8단원 · NCE 8영역 · NCMHCE 8영역 4과목 2,132문항 · 4지선다",
+      "tagline": "면허 취득의 네 관문 — 사회복지 실천 기초에서 임상 진단, 상담의 8개 핵심 영역, 사례 기반 임상 의사결정까지 한 흐름으로 정리한 미국 사회복지·상담 자격 마스터 팩입니다",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "ASWB Masters · 사회복지 실천 기초(발달·체계·사정·개입·윤리·정책·조사·다양성)",
+          "short": "ASWB Masters",
+          "org": "ASWB · Masters (LMSW)",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "ASWB Clinical · 임상 사회복지(정신상태·진단·정신치료·위기·약물·중독)",
+          "short": "ASWB Clinical",
+          "org": "ASWB · Clinical (LCSW)",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "NCE · 국가상담사시험 8개 핵심영역(전문직·다양성·발달·진로·상담·집단·평가·연구)",
+          "short": "NCE",
+          "org": "NBCC · National Counselor Examination",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "NCMHCE · 임상 정신건강 상담(접수·개념화·계획·개입·위기·약물·윤리·체계)",
+          "short": "NCMHCE",
+          "org": "NBCC · National Clinical Mental Health Counseling Examination",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "ASWB Masters · 사회복지 실천 기초(발달·체계·사정·개입·윤리·정책·조사·다양성)",
+        "ASWB Clinical · 임상 사회복지(정신상태·진단·정신치료·위기·약물·중독)",
+        "NCE · 국가상담사시험 8개 핵심영역(전문직·다양성·발달·진로·상담·집단·평가·연구)",
+        "NCMHCE · 임상 정신건강 상담(접수·개념화·계획·개입·위기·약물·윤리·체계)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:ASWB Masters · 사회복지 실천 기초(발달·체계·사정·개입·윤리·정책·조사·다양성)",
+          "exam": "ex1",
+          "name": "ASWB Masters · 사회복지 실천 기초(발달·체계·사정·개입·윤리·정책·조사·다양성)",
+          "short": "ASWB Masters",
+          "no": 1,
+          "q": 540
+        },
+        {
+          "key": "ex2:ASWB Clinical · 임상 사회복지(정신상태·진단·정신치료·위기·약물·중독)",
+          "exam": "ex2",
+          "name": "ASWB Clinical · 임상 사회복지(정신상태·진단·정신치료·위기·약물·중독)",
+          "short": "ASWB Clinical",
+          "no": 1,
+          "q": 536
+        },
+        {
+          "key": "ex3:NCE · 국가상담사시험 8개 핵심영역(전문직·다양성·발달·진로·상담·집단·평가·연구)",
+          "exam": "ex3",
+          "name": "NCE · 국가상담사시험 8개 핵심영역(전문직·다양성·발달·진로·상담·집단·평가·연구)",
+          "short": "NCE",
+          "no": 1,
+          "q": 528
+        },
+        {
+          "key": "ex4:NCMHCE · 임상 정신건강 상담(접수·개념화·계획·개입·위기·약물·윤리·체계)",
+          "exam": "ex4",
+          "name": "NCMHCE · 임상 정신건강 상담(접수·개념화·계획·개입·위기·약물·윤리·체계)",
+          "short": "NCMHCE",
+          "no": 1,
+          "q": 528
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2132,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 533,
+        "2": 533,
+        "3": 533,
+        "4": 533
+      },
+      "file": "packs/us-aswb-nce-counseling-2026_pack.json.gz",
+      "bytes": 465725,
+      "sha256": "e368ae9d2ad77016147492a7a2ce55b35bfeb6cd479c2fdcad5bef7785108c79",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:32:26+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-aswb-nce-counseling-2026-pack.json",
+        "sha256": "e368ae9d2ad77016147492a7a2ce55b35bfeb6cd479c2fdcad5bef7785108c79",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4567279,
+      "sha256Gz": "0ffbc6c7af2bcb6c4a8985a9beeb2eebfb7a3f1017f622505e9d8f3fdf77c360"
+    },
+    {
+      "appSlug": "us-ascp-mls-mlt-2026",
+      "appId": "us-ascp-mls-mlt-2026",
+      "packageId": "kr.workinvision.us-ascp-mls-mlt-2026",
+      "title": "CertAtlas US · 미국 임상병리사 ASCP MLS·MLT 마스터 — 임상화학·혈액학·혈액은행·미생물·분자진단",
+      "subtitle": "ASCP BOC MLS·MLT 5과목 40단원 2,120문항 · 4지선다 · 채혈에서 결과 보고까지",
+      "tagline": "검체에서 결과까지 한 흐름으로 — 임상화학·혈액학·수혈·미생물·분자진단과 검사실 운영을 정리한 미국 임상검사 마스터 팩입니다",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "ASCP MLS·MLT · 임상화학(검체·분석법·탄수화물·지질·단백·효소·전해질·혈액가스·장기기능·내분비·요검사)",
+          "short": "ASCP 임상화학",
+          "org": "ASCP Board of Certification · MLS/MLT Chemistry",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 400,
+            "min": 100,
+            "max": 999
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "ASCP MLS·MLT · 혈액학·응고(조혈·혈색소·혈구계산·도말·빈혈·백혈병·림프종·지혈·체액)",
+          "short": "ASCP 혈액·응고",
+          "org": "ASCP Board of Certification · MLS/MLT Hematology",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 400,
+            "min": 100,
+            "max": 999
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "ASCP MLS·MLT · 면역혈청·혈액은행(면역 기초·ABO/Rh·기타 혈액형·항체 동정·교차시험·수혈반응·제제·HLA)",
+          "short": "ASCP 혈액은행",
+          "org": "ASCP Board of Certification · MLS/MLT Immunohematology",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 400,
+            "min": 100,
+            "max": 999
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "ASCP MLS·MLT · 임상미생물학(세균 구조·배양·그람양성·장내세균·비발효·혐기성·결핵·진균·바이러스·감수성)",
+          "short": "ASCP 미생물",
+          "org": "ASCP Board of Certification · MLS/MLT Microbiology",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 400,
+            "min": 100,
+            "max": 999
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "ASCP MLS·MLT · 진단면역·분자·검사실 운영(감염혈청·자가면역·분자진단·세포유전·안전·정도관리·규정·자동화)",
+          "short": "ASCP 분자·운영",
+          "org": "ASCP Board of Certification · Laboratory Operations·Molecular",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 400,
+            "min": 100,
+            "max": 999
+          }
+        }
+      ],
+      "examNames": [
+        "ASCP MLS·MLT · 임상화학(검체·분석법·탄수화물·지질·단백·효소·전해질·혈액가스·장기기능·내분비·요검사)",
+        "ASCP MLS·MLT · 혈액학·응고(조혈·혈색소·혈구계산·도말·빈혈·백혈병·림프종·지혈·체액)",
+        "ASCP MLS·MLT · 면역혈청·혈액은행(면역 기초·ABO/Rh·기타 혈액형·항체 동정·교차시험·수혈반응·제제·HLA)",
+        "ASCP MLS·MLT · 임상미생물학(세균 구조·배양·그람양성·장내세균·비발효·혐기성·결핵·진균·바이러스·감수성)",
+        "ASCP MLS·MLT · 진단면역·분자·검사실 운영(감염혈청·자가면역·분자진단·세포유전·안전·정도관리·규정·자동화)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:ASCP MLS·MLT · 임상화학(검체·분석법·탄수화물·지질·단백·효소·전해질·혈액가스·장기기능·내분비·요검사)",
+          "exam": "ex1",
+          "name": "ASCP MLS·MLT · 임상화학(검체·분석법·탄수화물·지질·단백·효소·전해질·혈액가스·장기기능·내분비·요검사)",
+          "short": "ASCP 임상화학",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex2:ASCP MLS·MLT · 혈액학·응고(조혈·혈색소·혈구계산·도말·빈혈·백혈병·림프종·지혈·체액)",
+          "exam": "ex2",
+          "name": "ASCP MLS·MLT · 혈액학·응고(조혈·혈색소·혈구계산·도말·빈혈·백혈병·림프종·지혈·체액)",
+          "short": "ASCP 혈액·응고",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex3:ASCP MLS·MLT · 면역혈청·혈액은행(면역 기초·ABO/Rh·기타 혈액형·항체 동정·교차시험·수혈반응·제제·HLA)",
+          "exam": "ex3",
+          "name": "ASCP MLS·MLT · 면역혈청·혈액은행(면역 기초·ABO/Rh·기타 혈액형·항체 동정·교차시험·수혈반응·제제·HLA)",
+          "short": "ASCP 혈액은행",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex4:ASCP MLS·MLT · 임상미생물학(세균 구조·배양·그람양성·장내세균·비발효·혐기성·결핵·진균·바이러스·감수성)",
+          "exam": "ex4",
+          "name": "ASCP MLS·MLT · 임상미생물학(세균 구조·배양·그람양성·장내세균·비발효·혐기성·결핵·진균·바이러스·감수성)",
+          "short": "ASCP 미생물",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex5:ASCP MLS·MLT · 진단면역·분자·검사실 운영(감염혈청·자가면역·분자진단·세포유전·안전·정도관리·규정·자동화)",
+          "exam": "ex5",
+          "name": "ASCP MLS·MLT · 진단면역·분자·검사실 운영(감염혈청·자가면역·분자진단·세포유전·안전·정도관리·규정·자동화)",
+          "short": "ASCP 분자·운영",
+          "no": 1,
+          "q": 424
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2120,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 530,
+        "2": 530,
+        "3": 530,
+        "4": 530
+      },
+      "file": "packs/us-ascp-mls-mlt-2026_pack.json.gz",
+      "bytes": 385255,
+      "sha256": "459f911cd4f5f4453fe1c9f7a22a14eb9c506409c6d83027b440e49cb62963f8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:53:19+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380b",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ascp-mls-mlt-2026-pack.json",
+        "sha256": "459f911cd4f5f4453fe1c9f7a22a14eb9c506409c6d83027b440e49cb62963f8",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4019270,
+      "sha256Gz": "524f157b5bf7bb00601b5e8e403faef43d53dcccd338b5d66999344d32a6f2d5"
+    },
+    {
+      "appSlug": "us-dental-nbdhe-cda-2026",
+      "appId": "us-dental-nbdhe-cda-2026",
+      "packageId": "kr.workinvision.us-dental-nbdhe-cda-2026",
+      "title": "CertAtlas US · 미국 치과위생사 면허(NBDHE) · 치과조무사(DANB CDA) 마스터",
+      "subtitle": "NBDHE 예방·치주 8단원 · 치과방사선 8단원 · 감염관리·재료 8단원 · DANB CDA 8단원 4과목 2,144문항 · 4지선다",
+      "tagline": "치과위생과 조무의 실무를 한 흐름으로 — 치면세균막 관리에서 치주 유지, 방사선 촬영과 판독, 감염관리·재료·응급, 체어사이드 보조까지 정리한 미국 치과 자격 마스터 팩입니다",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "NBDHE · 예방치과·치주관리·구강위생(치면세균막·칫솔질·불소·치주조직·유지관리)",
+          "short": "NBDHE 예방·치주",
+          "org": "NBDHE · Joint Commission on National Dental Examinations",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "NBDHE · 치과방사선·구강진단(발생 물리·촬영법·파노라마·CBCT·해부·방호·판독)",
+          "short": "NBDHE 방사선",
+          "org": "NBDHE · 방사선학 영역",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "NBDHE · 감염관리·치과재료·약리·응급(표준주의·멸균·재료 성질·마취·응급·법규)",
+          "short": "NBDHE 감염·재료",
+          "org": "NBDHE · 감염관리·약리 영역",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "DANB CDA · 치과조무사(일반 체어사이드·치아형태·술식 보조·방사선 안전·감염관리·행정)",
+          "short": "DANB CDA",
+          "org": "DANB · Certified Dental Assistant (GC·RHS·ICE)",
+          "subjectCount": 1,
+          "minutes": 195,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "NBDHE · 예방치과·치주관리·구강위생(치면세균막·칫솔질·불소·치주조직·유지관리)",
+        "NBDHE · 치과방사선·구강진단(발생 물리·촬영법·파노라마·CBCT·해부·방호·판독)",
+        "NBDHE · 감염관리·치과재료·약리·응급(표준주의·멸균·재료 성질·마취·응급·법규)",
+        "DANB CDA · 치과조무사(일반 체어사이드·치아형태·술식 보조·방사선 안전·감염관리·행정)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:NBDHE · 예방치과·치주관리·구강위생(치면세균막·칫솔질·불소·치주조직·유지관리)",
+          "exam": "ex1",
+          "name": "NBDHE · 예방치과·치주관리·구강위생(치면세균막·칫솔질·불소·치주조직·유지관리)",
+          "short": "NBDHE 예방·치주",
+          "no": 1,
+          "q": 536
+        },
+        {
+          "key": "ex2:NBDHE · 치과방사선·구강진단(발생 물리·촬영법·파노라마·CBCT·해부·방호·판독)",
+          "exam": "ex2",
+          "name": "NBDHE · 치과방사선·구강진단(발생 물리·촬영법·파노라마·CBCT·해부·방호·판독)",
+          "short": "NBDHE 방사선",
+          "no": 1,
+          "q": 536
+        },
+        {
+          "key": "ex3:NBDHE · 감염관리·치과재료·약리·응급(표준주의·멸균·재료 성질·마취·응급·법규)",
+          "exam": "ex3",
+          "name": "NBDHE · 감염관리·치과재료·약리·응급(표준주의·멸균·재료 성질·마취·응급·법규)",
+          "short": "NBDHE 감염·재료",
+          "no": 1,
+          "q": 536
+        },
+        {
+          "key": "ex4:DANB CDA · 치과조무사(일반 체어사이드·치아형태·술식 보조·방사선 안전·감염관리·행정)",
+          "exam": "ex4",
+          "name": "DANB CDA · 치과조무사(일반 체어사이드·치아형태·술식 보조·방사선 안전·감염관리·행정)",
+          "short": "DANB CDA",
+          "no": 1,
+          "q": 536
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2144,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 536,
+        "2": 536,
+        "3": 536,
+        "4": 536
+      },
+      "file": "packs/us-dental-nbdhe-cda-2026_pack.json.gz",
+      "bytes": 392767,
+      "sha256": "37cd77074fcb49f81157c4793847290fb5c4d2449617d2501a3fec70774a74df",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:32:27+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-dental-nbdhe-cda-2026-pack.json",
+        "sha256": "37cd77074fcb49f81157c4793847290fb5c4d2449617d2501a3fec70774a74df",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4212863,
+      "sha256Gz": "0ee9706cd4389852b819b6119ead3690142430f001af2a0628ed933232ecd7ca"
     },
     {
       "appSlug": "us-ccrn-cen-fnp-2026",
@@ -6670,6 +7354,107 @@
       "sha256Gz": "1a9f475d528f4df40b79ccf15374a92e65f8db520613f566b431dd1cb8374f8e"
     },
     {
+      "appSlug": "ptcbpass",
+      "appId": "ptcbpass",
+      "packageId": "kr.workinvision.ptcbpass",
+      "title": "PTCB PTCE 마스터 — 미국 약국실무기술자 인증시험 4개 영역",
+      "subtitle": "Medications · Federal Requirements · Patient Safety and Quality Assurance · Order Entry and Processing",
+      "tagline": "PTCB Content Outline(2026-01-06 시행) 가중치 그대로 4개 영역 3,300문항 — Medications 35% · Federal Requirements 18.75% · Patient Safety and Quality Assurance 23.75% · Order Entry and Processing 22.5%",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ptcb-ptce",
+          "name": "Pharmacy Technician Certification Examination (PTCE) — Pharmacy Technician Certification Board (PTCB)",
+          "short": "PTCB PTCE",
+          "org": "Pharmacy Technician Certification Board (PTCB), USA",
+          "subjectCount": 4,
+          "minutes": 110,
+          "pass": {
+            "scaled": 1400,
+            "min": 1000,
+            "max": 1600,
+            "items": "90문항(채점 80 + 비채점 10) · 110분 · 4지선다"
+          }
+        }
+      ],
+      "examNames": [
+        "Pharmacy Technician Certification Examination (PTCE) — Pharmacy Technician Certification Board (PTCB)"
+      ],
+      "subjects": [
+        {
+          "key": "ptcb-ptce:Medications",
+          "exam": "ptcb-ptce",
+          "name": "Medications",
+          "short": "약물",
+          "no": 1,
+          "q": 1155
+        },
+        {
+          "key": "ptcb-ptce:Federal Requirements",
+          "exam": "ptcb-ptce",
+          "name": "Federal Requirements",
+          "short": "연방 규정",
+          "no": 2,
+          "q": 619
+        },
+        {
+          "key": "ptcb-ptce:Patient Safety and Quality Assurance",
+          "exam": "ptcb-ptce",
+          "name": "Patient Safety and Quality Assurance",
+          "short": "환자안전·품질보증",
+          "no": 3,
+          "q": 784
+        },
+        {
+          "key": "ptcb-ptce:Order Entry and Processing",
+          "exam": "ptcb-ptce",
+          "name": "Order Entry and Processing",
+          "short": "처방 입력·처리",
+          "no": 4,
+          "q": 742
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/ptcbpass_pack.json.gz",
+      "bytes": 324211,
+      "sha256": "19b98be6bb46126b2fbf616937d4f36d0bccb629c5fc647607d98a79b0ec556f",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T07:32:19+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "ptcbpass_pack.json",
+        "sha256": "19b98be6bb46126b2fbf616937d4f36d0bccb629c5fc647607d98a79b0ec556f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4183816,
+      "sha256Gz": "1b9c1822cab2ba34f6c643e0d3e8ee324f233eedadbcfa3ed403caae58afd2f1"
+    },
+    {
       "appSlug": "satactpass",
       "appId": "satactpass",
       "packageId": "kr.workinvision.satactpass",
@@ -7783,188 +8568,6 @@
       "sha256Gz": "254954190518d07c95149f56f8fa9f08ee2254d6142b3ef98a3cdec40f2f7a97"
     },
     {
-      "appSlug": "usathletictrainingpro",
-      "appId": "usathletictrainingpro",
-      "packageId": "com.workinvision.usathletictrainingpro",
-      "title": "US Athletic Training & Sports Rehabilitation Pro",
-      "subtitle": "BOC ATC · Clinical Evaluation · Therapeutic Intervention",
-      "tagline": "스포츠의학·정형 평가·재활 3개 트랙 · 12개 영역 · 2,150문항 · 실무 랩 18종",
-      "category": "4. CertAtlas US",
-      "exams": [
-        {
-          "key": "atc",
-          "name": "BOC ATC — Injury Prevention & Emergency Care",
-          "short": "ATC",
-          "org": "BOC ATC",
-          "subjectCount": 4,
-          "minutes": 180,
-          "pass": {
-            "percent": 70
-          }
-        },
-        {
-          "key": "cev",
-          "name": "Clinical Evaluation & Orthopedic Diagnosis",
-          "short": "CEV",
-          "org": "Clinical Evaluation & Orthopedic Diagnosis",
-          "subjectCount": 4,
-          "minutes": 150,
-          "pass": {
-            "percent": 70
-          }
-        },
-        {
-          "key": "tin",
-          "name": "Therapeutic Intervention, Rehab & Administration",
-          "short": "TIN",
-          "org": "Therapeutic Intervention, Rehab & Administration",
-          "subjectCount": 4,
-          "minutes": 150,
-          "pass": {
-            "percent": 70
-          }
-        }
-      ],
-      "examNames": [
-        "BOC ATC — Injury Prevention & Emergency Care",
-        "Clinical Evaluation & Orthopedic Diagnosis",
-        "Therapeutic Intervention, Rehab & Administration"
-      ],
-      "subjects": [
-        {
-          "key": "atc:Risk Management, Screening & Protective Equipment",
-          "exam": "atc",
-          "name": "Risk Management, Screening & Protective Equipment",
-          "short": "Risk Management, Screening & Protective Equipment",
-          "no": 1,
-          "q": 200
-        },
-        {
-          "key": "atc:Environmental Illness, Sudden Cardiac & Emergency Action",
-          "exam": "atc",
-          "name": "Environmental Illness, Sudden Cardiac & Emergency Action",
-          "short": "Environmental Illness, Sudden Cardiac & Emergency Action",
-          "no": 2,
-          "q": 200
-        },
-        {
-          "key": "atc:Concussion & Head Injury Management",
-          "exam": "atc",
-          "name": "Concussion & Head Injury Management",
-          "short": "Concussion & Head Injury Management",
-          "no": 3,
-          "q": 200
-        },
-        {
-          "key": "atc:Spine, Airway & Acute Trauma Care",
-          "exam": "atc",
-          "name": "Spine, Airway & Acute Trauma Care",
-          "short": "Spine, Airway & Acute Trauma Care",
-          "no": 4,
-          "q": 200
-        },
-        {
-          "key": "cev:Special Tests & Joint Assessment",
-          "exam": "cev",
-          "name": "Special Tests & Joint Assessment",
-          "short": "Special Tests & Joint Assessment",
-          "no": 1,
-          "q": 180
-        },
-        {
-          "key": "cev:Manual Muscle Testing & Range of Motion",
-          "exam": "cev",
-          "name": "Manual Muscle Testing & Range of Motion",
-          "short": "Manual Muscle Testing & Range of Motion",
-          "no": 2,
-          "q": 176
-        },
-        {
-          "key": "cev:Neurological Examination & Referred Pain",
-          "exam": "cev",
-          "name": "Neurological Examination & Referred Pain",
-          "short": "Neurological Examination & Referred Pain",
-          "no": 3,
-          "q": 168
-        },
-        {
-          "key": "cev:Medical & Systemic Conditions",
-          "exam": "cev",
-          "name": "Medical & Systemic Conditions",
-          "short": "Medical & Systemic Conditions",
-          "no": 4,
-          "q": 176
-        },
-        {
-          "key": "tin:Therapeutic Modalities & Physical Agents",
-          "exam": "tin",
-          "name": "Therapeutic Modalities & Physical Agents",
-          "short": "Therapeutic Modalities & Physical Agents",
-          "no": 1,
-          "q": 168
-        },
-        {
-          "key": "tin:Tissue Healing & Rehabilitation Progression",
-          "exam": "tin",
-          "name": "Tissue Healing & Rehabilitation Progression",
-          "short": "Tissue Healing & Rehabilitation Progression",
-          "no": 2,
-          "q": 164
-        },
-        {
-          "key": "tin:Pharmacology, Supplements & Doping Control",
-          "exam": "tin",
-          "name": "Pharmacology, Supplements & Doping Control",
-          "short": "Pharmacology, Supplements & Doping Control",
-          "no": 3,
-          "q": 160
-        },
-        {
-          "key": "tin:Organization, Administration, Ethics & Law",
-          "exam": "tin",
-          "name": "Organization, Administration, Ethics & Law",
-          "short": "Organization, Administration, Ethics & Law",
-          "no": 4,
-          "q": 158
-        }
-      ],
-      "subjectCount": 12,
-      "questionCount": 2150,
-      "choiceCount": 4,
-      "years": [
-        2026
-      ],
-      "roundCount": 1,
-      "answerDistribution": {
-        "1": 538,
-        "2": 538,
-        "3": 537,
-        "4": 537
-      },
-      "file": "packs/usathletictrainingpro_pack.json.gz",
-      "bytes": 1459645,
-      "sha256": "8ebdb03bc4c7f41afb777531b787fc05c81a6ab633d4189c5729b1e99c1f828c",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T14:29:14+09:00",
-      "source": {
-        "folder": "local:downloads/incoming20_full",
-        "fileId": null,
-        "modifiedTime": null,
-        "fileName": "us-athletic-training-pro-pack.json",
-        "sha256": "8ebdb03bc4c7f41afb777531b787fc05c81a6ab633d4189c5729b1e99c1f828c",
-        "normalized": true,
-        "normalizationVersion": "1.1.0",
-        "normalizationFixes": [
-          "N_SUBJECT_KEY",
-          "N_SUBJECT_SHORT_TYPE"
-        ],
-        "quarantined": 0
-      },
-      "encoding": "gzip",
-      "bytesRaw": 11090693,
-      "sha256Gz": "ef5aee17bdbd31931a5f88ad205aa9ea72e2c074e5363dbb7948dbc344d33ec0"
-    },
-    {
       "appSlug": "us-audiology-pro",
       "appId": "us-audiology-pro",
       "packageId": "com.workinvision.usaudiologypro",
@@ -8939,6 +9542,187 @@
       "sha256Gz": "af3cc98ff50b80fa65cd19978ab618d0751f87a6dc91848e2e635ab03be6f2c8"
     },
     {
+      "appSlug": "us-boc-atc-athletic-trainer-pro",
+      "appId": "us-boc-atc-athletic-trainer-pro",
+      "packageId": "com.workinvision.usbocatcpro",
+      "title": "US Certified Athletic Trainer (BOC ATC) Pro — 미국 스포츠트레이너 12과목 통합 문제은행",
+      "subtitle": "US Certified Athletic Trainer (BOC ATC) Pro",
+      "tagline": "US Certified Athletic Trainer (BOC ATC) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Certified Athletic Trainer Practice Track",
+          "short": "CERTIFIED ATHLETIC TRAINER",
+          "org": null,
+          "subjectCount": 12,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Athletic Trainer Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Risk Reduction and Injury Prevention",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Risk Reduction and Injury Prevention",
+          "short": null,
+          "no": null,
+          "q": 296
+        },
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Wellness and Health Literacy",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Wellness and Health Literacy",
+          "short": null,
+          "no": null,
+          "q": 264
+        },
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Pre-Participation Physical Examination and Screening",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Pre-Participation Physical Examination and Screening",
+          "short": null,
+          "no": null,
+          "q": 279
+        },
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Environmental Illness and Heat Stroke Prevention",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Environmental Illness and Heat Stroke Prevention",
+          "short": null,
+          "no": null,
+          "q": 304
+        },
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Acute Injury Evaluation and Orthopedic Assessment",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Acute Injury Evaluation and Orthopedic Assessment",
+          "short": null,
+          "no": null,
+          "q": 296
+        },
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Concussion Recognition, Vestibular Testing and Return-to-Play",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Concussion Recognition, Vestibular Testing and Return-to-Play",
+          "short": null,
+          "no": null,
+          "q": 242
+        },
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Emergency Cardiac, Spine and Airway Management",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Emergency Cardiac, Spine and Airway Management",
+          "short": null,
+          "no": null,
+          "q": 264
+        },
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Therapeutic Modalities, Cryotherapy and Electrotherapy",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Therapeutic Modalities, Cryotherapy and Electrotherapy",
+          "short": null,
+          "no": null,
+          "q": 295
+        },
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Therapeutic Exercise and Functional Rehabilitation",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Therapeutic Exercise and Functional Rehabilitation",
+          "short": null,
+          "no": null,
+          "q": 269
+        },
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Pharmacology, Nutrition and Ergogenic Aids",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Pharmacology, Nutrition and Ergogenic Aids",
+          "short": null,
+          "no": null,
+          "q": 247
+        },
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Healthcare Administration, Documentation and Venue Emergency Action Plans",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Healthcare Administration, Documentation and Venue Emergency Action Plans",
+          "short": null,
+          "no": null,
+          "q": 242
+        },
+        {
+          "key": "CERTIFIED ATHLETIC TRAINER:Professional Ethics, Legal Liability and Scope of Practice",
+          "exam": "CERTIFIED ATHLETIC TRAINER",
+          "name": "Professional Ethics, Legal Liability and Scope of Practice",
+          "short": null,
+          "no": null,
+          "q": 220
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 3218,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 805,
+        "2": 805,
+        "3": 804,
+        "4": 804
+      },
+      "file": "packs/us-boc-atc-athletic-trainer-pro_pack.json.gz",
+      "bytes": 966660,
+      "sha256": "a84d74e7536011609bd0a6c79589157ea1d06e364c094564889361e5ca3ab4d5",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:32:27+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-boc-atc-pro-pack.json",
+        "sha256": "a84d74e7536011609bd0a6c79589157ea1d06e364c094564889361e5ca3ab4d5",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_QUESTION_EXAM",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 13523146,
+      "sha256Gz": "cf19fb33fbb0887a639a9e4853a46af1b0392b39f52bc1e6d409f27c2297aabd"
+    },
+    {
       "appSlug": "us-case-manager-pro",
       "appId": "us-case-manager-pro",
       "packageId": "com.workinvision.uscasemanagerpro",
@@ -9068,6 +9852,187 @@
       "encoding": "gzip",
       "bytesRaw": 8755380,
       "sha256Gz": "2494d7680fe3badfae6b152e6d1a0f9a37a00c915f2302f914a74e5b1a9cee7a"
+    },
+    {
+      "appSlug": "us-ccim-commercial-investment-pro",
+      "appId": "us-ccim-commercial-investment-pro",
+      "packageId": "com.workinvision.usccimpro",
+      "title": "US Certified Commercial Investment Member (CCIM) Pro — 미국 상업용부동산투자분석사 12과목 통합 문제은행",
+      "subtitle": "US Certified Commercial Investment Member (CCIM) Pro",
+      "tagline": "US Certified Commercial Investment Member (CCIM) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "COMMERCIAL INVESTMENT",
+          "name": "Certified Commercial Investment Member Practice Track",
+          "short": "COMMERCIAL INVESTMENT",
+          "org": null,
+          "subjectCount": 12,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Commercial Investment Member Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "COMMERCIAL INVESTMENT:Commercial Real Estate Market and Trade Area Analysis",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Commercial Real Estate Market and Trade Area Analysis",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "COMMERCIAL INVESTMENT:Net Operating Income and Cash Flow Modeling",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Net Operating Income and Cash Flow Modeling",
+          "short": null,
+          "no": null,
+          "q": 280
+        },
+        {
+          "key": "COMMERCIAL INVESTMENT:Time Value of Money and Discounted Cash Flow",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Time Value of Money and Discounted Cash Flow",
+          "short": null,
+          "no": null,
+          "q": 280
+        },
+        {
+          "key": "COMMERCIAL INVESTMENT:Capitalization Rates and Internal Rate of Return",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Capitalization Rates and Internal Rate of Return",
+          "short": null,
+          "no": null,
+          "q": 300
+        },
+        {
+          "key": "COMMERCIAL INVESTMENT:Valuation and Comparative Sales",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Valuation and Comparative Sales",
+          "short": null,
+          "no": null,
+          "q": 313
+        },
+        {
+          "key": "COMMERCIAL INVESTMENT:Debt Financing",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Debt Financing",
+          "short": null,
+          "no": null,
+          "q": 296
+        },
+        {
+          "key": "COMMERCIAL INVESTMENT:Mortgage Underwriting and Debt Service Coverage",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Mortgage Underwriting and Debt Service Coverage",
+          "short": null,
+          "no": null,
+          "q": 290
+        },
+        {
+          "key": "COMMERCIAL INVESTMENT:Commercial Lease Structures, Expense Stops and Escalations",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Commercial Lease Structures, Expense Stops and Escalations",
+          "short": null,
+          "no": null,
+          "q": 328
+        },
+        {
+          "key": "COMMERCIAL INVESTMENT:Federal Income Taxation, Depreciation and Capital Gains",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Federal Income Taxation, Depreciation and Capital Gains",
+          "short": null,
+          "no": null,
+          "q": 280
+        },
+        {
+          "key": "COMMERCIAL INVESTMENT:Like-Kind Exchanges and Boot Calculations",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Like-Kind Exchanges and Boot Calculations",
+          "short": null,
+          "no": null,
+          "q": 296
+        },
+        {
+          "key": "COMMERCIAL INVESTMENT:Partnership Waterfalls and Syndication",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Partnership Waterfalls and Syndication",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "COMMERCIAL INVESTMENT:Development Feasibility, Portfolio Risk and Transaction Ethics",
+          "exam": "COMMERCIAL INVESTMENT",
+          "name": "Development Feasibility, Portfolio Risk and Transaction Ethics",
+          "short": null,
+          "no": null,
+          "q": 313
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 3526,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 882,
+        "2": 882,
+        "3": 881,
+        "4": 881
+      },
+      "file": "packs/us-ccim-commercial-investment-pro_pack.json.gz",
+      "bytes": 1029815,
+      "sha256": "7eb59394323bac421d697de5727d7c0019b18f51a700ec4b3e07b99b80197ef7",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T08:12:23+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380c",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ccim-pro-pack.json",
+        "sha256": "7eb59394323bac421d697de5727d7c0019b18f51a700ec4b3e07b99b80197ef7",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_QUESTION_EXAM",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 15183726,
+      "sha256Gz": "9f1d21490ab57777284fc587218d652b15aa777a1fdcc39776d9a33ef7223935"
     },
     {
       "appSlug": "us-ncchc-cchp-pro",
@@ -9312,6 +10277,368 @@
       "encoding": "gzip",
       "bytesRaw": 9482085,
       "sha256Gz": "797122109b53c42e29d9229b8dc363aedeee243620ab632a57ce7df733239040"
+    },
+    {
+      "appSlug": "us-iaem-cem-emergency-manager-pro",
+      "appId": "us-iaem-cem-emergency-manager-pro",
+      "packageId": "com.workinvision.usiaemcempro",
+      "title": "US Certified Emergency Manager (IAEM CEM / AEM) Pro — 미국 재난응급관리사 12과목 통합 문제은행",
+      "subtitle": "US Certified Emergency Manager (IAEM CEM / AEM) Pro",
+      "tagline": "US Certified Emergency Manager (IAEM CEM / AEM) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Certified Emergency Manager Practice Track",
+          "short": "CERTIFIED EMERGENCY MANAGER",
+          "org": null,
+          "subjectCount": 12,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Emergency Manager Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:Comprehensive Emergency Management and Whole Community Approach",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Comprehensive Emergency Management and Whole Community Approach",
+          "short": null,
+          "no": null,
+          "q": 350
+        },
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:National Incident Management System and Incident Command Structure",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "National Incident Management System and Incident Command Structure",
+          "short": null,
+          "no": null,
+          "q": 278
+        },
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:Hazard Identification, Risk Assessment and Threat Modeling",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Hazard Identification, Risk Assessment and Threat Modeling",
+          "short": null,
+          "no": null,
+          "q": 272
+        },
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:Mitigation Planning and Benefit-Cost Analysis",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Mitigation Planning and Benefit-Cost Analysis",
+          "short": null,
+          "no": null,
+          "q": 278
+        },
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:Emergency Operations Plan Design and Continuity of Operations",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Emergency Operations Plan Design and Continuity of Operations",
+          "short": null,
+          "no": null,
+          "q": 252
+        },
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:Resource Management, Mutual Aid and Logistics",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Resource Management, Mutual Aid and Logistics",
+          "short": null,
+          "no": null,
+          "q": 270
+        },
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:Emergency Communications, Public Warning and Crisis Messaging",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Emergency Communications, Public Warning and Crisis Messaging",
+          "short": null,
+          "no": null,
+          "q": 272
+        },
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:Mass Care, Sheltering and Evacuation Operations",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Mass Care, Sheltering and Evacuation Operations",
+          "short": null,
+          "no": null,
+          "q": 306
+        },
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:Public Health Emergencies and Hazardous Materials Coordination",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Public Health Emergencies and Hazardous Materials Coordination",
+          "short": null,
+          "no": null,
+          "q": 272
+        },
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:Damage Assessment, Public Assistance and Disaster Recovery",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Damage Assessment, Public Assistance and Disaster Recovery",
+          "short": null,
+          "no": null,
+          "q": 290
+        },
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:Exercise Design, Homeland Security Evaluation and After-Action Review",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Exercise Design, Homeland Security Evaluation and After-Action Review",
+          "short": null,
+          "no": null,
+          "q": 266
+        },
+        {
+          "key": "CERTIFIED EMERGENCY MANAGER:Legal Authorities, Stafford Act Declarations and Ethics",
+          "exam": "CERTIFIED EMERGENCY MANAGER",
+          "name": "Legal Authorities, Stafford Act Declarations and Ethics",
+          "short": null,
+          "no": null,
+          "q": 258
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 3364,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 841,
+        "2": 841,
+        "3": 841,
+        "4": 841
+      },
+      "file": "packs/us-iaem-cem-emergency-manager-pro_pack.json.gz",
+      "bytes": 1092918,
+      "sha256": "e4d2401ea646c5779fbc2c131354bb794a12ec760c703cabbb92f151c4b8b46d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:32:29+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-iaem-cem-pro-pack.json",
+        "sha256": "e4d2401ea646c5779fbc2c131354bb794a12ec760c703cabbb92f151c4b8b46d",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_QUESTION_EXAM",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 14860183,
+      "sha256Gz": "b91dbf0e543e17a6cd00259e92a74a5f566f1f9047ad01372b311a333637efc3"
+    },
+    {
+      "appSlug": "us-hfma-crcr-chfp-pro",
+      "appId": "us-hfma-crcr-chfp-pro",
+      "packageId": "com.workinvision.ushfmacrcrpro",
+      "title": "US Certified Healthcare Financial & Revenue Cycle Specialist (HFMA CRCR / CHFP) Pro — 미국 의료재무·수익주기 통합 문제은행",
+      "subtitle": "US Certified Healthcare Financial & Revenue Cycle Specialist (HFMA CRCR / CHFP) Pro",
+      "tagline": "US Certified Healthcare Financial & Revenue Cycle Specialist (HFMA CRCR / CHFP) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "HEALTHCARE FINANCE",
+          "name": "Healthcare Financial and Revenue Cycle Practice Track",
+          "short": "HEALTHCARE FINANCE",
+          "org": null,
+          "subjectCount": 12,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Healthcare Financial and Revenue Cycle Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "HEALTHCARE FINANCE:Healthcare Finance Environment and Payment Models",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Healthcare Finance Environment and Payment Models",
+          "short": null,
+          "no": null,
+          "q": 280
+        },
+        {
+          "key": "HEALTHCARE FINANCE:Revenue Cycle Pre-Service and Patient Access",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Revenue Cycle Pre-Service and Patient Access",
+          "short": null,
+          "no": null,
+          "q": 270
+        },
+        {
+          "key": "HEALTHCARE FINANCE:Price Transparency, Good Faith Estimates and Financial Counseling",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Price Transparency, Good Faith Estimates and Financial Counseling",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "HEALTHCARE FINANCE:Time-of-Service Collections and Point-of-Care Verification",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Time-of-Service Collections and Point-of-Care Verification",
+          "short": null,
+          "no": null,
+          "q": 280
+        },
+        {
+          "key": "HEALTHCARE FINANCE:Medical Necessity, Utilization Review and Case Management",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Medical Necessity, Utilization Review and Case Management",
+          "short": null,
+          "no": null,
+          "q": 270
+        },
+        {
+          "key": "HEALTHCARE FINANCE:Charge Capture, Chargemaster Maintenance and Coding Compliance",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Charge Capture, Chargemaster Maintenance and Coding Compliance",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "HEALTHCARE FINANCE:Claims Submission, Scrubbing and Electronic Transactions",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Claims Submission, Scrubbing and Electronic Transactions",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "HEALTHCARE FINANCE:Payment Posting, Contractual Allowances and Remittance Advice",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Payment Posting, Contractual Allowances and Remittance Advice",
+          "short": null,
+          "no": null,
+          "q": 285
+        },
+        {
+          "key": "HEALTHCARE FINANCE:Denial Management, Appeals and Root Cause Analysis",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Denial Management, Appeals and Root Cause Analysis",
+          "short": null,
+          "no": null,
+          "q": 280
+        },
+        {
+          "key": "HEALTHCARE FINANCE:Patient Financial Statements, Bad Debt and Charity Care",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Patient Financial Statements, Bad Debt and Charity Care",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "HEALTHCARE FINANCE:Healthcare Financial Accounting, Budgeting and Cost Accounting",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Healthcare Financial Accounting, Budgeting and Cost Accounting",
+          "short": null,
+          "no": null,
+          "q": 305
+        },
+        {
+          "key": "HEALTHCARE FINANCE:Regulatory Compliance, No Surprises Act and Revenue Integrity",
+          "exam": "HEALTHCARE FINANCE",
+          "name": "Regulatory Compliance, No Surprises Act and Revenue Integrity",
+          "short": null,
+          "no": null,
+          "q": 270
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 3340,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 835,
+        "2": 835,
+        "3": 835,
+        "4": 835
+      },
+      "file": "packs/us-hfma-crcr-chfp-pro_pack.json.gz",
+      "bytes": 1153679,
+      "sha256": "97df1c56306e5c05dc8f8b6f5331a9fe02821d272ed5f17a9dbe161659bed5e3",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T06:18:44+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming40_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-hfma-crcr-chfp-pro-pack.json",
+        "sha256": "97df1c56306e5c05dc8f8b6f5331a9fe02821d272ed5f17a9dbe161659bed5e3",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_QUESTION_EXAM",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 16274762,
+      "sha256Gz": "4304374e4d9f2a5b21518515215fbe53dd5390658f5d39f9827a7612e187b6d5"
     },
     {
       "appSlug": "us-infection-cic-pro",
@@ -9576,6 +10903,187 @@
       "sha256Gz": "8cca8e1748227e9f06e81b3a6e1a82dbc369bc8a76adf971cd5a850233db2629"
     },
     {
+      "appSlug": "us-nrpa-cprp-park-recreation-pro",
+      "appId": "us-nrpa-cprp-park-recreation-pro",
+      "packageId": "com.workinvision.usnrpacprppro",
+      "title": "US Certified Park and Recreation Professional (NRPA CPRP) Pro — 미국 공원·레크리에이션 12과목 통합 문제은행",
+      "subtitle": "US Certified Park and Recreation Professional (NRPA CPRP) Pro",
+      "tagline": "US Certified Park and Recreation Professional (NRPA CPRP) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Certified Park and Recreation Professional Practice Track",
+          "short": "PARK AND RECREATION PROFESSIONAL",
+          "org": null,
+          "subjectCount": 12,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Park and Recreation Professional Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Public Park Governance and Strategic Planning",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Public Park Governance and Strategic Planning",
+          "short": null,
+          "no": null,
+          "q": 280
+        },
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Municipal Recreation Finance and Fee Setting",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Municipal Recreation Finance and Fee Setting",
+          "short": null,
+          "no": null,
+          "q": 290
+        },
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Capital Budgeting and Facility Lifecycle Costing",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Capital Budgeting and Facility Lifecycle Costing",
+          "short": null,
+          "no": null,
+          "q": 280
+        },
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Recreation Programming and Community Engagement",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Recreation Programming and Community Engagement",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Aquatic Facility Operations and Water Chemistry",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Aquatic Facility Operations and Water Chemistry",
+          "short": null,
+          "no": null,
+          "q": 310
+        },
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Playground Safety Auditing and Impact Attenuation",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Playground Safety Auditing and Impact Attenuation",
+          "short": null,
+          "no": null,
+          "q": 285
+        },
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Park Maintenance, Turf Management and Horticulture",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Park Maintenance, Turf Management and Horticulture",
+          "short": null,
+          "no": null,
+          "q": 312
+        },
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Special Events, Crowd Safety and Risk Management",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Special Events, Crowd Safety and Risk Management",
+          "short": null,
+          "no": null,
+          "q": 285
+        },
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Accessibility Compliance and Inclusive Recreation",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Accessibility Compliance and Inclusive Recreation",
+          "short": null,
+          "no": null,
+          "q": 307
+        },
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Human Resources, Volunteer and Seasonal Staff Management",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Human Resources, Volunteer and Seasonal Staff Management",
+          "short": null,
+          "no": null,
+          "q": 308
+        },
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Public Communication, Marketing and Advocacy",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Public Communication, Marketing and Advocacy",
+          "short": null,
+          "no": null,
+          "q": 264
+        },
+        {
+          "key": "PARK AND RECREATION PROFESSIONAL:Environmental Stewardship and Urban Forestry",
+          "exam": "PARK AND RECREATION PROFESSIONAL",
+          "name": "Environmental Stewardship and Urban Forestry",
+          "short": null,
+          "no": null,
+          "q": 269
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 3465,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 867,
+        "2": 866,
+        "3": 866,
+        "4": 866
+      },
+      "file": "packs/us-nrpa-cprp-park-recreation-pro_pack.json.gz",
+      "bytes": 1000681,
+      "sha256": "76f7c080fc4c2e7d2f80266da937458e8da006578289e1537bef1a2b9dc0c8d9",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T06:18:45+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming40_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-nrpa-cprp-pro-pack.json",
+        "sha256": "76f7c080fc4c2e7d2f80266da937458e8da006578289e1537bef1a2b9dc0c8d9",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_QUESTION_EXAM",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 13627954,
+      "sha256Gz": "a029404e9cb5177505ef8e91e9052baf7d848584fd5141a1e1d417ac0e886d31"
+    },
+    {
       "appSlug": "us-perioperative-cnor-pro",
       "appId": "us-perioperative-cnor-pro",
       "packageId": "com.workinvision.usperioperativecnorpro",
@@ -9705,6 +11213,368 @@
       "encoding": "gzip",
       "bytesRaw": 9663488,
       "sha256Gz": "504a150f6408550ed078667fd6d4122d6974474d3b7986fdbd81153dd8e27ae4"
+    },
+    {
+      "appSlug": "us-certified-professional-patient-safety-pro",
+      "appId": "us-certified-professional-patient-safety-pro",
+      "packageId": "com.workinvision.usihicppspro",
+      "title": "US Certified Professional in Patient Safety (IHI CBPPS CPPS) Pro — 미국 환자안전 전문가 12과목 통합 문제은행",
+      "subtitle": "US Certified Professional in Patient Safety (IHI CBPPS CPPS) Pro",
+      "tagline": "US Certified Professional in Patient Safety (IHI CBPPS CPPS) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "PATIENT SAFETY PRACTICE",
+          "name": "Certified Professional in Patient Safety Practice Track",
+          "short": "PATIENT SAFETY PRACTICE",
+          "org": null,
+          "subjectCount": 12,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Professional in Patient Safety Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "PATIENT SAFETY PRACTICE:Culture of Safety and Just Culture Principles",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Culture of Safety and Just Culture Principles",
+          "short": null,
+          "no": null,
+          "q": 296
+        },
+        {
+          "key": "PATIENT SAFETY PRACTICE:Leadership, Governance and Psychological Safety",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Leadership, Governance and Psychological Safety",
+          "short": null,
+          "no": null,
+          "q": 286
+        },
+        {
+          "key": "PATIENT SAFETY PRACTICE:Patient Safety Risk Identification and Reporting",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Patient Safety Risk Identification and Reporting",
+          "short": null,
+          "no": null,
+          "q": 291
+        },
+        {
+          "key": "PATIENT SAFETY PRACTICE:Root Cause Analysis and Corrective Action Systems",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Root Cause Analysis and Corrective Action Systems",
+          "short": null,
+          "no": null,
+          "q": 291
+        },
+        {
+          "key": "PATIENT SAFETY PRACTICE:Failure Mode and Effects Analysis and Proactive Design",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Failure Mode and Effects Analysis and Proactive Design",
+          "short": null,
+          "no": null,
+          "q": 296
+        },
+        {
+          "key": "PATIENT SAFETY PRACTICE:Human Factors Engineering and Usability Safety",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Human Factors Engineering and Usability Safety",
+          "short": null,
+          "no": null,
+          "q": 302
+        },
+        {
+          "key": "PATIENT SAFETY PRACTICE:Medication Safety, High-Alert Drugs and Smart Pumps",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Medication Safety, High-Alert Drugs and Smart Pumps",
+          "short": null,
+          "no": null,
+          "q": 323
+        },
+        {
+          "key": "PATIENT SAFETY PRACTICE:Healthcare-Associated Harm and Diagnostic Safety",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Healthcare-Associated Harm and Diagnostic Safety",
+          "short": null,
+          "no": null,
+          "q": 326
+        },
+        {
+          "key": "PATIENT SAFETY PRACTICE:Teamwork, Structured Handoffs and Crew Resource Management",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Teamwork, Structured Handoffs and Crew Resource Management",
+          "short": null,
+          "no": null,
+          "q": 291
+        },
+        {
+          "key": "PATIENT SAFETY PRACTICE:Measurement, Statistical Process Control and Safety Dashboards",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Measurement, Statistical Process Control and Safety Dashboards",
+          "short": null,
+          "no": null,
+          "q": 291
+        },
+        {
+          "key": "PATIENT SAFETY PRACTICE:Patient and Family Engagement in Safety",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Patient and Family Engagement in Safety",
+          "short": null,
+          "no": null,
+          "q": 286
+        },
+        {
+          "key": "PATIENT SAFETY PRACTICE:Disclosure, Apology and Second Victim Support",
+          "exam": "PATIENT SAFETY PRACTICE",
+          "name": "Disclosure, Apology and Second Victim Support",
+          "short": null,
+          "no": null,
+          "q": 291
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 3570,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 893,
+        "2": 893,
+        "3": 892,
+        "4": 892
+      },
+      "file": "packs/us-certified-professional-patient-safety-pro_pack.json.gz",
+      "bytes": 1071735,
+      "sha256": "5017148e1f98796f3b8f691e578c26d2f008f8cd63fdd7470a96dd251eb1810e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:32:30+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ihicpps-pro-pack.json",
+        "sha256": "5017148e1f98796f3b8f691e578c26d2f008f8cd63fdd7470a96dd251eb1810e",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_QUESTION_EXAM",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 15362239,
+      "sha256Gz": "0e9af84575457c825aea9dd9d9dfc06931c0d60123e93f41ff4041ee6ba20f33"
+    },
+    {
+      "appSlug": "us-atd-cptd-pro",
+      "appId": "us-atd-cptd-pro",
+      "packageId": "com.workinvision.usatdcptdpro",
+      "title": "US Certified Professional in Talent Development (CPTD and APTD) Pro — 미국 인재개발 전문가 12과목 통합 문제은행",
+      "subtitle": "US Certified Professional in Talent Development (CPTD and APTD) Pro",
+      "tagline": "US Certified Professional in Talent Development (CPTD and APTD) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "TALENT DEVELOPMENT",
+          "name": "Certified Professional in Talent Development Practice Track",
+          "short": "TALENT DEVELOPMENT",
+          "org": null,
+          "subjectCount": 12,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Professional in Talent Development Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "TALENT DEVELOPMENT:Instructional Design and Adult Learning Theory",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Instructional Design and Adult Learning Theory",
+          "short": null,
+          "no": null,
+          "q": 269
+        },
+        {
+          "key": "TALENT DEVELOPMENT:Training Delivery, Facilitation and Virtual Learning",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Training Delivery, Facilitation and Virtual Learning",
+          "short": null,
+          "no": null,
+          "q": 269
+        },
+        {
+          "key": "TALENT DEVELOPMENT:Learning Technologies, Learning Management Systems and Artificial Intelligence",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Learning Technologies, Learning Management Systems and Artificial Intelligence",
+          "short": null,
+          "no": null,
+          "q": 274
+        },
+        {
+          "key": "TALENT DEVELOPMENT:Evaluating Learning Impact and Kirkpatrick Levels",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Evaluating Learning Impact and Kirkpatrick Levels",
+          "short": null,
+          "no": null,
+          "q": 294
+        },
+        {
+          "key": "TALENT DEVELOPMENT:Knowledge Management",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Knowledge Management",
+          "short": null,
+          "no": null,
+          "q": 264
+        },
+        {
+          "key": "TALENT DEVELOPMENT:Career Planning and Talent Mobility",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Career Planning and Talent Mobility",
+          "short": null,
+          "no": null,
+          "q": 264
+        },
+        {
+          "key": "TALENT DEVELOPMENT:Coaching",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Coaching",
+          "short": null,
+          "no": null,
+          "q": 264
+        },
+        {
+          "key": "TALENT DEVELOPMENT:Performance Improvement and Human Performance Technology",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Performance Improvement and Human Performance Technology",
+          "short": null,
+          "no": null,
+          "q": 269
+        },
+        {
+          "key": "TALENT DEVELOPMENT:Change Management",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Change Management",
+          "short": null,
+          "no": null,
+          "q": 264
+        },
+        {
+          "key": "TALENT DEVELOPMENT:Organization Development and Culture",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Organization Development and Culture",
+          "short": null,
+          "no": null,
+          "q": 264
+        },
+        {
+          "key": "TALENT DEVELOPMENT:Integrated Talent Management, Workforce Planning and Succession",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Integrated Talent Management, Workforce Planning and Succession",
+          "short": null,
+          "no": null,
+          "q": 289
+        },
+        {
+          "key": "TALENT DEVELOPMENT:Business Insight, Strategic Alignment and Consulting",
+          "exam": "TALENT DEVELOPMENT",
+          "name": "Business Insight, Strategic Alignment and Consulting",
+          "short": null,
+          "no": null,
+          "q": 284
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 3268,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 817,
+        "2": 817,
+        "3": 817,
+        "4": 817
+      },
+      "file": "packs/us-atd-cptd-pro_pack.json.gz",
+      "bytes": 980571,
+      "sha256": "bc633e4e9884a84c2242d567de90f28b2d6257af4cab9daec1aa44d722758f2b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T08:12:22+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380c",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-atd-cptd-pro-pack.json",
+        "sha256": "bc633e4e9884a84c2242d567de90f28b2d6257af4cab9daec1aa44d722758f2b",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_QUESTION_EXAM",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 13206618,
+      "sha256Gz": "1cb907b0914f76c8381ef4cecdd167a553a5719a41a0d69976e213cd5aa10426"
     },
     {
       "appSlug": "us-crna-nbcrna-pro",
@@ -18573,6 +20443,196 @@
       "sha256Gz": "c4ef59dc9018d318f52daf88d168251906b81e59e0484182a920734f0ba93793"
     },
     {
+      "appSlug": "us-certified-legal-nurse-consultant-pro",
+      "appId": "us-certified-legal-nurse-consultant-pro",
+      "packageId": "com.workinvision.usclnclegalnursepro",
+      "title": "US 법률 간호 컨설턴트 Pro — 미국 법률 간호 컨설팅 12과목 통합 문제은행",
+      "subtitle": "US Certified Legal Nurse Consultant (CLNC / LNCC) Pro",
+      "tagline": "US Certified Legal Nurse Consultant (CLNC / LNCC) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "LEGAL NURSE CONSULTING",
+          "name": "Certified Legal Nurse Consultant Practice Track",
+          "short": "LEGAL NURSE CONSULTING",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Legal Nurse Consultant Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "LEGAL NURSE CONSULTING:법률 간호 컨설팅 실무 (의료과오·주의 기준·인과와 손해·기록 감사·경과표·인적 손해·산재·동의·전문가 증언·소송·윤리·사업)",
+          "exam": "LEGAL NURSE CONSULTING",
+          "name": "법률 간호 컨설팅 실무 (의료과오·주의 기준·인과와 손해·기록 감사·경과표·인적 손해·산재·동의·전문가 증언·소송·윤리·사업)",
+          "short": "법률 간호 컨설팅 실무 (의료과오·주의 기준·인과와 손해·기록 감사·경과표·인적 손해·산재·동의·전문가 증언·소송·윤리·사업)",
+          "no": 1,
+          "q": 3422
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3422,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 856,
+        "2": 856,
+        "3": 855,
+        "4": 855
+      },
+      "file": "packs/us-certified-legal-nurse-consultant-pro_pack.json.gz",
+      "bytes": 967526,
+      "sha256": "ef82f76d9d9b969640a74faf79e4efa3e3e046458e0e810c1b2d40e97cd241d0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T06:18:43+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming40_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-clnc-legal-nurse-pro-pack.json",
+        "sha256": "ef82f76d9d9b969640a74faf79e4efa3e3e046458e0e810c1b2d40e97cd241d0",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12812908,
+      "sha256Gz": "47e713d2b562eb4a2e2d0bd81c277400beb513a72aaf9733dc70dea020abd55a"
+    },
+    {
+      "appSlug": "us-certified-research-administrator-pro",
+      "appId": "us-certified-research-administrator-pro",
+      "packageId": "com.workinvision.usracccrapro",
+      "title": "US 연구행정관리사 Pro — 미국 연구행정 12과목 통합 문제은행",
+      "subtitle": "US Certified Research Administrator (RACC CRA) Pro",
+      "tagline": "US Certified Research Administrator (RACC CRA) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "RESEARCH ADMINISTRATION",
+          "name": "Certified Research Administrator Practice Track",
+          "short": "RESEARCH ADMINISTRATION",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Research Administrator Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "RESEARCH ADMINISTRATION:연구행정 실무 (과제개발·제안 준비·예산·직접비와 간접비·연방 지원·원가 원칙·노력 보고·프로그램 수입·하위수여 감시·감사 대비·종료·인간 대상자·동물·수출 통제)",
+          "exam": "RESEARCH ADMINISTRATION",
+          "name": "연구행정 실무 (과제개발·제안 준비·예산·직접비와 간접비·연방 지원·원가 원칙·노력 보고·프로그램 수입·하위수여 감시·감사 대비·종료·인간 대상자·동물·수출 통제)",
+          "short": "연구행정 실무 (과제개발·제안 준비·예산·직접비와 간접비·연방 지원·원가 원칙·노력 보고·프로그램 수입·하위수여 감시·감사 대비·종료·인간 대상자·동물·수출 통제)",
+          "no": 1,
+          "q": 3422
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3422,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 856,
+        "2": 856,
+        "3": 855,
+        "4": 855
+      },
+      "file": "packs/us-certified-research-administrator-pro_pack.json.gz",
+      "bytes": 956913,
+      "sha256": "5b36819f054ec1fc8e937ebb3e3cf2b3b775d15076e544182dac16defb522139",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:32:32+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-racc-cra-pro-pack.json",
+        "sha256": "5b36819f054ec1fc8e937ebb3e3cf2b3b775d15076e544182dac16defb522139",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 13381521,
+      "sha256Gz": "8d0bf64902577e7477ed936d3b4f2f158cc39da39b9d0b546683229ed15ef10d"
+    },
+    {
       "appSlug": "us-medical-court-interpreter-pro",
       "appId": "us-medical-court-interpreter-pro",
       "packageId": "com.workinvision.usinterpreterpro",
@@ -18684,6 +20744,101 @@
       "encoding": "gzip",
       "bytesRaw": 13130471,
       "sha256Gz": "ec4dbed56e19573d08cc92b4a059ba498c7b0f11602f369d9f68d73654db60b0"
+    },
+    {
+      "appSlug": "us-certified-provider-credentialing-medical-services-pro",
+      "appId": "us-certified-provider-credentialing-medical-services-pro",
+      "packageId": "com.workinvision.usnamsspro",
+      "title": "US 의료인 자격검증·의료서비스 관리 Pro — 미국 자격검증 12과목 통합 문제은행",
+      "subtitle": "US Certified Provider Credentialing & Medical Services Management (NAMSS CPCS / CPMSM) Pro",
+      "tagline": "US Certified Provider Credentialing & Medical Services Management (NAMSS CPCS / CPMSM) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CREDENTIALING AND MEDICAL SERVICES",
+          "name": "Certified Provider Credentialing and Medical Services Management Practice Track",
+          "short": "CREDENTIALING AND MEDICAL SERVICES",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Provider Credentialing and Medical Services Management Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "CREDENTIALING AND MEDICAL SERVICES:미국 의료인 자격검증·의료서비스 관리 (1차 출처 검증, 임상 권한·동료 검토, 정관·거버넌스, 인증 준수, 데이터뱅크 보고·조회, 상시·집중 실무 평가, 보험자 등록·위임 감사, 원격의료 위임 권한, 자격 심사 과실·면책, 불이익 처분·공정 청문, 재난 권한·대체 진료, 위원회 운영·정보 시스템)",
+          "exam": "CREDENTIALING AND MEDICAL SERVICES",
+          "name": "미국 의료인 자격검증·의료서비스 관리 (1차 출처 검증, 임상 권한·동료 검토, 정관·거버넌스, 인증 준수, 데이터뱅크 보고·조회, 상시·집중 실무 평가, 보험자 등록·위임 감사, 원격의료 위임 권한, 자격 심사 과실·면책, 불이익 처분·공정 청문, 재난 권한·대체 진료, 위원회 운영·정보 시스템)",
+          "short": "미국 의료인 자격검증·의료서비스 관리 (1차 출처 검증, 임상 권한·동료 검토, 정관·거버넌스, 인증 준수, 데이터뱅크 보고·조회, 상시·집중 실무 평가, 보험자 등록·위임 감사, 원격의료 위임 권한, 자격 심사 과실·면책, 불이익 처분·공정 청문, 재난 권한·대체 진료, 위원회 운영·정보 시스템)",
+          "no": 1,
+          "q": 3278
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3278,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 820,
+        "2": 820,
+        "3": 819,
+        "4": 819
+      },
+      "file": "packs/us-certified-provider-credentialing-medical-services-pro_pack.json.gz",
+      "bytes": 1040677,
+      "sha256": "9014c959cef4d55f8b77346f25486dc860197baa969d340f78f921253d7ea381",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:32:31+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-namss-pro-pack.json",
+        "sha256": "9014c959cef4d55f8b77346f25486dc860197baa969d340f78f921253d7ea381",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 15501232,
+      "sha256Gz": "093ecfc563b27d263110560245e53b4b8d347aa2e25df76764b4a2f184479522"
     },
     {
       "appSlug": "us-clinical-documentation-health-data-analytics-pro",
@@ -19899,6 +22054,101 @@
       "sha256Gz": "db2c569b08bae42fa2dcb7a2d3cb3ebe217897943c67ea5b898e6208f1b507d0"
     },
     {
+      "appSlug": "us-certified-valuation-analyst-nacva-cva-pro",
+      "appId": "us-certified-valuation-analyst-nacva-cva-pro",
+      "packageId": "com.workinvision.usnacvacvapro",
+      "title": "미국 공인 기업가치평가 분석가 Pro — 기업가치평가 12과목 통합 문제은행",
+      "subtitle": "US Certified Valuation Analyst (NACVA CVA) Pro",
+      "tagline": "US Certified Valuation Analyst (NACVA CVA) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "BUSINESS VALUATION",
+          "name": "Certified Valuation Analyst Practice Track",
+          "short": "BUSINESS VALUATION",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Valuation Analyst Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "BUSINESS VALUATION:미국 공인 기업가치평가 분석가 (평가 기준·윤리·업무 범위, 거시·산업·기업 위험 분석, 재무제표 정상화와 비율 조정, 수익접근법과 현금흐름할인, 이익 자본화와 초과이익법, 가중평균자본비용과 구성법, 시장접근법과 비교 기업·거래, 자산접근법과 수정 순자산가치, 지배권·시장성 할인, 통과세 법인 세금 조정과 S 법인 평가, 무형자산·지식재산·영업권 손상, 소송 지원·경제적 손해·전문가 증언)",
+          "exam": "BUSINESS VALUATION",
+          "name": "미국 공인 기업가치평가 분석가 (평가 기준·윤리·업무 범위, 거시·산업·기업 위험 분석, 재무제표 정상화와 비율 조정, 수익접근법과 현금흐름할인, 이익 자본화와 초과이익법, 가중평균자본비용과 구성법, 시장접근법과 비교 기업·거래, 자산접근법과 수정 순자산가치, 지배권·시장성 할인, 통과세 법인 세금 조정과 S 법인 평가, 무형자산·지식재산·영업권 손상, 소송 지원·경제적 손해·전문가 증언)",
+          "short": "미국 공인 기업가치평가 분석가 (평가 기준·윤리·업무 범위, 거시·산업·기업 위험 분석, 재무제표 정상화와 비율 조정, 수익접근법과 현금흐름할인, 이익 자본화와 초과이익법, 가중평균자본비용과 구성법, 시장접근법과 비교 기업·거래, 자산접근법과 수정 순자산가치, 지배권·시장성 할인, 통과세 법인 세금 조정과 S 법인 평가, 무형자산·지식재산·영업권 손상, 소송 지원·경제적 손해·전문가 증언)",
+          "no": 1,
+          "q": 3279
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3279,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 820,
+        "2": 820,
+        "3": 820,
+        "4": 819
+      },
+      "file": "packs/us-certified-valuation-analyst-nacva-cva-pro_pack.json.gz",
+      "bytes": 1058893,
+      "sha256": "67398ee5cdabc641ec80bd40c09452ea4881624f3a8bc7ad5518b53ef04b23aa",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T08:12:24+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380c",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-nacva-cva-pro-pack.json",
+        "sha256": "67398ee5cdabc641ec80bd40c09452ea4881624f3a8bc7ad5518b53ef04b23aa",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 15940978,
+      "sha256Gz": "ab6f8b08ba3c08f1a5b44d0fb7ce02bb3ff1514ea4540749ecac41e6b5b06f73"
+    },
+    {
       "appSlug": "us-realestate-2026",
       "appId": "us-realestate-2026",
       "packageId": "kr.workinvision.us-realestate-2026",
@@ -20303,11 +22553,11 @@
       "sha256Gz": "8ebef2b84b5ca8c7ed870f01fd17c763e5154a5275537be9bc4919f68bf11eb5"
     }
   ],
-  "updatedAt": "2026-12-13T05:33:08+09:00",
+  "updatedAt": "2026-12-13T08:12:28+09:00",
   "categoryNo": 4,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 1300,
-  "bundleVersion": "3.6.0",
+  "roundCount": 1585,
+  "bundleVersion": "3.8.0",
   "cdnProfile": "gzip"
 }
