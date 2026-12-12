@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 52,
-  "questionCount": 122189,
-  "subjectCount": 429,
+  "packCount": 53,
+  "questionCount": 124349,
+  "subjectCount": 435,
   "packs": [
     {
       "appSlug": "skmvsr",
@@ -1024,6 +1024,174 @@
       "encoding": "gzip",
       "bytesRaw": 4554628,
       "sha256Gz": "c1b0f7a9ad5d0c7111e91dd0da00170ce180a5bca8eda1b46b282ebda71f6c2a"
+    },
+    {
+      "appSlug": "euro-chemical-product-compliance-2026",
+      "appId": "euro-chemical-product-compliance-2026",
+      "packageId": "kr.workinvision.euro-chemical-product-compliance-2026",
+      "title": "EuroCert Master · EU 화학물질·제품환경규제 마스터 (REACH·CLP·RoHS·WEEE·EPR)",
+      "subtitle": "REACH 등록·CSR·SVHC, CLP 분류·표시·PCN, RoHS 10대 물질·WEEE 6분류·배터리 규정, EPR·PPWR·SUPD·PFAS, SDS 16항목·노출시나리오, 크로스보더 계산 6개 과목 2,160문항 · 4지선다",
+      "tagline": "등록 톤수 구간과 마감기한, 혼합물 ATE·M계수, RoHS 균질물질 ppm, WEEE·배터리 수거율, 재생원료·EPR 수수료, PFAS 25/250ppb·총불소 50mg/kg, 제33조 0.1%·45일까지 계산형·판정형 문항으로 훈련하는 유럽 화학물질·제품환경규제 마스터 팩",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "EU REACH 등록·평가·허가·제한 (EC 1907/2006)",
+          "short": "REACH",
+          "org": "ECHA · European Commission · Member State Authorities",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "EU CLP 분류·표시·포장·신고 (EC 1272/2008)",
+          "short": "CLP",
+          "org": "ECHA · European Commission · Poison Centres",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "EU RoHS·WEEE·배터리 규정 (2011/65/EU·2012/19/EU·2023/1542)",
+          "short": "RoHS·WEEE",
+          "org": "European Commission · ECHA · Market Surveillance Authorities",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "EU EPR·포장(PPWR)·일회용플라스틱·PFAS·ESPR",
+          "short": "EPR·PPWR",
+          "org": "European Commission · ECHA · National PROs",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "EU 안전보건자료(SDS)·노출시나리오·공급망 소통",
+          "short": "SDS·노출",
+          "org": "ECHA · EU-OSHA · Member State Labour Inspectorates",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "EU 크로스보더 제품·화학물질 컴플라이언스 계산·판정",
+          "short": "컴플라이언스 실무",
+          "org": "European Commission · ECHA · Customs & Market Surveillance",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "EU REACH 등록·평가·허가·제한 (EC 1907/2006)",
+        "EU CLP 분류·표시·포장·신고 (EC 1272/2008)",
+        "EU RoHS·WEEE·배터리 규정 (2011/65/EU·2012/19/EU·2023/1542)",
+        "EU EPR·포장(PPWR)·일회용플라스틱·PFAS·ESPR",
+        "EU 안전보건자료(SDS)·노출시나리오·공급망 소통",
+        "EU 크로스보더 제품·화학물질 컴플라이언스 계산·판정"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:EU REACH 등록·평가·허가·제한 (EC 1907/2006)",
+          "exam": "ex1",
+          "name": "EU REACH 등록·평가·허가·제한 (EC 1907/2006)",
+          "short": "REACH",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex2:EU CLP 분류·표시·포장·신고 (EC 1272/2008)",
+          "exam": "ex2",
+          "name": "EU CLP 분류·표시·포장·신고 (EC 1272/2008)",
+          "short": "CLP",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex3:EU RoHS·WEEE·배터리 규정 (2011/65/EU·2012/19/EU·2023/1542)",
+          "exam": "ex3",
+          "name": "EU RoHS·WEEE·배터리 규정 (2011/65/EU·2012/19/EU·2023/1542)",
+          "short": "RoHS·WEEE",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex4:EU EPR·포장(PPWR)·일회용플라스틱·PFAS·ESPR",
+          "exam": "ex4",
+          "name": "EU EPR·포장(PPWR)·일회용플라스틱·PFAS·ESPR",
+          "short": "EPR·PPWR",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex5:EU 안전보건자료(SDS)·노출시나리오·공급망 소통",
+          "exam": "ex5",
+          "name": "EU 안전보건자료(SDS)·노출시나리오·공급망 소통",
+          "short": "SDS·노출",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex6:EU 크로스보더 제품·화학물질 컴플라이언스 계산·판정",
+          "exam": "ex6",
+          "name": "EU 크로스보더 제품·화학물질 컴플라이언스 계산·판정",
+          "short": "컴플라이언스 실무",
+          "no": 1,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 36,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/euro-chemical-product-compliance-2026_pack.json.gz",
+      "bytes": 318473,
+      "sha256": "e595e3d3d8d2de768fa4580660c4eef8913cf887e717a5e863fecc790caa6263",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T05:30:22+09:00",
+      "source": {
+        "folder": "local:downloads/incoming38_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-chemical-product-compliance-2026-pack.json",
+        "sha256": "e595e3d3d8d2de768fa4580660c4eef8913cf887e717a5e863fecc790caa6263",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3061123,
+      "sha256Gz": "864444bc4ad01c95612a0e5383126eda7d6aa0ebb7e90acf9612a039bcc66694"
     },
     {
       "appSlug": "euro-food-fssc22000-brcgs-efsa-2026",
@@ -7166,11 +7334,11 @@
       "sha256Gz": "63216f097050be003835c73fb8ca250ef9e0545927357829f7e4cc2497e58457"
     }
   ],
-  "updatedAt": "2026-12-12T23:21:22+09:00",
+  "updatedAt": "2026-12-13T05:33:08+09:00",
   "categoryNo": 6,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 270,
-  "bundleVersion": "3.4.0",
+  "roundCount": 306,
+  "bundleVersion": "3.6.0",
   "cdnProfile": "gzip"
 }
