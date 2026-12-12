@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 36,
-  "questionCount": 88357,
-  "subjectCount": 452,
+  "packCount": 58,
+  "questionCount": 153758,
+  "subjectCount": 562,
   "packs": [
     {
       "appSlug": "aws-pro-specialty-master",
@@ -77,7 +77,7 @@
         "4": 587
       },
       "file": "packs/aws-pro-specialty-master_pack.json.gz",
-      "bytes": 182226,
+      "bytes": 180003,
       "sha256": "897d3755d4b965cecfd4632c769fe62a3fc3c94bc737a10cec88f95971a985cd",
       "version": "1.0.1",
       "updatedAt": "2026-12-12T00:00:59+09:00",
@@ -87,7 +87,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2013025,
-      "sha256Gz": "81aeb7bdabc65e4d40852aa73180b30cf1801f4565621a078da0914ddb853afe"
+      "sha256Gz": "b9d1fc8165a09cc42969bc356e17c255f99d98a96abbee07ebea4bccb3d69e12"
     },
     {
       "appSlug": "cehpass",
@@ -200,7 +200,7 @@
         "4": 525
       },
       "file": "packs/cehpass_pack.json.gz",
-      "bytes": 264331,
+      "bytes": 260880,
       "sha256": "cf8e5fae0ce33aa69f9fd10c2bd9ed98372a73ba91225464e5732b2ef2c5c608",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:26+09:00",
@@ -217,7 +217,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2560079,
-      "sha256Gz": "f28400c84a8a7d185348f17756edcb293857d35758f45308afa3db4ced3717d8"
+      "sha256Gz": "d9badf28b0b992d44a1a44843ade10600afda77548fbfe1e940ba907b9ac5d09"
     },
     {
       "appSlug": "criscpass",
@@ -290,7 +290,7 @@
         "4": 525
       },
       "file": "packs/criscpass_pack.json.gz",
-      "bytes": 205185,
+      "bytes": 201664,
       "sha256": "024548c53421dc5be6bf31a15c2f697f77d02fddfdf4361b3820d6b5c56c1e02",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:39+09:00",
@@ -307,7 +307,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3101861,
-      "sha256Gz": "b0f3b8bbaf9375064cd1cd3f25d38d3fd01d597192df26b808378a8996bcc4fe"
+      "sha256Gz": "4861a1b3a01ac6de4d1e6dca4f3bf37fa1246049e4d86fa3724f597d64ba0650"
     },
     {
       "appSlug": "cisco-net-pro",
@@ -475,7 +475,7 @@
         "4": 723
       },
       "file": "packs/cisco-net-pro_pack.json.gz",
-      "bytes": 321840,
+      "bytes": 316399,
       "sha256": "b2e73999d550a586e5bd326e63ef70b12b6af506399f1dd48c67ed503e0262cd",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -485,7 +485,139 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2122834,
-      "sha256Gz": "90bd6db137a453d404078688004fedd2951acb1d351cf3eb347968ef68e54cfb"
+      "sha256Gz": "2fc18b3c494c58fa0a03451c89ecfc59315cc71277f845def9e135728c7ebc36"
+    },
+    {
+      "appSlug": "comptiaappass",
+      "appId": "comptiaappass",
+      "packageId": "kr.workinvision.comptiaappass",
+      "title": "CompTIA A+ V15 마스터 — CompTIA A+ Certification (Core 1 220-1201 · Core 2 220-1202)",
+      "subtitle": "Core 1·Core 2 9개 공식 영역 — 4지선다 3,300문항 · 실제 비중 그대로의 실전 모의고사",
+      "tagline": "CompTIA A+ V15(2025년 3월 출시) Core 1·Core 2 9개 영역 3,300문항 — 90문항·90분 실전 모의고사와 영역 단독 모의고사",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "comptiaappass",
+          "name": "CompTIA A+ Certification — Core 1 (220-1201) · Core 2 (220-1202), V15",
+          "short": "CompTIA A+",
+          "org": "CompTIA (Computing Technology Industry Association)",
+          "subjectCount": 9,
+          "minutes": 180,
+          "pass": {
+            "score": 75
+          }
+        }
+      ],
+      "examNames": [
+        "CompTIA A+ Certification — Core 1 (220-1201) · Core 2 (220-1202), V15"
+      ],
+      "subjects": [
+        {
+          "key": "comptiaappass:Mobile Devices",
+          "exam": "comptiaappass",
+          "name": "Mobile Devices",
+          "short": "모바일 기기",
+          "no": 1,
+          "q": 215
+        },
+        {
+          "key": "comptiaappass:Networking",
+          "exam": "comptiaappass",
+          "name": "Networking",
+          "short": "네트워킹",
+          "no": 2,
+          "q": 380
+        },
+        {
+          "key": "comptiaappass:Hardware",
+          "exam": "comptiaappass",
+          "name": "Hardware",
+          "short": "하드웨어",
+          "no": 3,
+          "q": 412
+        },
+        {
+          "key": "comptiaappass:Virtualization and Cloud Computing",
+          "exam": "comptiaappass",
+          "name": "Virtualization and Cloud Computing",
+          "short": "가상화·클라우드",
+          "no": 4,
+          "q": 181
+        },
+        {
+          "key": "comptiaappass:Hardware and Network Troubleshooting",
+          "exam": "comptiaappass",
+          "name": "Hardware and Network Troubleshooting",
+          "short": "하드웨어·네트워크 문제 해결",
+          "no": 5,
+          "q": 462
+        },
+        {
+          "key": "comptiaappass:Operating Systems",
+          "exam": "comptiaappass",
+          "name": "Operating Systems",
+          "short": "운영체제",
+          "no": 6,
+          "q": 462
+        },
+        {
+          "key": "comptiaappass:Security",
+          "exam": "comptiaappass",
+          "name": "Security",
+          "short": "보안",
+          "no": 7,
+          "q": 462
+        },
+        {
+          "key": "comptiaappass:Software Troubleshooting",
+          "exam": "comptiaappass",
+          "name": "Software Troubleshooting",
+          "short": "소프트웨어 문제 해결",
+          "no": 8,
+          "q": 379
+        },
+        {
+          "key": "comptiaappass:Operational Procedures",
+          "exam": "comptiaappass",
+          "name": "Operational Procedures",
+          "short": "운영 절차",
+          "no": 9,
+          "q": 347
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/comptiaappass_pack.json.gz",
+      "bytes": 401380,
+      "sha256": "9427d173694d234a7c666a721018c3cca1e7ac4c6756278d4bbf44ce4e1083d8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:47:53+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "comptiaappass_pack.json",
+        "sha256": "9427d173694d234a7c666a721018c3cca1e7ac4c6756278d4bbf44ce4e1083d8",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3389675,
+      "sha256Gz": "a79e327dc27058b47ff79259aee234a7e83669f898cfd6fc612817e200bc271e"
     },
     {
       "appSlug": "comptia-adv-cyber-pro",
@@ -549,7 +681,7 @@
         "4": 669
       },
       "file": "packs/comptia-adv-cyber-pro_pack.json.gz",
-      "bytes": 177287,
+      "bytes": 176270,
       "sha256": "f1267dd1526206e29071035ee99e69265b9a7c3d4c88816ab9f2be51b1a7afb7",
       "version": "1.0.1",
       "updatedAt": "2026-12-12T00:01:00+09:00",
@@ -559,7 +691,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1664427,
-      "sha256Gz": "c22dfa83929e5544ad32350f98c14ad9c5331b3c56de87ba6d0d3cfe2b6eb572"
+      "sha256Gz": "f977987231b8ae75b0497ab69aa4e2e4a9f3420e6d61cba37db0a3e4c147c589"
     },
     {
       "appSlug": "databricks-ai-eng-pro",
@@ -623,7 +755,7 @@
         "4": 587
       },
       "file": "packs/databricks-ai-eng-pro_pack.json.gz",
-      "bytes": 191814,
+      "bytes": 189773,
       "sha256": "fa23eb6b595f6899ef0474c183927d5ed078105e6f17fdd179a668f990dc68e2",
       "version": "1.0.1",
       "updatedAt": "2026-12-12T00:01:00+09:00",
@@ -633,7 +765,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2221932,
-      "sha256Gz": "d42709d8748f6d261b22f47e2a412321e4538dbd05cd4738d48f07b832a4055a"
+      "sha256Gz": "b6c7c7606ef781068d7d47c1cec05a9cc88534c9217345d57ce5eaf51e1f9ec2"
     },
     {
       "appSlug": "githubcertpro",
@@ -705,7 +837,7 @@
         "4": 551
       },
       "file": "packs/githubcertpro_pack.json.gz",
-      "bytes": 275186,
+      "bytes": 274076,
       "sha256": "ade905e9bb947f83865ebd799391c9af66437c95185c93c658fa7db8f82ad455",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T14:29:02+09:00",
@@ -722,7 +854,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4669739,
-      "sha256Gz": "3e9bda442be6b56e2acd8f1b5236fafdad96763c78f49ef8f60c8dd8c73d7950"
+      "sha256Gz": "025b90e9f76d27d1af649ddc3ae04235662f4811faa7d6b3e3e0df3443739020"
     },
     {
       "appSlug": "gcpcloudpro",
@@ -868,7 +1000,7 @@
         "4": 523
       },
       "file": "packs/gcpcloudpro_pack.json.gz",
-      "bytes": 284551,
+      "bytes": 281993,
       "sha256": "86854a80c9467eb251a1ac1b211ec43c7dd2cadd9b84095583fc8fff75db6c50",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:44+09:00",
@@ -885,7 +1017,132 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5450832,
-      "sha256Gz": "9cd47f7e7ac8811ee77494a6d4ae25dcbc02b3edfc1c51e4d188f122bf902dd9"
+      "sha256Gz": "f0ef233c43976e148e5792cc92db62ef5d45f3acf4c55f6fd97492548cbdbca5"
+    },
+    {
+      "appSlug": "sscppass",
+      "appId": "sscppass",
+      "packageId": "kr.workinvision.sscppass",
+      "title": "ISC2 SSCP 마스터 — 정보보안 실무자 7도메인",
+      "subtitle": "Security Concepts and Practices · Access Controls · Risk Identification, Monitoring and Analysis · Incident Response and Recovery · Cryptography · Network and Communications Security · Systems and Application Security — 7개 도메인 · 4지선다 3,300문항",
+      "tagline": "ISC2 SSCP 2025 개정 — 7도메인 가중치 16/15/15/14/9/16/15, CAT 100~125문항·2시간·700/1000, 3,300문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "sscp",
+          "name": "Systems Security Certified Practitioner (SSCP) — ISC2 정보보안 실무자 자격",
+          "short": "ISC2 SSCP",
+          "org": "ISC2 (International Information System Security Certification Consortium)",
+          "subjectCount": 7,
+          "minutes": 120,
+          "pass": {
+            "min": 700,
+            "max": 1000,
+            "items": "100~125 (CAT)",
+            "pretest": 25
+          }
+        }
+      ],
+      "examNames": [
+        "Systems Security Certified Practitioner (SSCP) — ISC2 정보보안 실무자 자격"
+      ],
+      "subjects": [
+        {
+          "key": "sscp:Security Concepts and Practices",
+          "exam": "sscp",
+          "name": "Security Concepts and Practices",
+          "short": "보안 개념·실무",
+          "no": 1,
+          "q": 528
+        },
+        {
+          "key": "sscp:Access Controls",
+          "exam": "sscp",
+          "name": "Access Controls",
+          "short": "접근통제",
+          "no": 2,
+          "q": 495
+        },
+        {
+          "key": "sscp:Risk Identification, Monitoring and Analysis",
+          "exam": "sscp",
+          "name": "Risk Identification, Monitoring and Analysis",
+          "short": "리스크·모니터링",
+          "no": 3,
+          "q": 495
+        },
+        {
+          "key": "sscp:Incident Response and Recovery",
+          "exam": "sscp",
+          "name": "Incident Response and Recovery",
+          "short": "사고 대응·복구",
+          "no": 4,
+          "q": 462
+        },
+        {
+          "key": "sscp:Cryptography",
+          "exam": "sscp",
+          "name": "Cryptography",
+          "short": "암호",
+          "no": 5,
+          "q": 297
+        },
+        {
+          "key": "sscp:Network and Communications Security",
+          "exam": "sscp",
+          "name": "Network and Communications Security",
+          "short": "네트워크 보안",
+          "no": 6,
+          "q": 528
+        },
+        {
+          "key": "sscp:Systems and Application Security",
+          "exam": "sscp",
+          "name": "Systems and Application Security",
+          "short": "시스템·앱 보안",
+          "no": 7,
+          "q": 495
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/sscppass_pack.json.gz",
+      "bytes": 520595,
+      "sha256": "8e82dfcf659fa81d7b756f63a854f7493a8dc4f0c5ba209c77a0cbaa8f613cd3",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:02:20+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "sscppass_pack.json",
+        "sha256": "8e82dfcf659fa81d7b756f63a854f7493a8dc4f0c5ba209c77a0cbaa8f613cd3",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5403785,
+      "sha256Gz": "887789ee3b1d7e157b0b7056b88ee2cbade250d29606afcd91a18d80622f35e1"
     },
     {
       "appSlug": "itil4pro",
@@ -981,7 +1238,7 @@
         "4": 542
       },
       "file": "packs/itil4pro_pack.json.gz",
-      "bytes": 270340,
+      "bytes": 266913,
       "sha256": "13eb0a6b38b5fd42f85a71df3062fccf81b7c15d27319d89766bb53030da8876",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:35+09:00",
@@ -998,7 +1255,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4946766,
-      "sha256Gz": "ffb6fdb7cd0ef16319aa1c0782fa881339d5da7d1677ee31b6b791aaf076242c"
+      "sha256Gz": "1bed1bcfac79017758ff1f8d7209e165cedf04ec4f24245aaafc8dbaeeba3e9e"
     },
     {
       "appSlug": "k8s-cncf-master-2026",
@@ -1240,7 +1497,7 @@
         "4": 525
       },
       "file": "packs/k8s-cncf-master-2026_pack.json.gz",
-      "bytes": 187013,
+      "bytes": 184959,
       "sha256": "a7924842e852506e0eb51a01991526c7a159439724d43d30e57d12974cab3b86",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:45+09:00",
@@ -1257,7 +1514,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1820889,
-      "sha256Gz": "aa2b976453d6b58ec4d3100377f051f2904f41838946fc71aeed560c4b7b0167"
+      "sha256Gz": "6939f38b3731ff408d716613273946544b732e18c1969e103749149be08fef93"
     },
     {
       "appSlug": "tech-llmops-aigov-2026",
@@ -1537,7 +1794,7 @@
         "4": 525
       },
       "file": "packs/tech-llmops-aigov-2026_pack.json.gz",
-      "bytes": 303353,
+      "bytes": 299566,
       "sha256": "564f1180b62b38ed20581e04394480c4f536b1d81f7250c67862fddf5d4b903f",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T06:08:14+09:00",
@@ -1554,7 +1811,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2016887,
-      "sha256Gz": "e9233c79dedef255ce631c9e2c1466ddd3aa8b0a39705c7b05473f5c3ce7db7a"
+      "sha256Gz": "00a4d129280dede7e8b9362f151a66b1df721a6752cb4fea599a3847acf4a6f8"
     },
     {
       "appSlug": "linux-infra-master-pro",
@@ -1794,7 +2051,7 @@
         "4": 708
       },
       "file": "packs/linux-infra-master-pro_pack.json.gz",
-      "bytes": 280453,
+      "bytes": 275552,
       "sha256": "7bf3dfba30985ce7b2cac10da3245fcabd528567f2f2a9b7b5235ccb3effd865",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -1804,7 +2061,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2039949,
-      "sha256Gz": "75f510ba962d08d97a20be38956514df8748705fb1d4ef26d36088d5b299a3c7"
+      "sha256Gz": "83ac50fe558a2612c9c0d438635e27c86b520dbc4f958c1db10b58a5b8ae0d2a"
     },
     {
       "appSlug": "globalazure",
@@ -1884,7 +2141,7 @@
         "4": 786
       },
       "file": "packs/globalazure_pack.json.gz",
-      "bytes": 360479,
+      "bytes": 350629,
       "sha256": "d7f441a090d9b1fe66d35870addc8d66b8c905de7b2f9a4ebad4c58ce46e362a",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T06:07:48+09:00",
@@ -1901,7 +2158,101 @@
       },
       "encoding": "gzip",
       "bytesRaw": 7882668,
-      "sha256Gz": "e5114e217080697b976eef86452c9dfd9ad5cd685781da55cd4173b14bc8bb1e"
+      "sha256Gz": "ff534c1f4d176dc3cddaf1a835609fc967df8eb8d8d0cd1404f250f21e2c328f"
+    },
+    {
+      "appSlug": "sc300pass",
+      "appId": "sc300pass",
+      "packageId": "kr.workinvision.sc300pass",
+      "title": "Microsoft SC-300 마스터 — Entra ID 신원·액세스 관리자",
+      "subtitle": "Implement and manage user identities · Implement authentication and access management · Plan and implement workload identities · Plan and automate identity governance — 4개 공식 영역 · 4지선다 3,300문항",
+      "tagline": "Microsoft SC-300 — 40~60문항·100분·700/1000, 공식 4영역 배분 3,300문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "sc-300",
+          "name": "Microsoft Certified: Identity and Access Administrator Associate (Exam SC-300)",
+          "short": "Microsoft SC-300",
+          "org": "Microsoft (Microsoft Learn 자격 프로그램)",
+          "subjectCount": 4,
+          "minutes": 100,
+          "pass": {
+            "scale": 1000,
+            "min": 700,
+            "items": "40~60문항"
+          }
+        }
+      ],
+      "examNames": [
+        "Microsoft Certified: Identity and Access Administrator Associate (Exam SC-300)"
+      ],
+      "subjects": [
+        {
+          "key": "sc-300:Implement and manage user identities",
+          "exam": "sc-300",
+          "name": "Implement and manage user identities",
+          "short": "사용자 신원",
+          "no": 1,
+          "q": 781
+        },
+        {
+          "key": "sc-300:Implement authentication and access management",
+          "exam": "sc-300",
+          "name": "Implement authentication and access management",
+          "short": "인증·액세스",
+          "no": 2,
+          "q": 957
+        },
+        {
+          "key": "sc-300:Plan and implement workload identities",
+          "exam": "sc-300",
+          "name": "Plan and implement workload identities",
+          "short": "워크로드 신원",
+          "no": 3,
+          "q": 781
+        },
+        {
+          "key": "sc-300:Plan and automate identity governance",
+          "exam": "sc-300",
+          "name": "Plan and automate identity governance",
+          "short": "신원 거버넌스",
+          "no": 4,
+          "q": 781
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2021,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/sc300pass_pack.json.gz",
+      "bytes": 1124835,
+      "sha256": "c0834101bd81aca9e930fe9e3d3392a40b1ecba8f7593686c4c7884884eb972f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:02:12+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "sc300pass_pack.json",
+        "sha256": "c0834101bd81aca9e930fe9e3d3392a40b1ecba8f7593686c4c7884884eb972f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4985310,
+      "sha256Gz": "dfd83f09a3cba760c52f52ddfc22a88100e3f7fd6fd36c1aca13f7be8d88cddb"
     },
     {
       "appSlug": "oraclejavasql",
@@ -1999,7 +2350,7 @@
         "4": 526
       },
       "file": "packs/oraclejavasql_pack.json.gz",
-      "bytes": 233185,
+      "bytes": 231278,
       "sha256": "c0a5eb579392ef8b62358c2b6421f07c15668fd866bf3cbfa588ede3710b20be",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:47+09:00",
@@ -2016,7 +2367,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4218606,
-      "sha256Gz": "34fd41976fd9f7b9bf1176e9c90055d13057aa00fcfda8069b3f93fa371440f3"
+      "sha256Gz": "7dbe51636f1030beab0a15b5a0122ad6f43794f951f8eddbc195315531f90c93"
     },
     {
       "appSlug": "tech-pmp-agile-sre-2026",
@@ -2256,7 +2607,7 @@
         "4": 525
       },
       "file": "packs/tech-pmp-agile-sre-2026_pack.json.gz",
-      "bytes": 259109,
+      "bytes": 255298,
       "sha256": "3f52844e9ae0154e94ceccee48956969896e91fdb4c77b78e0696fd6c09c90c1",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:47:53+09:00",
@@ -2273,7 +2624,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1818611,
-      "sha256Gz": "50f594993fbfbd41c967f98b96668447ccfc21a9f0e696c9a836a1b891f4500e"
+      "sha256Gz": "004bdeb7b4d2318a430465df5e25429a0d56adef5f3773d7b397e7fc389b9b66"
     },
     {
       "appSlug": "panwsecpro",
@@ -2419,7 +2770,7 @@
         "4": 540
       },
       "file": "packs/panwsecpro_pack.json.gz",
-      "bytes": 266612,
+      "bytes": 264244,
       "sha256": "2997b6896b372ad695e1ccb89cc4003a4437f6143d51b4a7775315dbd9d7449d",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T14:29:03+09:00",
@@ -2436,7 +2787,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4993212,
-      "sha256Gz": "40d68d954990429dc0f533041d619ce75567c354cd15f46435842941ed66c917"
+      "sha256Gz": "8cda5321a191c71c554e1eb7fe528172a314b5da78a5ddd326eb7af31db5b53e"
     },
     {
       "appSlug": "powerbipass",
@@ -2565,7 +2916,7 @@
         "4": 825
       },
       "file": "packs/powerbipass_pack.json.gz",
-      "bytes": 475802,
+      "bytes": 466705,
       "sha256": "c94e7cf04bd88631d9f528c4e1638d2f540615d2bcc9d5248db79e890caeb980",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:42:07+09:00",
@@ -2582,7 +2933,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4681099,
-      "sha256Gz": "e5e257830b4cf5440c05c11fb10bb66d45be7a10fc0065a52c2e2e35d00c07c8"
+      "sha256Gz": "aa4f8ef62722da02c26d4bbc19aa59ba160239789ad74c1c35c5e72b9d1cb1c6"
     },
     {
       "appSlug": "enterprise-saas-pro",
@@ -2646,7 +2997,7 @@
         "4": 644
       },
       "file": "packs/enterprise-saas-pro_pack.json.gz",
-      "bytes": 183971,
+      "bytes": 181022,
       "sha256": "1ca5d653e714b75e31cc583bb03063f2130268866c71935c538744a3381c776f",
       "version": "1.0.1",
       "updatedAt": "2026-12-12T00:01:00+09:00",
@@ -2656,7 +3007,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1890274,
-      "sha256Gz": "3848c20c072546317c05b48441c5986c1154c143f3cc40d31286b53d13d36592"
+      "sha256Gz": "51dce79f12c32871c11748253356575660dc7399251bb0b459e48af9ab2da60c"
     },
     {
       "appSlug": "salesforcepass",
@@ -2761,7 +3112,7 @@
         "4": 825
       },
       "file": "packs/salesforcepass_pack.json.gz",
-      "bytes": 507095,
+      "bytes": 497975,
       "sha256": "fc654df678787b51767e9ae98e8b76a3d6124dddac0c5abd7c53979b9ca882db",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T06:08:11+09:00",
@@ -2778,7 +3129,1315 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4494872,
-      "sha256Gz": "41e19c444d6af85178b1f5f480ae11310b2238a77bdd19761a2b392a7f90d0da"
+      "sha256Gz": "c72522f796b00c5165c918fc242d34d391b31ee3f8dce21d5edc34b695e93762"
+    },
+    {
+      "appSlug": "tech-gpu-cuda-distributed-ai-2026",
+      "appId": "tech-gpu-cuda-distributed-ai-2026",
+      "packageId": "kr.workinvision.tech-gpu-cuda-distributed-ai-2026",
+      "title": "TechCert Pro · GPU CUDA·분산학습·추론최적화·AI 인프라 마스터",
+      "subtitle": "GPU 아키텍처·CUDA 커널, DDP·FSDP·ZeRO, vLLM·PagedAttention, TensorRT-LLM·Triton, NCCL·InfiniBand, Slurm·K8s GPU 6과목 2,100문항",
+      "tagline": "TechCert Pro · CUDA 커널부터 vLLM 서빙까지 장치·통신·추론 실무 2,100문항 마스터 팩",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "GPU·CUDA·분산학습·추론 최적화 AI 인프라 엔지니어",
+          "short": "AI 인프라(GPU·CUDA·vLLM)",
+          "org": "NVIDIA CUDA·NCCL · PyTorch Distributed · vLLM · TensorRT-LLM·Triton · Slurm·Kubernetes GPU",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "GPU·CUDA·분산학습·추론 최적화 AI 인프라 엔지니어"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:GPU 아키텍처·CUDA 커널·스레드·워프·공유메모리",
+          "exam": "ex1",
+          "name": "GPU 아키텍처·CUDA 커널·스레드·워프·공유메모리",
+          "short": "GPU·CUDA 커널",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex1:PyTorch 분산학습·DDP·FSDP·ZeRO·텐서/파이프라인 병렬",
+          "exam": "ex1",
+          "name": "PyTorch 분산학습·DDP·FSDP·ZeRO·텐서/파이프라인 병렬",
+          "short": "분산학습 DDP·FSDP·ZeRO",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "ex1:LLM 추론 최적화·KV Cache·PagedAttention·vLLM·양자화(FP8/INT4)",
+          "exam": "ex1",
+          "name": "LLM 추론 최적화·KV Cache·PagedAttention·vLLM·양자화(FP8/INT4)",
+          "short": "vLLM 추론 최적화",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ex1:TensorRT-LLM·Triton Inference Server·ONNX Runtime 서빙",
+          "exam": "ex1",
+          "name": "TensorRT-LLM·Triton Inference Server·ONNX Runtime 서빙",
+          "short": "TensorRT-LLM·Triton",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "ex1:고성능 네트워크·NCCL AllReduce·InfiniBand·RDMA",
+          "exam": "ex1",
+          "name": "고성능 네트워크·NCCL AllReduce·InfiniBand·RDMA",
+          "short": "NCCL·InfiniBand",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex1:GPU 클러스터 MLOps·Slurm·K8s GPU Operator·모니터링",
+          "exam": "ex1",
+          "name": "GPU 클러스터 MLOps·Slurm·K8s GPU Operator·모니터링",
+          "short": "Slurm·K8s GPU 클러스터",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/tech-gpu-cuda-distributed-ai-2026_pack.json.gz",
+      "bytes": 217775,
+      "sha256": "6d9a236dfbae23ff03b15f3c2d16c3853dc9384d0407a196e8038d17bf2b86cf",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:48:02+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-gpu-cuda-distributed-ai-2026-pack.json",
+        "sha256": "6d9a236dfbae23ff03b15f3c2d16c3853dc9384d0407a196e8038d17bf2b86cf",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2074478,
+      "sha256Gz": "7f3011070a3206157c719d8965c8fc08857648c8dbeec8de4ecf1d6f71203a12"
+    },
+    {
+      "appSlug": "tech-ot-ics-scada-iec62443-2026",
+      "appId": "tech-ot-ics-scada-iec62443-2026",
+      "packageId": "kr.workinvision.tech-ot-ics-scada-iec62443-2026",
+      "title": "TechCert Pro · OT/ICS·SCADA 보안·IEC 62443·ISO/SAE 21434 마스터",
+      "subtitle": "Purdue·산업용 프로토콜·IEC 62443·ISO/SAE 21434·NIST SP 800-82·ATT&CK for ICS 6개 과목 2,112문항 · 4지선다",
+      "tagline": "OT/ICS 아키텍처부터 Modbus·DNP3·OPC UA 프레임, IEC 62443 Zone/SL, 자동차 TARA·UNECE R155, 일방향 전송, OT 사고대응까지 계산형·판정형 문항으로 훈련하는 산업제어 보안 마스터 팩",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "OT/ICS 아키텍처·Purdue 모델 실무 (산업제어 기반 구조)",
+          "short": "OT 아키텍처·Purdue",
+          "org": "ISA/IEC 62443 · NIST",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "산업용 프로토콜 보안 (Modbus·DNP3·OPC UA·PROFINET)",
+          "short": "산업용 프로토콜",
+          "org": "Modbus.org · DNP Users Group · OPC Foundation",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "IEC 62443 산업제어 보안 인증 (Zone·Conduit·SL)",
+          "short": "IEC 62443",
+          "org": "ISA/IEC 62443 · ISASecure",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "자동차·모빌리티 사이버보안 (ISO/SAE 21434·UNECE R155)",
+          "short": "자동차 보안",
+          "org": "ISO/SAE · UNECE WP.29",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "OT 망분리·일방향 전송·NIST SP 800-82 (전력·에너지·반도체)",
+          "short": "망분리·800-82",
+          "org": "NIST · NERC · SEMI",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "OT 침해사고 대응·포렌식 (MITRE ATT&CK for ICS)",
+          "short": "OT 사고대응·포렌식",
+          "org": "MITRE · CISA · NIST",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "OT/ICS 아키텍처·Purdue 모델 실무 (산업제어 기반 구조)",
+        "산업용 프로토콜 보안 (Modbus·DNP3·OPC UA·PROFINET)",
+        "IEC 62443 산업제어 보안 인증 (Zone·Conduit·SL)",
+        "자동차·모빌리티 사이버보안 (ISO/SAE 21434·UNECE R155)",
+        "OT 망분리·일방향 전송·NIST SP 800-82 (전력·에너지·반도체)",
+        "OT 침해사고 대응·포렌식 (MITRE ATT&CK for ICS)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:OT/ICS 아키텍처·Purdue 모델 실무 (산업제어 기반 구조)",
+          "exam": "ex1",
+          "name": "OT/ICS 아키텍처·Purdue 모델 실무 (산업제어 기반 구조)",
+          "short": "OT 아키텍처·Purdue",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex2:산업용 프로토콜 보안 (Modbus·DNP3·OPC UA·PROFINET)",
+          "exam": "ex2",
+          "name": "산업용 프로토콜 보안 (Modbus·DNP3·OPC UA·PROFINET)",
+          "short": "산업용 프로토콜",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex3:IEC 62443 산업제어 보안 인증 (Zone·Conduit·SL)",
+          "exam": "ex3",
+          "name": "IEC 62443 산업제어 보안 인증 (Zone·Conduit·SL)",
+          "short": "IEC 62443",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex4:자동차·모빌리티 사이버보안 (ISO/SAE 21434·UNECE R155)",
+          "exam": "ex4",
+          "name": "자동차·모빌리티 사이버보안 (ISO/SAE 21434·UNECE R155)",
+          "short": "자동차 보안",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex5:OT 망분리·일방향 전송·NIST SP 800-82 (전력·에너지·반도체)",
+          "exam": "ex5",
+          "name": "OT 망분리·일방향 전송·NIST SP 800-82 (전력·에너지·반도체)",
+          "short": "망분리·800-82",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex6:OT 침해사고 대응·포렌식 (MITRE ATT&CK for ICS)",
+          "exam": "ex6",
+          "name": "OT 침해사고 대응·포렌식 (MITRE ATT&CK for ICS)",
+          "short": "OT 사고대응·포렌식",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/tech-ot-ics-scada-iec62443-2026_pack.json.gz",
+      "bytes": 323252,
+      "sha256": "8fc79dde4dd1411bc0b10d487ac002e84dd401a4653bc88a5c8eb88116345b9f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:09:25+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage3",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-ot-ics-scada-iec62443-2026-pack.json",
+        "sha256": "8fc79dde4dd1411bc0b10d487ac002e84dd401a4653bc88a5c8eb88116345b9f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2847278,
+      "sha256Gz": "8f995e406d4e70a8e3403a8152ed9120b182650e670fd88dcb19952d288ad272"
+    },
+    {
+      "appSlug": "tech-observability-otel-sre-2026",
+      "appId": "tech-observability-otel-sre-2026",
+      "packageId": "kr.workinvision.tech-observability-otel-sre-2026",
+      "title": "TechCert Pro · OpenTelemetry·Prometheus·Chaos SRE 마스터",
+      "subtitle": "OTel Collector·Trace/Metric/Log SDK·Context Propagation·Baggage·Sampling, PromQL·TSDB·Thanos/Mimir, Tempo·Jaeger·Loki LogQL, SLI/SLO·에러 버짓·번 레이트, 카오스 실험·회로 차단기·부하 차단, 관측성 비용·멀티테넌시 6개 과목 2,112문항 · 4지선다",
+      "tagline": "수집기 파이프라인 한 줄과 버짓 한 분을 계산으로 확인하는 관측성·SRE 마스터 팩 — 배치 수·샘플링 건수·자기 시간·큐 초과분, 라벨 조합 시리즈·보존 용량·규칙 평가·복제 저장량, 테일 버퍼·로그 유입·LogQL 매칭·표본 역산, 에러 버짓·번 레이트·직렬 가용성, 블라스트 레디어스·재시도 증폭·지연 예산, 월 비용·압축·수집기 대수까지 288개 계산·판정 문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "OpenTelemetry · Collector·Trace/Metric/Log SDK·Context Propagation·Baggage·Sampling",
+          "short": "OpenTelemetry",
+          "org": "OpenTelemetry 명세·Collector 문서 · W3C Trace Context",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "Prometheus · PromQL · Thanos · Cortex/Mimir (TSDB·Cardinality·Recording/Alerting Rules)",
+          "short": "Prometheus",
+          "org": "Prometheus 문서·PromQL 명세 · Thanos/Cortex/Mimir 문서",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "Distributed Tracing · Tempo · Jaeger · Loki LogQL (Span Links·Tail Sampling·Log-Trace Correlation)",
+          "short": "Tracing·Log",
+          "org": "Grafana Tempo·Loki 문서 · Jaeger 문서 · OpenTelemetry 추적 명세",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "SRE · SLI/SLO · Error Budget · Burn Rate Alerting · On-Call Incident Response",
+          "short": "SRE·SLO",
+          "org": "Google SRE Workbook · SRE Book · OpenSLO 개념",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "Chaos Engineering · Fault Injection · Resilience Patterns (LitmusChaos·Circuit Breaker·Load Shedding)",
+          "short": "Chaos",
+          "org": "Chaos Engineering 원칙 · LitmusChaos·Chaos Mesh 문서",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "Observability Architecture · Cost Optimization · High-Throughput Telemetry Pipeline",
+          "short": "관측성 아키텍처",
+          "org": "OpenTelemetry Collector 운영 문서 · 클라우드 관측성 비용 문서",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "OpenTelemetry · Collector·Trace/Metric/Log SDK·Context Propagation·Baggage·Sampling",
+        "Prometheus · PromQL · Thanos · Cortex/Mimir (TSDB·Cardinality·Recording/Alerting Rules)",
+        "Distributed Tracing · Tempo · Jaeger · Loki LogQL (Span Links·Tail Sampling·Log-Trace Correlation)",
+        "SRE · SLI/SLO · Error Budget · Burn Rate Alerting · On-Call Incident Response",
+        "Chaos Engineering · Fault Injection · Resilience Patterns (LitmusChaos·Circuit Breaker·Load Shedding)",
+        "Observability Architecture · Cost Optimization · High-Throughput Telemetry Pipeline"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:OpenTelemetry · Collector·Trace/Metric/Log SDK·Context Propagation·Baggage·Sampling",
+          "exam": "ex1",
+          "name": "OpenTelemetry · Collector·Trace/Metric/Log SDK·Context Propagation·Baggage·Sampling",
+          "short": "OpenTelemetry",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex2:Prometheus · PromQL · Thanos · Cortex/Mimir (TSDB·Cardinality·Recording/Alerting Rules)",
+          "exam": "ex2",
+          "name": "Prometheus · PromQL · Thanos · Cortex/Mimir (TSDB·Cardinality·Recording/Alerting Rules)",
+          "short": "Prometheus",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex3:Distributed Tracing · Tempo · Jaeger · Loki LogQL (Span Links·Tail Sampling·Log-Trace Correlation)",
+          "exam": "ex3",
+          "name": "Distributed Tracing · Tempo · Jaeger · Loki LogQL (Span Links·Tail Sampling·Log-Trace Correlation)",
+          "short": "Tracing·Log",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex4:SRE · SLI/SLO · Error Budget · Burn Rate Alerting · On-Call Incident Response",
+          "exam": "ex4",
+          "name": "SRE · SLI/SLO · Error Budget · Burn Rate Alerting · On-Call Incident Response",
+          "short": "SRE·SLO",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex5:Chaos Engineering · Fault Injection · Resilience Patterns (LitmusChaos·Circuit Breaker·Load Shedding)",
+          "exam": "ex5",
+          "name": "Chaos Engineering · Fault Injection · Resilience Patterns (LitmusChaos·Circuit Breaker·Load Shedding)",
+          "short": "Chaos",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex6:Observability Architecture · Cost Optimization · High-Throughput Telemetry Pipeline",
+          "exam": "ex6",
+          "name": "Observability Architecture · Cost Optimization · High-Throughput Telemetry Pipeline",
+          "short": "관측성 아키텍처",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/tech-observability-otel-sre-2026_pack.json.gz",
+      "bytes": 242726,
+      "sha256": "57af45ac80bda8925137b005a96af23313c228800c09b6b79b18913ff050df48",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T23:12:22+09:00",
+      "source": {
+        "folder": "local:downloads/incoming34_passB",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-observability-otel-sre-2026-pack.json",
+        "sha256": "57af45ac80bda8925137b005a96af23313c228800c09b6b79b18913ff050df48",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2498834,
+      "sha256Gz": "d197a5bc055628bd7c19537f67b25daceb605876c28c2ea18300f5c2f152958b"
+    },
+    {
+      "appSlug": "tech-sap-servicenow-splunk-2026",
+      "appId": "tech-sap-servicenow-splunk-2026",
+      "packageId": "kr.workinvision.tech-sap-servicenow-splunk-2026",
+      "title": "TechCert Pro · SAP S/4HANA · ServiceNow · Splunk 엔터프라이즈 플랫폼 마스터",
+      "subtitle": "SAP FI/CO·MM/SD·ServiceNow CSA·CAD·Splunk Core/ES·FinOps 6개 자격 통합 2,100문항",
+      "tagline": "TechCert Pro · SAP 2종·ServiceNow·Splunk 2종·FinOps 2,100문항 엔터프라이즈 플랫폼 마스터 팩",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "SAP S/4HANA FI/CO·BTP 엔터프라이즈 재무 아키텍처",
+          "short": "SAP FI/CO·BTP",
+          "org": "SAP SE",
+          "subjectCount": 3,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "SAP S/4HANA MM/SD·ABAP/Fiori 물류·개발 실무",
+          "short": "SAP MM/SD·ABAP",
+          "org": "SAP SE",
+          "subjectCount": 3,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "ServiceNow CSA·CAD·ITSM 플랫폼 운영",
+          "short": "ServiceNow CSA·CAD",
+          "org": "ServiceNow",
+          "subjectCount": 3,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "Splunk Core Certified (SPL·인덱싱·대시보드)",
+          "short": "Splunk Core",
+          "org": "Splunk (Cisco)",
+          "subjectCount": 3,
+          "minutes": 60,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "Splunk Enterprise Security (SIEM 탐지·상관분석)",
+          "short": "Splunk ES",
+          "org": "Splunk (Cisco)",
+          "subjectCount": 3,
+          "minutes": 60,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "FinOps Certified Practitioner (멀티클라우드 비용 최적화)",
+          "short": "FinOps",
+          "org": "FinOps Foundation",
+          "subjectCount": 3,
+          "minutes": 60,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "SAP S/4HANA FI/CO·BTP 엔터프라이즈 재무 아키텍처",
+        "SAP S/4HANA MM/SD·ABAP/Fiori 물류·개발 실무",
+        "ServiceNow CSA·CAD·ITSM 플랫폼 운영",
+        "Splunk Core Certified (SPL·인덱싱·대시보드)",
+        "Splunk Enterprise Security (SIEM 탐지·상관분석)",
+        "FinOps Certified Practitioner (멀티클라우드 비용 최적화)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:CO 관리회계·원가",
+          "exam": "ex1",
+          "name": "CO 관리회계·원가",
+          "short": "CO 관리회계·원가",
+          "no": 1,
+          "q": 141
+        },
+        {
+          "key": "ex1:FI 재무회계·결산",
+          "exam": "ex1",
+          "name": "FI 재무회계·결산",
+          "short": "FI 재무회계·결산",
+          "no": 2,
+          "q": 117
+        },
+        {
+          "key": "ex1:S/4HANA·BTP 아키텍처",
+          "exam": "ex1",
+          "name": "S/4HANA·BTP 아키텍처",
+          "short": "S/4HANA·BTP 아키텍처",
+          "no": 3,
+          "q": 92
+        },
+        {
+          "key": "ex2:MM 구매·재고",
+          "exam": "ex2",
+          "name": "MM 구매·재고",
+          "short": "MM 구매·재고",
+          "no": 1,
+          "q": 131
+        },
+        {
+          "key": "ex2:SD 영업·가격결정",
+          "exam": "ex2",
+          "name": "SD 영업·가격결정",
+          "short": "SD 영업·가격결정",
+          "no": 2,
+          "q": 124
+        },
+        {
+          "key": "ex2:ABAP·Fiori 개발",
+          "exam": "ex2",
+          "name": "ABAP·Fiori 개발",
+          "short": "ABAP·Fiori 개발",
+          "no": 3,
+          "q": 95
+        },
+        {
+          "key": "ex3:ITSM 프로세스 (Incident·Problem·Change)",
+          "exam": "ex3",
+          "name": "ITSM 프로세스 (Incident·Problem·Change)",
+          "short": "ITSM 프로세스 (Incident·Problem·Change)",
+          "no": 1,
+          "q": 139
+        },
+        {
+          "key": "ex3:플랫폼 개발 (테이블·스크립트·Flow Designer)",
+          "exam": "ex3",
+          "name": "플랫폼 개발 (테이블·스크립트·Flow Designer)",
+          "short": "플랫폼 개발 (테이블·스크립트·Flow Designer)",
+          "no": 2,
+          "q": 108
+        },
+        {
+          "key": "ex3:CMDB·Discovery·서비스 매핑",
+          "exam": "ex3",
+          "name": "CMDB·Discovery·서비스 매핑",
+          "short": "CMDB·Discovery·서비스 매핑",
+          "no": 3,
+          "q": 103
+        },
+        {
+          "key": "ex4:인덱싱·라이선스·클러스터",
+          "exam": "ex4",
+          "name": "인덱싱·라이선스·클러스터",
+          "short": "인덱싱·라이선스·클러스터",
+          "no": 1,
+          "q": 142
+        },
+        {
+          "key": "ex4:SPL 검색·통계 명령",
+          "exam": "ex4",
+          "name": "SPL 검색·통계 명령",
+          "short": "SPL 검색·통계 명령",
+          "no": 2,
+          "q": 112
+        },
+        {
+          "key": "ex4:대시보드·경보·필드 추출",
+          "exam": "ex4",
+          "name": "대시보드·경보·필드 추출",
+          "short": "대시보드·경보·필드 추출",
+          "no": 3,
+          "q": 96
+        },
+        {
+          "key": "ex5:위협 인텔·대응·운영",
+          "exam": "ex5",
+          "name": "위협 인텔·대응·운영",
+          "short": "위협 인텔·대응·운영",
+          "no": 1,
+          "q": 123
+        },
+        {
+          "key": "ex5:리스크 기반 경보(RBA)·노터블 이벤트",
+          "exam": "ex5",
+          "name": "리스크 기반 경보(RBA)·노터블 이벤트",
+          "short": "리스크 기반 경보(RBA)·노터블 이벤트",
+          "no": 2,
+          "q": 122
+        },
+        {
+          "key": "ex5:ES 데이터 모델·CIM·상관 검색",
+          "exam": "ex5",
+          "name": "ES 데이터 모델·CIM·상관 검색",
+          "short": "ES 데이터 모델·CIM·상관 검색",
+          "no": 3,
+          "q": 105
+        },
+        {
+          "key": "ex6:클라우드 약정·할인 (RI·SP·CUD)",
+          "exam": "ex6",
+          "name": "클라우드 약정·할인 (RI·SP·CUD)",
+          "short": "클라우드 약정·할인 (RI·SP·CUD)",
+          "no": 1,
+          "q": 131
+        },
+        {
+          "key": "ex6:비용 배분·최적화·단위경제",
+          "exam": "ex6",
+          "name": "비용 배분·최적화·단위경제",
+          "short": "비용 배분·최적화·단위경제",
+          "no": 2,
+          "q": 123
+        },
+        {
+          "key": "ex6:FinOps 프레임워크·거버넌스",
+          "exam": "ex6",
+          "name": "FinOps 프레임워크·거버넌스",
+          "short": "FinOps 프레임워크·거버넌스",
+          "no": 3,
+          "q": 96
+        }
+      ],
+      "subjectCount": 18,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/tech-sap-servicenow-splunk-2026_pack.json.gz",
+      "bytes": 209167,
+      "sha256": "559c2600f9f8086ad410996327a88000612e22ba888acb051c84209e7b287f7e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:20+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-sap-servicenow-splunk-2026-pack.json",
+        "sha256": "559c2600f9f8086ad410996327a88000612e22ba888acb051c84209e7b287f7e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1914919,
+      "sha256Gz": "600104919082b7b2d80de2bc829c3ebe908a963ed24db8ca091af2a84cf7fa9e"
+    },
+    {
+      "appSlug": "tech-cpp23-linux-ebpf-dpdk-2026",
+      "appId": "tech-cpp23-linux-ebpf-dpdk-2026",
+      "packageId": "kr.workinvision.tech-cpp23-linux-ebpf-dpdk-2026",
+      "title": "TechCert Pro · 모던 C++20/23·리눅스 커널·eBPF·DPDK 초저지연 시스템 마스터",
+      "subtitle": "Concepts·Ranges·Coroutines·모듈, acquire-release·CAS·ABA·해저드 포인터, 캐시라인·SIMD·분기예측·NUMA, io_uring·거대 페이지·EEVDF·cgroups, eBPF/XDP·DPDK·PTP, perf·ftrace·sanitizer 6개 과목 2,112문항 · 4지선다",
+      "tagline": "개념 한 줄과 사이클 한 칸을 계산으로 확인하는 초저지연 시스템 마스터 팩 — 구조체 패딩, 필터 결과 수, 폴드·constexpr 호출, 태그 창·백오프·CAS 시도, CPI·암달·SIMD 반복·NUMA 지연, cgroup 코어 환산·vruntime·링 크기, PTP 지연·패킷 예산·드리프트까지 288개 계산·판정 문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "모던 C++20/23 · Concepts·Ranges·Coroutines·모듈·Constexpr",
+          "short": "C++20/23",
+          "org": "ISO/IEC 14882:2020·2024 · WG21 · cppreference",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "동시성·Lock-Free · C++ 메모리 모델(acquire-release)·CAS·ABA·Hazard Pointer",
+          "short": "동시성·Lock-Free",
+          "org": "ISO C++ 메모리 모델 · WG21 SG1 · Linux RCU 문서",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "CPU 아키텍처·성능 최적화 · 캐시라인(False Sharing)·SIMD·분기예측·NUMA",
+          "short": "CPU·성능",
+          "org": "Intel/AMD 아키텍처 매뉴얼 · Arm ARM · Agner Fog 최적화 문서",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "리눅스 커널·io_uring·가상메모리(HugePages)·CFS/EEVDF 스케줄러·cgroups",
+          "short": "리눅스 커널",
+          "org": "kernel.org 문서 · io_uring man page · cgroup v2 문서",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "초저지연 네트워킹 · eBPF/XDP·DPDK·Kernel Bypass·PTP 시각동기화",
+          "short": "eBPF·DPDK",
+          "org": "eBPF 문서(bpf.h) · Cilium/XDP 문서 · DPDK 가이드 · IEEE 1588",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "시스템 프로파일링·디버깅 · perf·ftrace·Valgrind/ASan/TSan·컴파일러 최적화",
+          "short": "프로파일링",
+          "org": "perf/ftrace 문서 · sanitizer 문서 · GCC/Clang 최적화 문서",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "모던 C++20/23 · Concepts·Ranges·Coroutines·모듈·Constexpr",
+        "동시성·Lock-Free · C++ 메모리 모델(acquire-release)·CAS·ABA·Hazard Pointer",
+        "CPU 아키텍처·성능 최적화 · 캐시라인(False Sharing)·SIMD·분기예측·NUMA",
+        "리눅스 커널·io_uring·가상메모리(HugePages)·CFS/EEVDF 스케줄러·cgroups",
+        "초저지연 네트워킹 · eBPF/XDP·DPDK·Kernel Bypass·PTP 시각동기화",
+        "시스템 프로파일링·디버깅 · perf·ftrace·Valgrind/ASan/TSan·컴파일러 최적화"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:모던 C++20/23 · Concepts·Ranges·Coroutines·모듈·Constexpr",
+          "exam": "ex1",
+          "name": "모던 C++20/23 · Concepts·Ranges·Coroutines·모듈·Constexpr",
+          "short": "C++20/23",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex2:동시성·Lock-Free · C++ 메모리 모델(acquire-release)·CAS·ABA·Hazard Pointer",
+          "exam": "ex2",
+          "name": "동시성·Lock-Free · C++ 메모리 모델(acquire-release)·CAS·ABA·Hazard Pointer",
+          "short": "동시성·Lock-Free",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex3:CPU 아키텍처·성능 최적화 · 캐시라인(False Sharing)·SIMD·분기예측·NUMA",
+          "exam": "ex3",
+          "name": "CPU 아키텍처·성능 최적화 · 캐시라인(False Sharing)·SIMD·분기예측·NUMA",
+          "short": "CPU·성능",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex4:리눅스 커널·io_uring·가상메모리(HugePages)·CFS/EEVDF 스케줄러·cgroups",
+          "exam": "ex4",
+          "name": "리눅스 커널·io_uring·가상메모리(HugePages)·CFS/EEVDF 스케줄러·cgroups",
+          "short": "리눅스 커널",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex5:초저지연 네트워킹 · eBPF/XDP·DPDK·Kernel Bypass·PTP 시각동기화",
+          "exam": "ex5",
+          "name": "초저지연 네트워킹 · eBPF/XDP·DPDK·Kernel Bypass·PTP 시각동기화",
+          "short": "eBPF·DPDK",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex6:시스템 프로파일링·디버깅 · perf·ftrace·Valgrind/ASan/TSan·컴파일러 최적화",
+          "exam": "ex6",
+          "name": "시스템 프로파일링·디버깅 · perf·ftrace·Valgrind/ASan/TSan·컴파일러 최적화",
+          "short": "프로파일링",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/tech-cpp23-linux-ebpf-dpdk-2026_pack.json.gz",
+      "bytes": 260046,
+      "sha256": "4e7d6a613c4a027189274254b1c6f826dc21b9cdceb21f72506057e63305a6cc",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:02:21+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-cpp23-linux-ebpf-dpdk-2026-pack.json",
+        "sha256": "4e7d6a613c4a027189274254b1c6f826dc21b9cdceb21f72506057e63305a6cc",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2608745,
+      "sha256Gz": "77ed27e7382bc65e335d4de302251c5a16fa838aa53b8d4f63adaad11bc32754"
+    },
+    {
+      "appSlug": "tech-semiconductor-vlsi-rtl-uvm-2026",
+      "appId": "tech-semiconductor-vlsi-rtl-uvm-2026",
+      "packageId": "kr.workinvision.tech-semiconductor-vlsi-rtl-uvm-2026",
+      "title": "TechCert Pro · 반도체 VLSI·SystemVerilog RTL·UVM 검증·STA 타이밍 마스터",
+      "subtitle": "불 대수·SystemVerilog RTL·FSM·CDC, UVM·SVA·기능 커버리지, STA 셋업/홀드 슬랙·OCV/AOCV, 합성·DFT·UPF 저전력, P&R·IR/EM, 공정·HBM 패키징·수율 6개 과목 2,112문항 · 4지선다",
+      "tagline": "RTL 한 줄과 타이밍 슬랙 한 칸을 계산으로 확인하는 반도체 설계·검증 마스터 팩 — CDC MTBF, 셋업/홀드 슬랙, Fmax, 스캔 테스트 시간, IR 강하, 웨이퍼 수율까지 288개 계산·판정 문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "디지털 논리·SystemVerilog RTL 설계·FSM·CDC 클럭도메인 크로싱",
+          "short": "RTL·FSM·CDC",
+          "org": "IEEE 1800 SystemVerilog · Accellera · OpenROAD/OpenSTA",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "UVM 검증·SystemVerilog Assertions(SVA)·기능 커버리지",
+          "short": "UVM·SVA·커버리지",
+          "org": "Accellera UVM · IEEE 1800 SVA · IEEE 1801",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "STA 정적타이밍분석·Setup/Hold Slack·지터·온칩변이(OCV/AOCV)",
+          "short": "STA·OCV",
+          "org": "Synopsys PrimeTime · OpenSTA · SDC 표준",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "합성·DFT(Scan/ATPG/MBIST)·저전력 설계(UPF·Clock Gating)",
+          "short": "합성·DFT·저전력",
+          "org": "IEEE 1801 UPF · IEEE 1149.1/1500/1687 · Synopsys DFT",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "물리설계(P&R)·Floorplan·CTS·DRC/LVS·IR Drop·EM",
+          "short": "P&R·IR·EM",
+          "org": "OpenROAD · Cadence Innovus · Synopsys IC Compiler",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "반도체 공정·FinFET/GAA·HBM/2.5D·3D 패키징·수율(Yield)",
+          "short": "공정·패키징·수율",
+          "org": "IRDS · JEDEC HBM3 · SEMI",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "디지털 논리·SystemVerilog RTL 설계·FSM·CDC 클럭도메인 크로싱",
+        "UVM 검증·SystemVerilog Assertions(SVA)·기능 커버리지",
+        "STA 정적타이밍분석·Setup/Hold Slack·지터·온칩변이(OCV/AOCV)",
+        "합성·DFT(Scan/ATPG/MBIST)·저전력 설계(UPF·Clock Gating)",
+        "물리설계(P&R)·Floorplan·CTS·DRC/LVS·IR Drop·EM",
+        "반도체 공정·FinFET/GAA·HBM/2.5D·3D 패키징·수율(Yield)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:디지털 논리·SystemVerilog RTL 설계·FSM·CDC 클럭도메인 크로싱",
+          "exam": "ex1",
+          "name": "디지털 논리·SystemVerilog RTL 설계·FSM·CDC 클럭도메인 크로싱",
+          "short": "RTL·FSM·CDC",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex2:UVM 검증·SystemVerilog Assertions(SVA)·기능 커버리지",
+          "exam": "ex2",
+          "name": "UVM 검증·SystemVerilog Assertions(SVA)·기능 커버리지",
+          "short": "UVM·SVA·커버리지",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex3:STA 정적타이밍분석·Setup/Hold Slack·지터·온칩변이(OCV/AOCV)",
+          "exam": "ex3",
+          "name": "STA 정적타이밍분석·Setup/Hold Slack·지터·온칩변이(OCV/AOCV)",
+          "short": "STA·OCV",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex4:합성·DFT(Scan/ATPG/MBIST)·저전력 설계(UPF·Clock Gating)",
+          "exam": "ex4",
+          "name": "합성·DFT(Scan/ATPG/MBIST)·저전력 설계(UPF·Clock Gating)",
+          "short": "합성·DFT·저전력",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex5:물리설계(P&R)·Floorplan·CTS·DRC/LVS·IR Drop·EM",
+          "exam": "ex5",
+          "name": "물리설계(P&R)·Floorplan·CTS·DRC/LVS·IR Drop·EM",
+          "short": "P&R·IR·EM",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex6:반도체 공정·FinFET/GAA·HBM/2.5D·3D 패키징·수율(Yield)",
+          "exam": "ex6",
+          "name": "반도체 공정·FinFET/GAA·HBM/2.5D·3D 패키징·수율(Yield)",
+          "short": "공정·패키징·수율",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/tech-semiconductor-vlsi-rtl-uvm-2026_pack.json.gz",
+      "bytes": 265960,
+      "sha256": "f48ad320f747914558e10eaf84b2fd6c15c55ef2ba3f7c947d7216a117f5aee1",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T19:11:09+09:00",
+      "source": {
+        "folder": "local:downloads/incoming32_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-semiconductor-vlsi-rtl-uvm-2026-pack.json",
+        "sha256": "f48ad320f747914558e10eaf84b2fd6c15c55ef2ba3f7c947d7216a117f5aee1",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2567327,
+      "sha256Gz": "b917baea30de1fdd79934cb121a9f84d8cbed66c3d9c953307f939401baa0eb6"
+    },
+    {
+      "appSlug": "tech-quantum-web3-rust-wasm-2026",
+      "appId": "tech-quantum-web3-rust-wasm-2026",
+      "packageId": "kr.workinvision.tech-quantum-web3-rust-wasm-2026",
+      "title": "TechCert Pro · 양자컴퓨팅(Qiskit)·블록체인 보안·Rust·WebAssembly 마스터",
+      "subtitle": "양자컴퓨팅·PQC·블록체인·스마트컨트랙트 감사·Rust·WebAssembly 6개 자격 통합 2,100문항",
+      "tagline": "TechCert Pro · Qiskit·PQC·Web3 보안·Rust·Wasm 2,100문항 차세대 시스템 마스터 팩",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "양자컴퓨팅 · Qiskit 회로·알고리즘",
+          "short": "양자컴퓨팅·Qiskit",
+          "org": "IBM Quantum (Qiskit 1.x)",
+          "subjectCount": 3,
+          "minutes": 75,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "포스트양자암호(PQC) · NIST ML-KEM·ML-DSA",
+          "short": "PQC·ML-KEM·ML-DSA",
+          "org": "NIST (FIPS 203·204·205)",
+          "subjectCount": 3,
+          "minutes": 75,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "블록체인 · 합의알고리즘·영지식증명",
+          "short": "블록체인·합의·ZKP",
+          "org": "Ethereum Foundation (EIP·합의 규격)",
+          "subjectCount": 3,
+          "minutes": 75,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "스마트컨트랙트 보안감사 · Solidity·EVM",
+          "short": "스마트컨트랙트 감사",
+          "org": "SWC Registry · Solidity 보안 문서",
+          "subjectCount": 3,
+          "minutes": 75,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "Rust 시스템 프로그래밍 · 소유권·동시성",
+          "short": "Rust 시스템",
+          "org": "Rust Project (Rust 2021/2024)",
+          "subjectCount": 3,
+          "minutes": 75,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "WebAssembly · 엣지 런타임·샌드박스 보안",
+          "short": "WebAssembly·Wasm",
+          "org": "W3C WebAssembly · Bytecode Alliance",
+          "subjectCount": 3,
+          "minutes": 75,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "양자컴퓨팅 · Qiskit 회로·알고리즘",
+        "포스트양자암호(PQC) · NIST ML-KEM·ML-DSA",
+        "블록체인 · 합의알고리즘·영지식증명",
+        "스마트컨트랙트 보안감사 · Solidity·EVM",
+        "Rust 시스템 프로그래밍 · 소유권·동시성",
+        "WebAssembly · 엣지 런타임·샌드박스 보안"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:양자알고리즘·변분법",
+          "exam": "ex1",
+          "name": "양자알고리즘·변분법",
+          "short": "양자알고리즘·변분법",
+          "no": 1,
+          "q": 117
+        },
+        {
+          "key": "ex1:큐비트·양자게이트·회로",
+          "exam": "ex1",
+          "name": "큐비트·양자게이트·회로",
+          "short": "큐비트·양자게이트·회로",
+          "no": 2,
+          "q": 117
+        },
+        {
+          "key": "ex1:Qiskit·IBM Quantum 실습",
+          "exam": "ex1",
+          "name": "Qiskit·IBM Quantum 실습",
+          "short": "Qiskit·IBM Quantum 실습",
+          "no": 3,
+          "q": 116
+        },
+        {
+          "key": "ex2:ML-KEM·격자 KEM (FIPS 203)",
+          "exam": "ex2",
+          "name": "ML-KEM·격자 KEM (FIPS 203)",
+          "short": "ML-KEM·격자 KEM (FIPS 203)",
+          "no": 1,
+          "q": 117
+        },
+        {
+          "key": "ex2:ML-DSA·SLH-DSA 서명 (FIPS 204·205)",
+          "exam": "ex2",
+          "name": "ML-DSA·SLH-DSA 서명 (FIPS 204·205)",
+          "short": "ML-DSA·SLH-DSA 서명 (FIPS 204·205)",
+          "no": 2,
+          "q": 117
+        },
+        {
+          "key": "ex2:PQC 전환·암호민첩성·CNSA 2.0",
+          "exam": "ex2",
+          "name": "PQC 전환·암호민첩성·CNSA 2.0",
+          "short": "PQC 전환·암호민첩성·CNSA 2.0",
+          "no": 3,
+          "q": 116
+        },
+        {
+          "key": "ex3:합의알고리즘·최종성",
+          "exam": "ex3",
+          "name": "합의알고리즘·최종성",
+          "short": "합의알고리즘·최종성",
+          "no": 1,
+          "q": 117
+        },
+        {
+          "key": "ex3:블록체인 구조·트랜잭션·가스",
+          "exam": "ex3",
+          "name": "블록체인 구조·트랜잭션·가스",
+          "short": "블록체인 구조·트랜잭션·가스",
+          "no": 2,
+          "q": 117
+        },
+        {
+          "key": "ex3:영지식증명(ZKP)·롤업",
+          "exam": "ex3",
+          "name": "영지식증명(ZKP)·롤업",
+          "short": "영지식증명(ZKP)·롤업",
+          "no": 3,
+          "q": 116
+        },
+        {
+          "key": "ex4:EVM·Solidity 취약점",
+          "exam": "ex4",
+          "name": "EVM·Solidity 취약점",
+          "short": "EVM·Solidity 취약점",
+          "no": 1,
+          "q": 117
+        },
+        {
+          "key": "ex4:감사 방법론·도구",
+          "exam": "ex4",
+          "name": "감사 방법론·도구",
+          "short": "감사 방법론·도구",
+          "no": 2,
+          "q": 117
+        },
+        {
+          "key": "ex4:DeFi 공격·거버넌스·운영",
+          "exam": "ex4",
+          "name": "DeFi 공격·거버넌스·운영",
+          "short": "DeFi 공격·거버넌스·운영",
+          "no": 3,
+          "q": 116
+        },
+        {
+          "key": "ex5:소유권·빌림·라이프타임",
+          "exam": "ex5",
+          "name": "소유권·빌림·라이프타임",
+          "short": "소유권·빌림·라이프타임",
+          "no": 1,
+          "q": 117
+        },
+        {
+          "key": "ex5:타입 시스템·트레이트·제네릭",
+          "exam": "ex5",
+          "name": "타입 시스템·트레이트·제네릭",
+          "short": "타입 시스템·트레이트·제네릭",
+          "no": 2,
+          "q": 117
+        },
+        {
+          "key": "ex5:동시성·메모리 레이아웃·unsafe",
+          "exam": "ex5",
+          "name": "동시성·메모리 레이아웃·unsafe",
+          "short": "동시성·메모리 레이아웃·unsafe",
+          "no": 3,
+          "q": 116
+        },
+        {
+          "key": "ex6:엣지 런타임·컴포넌트 모델",
+          "exam": "ex6",
+          "name": "엣지 런타임·컴포넌트 모델",
+          "short": "엣지 런타임·컴포넌트 모델",
+          "no": 1,
+          "q": 117
+        },
+        {
+          "key": "ex6:Wasm 실행 모델·바이트코드",
+          "exam": "ex6",
+          "name": "Wasm 실행 모델·바이트코드",
+          "short": "Wasm 실행 모델·바이트코드",
+          "no": 2,
+          "q": 117
+        },
+        {
+          "key": "ex6:샌드박스 보안·공급망",
+          "exam": "ex6",
+          "name": "샌드박스 보안·공급망",
+          "short": "샌드박스 보안·공급망",
+          "no": 3,
+          "q": 116
+        }
+      ],
+      "subjectCount": 18,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/tech-quantum-web3-rust-wasm-2026_pack.json.gz",
+      "bytes": 217154,
+      "sha256": "694a13283d699252da2c22d2c9c528522dccdc4fd72e4575348a01c578a35372",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:27:05+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-quantum-web3-rust-wasm-2026-pack.json",
+        "sha256": "694a13283d699252da2c22d2c9c528522dccdc4fd72e4575348a01c578a35372",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2024463,
+      "sha256Gz": "091fa7c9244da6e65a228e557b7250672a6129efe474233799b4c5da12667e33"
     },
     {
       "appSlug": "tfvaultpro",
@@ -2924,7 +4583,7 @@
         "4": 540
       },
       "file": "packs/tfvaultpro_pack.json.gz",
-      "bytes": 262130,
+      "bytes": 259185,
       "sha256": "26084487f9ac713e6864ce4ef5a2d4b8c3593b68d6585bd61c3e7ff796e96c4d",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:30:25+09:00",
@@ -2941,7 +4600,120 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5275257,
-      "sha256Gz": "852ed6a728d2207e89ec5a867369da8913b168deb7af4badc694facb02e54d0c"
+      "sha256Gz": "c302633d8a0cfd9807d828645650acf7156f2cf67b27fbbe3dd795ed42853904"
+    },
+    {
+      "appSlug": "us-aami-cbet-cce-biomedical-clinical-engineering-pro",
+      "appId": "us-aami-cbet-cce-biomedical-clinical-engineering-pro",
+      "packageId": "com.workinvision.usaamicbetpro",
+      "title": "US Biomedical Equipment Technician and Clinical Engineer (AAMI CBET / CCE) Pro — 미국 의공기사·임상공학 통합 문제은행",
+      "subtitle": "US Biomedical Equipment Technician and Clinical Engineer (AAMI CBET / CCE) Pro",
+      "tagline": "US Biomedical Equipment Technician and Clinical Engineer (AAMI CBET / CCE) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "CERTIFIED BIOMEDICAL EQUIPMENT TECHNICIAN",
+          "name": "Biomedical Equipment Technician Practice Track",
+          "short": "CERTIFIED BIOMEDICAL EQUIPMENT TECHNICIAN",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "CERTIFIED CLINICAL ENGINEER",
+          "name": "Clinical Engineer Practice Track",
+          "short": "CERTIFIED CLINICAL ENGINEER",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Biomedical Equipment Technician Practice Track",
+        "Clinical Engineer Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "CERTIFIED BIOMEDICAL EQUIPMENT TECHNICIAN:미국 의공기사 실무 (해부·생리·용어, 전자회로, 의료기기 전기안전·접지, 환자 모니터링, 심전도·텔레메트리, 생명유지·인공호흡기·마취, 제세동·전기수술·주입펌프, 진단영상, 예방정비·교정·계측, 수술실 설비)",
+          "exam": "CERTIFIED BIOMEDICAL EQUIPMENT TECHNICIAN",
+          "name": "미국 의공기사 실무 (해부·생리·용어, 전자회로, 의료기기 전기안전·접지, 환자 모니터링, 심전도·텔레메트리, 생명유지·인공호흡기·마취, 제세동·전기수술·주입펌프, 진단영상, 예방정비·교정·계측, 수술실 설비)",
+          "short": "미국 의공기사 실무 (해부·생리·용어, 전자회로, 의료기기 전기안전·접지, 환자 모니터링, 심전도·텔레메트리, 생명유지·인공호흡기·마취, 제세동·전기수술·주입펌프, 진단영상, 예방정비·교정·계측, 수술실 설비)",
+          "no": 1,
+          "q": 2042
+        },
+        {
+          "key": "CERTIFIED CLINICAL ENGINEER:미국 임상공학 엔지니어 실무 (의료정보·의료네트워크, 임상공학 관리·규제 준수, 의료기기 위험관리·고장조사, 초음파·멸균, 검사실·투석, 방사선 안전·선량, 인적 요인·경보·사용적합성, 공급망·통합·사이버보안)",
+          "exam": "CERTIFIED CLINICAL ENGINEER",
+          "name": "미국 임상공학 엔지니어 실무 (의료정보·의료네트워크, 임상공학 관리·규제 준수, 의료기기 위험관리·고장조사, 초음파·멸균, 검사실·투석, 방사선 안전·선량, 인적 요인·경보·사용적합성, 공급망·통합·사이버보안)",
+          "short": "미국 임상공학 엔지니어 실무 (의료정보·의료네트워크, 임상공학 관리·규제 준수, 의료기기 위험관리·고장조사, 초음파·멸균, 검사실·투석, 방사선 안전·선량, 인적 요인·경보·사용적합성, 공급망·통합·사이버보안)",
+          "no": 2,
+          "q": 1611
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3653,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 914,
+        "2": 914,
+        "3": 913,
+        "4": 912
+      },
+      "file": "packs/us-aami-cbet-cce-biomedical-clinical-engineering-pro_pack.json.gz",
+      "bytes": 1112788,
+      "sha256": "180a23e2dae5201b049462ced5fb9b788f58555fdb1a8aff2dd600fe37c30a7e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:02:27+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-aami-cbet-pro-pack.json",
+        "sha256": "180a23e2dae5201b049462ced5fb9b788f58555fdb1a8aff2dd600fe37c30a7e",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 15584851,
+      "sha256Gz": "edad552613346c3d10a8efb6dea00962e152132b663274efb1accc0a297f0af8"
     },
     {
       "appSlug": "usbrewingdistillingpro",
@@ -3103,7 +4875,7 @@
         "4": 537
       },
       "file": "packs/usbrewingdistillingpro_pack.json.gz",
-      "bytes": 652603,
+      "bytes": 640923,
       "sha256": "1ba468e634a5a525cbda4a41507a010c16e0778d27c0617a399ad795ea428da7",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:51+09:00",
@@ -3123,7 +4895,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5460358,
-      "sha256Gz": "9955637dce74f7511c6fd3f4a18efa595dc33df8dee0ed4572d66bc8f12f166c"
+      "sha256Gz": "f64d083f34ebf84930f14730ff2601f3a14555fdbe02db2ea5b2dd6e93095a18"
     },
     {
       "appSlug": "usbroadcastavpro",
@@ -3302,7 +5074,7 @@
         "4": 564
       },
       "file": "packs/usbroadcastavpro_pack.json.gz",
-      "bytes": 493283,
+      "bytes": 482495,
       "sha256": "f184de8c7e718e8236781a3b49ef25d8ae44ca288f144bc0c94dd1286d259e88",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T06:30:57+09:00",
@@ -3323,7 +5095,198 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6320608,
-      "sha256Gz": "b9c73ec5444cd04e65aedb027c71b3181b40d69029f832ed212b00924c0b4fb5"
+      "sha256Gz": "bc8f1b058b8c46f0fcf97739de3dfff819f3088fd3aa6faf1d3e044816b6a7b2"
+    },
+    {
+      "appSlug": "us-aee-cem-cem-pro",
+      "appId": "us-aee-cem-cem-pro",
+      "packageId": "com.workinvision.usaeecempro",
+      "title": "US Certified Energy Manager, Auditor & Commissioning (AEE CEM / CEA / CxA) Pro — 미국 에너지관리·감사·빌딩커미셔닝 통합 문제은행",
+      "subtitle": "US Certified Energy Manager, Auditor & Commissioning (AEE CEM / CEA / CxA) Pro",
+      "tagline": "US Certified Energy Manager, Auditor & Commissioning (AEE CEM / CEA / CxA) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "CERTIFIED ENERGY MANAGER",
+          "name": "Certified Energy Manager, Auditor and Commissioning Authority Practice Track",
+          "short": "CERTIFIED ENERGY MANAGER",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Energy Manager, Auditor and Commissioning Authority Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "CERTIFIED ENERGY MANAGER:에너지 관리·감사·커미셔닝 실무 (회계·감사·검증·경제성·전력·전동기·조명·제어·공조·보일러·외피·자동화·압축공기·펌프·열병합·폐열·시운전·기능시험)",
+          "exam": "CERTIFIED ENERGY MANAGER",
+          "name": "에너지 관리·감사·커미셔닝 실무 (회계·감사·검증·경제성·전력·전동기·조명·제어·공조·보일러·외피·자동화·압축공기·펌프·열병합·폐열·시운전·기능시험)",
+          "short": "에너지 관리·감사·커미셔닝 실무 (회계·감사·검증·경제성·전력·전동기·조명·제어·공조·보일러·외피·자동화·압축공기·펌프·열병합·폐열·시운전·기능시험)",
+          "no": 1,
+          "q": 3279
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3279,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 820,
+        "2": 820,
+        "3": 820,
+        "4": 819
+      },
+      "file": "packs/us-aee-cem-cem-pro_pack.json.gz",
+      "bytes": 1085516,
+      "sha256": "9553209374e4982cc7bc29a1ce0121d648b30f9891a3fb0af708a83275312985",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:39:37+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage6",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-aee-cem-pro-pack.json",
+        "sha256": "9553209374e4982cc7bc29a1ce0121d648b30f9891a3fb0af708a83275312985",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 13850229,
+      "sha256Gz": "02e0f3814c08ea40eb19c33baf3338cf3378de351c27b1e00f77e6aa65c30541"
+    },
+    {
+      "appSlug": "us-stle-cls-oma-pro",
+      "appId": "us-stle-cls-oma-pro",
+      "packageId": "com.workinvision.usstleclspro",
+      "title": "US Certified Lubrication and Tribology Specialist (STLE CLS / OMA) Pro — 미국 윤활·트라이볼로지·오일분석 통합 문제은행",
+      "subtitle": "US Certified Lubrication and Tribology Specialist (STLE CLS / OMA) Pro",
+      "tagline": "US Certified Lubrication and Tribology Specialist (STLE CLS / OMA) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "LUBRICATION SPECIALIST AND ANALYST",
+          "name": "Certified Lubrication Specialist and Oil Monitoring Analyst Practice Track",
+          "short": "LUBRICATION SPECIALIST AND ANALYST",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Lubrication Specialist and Oil Monitoring Analyst Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "LUBRICATION SPECIALIST AND ANALYST:윤활·트라이볼로지·오일분석 실무 (윤활 기초·트라이볼로지 영역, 기유·첨가제·그리스 화학, 윤활유 선정·점도 등급·제품 규격, 기어·베어링·유압 윤활, 압축기·터빈·엔진 윤활, 시료 채취·오염 제어·여과, 분광·점도·마모 입자 분석, 상태 감시·진단, 씰·저유조·배관·급유, 보관·취급·통합, 프로그램 관리·감사·고장 분석, 환경·보건·안전·폐유)",
+          "exam": "LUBRICATION SPECIALIST AND ANALYST",
+          "name": "윤활·트라이볼로지·오일분석 실무 (윤활 기초·트라이볼로지 영역, 기유·첨가제·그리스 화학, 윤활유 선정·점도 등급·제품 규격, 기어·베어링·유압 윤활, 압축기·터빈·엔진 윤활, 시료 채취·오염 제어·여과, 분광·점도·마모 입자 분석, 상태 감시·진단, 씰·저유조·배관·급유, 보관·취급·통합, 프로그램 관리·감사·고장 분석, 환경·보건·안전·폐유)",
+          "short": "윤활·트라이볼로지·오일분석 실무 (윤활 기초·트라이볼로지 영역, 기유·첨가제·그리스 화학, 윤활유 선정·점도 등급·제품 규격, 기어·베어링·유압 윤활, 압축기·터빈·엔진 윤활, 시료 채취·오염 제어·여과, 분광·점도·마모 입자 분석, 상태 감시·진단, 씰·저유조·배관·급유, 보관·취급·통합, 프로그램 관리·감사·고장 분석, 환경·보건·안전·폐유)",
+          "no": 1,
+          "q": 3334
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3334,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 834,
+        "2": 834,
+        "3": 833,
+        "4": 833
+      },
+      "file": "packs/us-stle-cls-oma-pro_pack.json.gz",
+      "bytes": 1131130,
+      "sha256": "0b5b66776d8dd2d4ab8bf0c47df0b3d7c822c1788997b98bf2fc82267243b129",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:02:37+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-stle-cls-oma-pro-pack.json",
+        "sha256": "0b5b66776d8dd2d4ab8bf0c47df0b3d7c822c1788997b98bf2fc82267243b129",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_CHOICE_IMAGE_ONLY",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 16903846,
+      "sha256Gz": "4f4aba132e6d48dc99f3b29f73e421dfcdf92beb01f14353198b226bb1db29bc"
     },
     {
       "appSlug": "uscorrosioncoatingpro",
@@ -3493,7 +5456,7 @@
         "4": 548
       },
       "file": "packs/uscorrosioncoatingpro_pack.json.gz",
-      "bytes": 587865,
+      "bytes": 574720,
       "sha256": "6e8168084be3c0707fb42bba5a8e9c211e32e2d39671f6d96692caf665b2891a",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:41+09:00",
@@ -3513,7 +5476,120 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5198811,
-      "sha256Gz": "0dd1a8105292b9fd2dd109ba8ee21efed5950114dac93dabf7f74701cf4b83e8"
+      "sha256Gz": "8c459801ee9b69e2d7d91039c1492c18ac07e41cc2216e8030f215cb4e0f37c5"
+    },
+    {
+      "appSlug": "us-healthcare-facility-management-pro",
+      "appId": "us-healthcare-facility-management-pro",
+      "packageId": "com.workinvision.usashechfmpro",
+      "title": "US Healthcare Facility Management (ASHE CHFM) Pro — 미국 의료시설 관리 2트랙 통합 문제은행",
+      "subtitle": "US Healthcare Facility Management (ASHE CHFM) Pro",
+      "tagline": "US Healthcare Facility Management (ASHE CHFM) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "Compliance, planning and administration",
+          "name": "Healthcare Facility Compliance, Planning and Administration",
+          "short": "Compliance, planning and administration",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "Operations, systems and life safety",
+          "name": "Healthcare Facilities Operations, Systems and Life Safety",
+          "short": "Operations, systems and life safety",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Healthcare Facility Compliance, Planning and Administration",
+        "Healthcare Facilities Operations, Systems and Life Safety"
+      ],
+      "subjects": [
+        {
+          "key": "Compliance, planning and administration:의료시설 준수·계획·행정",
+          "exam": "Compliance, planning and administration",
+          "name": "의료시설 준수·계획·행정",
+          "short": "의료시설 준수·계획·행정",
+          "no": 1,
+          "q": 1633
+        },
+        {
+          "key": "Operations, systems and life safety:의료시설 설비·생명안전",
+          "exam": "Operations, systems and life safety",
+          "name": "의료시설 설비·생명안전",
+          "short": "의료시설 설비·생명안전",
+          "no": 2,
+          "q": 1665
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3298,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 826,
+        "2": 824,
+        "3": 824,
+        "4": 824
+      },
+      "file": "packs/us-healthcare-facility-management-pro_pack.json.gz",
+      "bytes": 901979,
+      "sha256": "fba521be38c87cce78f50e52ea92ad07d0f275d1f8fcb229296002d8937db3ce",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T17:07:17+09:00",
+      "source": {
+        "folder": "local:downloads/incoming30_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-healthcare-facility-management-pro-pack.json",
+        "sha256": "fba521be38c87cce78f50e52ea92ad07d0f275d1f8fcb229296002d8937db3ce",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12512746,
+      "sha256Gz": "fb8635bba35362c18e86975cd8d67f30f04b67f487fc547d5953dadc54f74a2c"
     },
     {
       "appSlug": "us-healthcphims-pro",
@@ -3598,7 +5674,7 @@
         "4": 864
       },
       "file": "packs/us-healthcphims-pro_pack.json.gz",
-      "bytes": 682105,
+      "bytes": 676565,
       "sha256": "5d3cb92161ea2abb5e2e9c5576cb32828577ba410b58c3ac88dc596d9ca3ed98",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:46+09:00",
@@ -3644,7 +5720,138 @@
       },
       "encoding": "gzip",
       "bytesRaw": 8726163,
-      "sha256Gz": "740cb8390ec585bdefa1b52b74e18d8a6d5a2c8ff0989cb726f967defdb143ff"
+      "sha256Gz": "47cf36de023e5eb42e3d3f0b29da01c0d70e606a2327abc7f94dc19f787290be"
+    },
+    {
+      "appSlug": "us-incose-se-pro",
+      "appId": "us-incose-se-pro",
+      "packageId": "com.workinvision.usincosepro",
+      "title": "US INCOSE Systems Engineering (ASEP / CSEP / ESEP) Pro — 미국 시스템 공학(ASEP·CSEP·ESEP) 3트랙 통합 문제은행",
+      "subtitle": "US INCOSE Systems Engineering (ASEP / CSEP / ESEP) Pro",
+      "tagline": "US INCOSE Systems Engineering (ASEP / CSEP / ESEP) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "Foundations",
+          "name": "Systems Engineering Foundations and Life Cycle",
+          "short": "Foundations",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "Architecture",
+          "name": "Architecture, Integration and Verification",
+          "short": "Architecture",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "Enterprise",
+          "name": "Model-Based Practice, Acquisition and Tailoring",
+          "short": "Enterprise",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Systems Engineering Foundations and Life Cycle",
+        "Architecture, Integration and Verification",
+        "Model-Based Practice, Acquisition and Tailoring"
+      ],
+      "subjects": [
+        {
+          "key": "Architecture:아키텍처와 설계, 통합·검증, 위험·형상, 품질·전문 공학",
+          "exam": "Architecture",
+          "name": "아키텍처와 설계, 통합·검증, 위험·형상, 품질·전문 공학",
+          "short": "아키텍처와 설계, 통합·검증, 위험·형상, 품질·전문 공학",
+          "no": 1,
+          "q": 1146
+        },
+        {
+          "key": "Enterprise:모델 기반 실무, 획득·전환, 적용 조정·거버넌스, 복합 체계",
+          "exam": "Enterprise",
+          "name": "모델 기반 실무, 획득·전환, 적용 조정·거버넌스, 복합 체계",
+          "short": "모델 기반 실무, 획득·전환, 적용 조정·거버넌스, 복합 체계",
+          "no": 2,
+          "q": 1167
+        },
+        {
+          "key": "Foundations:시스템 공학 기초와 수명주기, 기술 계획, 요구 정의",
+          "exam": "Foundations",
+          "name": "시스템 공학 기초와 수명주기, 기술 계획, 요구 정의",
+          "short": "시스템 공학 기초와 수명주기, 기술 계획, 요구 정의",
+          "no": 3,
+          "q": 1146
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3459,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 866,
+        "2": 866,
+        "3": 864,
+        "4": 863
+      },
+      "file": "packs/us-incose-se-pro_pack.json.gz",
+      "bytes": 954857,
+      "sha256": "70888e9bc6bf2742db1798c9e59739766603435671d221aa5015d695b9a1912b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:37+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-incose-se-pro-pack.json",
+        "sha256": "70888e9bc6bf2742db1798c9e59739766603435671d221aa5015d695b9a1912b",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 10763849,
+      "sha256Gz": "03e645dce78aba46e10d8dd192f97fcb6e8e5fd6ecb6366b6fcebd7757ec81a1"
     },
     {
       "appSlug": "usihergoradpro",
@@ -3823,7 +6030,7 @@
         "4": 560
       },
       "file": "packs/usihergoradpro_pack.json.gz",
-      "bytes": 500177,
+      "bytes": 490614,
       "sha256": "98f5d3acc2f0b2de59a72f242340f207f8ab30ef6b27f2d0aa3b6faea137de8c",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:53+09:00",
@@ -3845,7 +6052,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6763080,
-      "sha256Gz": "7a1b391c14c922a283b8909691687a5cec2c846d81439f86585605ab62cebbc1"
+      "sha256Gz": "21c7995e7ec6b729889a8188325fb1bd584c9211a7ec0a0e1d4d55599735d7e4"
     },
     {
       "appSlug": "uslocksmithpro",
@@ -4001,7 +6208,7 @@
         "4": 540
       },
       "file": "packs/uslocksmithpro_pack.json.gz",
-      "bytes": 1295410,
+      "bytes": 1286804,
       "sha256": "642e24f282ec596df602c1a8acd1252ce102b17a9c0bf8657785fcf1c3397b69",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T14:29:16+09:00",
@@ -4024,7 +6231,233 @@
       },
       "encoding": "gzip",
       "bytesRaw": 8392452,
-      "sha256Gz": "f4d4c75270536e9c2a04702af5b7718c747396299bbc884a739b25d2a52b9b5b"
+      "sha256Gz": "e26bee3daabbf9e4772544ceaa0db9fd5b7e0521a069127969e30bd2bf868b6b"
+    },
+    {
+      "appSlug": "us-smrp-cmrp-reliability-pro",
+      "appId": "us-smrp-cmrp-reliability-pro",
+      "packageId": "com.workinvision.ussmrpcmrppro",
+      "title": "US Maintenance & Reliability Engineering Pro — 미국 보전·신뢰성공학 2트랙 통합 문제은행",
+      "subtitle": "US Maintenance & Reliability Engineering (SMRP CMRP) Pro",
+      "tagline": "US Maintenance & Reliability Engineering (SMRP CMRP) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "RELIABILITY FOUNDATIONS",
+          "name": "Maintenance and Reliability Program Foundations",
+          "short": "RELIABILITY FOUNDATIONS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "WORK EXECUTION AND ASSET CARE",
+          "name": "Work Execution, Asset Care and Outage Management",
+          "short": "WORK EXECUTION AND ASSET CARE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Maintenance and Reliability Program Foundations",
+        "Work Execution, Asset Care and Outage Management"
+      ],
+      "subjects": [
+        {
+          "key": "RELIABILITY FOUNDATIONS:보전·신뢰성 기초 (사업 정렬·공정 신뢰성·설비 신뢰성·조직)",
+          "exam": "RELIABILITY FOUNDATIONS",
+          "name": "보전·신뢰성 기초 (사업 정렬·공정 신뢰성·설비 신뢰성·조직)",
+          "short": "보전·신뢰성 기초 (사업 정렬·공정 신뢰성·설비 신뢰성·조직)",
+          "no": 1,
+          "q": 1384
+        },
+        {
+          "key": "WORK EXECUTION AND ASSET CARE:작업 실행·자산 관리·정지 관리",
+          "exam": "WORK EXECUTION AND ASSET CARE",
+          "name": "작업 실행·자산 관리·정지 관리",
+          "short": "작업 실행·자산 관리·정지 관리",
+          "no": 2,
+          "q": 2276
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3660,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 915,
+        "2": 915,
+        "3": 915,
+        "4": 915
+      },
+      "file": "packs/us-smrp-cmrp-reliability-pro_pack.json.gz",
+      "bytes": 1100580,
+      "sha256": "fb403f6c6b27cf12e0e5867cc8fe1bb250a5875032219a9a888a05beb8982c17",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:27:13+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-smrp-cmrp-reliability-pro-pack.json",
+        "sha256": "fb403f6c6b27cf12e0e5867cc8fe1bb250a5875032219a9a888a05beb8982c17",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 13311238,
+      "sha256Gz": "6fe026edf74912022fa1bf1b704c22ecd43371d7c51cbaeb0b8922253846d93b"
+    },
+    {
+      "appSlug": "us-nerc-system-operator-pro",
+      "appId": "us-nerc-system-operator-pro",
+      "packageId": "com.workinvision.usnercsysoppro",
+      "title": "US NERC System Operator Pro — 미국 전력계통 운용사(신뢰도 조정·송전·균형) 통합 문제은행",
+      "subtitle": "US NERC System Operator (Reliability Coordinator / Transmission / Balancing) Pro",
+      "tagline": "US NERC System Operator (Reliability Coordinator / Transmission / Balancing) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "RELIABILITY COORDINATION",
+          "name": "Reliability Coordinator Operations",
+          "short": "RELIABILITY COORDINATION",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "TRANSMISSION AND BALANCING OPERATIONS",
+          "name": "Transmission and Balancing System Operations",
+          "short": "TRANSMISSION AND BALANCING OPERATIONS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Reliability Coordinator Operations",
+        "Transmission and Balancing System Operations"
+      ],
+      "subjects": [
+        {
+          "key": "RELIABILITY COORDINATION:신뢰도 조정 운용",
+          "exam": "RELIABILITY COORDINATION",
+          "name": "신뢰도 조정 운용",
+          "short": "신뢰도 조정 운용",
+          "no": 1,
+          "q": 1708
+        },
+        {
+          "key": "TRANSMISSION AND BALANCING OPERATIONS:송전·균형 계통 운용",
+          "exam": "TRANSMISSION AND BALANCING OPERATIONS",
+          "name": "송전·균형 계통 운용",
+          "short": "송전·균형 계통 운용",
+          "no": 2,
+          "q": 1618
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3326,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 832,
+        "2": 832,
+        "3": 831,
+        "4": 831
+      },
+      "file": "packs/us-nerc-system-operator-pro_pack.json.gz",
+      "bytes": 1021036,
+      "sha256": "f830a4a4dae53c049e816f30b86373d75d4210a044c5fe3f7617f7ef588ea7b9",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:40+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-nerc-sysop-pro-pack.json",
+        "sha256": "f830a4a4dae53c049e816f30b86373d75d4210a044c5fe3f7617f7ef588ea7b9",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12414704,
+      "sha256Gz": "0e87fa75967910aa697c75fafd4352035c7a0792c231459b90b26b547cc48d38"
     },
     {
       "appSlug": "uspesttermitepro",
@@ -4194,7 +6627,7 @@
         "4": 537
       },
       "file": "packs/uspesttermitepro_pack.json.gz",
-      "bytes": 605366,
+      "bytes": 593391,
       "sha256": "152a0439a178d8a180aaaa04bb733583f6e61c622c4e64fd3b1a66529d7050e8",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:52+09:00",
@@ -4214,7 +6647,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5349564,
-      "sha256Gz": "c6efecb10e5ae8b1647c1817874a3a4643ca878151d27b2ee9e5e7cf7a7fb508"
+      "sha256Gz": "4f0dbdd459b26bb5477c06445f6b0c3b6ffc4ff438ae4758a0042714eab8d373"
     },
     {
       "appSlug": "us-privacy-ai-gov-pro",
@@ -4299,7 +6732,7 @@
         "4": 839
       },
       "file": "packs/us-privacy-ai-gov-pro_pack.json.gz",
-      "bytes": 762804,
+      "bytes": 757319,
       "sha256": "91359061f1fe769aca0a920992251cf7d2f6020ed454c2ad39b38ce352ae9c28",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:48+09:00",
@@ -4345,7 +6778,233 @@
       },
       "encoding": "gzip",
       "bytesRaw": 10007106,
-      "sha256Gz": "eab712ed5a7c7349567c9c65f97a07d1fc217fb900868bbb08571d6ed5878c78"
+      "sha256Gz": "77db5289139afe46b7ed35ddea365ca4d0d739b5b8b16d2d91546d0ba8fc2456"
+    },
+    {
+      "appSlug": "us-quality-engineer-six-sigma-pro",
+      "appId": "us-quality-engineer-six-sigma-pro",
+      "packageId": "com.workinvision.usasqcqepro",
+      "title": "US Quality Engineer & Six Sigma Black Belt Pro — 미국 품질공학·식스시그마 2트랙 통합 문제은행",
+      "subtitle": "US Certified Quality Engineer & Six Sigma Black Belt (ASQ CQE / CSSBB) Pro",
+      "tagline": "US Certified Quality Engineer & Six Sigma Black Belt (ASQ CQE / CSSBB) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "Certified Quality Engineer",
+          "name": "Certified Quality Engineer Practice Track",
+          "short": "Certified Quality Engineer",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 260,
+          "pass": null
+        },
+        {
+          "key": "Certified Six Sigma Black Belt",
+          "name": "Certified Six Sigma Black Belt Practice Track",
+          "short": "Certified Six Sigma Black Belt",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Quality Engineer Practice Track",
+        "Certified Six Sigma Black Belt Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "Certified Quality Engineer:품질공학자 (품질경영·통계·계측·신뢰도)",
+          "exam": "Certified Quality Engineer",
+          "name": "품질공학자 (품질경영·통계·계측·신뢰도)",
+          "short": "품질공학자 (품질경영·통계·계측·신뢰도)",
+          "no": 1,
+          "q": 1750
+        },
+        {
+          "key": "Certified Six Sigma Black Belt:식스시그마 블랙벨트 (린·식스시그마·공급사·위험)",
+          "exam": "Certified Six Sigma Black Belt",
+          "name": "식스시그마 블랙벨트 (린·식스시그마·공급사·위험)",
+          "short": "식스시그마 블랙벨트 (린·식스시그마·공급사·위험)",
+          "no": 2,
+          "q": 1712
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3462,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 866,
+        "2": 866,
+        "3": 865,
+        "4": 865
+      },
+      "file": "packs/us-quality-engineer-six-sigma-pro_pack.json.gz",
+      "bytes": 965670,
+      "sha256": "848e1187cd33381aff19443a60da4aa0562391c2c49ca14cbd1d9f96dd15df89",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:02:31+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-asq-cqe-cssbb-pro-pack.json",
+        "sha256": "848e1187cd33381aff19443a60da4aa0562391c2c49ca14cbd1d9f96dd15df89",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 14199780,
+      "sha256Gz": "7a81492fda34480a3c4ea0d83f72cbb0c2ec5ee9a491fd242a4977b3f413f094"
+    },
+    {
+      "appSlug": "us-bcsp-csp-asp-pro",
+      "appId": "us-bcsp-csp-asp-pro",
+      "packageId": "com.workinvision.usbcspcsppro",
+      "title": "US Safety Professional Pro — 미국 산업안전 전문가(CSP·ASP) 14과목 통합 문제은행",
+      "subtitle": "US Certified Safety & Health Professional (BCSP CSP / ASP) Pro",
+      "tagline": "US Certified Safety & Health Professional (BCSP CSP / ASP) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "CERTIFIED SAFETY PROFESSIONAL",
+          "name": "Certified Safety Professional Practice",
+          "short": "CERTIFIED SAFETY PROFESSIONAL",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 300,
+          "pass": null
+        },
+        {
+          "key": "ASSOCIATE SAFETY PROFESSIONAL",
+          "name": "Associate Safety Professional Practice",
+          "short": "ASSOCIATE SAFETY PROFESSIONAL",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Safety Professional Practice",
+        "Associate Safety Professional Practice"
+      ],
+      "subjects": [
+        {
+          "key": "ASSOCIATE SAFETY PROFESSIONAL:산업안전 준전문가 (ASP)",
+          "exam": "ASSOCIATE SAFETY PROFESSIONAL",
+          "name": "산업안전 준전문가 (ASP)",
+          "short": "산업안전 준전문가 (ASP)",
+          "no": 1,
+          "q": 1703
+        },
+        {
+          "key": "CERTIFIED SAFETY PROFESSIONAL:산업안전 전문가 (CSP)",
+          "exam": "CERTIFIED SAFETY PROFESSIONAL",
+          "name": "산업안전 전문가 (CSP)",
+          "short": "산업안전 전문가 (CSP)",
+          "no": 2,
+          "q": 1714
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3417,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 855,
+        "2": 855,
+        "3": 854,
+        "4": 853
+      },
+      "file": "packs/us-bcsp-csp-asp-pro_pack.json.gz",
+      "bytes": 1054246,
+      "sha256": "e595a3d253909cd4c7fbb444af7e3c4d23a2083aaa260a96e8069cf27819de7d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:48:05+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-bcsp-csp-asp-pro-pack.json",
+        "sha256": "e595a3d253909cd4c7fbb444af7e3c4d23a2083aaa260a96e8069cf27819de7d",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12045281,
+      "sha256Gz": "3df6a757dac37afa53e3f00d8e68aefbf0d18e99e6858f04d7f969cf57e425ba"
     },
     {
       "appSlug": "ussolarenergypro",
@@ -4532,7 +7191,7 @@
         "4": 559
       },
       "file": "packs/ussolarenergypro_pack.json.gz",
-      "bytes": 504414,
+      "bytes": 493892,
       "sha256": "51dd3019e4eefd5ee37e73893e7f904ac949d270428635afb1541ebe24bcde02",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:54+09:00",
@@ -4553,7 +7212,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6818085,
-      "sha256Gz": "63e3442a1a28dceef091be97b517de497f445023b7ec8baf7cf234008c6c5a3c"
+      "sha256Gz": "daf8bc7a32e34073e965b0e888e09fbcf33765bc5e1f6b4d5cb9b18d4167f0ee"
     },
     {
       "appSlug": "usstationaryboilerpro",
@@ -4715,7 +7374,7 @@
         "4": 540
       },
       "file": "packs/usstationaryboilerpro_pack.json.gz",
-      "bytes": 1494836,
+      "bytes": 1470432,
       "sha256": "a171fb4bb597a3f4604553ed6cc92dc2330799ee86c5fa46cdf1d2d732dbf987",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T13:21:17+09:00",
@@ -4735,7 +7394,215 @@
       },
       "encoding": "gzip",
       "bytesRaw": 11832867,
-      "sha256Gz": "969ed9e7fab4823f3421fb57fd3aee56ddbcb3aa0491e682341bcd6b38968f19"
+      "sha256Gz": "0dc40e7bfb21f829aa5989d255b43e6db91867132e567e966a131d37f020adc2"
+    },
+    {
+      "appSlug": "us-cpesc-storm-pro",
+      "appId": "us-cpesc-storm-pro",
+      "packageId": "com.workinvision.uscpescstormpro",
+      "title": "US Stormwater, Erosion and Sediment Control (EnviroCert CPESC / CESSWI) Pro — 미국 우수·침식·퇴적물 관리 통합 문제은행",
+      "subtitle": "US Stormwater, Erosion and Sediment Control (EnviroCert CPESC / CESSWI) Pro",
+      "tagline": "US Stormwater, Erosion and Sediment Control (EnviroCert CPESC / CESSWI) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "STORMWATER AND EROSION CONTROL",
+          "name": "Stormwater, Erosion and Sediment Control Practice Track",
+          "short": "STORMWATER AND EROSION CONTROL",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Stormwater, Erosion and Sediment Control Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "STORMWATER AND EROSION CONTROL:건설 우수·침식·퇴적물 관리 실무 (수질정화법 허가와 건설 종합허가, 토양 물리, 수문과 강우 침식성, 개정 보편 토양 유실식과 퇴적물 생산, 유출 첨두유량과 합리식, 개수로 흐름과 매닝 수리, 침식 방지 관행, 덮개와 사면 안정화, 침전조·트랩·탈수 설계, 주변부 시설·실트펜스·집수구 보호, 하천 완충대·습지 보호·탁수 준수, 건설 현장 점검·채취·시정조치)",
+          "exam": "STORMWATER AND EROSION CONTROL",
+          "name": "건설 우수·침식·퇴적물 관리 실무 (수질정화법 허가와 건설 종합허가, 토양 물리, 수문과 강우 침식성, 개정 보편 토양 유실식과 퇴적물 생산, 유출 첨두유량과 합리식, 개수로 흐름과 매닝 수리, 침식 방지 관행, 덮개와 사면 안정화, 침전조·트랩·탈수 설계, 주변부 시설·실트펜스·집수구 보호, 하천 완충대·습지 보호·탁수 준수, 건설 현장 점검·채취·시정조치)",
+          "short": "건설 우수·침식·퇴적물 관리 실무 (수질정화법 허가와 건설 종합허가, 토양 물리, 수문과 강우 침식성, 개정 보편 토양 유실식과 퇴적물 생산, 유출 첨두유량과 합리식, 개수로 흐름과 매닝 수리, 침식 방지 관행, 덮개와 사면 안정화, 침전조·트랩·탈수 설계, 주변부 시설·실트펜스·집수구 보호, 하천 완충대·습지 보호·탁수 준수, 건설 현장 점검·채취·시정조치)",
+          "no": 1,
+          "q": 3338
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3338,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 835,
+        "2": 835,
+        "3": 834,
+        "4": 834
+      },
+      "file": "packs/us-cpesc-storm-pro_pack.json.gz",
+      "bytes": 1105448,
+      "sha256": "6ab5a2e63c566c85e4a7493a24f735829899f1b1a36cfa06871e9278b9bfdcaa",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:02:33+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-cpesc-storm-pro-pack.json",
+        "sha256": "6ab5a2e63c566c85e4a7493a24f735829899f1b1a36cfa06871e9278b9bfdcaa",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 16762918,
+      "sha256Gz": "154a70f230c37b11b70a9927ffaded32c57ec136606b4621f33c4e85f59b67fd"
+    },
+    {
+      "appSlug": "us-hazmat-dangerous-goods-pro",
+      "appId": "us-hazmat-dangerous-goods-pro",
+      "packageId": "com.workinvision.usihmmchmmpro",
+      "title": "US 유해물질 관리·위험물 전문가 Pro — 미국 유해물질·위험물 2트랙 통합 문제은행",
+      "subtitle": "US Hazardous Materials Management & Dangerous Goods (IHMM CHMM / CDGP) Pro",
+      "tagline": "US Hazardous Materials Management & Dangerous Goods (IHMM CHMM / CDGP) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "HAZARDOUS MATERIALS MANAGEMENT",
+          "name": "Hazardous Materials Management Practice Track",
+          "short": "HAZARDOUS MATERIALS MANAGEMENT",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "DANGEROUS GOODS PROFESSIONAL",
+          "name": "Dangerous Goods Practice Track",
+          "short": "DANGEROUS GOODS PROFESSIONAL",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Hazardous Materials Management Practice Track",
+        "Dangerous Goods Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "DANGEROUS GOODS PROFESSIONAL:위험물 전문 (분류·포장·복합 운송·오염 예방)",
+          "exam": "DANGEROUS GOODS PROFESSIONAL",
+          "name": "위험물 전문 (분류·포장·복합 운송·오염 예방)",
+          "short": "위험물 전문 (분류·포장·복합 운송·오염 예방)",
+          "no": 1,
+          "q": 1074
+        },
+        {
+          "key": "HAZARDOUS MATERIALS MANAGEMENT:유해물질 관리 실무 (화학·물성·규제·폐기물·저장·노출·대응·부지)",
+          "exam": "HAZARDOUS MATERIALS MANAGEMENT",
+          "name": "유해물질 관리 실무 (화학·물성·규제·폐기물·저장·노출·대응·부지)",
+          "short": "유해물질 관리 실무 (화학·물성·규제·폐기물·저장·노출·대응·부지)",
+          "no": 2,
+          "q": 2153
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3227,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 808,
+        "2": 807,
+        "3": 806,
+        "4": 806
+      },
+      "file": "packs/us-hazmat-dangerous-goods-pro_pack.json.gz",
+      "bytes": 1003946,
+      "sha256": "e82f36cc21370981286af89f6cd8586af1cdc32adf52a9bb92b5712c88ddf741",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:48:08+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ihmm-chmm-pro-pack.json",
+        "sha256": "e82f36cc21370981286af89f6cd8586af1cdc32adf52a9bb92b5712c88ddf741",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12284606,
+      "sha256Gz": "96daed93a847de8960961f32d8ea16d9358cc4ea2202d9ed570251dceb674868"
     },
     {
       "appSlug": "dbtpro",
@@ -4839,7 +7706,7 @@
         "4": 529
       },
       "file": "packs/dbtpro_pack.json.gz",
-      "bytes": 271583,
+      "bytes": 268903,
       "sha256": "9edc40139e666dd2a1a1dc3e4cb92bfd7e3f609d6ac9199efa15a051a3bddf4f",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T14:29:01+09:00",
@@ -4856,7 +7723,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4587159,
-      "sha256Gz": "ad23ea3884b3b5e090231a96da6f2dc79f4eb09c72c162e59d12e9e8647abbda"
+      "sha256Gz": "c8d7c24aca1f4e9394bb53a1b627b1dc54743254522a2d817dedb411b6442cde"
     },
     {
       "appSlug": "global-cissp-cism-2026",
@@ -5470,7 +8337,7 @@
         "4": 526
       },
       "file": "packs/global-cissp-cism-2026_pack.json.gz",
-      "bytes": 434999,
+      "bytes": 429551,
       "sha256": "1d7b9c73b9f21883096816655bb4523351df1262405fb83f37731ebce7b15f40",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T05:27:08+09:00",
@@ -5513,7 +8380,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3927591,
-      "sha256Gz": "0c3d953d89e3cec22aa829ea00468c93f7113e2eee64a258af1bd047d5675233"
+      "sha256Gz": "b58ed463d55ca3766b650006ceb720f0800f20b70d2e319b95e1b5e0b1fb13b5"
     },
     {
       "appSlug": "global-cybersec-pro",
@@ -5577,7 +8444,7 @@
         "4": 692
       },
       "file": "packs/global-cybersec-pro_pack.json.gz",
-      "bytes": 171379,
+      "bytes": 168792,
       "sha256": "ecbd2f2b958676ede096e3f8d77cffa1b361dfdabff9f81749a973c9b4a179a6",
       "version": "1.0.1",
       "updatedAt": "2026-12-12T00:01:00+09:00",
@@ -5587,7 +8454,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1656754,
-      "sha256Gz": "3ffe25794663aab689f7efcb5e9f336e4541fc5014aa36476926a483597caa2f"
+      "sha256Gz": "c42f137603c5db29f88282a27929557125a62632a2a23d966d67ea3a90194979"
     },
     {
       "appSlug": "tech-data-lakehouse-2026",
@@ -5891,7 +8758,7 @@
         "4": 525
       },
       "file": "packs/tech-data-lakehouse-2026_pack.json.gz",
-      "bytes": 139421,
+      "bytes": 137292,
       "sha256": "96244d876d04650660cb39e11ba4688d8170ad55cbfd33346af6fb9b729afdb8",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T14:29:13+09:00",
@@ -5908,7 +8775,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1761880,
-      "sha256Gz": "2b6a1abb07aaa4ebc8bbd032331017efc55024974361d650145841576463d0a7"
+      "sha256Gz": "bd86605345f85ea499d7d79ee76f22d8080a89ba217b5bdeeadb78140b6ef074"
     },
     {
       "appSlug": "tech-embedded-autosar-ros-2026",
@@ -6217,7 +9084,7 @@
         "4": 591
       },
       "file": "packs/tech-embedded-autosar-ros-2026_pack.json.gz",
-      "bytes": 167133,
+      "bytes": 162582,
       "sha256": "64dc755095460efd1c19bd9865964a2894b6317a240238dc97c4ba24e7897861",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:42:10+09:00",
@@ -6234,7 +9101,99 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2615994,
-      "sha256Gz": "9eff505de14facaf70d378591d101bd86e0542080b5503d0c0ed5c95743e3e90"
+      "sha256Gz": "75995df3ffb64720ef7461f33472bde501581a9af070143d33985a582f98fb33"
+    },
+    {
+      "appSlug": "tableaupass",
+      "appId": "tableaupass",
+      "packageId": "kr.workinvision.tableaupass",
+      "title": "태블로 데스크톱 기초 마스터 — Salesforce Certified Tableau Desktop Foundations (구 Tableau Desktop Specialist)",
+      "subtitle": "Domain 1: Connecting to and Preparing Data · Domain 2: Exploring and Analyzing Data · Domain 3: Sharing Insights · Domain 4: Understanding Tableau Concepts — 4개 공식 도메인 · 4지선다 3,300문항",
+      "tagline": "2025년 7월 Salesforce 인증으로 편입된 태블로 기초 자격 — 45문항·60분 시험의 4개 도메인 3,300문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "tblf",
+          "name": "Salesforce Certified Tableau Desktop Foundations — 태블로 데스크톱 기초 자격",
+          "short": "태블로 기초",
+          "org": "Salesforce / Tableau (Trailhead Academy, Pearson VUE 운영)",
+          "subjectCount": 4,
+          "minutes": 60,
+          "pass": {
+            "score": 750
+          }
+        }
+      ],
+      "examNames": [
+        "Salesforce Certified Tableau Desktop Foundations — 태블로 데스크톱 기초 자격"
+      ],
+      "subjects": [
+        {
+          "key": "tblf:Domain 1: Connecting to and Preparing Data",
+          "exam": "tblf",
+          "name": "Domain 1: Connecting to and Preparing Data",
+          "short": "데이터 연결",
+          "no": 1,
+          "q": 825
+        },
+        {
+          "key": "tblf:Domain 2: Exploring and Analyzing Data",
+          "exam": "tblf",
+          "name": "Domain 2: Exploring and Analyzing Data",
+          "short": "탐색·분석",
+          "no": 2,
+          "q": 1155
+        },
+        {
+          "key": "tblf:Domain 3: Sharing Insights",
+          "exam": "tblf",
+          "name": "Domain 3: Sharing Insights",
+          "short": "공유",
+          "no": 3,
+          "q": 825
+        },
+        {
+          "key": "tblf:Domain 4: Understanding Tableau Concepts",
+          "exam": "tblf",
+          "name": "Domain 4: Understanding Tableau Concepts",
+          "short": "개념",
+          "no": 4,
+          "q": 495
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2021,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/tableaupass_pack.json.gz",
+      "bytes": 586903,
+      "sha256": "8d89637e11791e37a70fba1e7a7788440218abb3898ce0d8ed3149737347a1c6",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:19+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tableaupass_pack.json",
+        "sha256": "8d89637e11791e37a70fba1e7a7788440218abb3898ce0d8ed3149737347a1c6",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4468915,
+      "sha256Gz": "fb50908af68b28d5f4e01f086a6724eb41a982356f0602e7f0c0ca352608c45c"
     },
     {
       "appSlug": "nse4pass",
@@ -6316,7 +9275,7 @@
         "4": 825
       },
       "file": "packs/nse4pass_pack.json.gz",
-      "bytes": 883629,
+      "bytes": 874731,
       "sha256": "377008f16248add6262322a0abbf29718fea86dac2c2c07706b97e974e858c78",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:31+09:00",
@@ -6333,14 +9292,14 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5609735,
-      "sha256Gz": "1f0a1bbcb80dce7101745ed9c343c795be5007c721a1bc203565307262af482c"
+      "sha256Gz": "1968d89c999329b28fc516551e769f3dcc1ff146fad9ff4b909e8d314e5bd1cb"
     }
   ],
-  "updatedAt": "2026-12-12T12:05:46+09:00",
+  "updatedAt": "2026-12-12T23:21:22+09:00",
   "categoryNo": 8,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 114,
-  "bundleVersion": "2.7.0",
+  "roundCount": 435,
+  "bundleVersion": "3.4.0",
   "cdnProfile": "gzip"
 }
