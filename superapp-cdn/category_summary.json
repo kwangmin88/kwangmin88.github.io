@@ -1,14 +1,14 @@
 {
  "schemaVersion": "1.0.0",
- "generatedAt": "2026-12-13T05:33:08+09:00",
- "bundleVersion": "3.6.0",
+ "generatedAt": "2026-12-13T08:12:28+09:00",
+ "bundleVersion": "3.8.0",
  "categories": [
   {
    "category": "01_자격의정석",
    "displayName": "자격의 정석",
-   "packCount": 741,
-   "questionCount": 2503980,
-   "subjectCount": 3952,
+   "packCount": 771,
+   "questionCount": 2620186,
+   "subjectCount": 4084,
    "packs": [
     {
      "appSlug": "emt2pass",
@@ -39,8 +39,8 @@
      "title": "ADP 데이터분석전문가패스",
      "questions": 3100,
      "subjects": 5,
-     "bytes": 545257,
-     "sha256": "438d0d325f7a83daee5cd991ec2e0fb3f4cee7170a777bfde9a242d687c7d83c"
+     "bytes": 545262,
+     "sha256": "13cdca366997d5afe388044ebb7cea641a1678d8b3893b501b9b11c5ce4a1f02"
     },
     {
      "appSlug": "aice",
@@ -95,8 +95,8 @@
      "title": "SQLP SQL전문가패스",
      "questions": 3100,
      "subjects": 3,
-     "bytes": 616302,
-     "sha256": "58a03efcad38bf46c3beb9572025d42fbd06016d4f65691570771a2edbb4306d"
+     "bytes": 616305,
+     "sha256": "b7cfd3d84a8720de2a51b95dfe9d35b84ac87b3f52dfbd58dbde6256590a7129"
     },
     {
      "appSlug": "furniturecraft",
@@ -267,12 +267,12 @@
      "sha256": "750110de8ee54b9aa2eb7b5de4683c3a9c745af51a838ef1dec7a4126b0f2ef2"
     },
     {
-     "appSlug": "ceqmtechpass",
-     "title": "건설기계정비기능사 마스터",
-     "questions": 3240,
-     "subjects": 1,
-     "bytes": 506560,
-     "sha256": "f1984d2e10e618fddca203aa2b7c19a5c6cbb5cec4727e3d346195f6cea88df9"
+     "appSlug": "constmachcraftpass",
+     "title": "건설기계정비기능사패스",
+     "questions": 3968,
+     "subjects": 2,
+     "bytes": 413630,
+     "sha256": "c8db21a0cbdc543a5518a26ad70d6cc49c2698303bc4bb9605c75fc7f8445793"
     },
     {
      "appSlug": "masterceqpass",
@@ -281,6 +281,14 @@
      "subjects": 5,
      "bytes": 294016,
      "sha256": "ec18f172fc87a66d68145fcf5406ee0a7ddbc1b41388ba5388399bb80b4c4ea5"
+    },
+    {
+     "appSlug": "constmachmaintpass",
+     "title": "건설기계정비기사 마스터",
+     "questions": 3240,
+     "subjects": 5,
+     "bytes": 523259,
+     "sha256": "168e9c0407d8cf22aa8a9f36e64a33f7b73b861605ef3150c31a64c0b0080a19"
     },
     {
      "appSlug": "constmechmaintindpass",
@@ -375,8 +383,8 @@
      "title": "건축기사 필기 2026",
      "questions": 3329,
      "subjects": 5,
-     "bytes": 356091,
-     "sha256": "c506b63fadea88e2cfc02b5f370c2e674767ac08c2c73dda1d9926d2cc85a66f"
+     "bytes": 356104,
+     "sha256": "77d7b738b21490b59a778034895a9721c0f62605260459ad797f41e058f8d86d"
     },
     {
      "appSlug": "archpaint",
@@ -395,12 +403,12 @@
      "sha256": "e6c063ab4211527670a678a60e755adb246fcd26365dca9683d7729e5ab8f811"
     },
     {
-     "appSlug": "archcarpentryindpass",
+     "appSlug": "archcarpentry100pass",
      "title": "건축목공산업기사패스",
-     "questions": 3663,
+     "questions": 3964,
      "subjects": 3,
-     "bytes": 325560,
-     "sha256": "1b98a485f6d009416fa88f16f5ecb2698f3453d78017d61e7577fe5bdfd8da34"
+     "bytes": 381198,
+     "sha256": "c4b09e442228775c83a298113aee90e5d5360aef05e2644aacc13932149a8e72"
     },
     {
      "appSlug": "masterwoodworkpass",
@@ -409,6 +417,14 @@
      "subjects": 2,
      "bytes": 593961,
      "sha256": "499d8093a23b24e941bff4031f07d94e35ac3c69ce03c7d59fbbcbf2f5bac180"
+    },
+    {
+     "appSlug": "bldgenergyassesspass",
+     "title": "건축물에너지평가사 마스터",
+     "questions": 3250,
+     "subjects": 5,
+     "bytes": 488582,
+     "sha256": "8f53a3ad2f1818dc1880395bff7100dd0790cba53a9bced9fae210963f6bf999"
     },
     {
      "appSlug": "geonchuksa-2026",
@@ -699,12 +715,28 @@
      "sha256": "4650323bef7e2ac44388311186f6f87c50c742a9e22e7ebce5dff085f78620e9"
     },
     {
+     "appSlug": "minehazprevpass",
+     "title": "광해방지기사 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 506885,
+     "sha256": "3ca6678f1495b5ffb0671b629d6ce97b9e7981353ffef691c3a4f8965f546f9a"
+    },
+    {
      "appSlug": "minehazpepass",
      "title": "광해방지기술사패스 2026",
      "questions": 3312,
      "subjects": 12,
      "bytes": 583333,
      "sha256": "d6506ce0ccbba79fe2ed455d91b1d3fdf193108746969da567187dcec4d7ca31"
+    },
+    {
+     "appSlug": "trafficgisapass",
+     "title": "교통기사 마스터",
+     "questions": 3240,
+     "subjects": 6,
+     "bytes": 526724,
+     "sha256": "96e0e820cf7854cfe6368ab92217891feb48af6452e3fab25b31e43b381ab9cc"
     },
     {
      "appSlug": "trafficpepass",
@@ -939,12 +971,12 @@
      "sha256": "716fce2005e61ed573c028b9cf5b636a55889d67dc701b4ebc6ce15ffd6fb617"
     },
     {
-     "appSlug": "moldcraft",
-     "title": "금형기능사",
-     "questions": 2600,
-     "subjects": 4,
-     "bytes": 736149,
-     "sha256": "dc50873fdcaf126aa72b0f77c80b644047eddd6ebc3c4722c8efec77bceb1d97"
+     "appSlug": "mold101pass",
+     "title": "금형기능사패스",
+     "questions": 3961,
+     "subjects": 1,
+     "bytes": 392836,
+     "sha256": "89e6988c25416f04381d14dd86ae9d48953da6276c92f3208f4e096d584e9eae"
     },
     {
      "appSlug": "moldpepass",
@@ -1019,6 +1051,14 @@
      "sha256": "f8c44846183fb9078fc408fe95c2428f77048a0aecaabe974cb48d20421a3448"
     },
     {
+     "appSlug": "krmechmaintind",
+     "title": "기계정비산업기사 필기 2026",
+     "questions": 4813,
+     "subjects": 3,
+     "bytes": 538662,
+     "sha256": "a68ea076de6085ca0da91bab0dd78fde914da9a4e392e00d5ce06c6e460d6cfe"
+    },
+    {
      "appSlug": "machineassemblyindpass",
      "title": "기계조립산업기사패스",
      "questions": 3640,
@@ -1041,6 +1081,14 @@
      "subjects": 5,
      "bytes": 276665,
      "sha256": "d690ed2b0c7a14cf032b041748af8239d11fd0e4a9a600cbc6eda604087bdc25"
+    },
+    {
+     "appSlug": "weatherclimatepass",
+     "title": "기상기후기사 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 516581,
+     "sha256": "7c59ca8c51b1c7a2bf8ab2c0eae71cb9c9c3daca9bd15f30ee6760e3000ac121"
     },
     {
      "appSlug": "weatherpepass",
@@ -1115,14 +1163,6 @@
      "sha256": "9e5b289a04939c5801b53102e9048d8030fa0b64630005adbaf2c4af8f7174dc"
     },
     {
-     "appSlug": "agrimachmaintpass",
-     "title": "농기계정비기능패스",
-     "questions": 3255,
-     "subjects": 3,
-     "bytes": 265771,
-     "sha256": "200a3fb1a993cfdd700b7df9208a36c8a068eb601ea693bdec80f58951378a5a"
-    },
-    {
      "appSlug": "soilassessind",
      "title": "농림토양평가관리산업기사 마스터",
      "questions": 3240,
@@ -1147,12 +1187,28 @@
      "sha256": "52c54c2dd5731c09cf252a444d98fddae9b0be33ec7e694e7d72a168dc574a59"
     },
     {
+     "appSlug": "agrimachengpass",
+     "title": "농업기계기사 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 532849,
+     "sha256": "9f5c67f932dd4b53e93c67ba3c9e546ef0aa4c9010bd5d3d8c321e8dae4d191a"
+    },
+    {
      "appSlug": "agrimachindpass",
      "title": "농업기계산업기사패스",
      "questions": 3680,
      "subjects": 4,
      "bytes": 352329,
      "sha256": "c4df7d4c2bdc941f31e4b53fe21447306919ab37845c5c9a9c50a8cf8d40b154"
+    },
+    {
+     "appSlug": "agrimachcraftpass",
+     "title": "농업기계정비기능사패스",
+     "questions": 3571,
+     "subjects": 3,
+     "bytes": 347006,
+     "sha256": "793d564ab21f59ddec74a82b929d7b4cc9a7cf36abd1e6a465e0ac760abd719e"
     },
     {
      "appSlug": "agrisafetypass",
@@ -1219,6 +1275,14 @@
      "sha256": "4ec79daec7cc24fe5f7cdb25e75fff7976b1eefc5d2d86bc5c3b9e7613aa7822"
     },
     {
+     "appSlug": "krdasp",
+     "title": "데이터아키텍처 준전문가 2026",
+     "questions": 3722,
+     "subjects": 4,
+     "bytes": 367075,
+     "sha256": "c46f6fe26adebdeddc6416c59a5dabbdc0230ddc7cdb0abf4ed000e7e3049d09"
+    },
+    {
      "appSlug": "trafficaccident1pass",
      "title": "도로교통사고감정사1차패스",
      "questions": 3587,
@@ -1267,12 +1331,28 @@
      "sha256": "7e458f61eea801520106fab864b7f074426c72a0b6fa42585cf541e7e171dcfc"
     },
     {
+     "appSlug": "urbanplangisapass",
+     "title": "도시계획기사 마스터",
+     "questions": 3240,
+     "subjects": 5,
+     "bytes": 524128,
+     "sha256": "f4729f6225133cd20795d057892dc48bfa8fe74d9d1d20723cf0bdb505c9842b"
+    },
+    {
      "appSlug": "urbanplanpepass",
      "title": "도시계획기술사패스 2026",
      "questions": 3312,
      "subjects": 12,
      "bytes": 657387,
      "sha256": "dd5992a8a594dc4cbb822dc9a3b6c5043510e1b06999ca96b2a57b88703af329"
+    },
+    {
+     "appSlug": "urbanagri",
+     "title": "도시농업관리사",
+     "questions": 2600,
+     "subjects": 3,
+     "bytes": 820811,
+     "sha256": "5c20ad4f63d53e8bc7aedbc3196047f607d4da251f26f94295e12425fd36aa77"
     },
     {
      "appSlug": "potterycraftpass",
@@ -1435,6 +1515,14 @@
      "sha256": "4a44e025c0cad1a9149e4633aaf9618d12816bc7458dc9522bb048293851a0e3"
     },
     {
+     "appSlug": "radioequipcraftpass",
+     "title": "무선설비기능사패스",
+     "questions": 3968,
+     "subjects": 4,
+     "bytes": 391942,
+     "sha256": "fe12b6b4147f33a000b5a29eb0f6b756ba8c0d33731790fdbef29d933b783735"
+    },
+    {
      "appSlug": "wirelessgisa",
      "title": "무선설비기사패스",
      "questions": 3200,
@@ -1547,12 +1635,12 @@
      "sha256": "b5a2d18ee4f80bb5c232588641d6af875b16d1919cf304c2bdab3fed7a38ce67"
     },
     {
-     "appSlug": "bioprocesspass",
-     "title": "바이오공정기능사 마스터",
-     "questions": 3240,
-     "subjects": 1,
-     "bytes": 426924,
-     "sha256": "96ce705cac7bee67b9f1bb5537016e6141bd0b39ec0deb821296dee548662c80"
+     "appSlug": "bioprocesscraftpass",
+     "title": "바이오공정기능사패스",
+     "questions": 3666,
+     "subjects": 6,
+     "bytes": 347053,
+     "sha256": "406db83794159e03ec447a4a708e42ad57a65b3166e1214f5818e7ea71a930eb"
     },
     {
      "appSlug": "biochemprodindpass",
@@ -1643,6 +1731,22 @@
      "sha256": "24ae650497582c62af8f4d8f88c7a0a60b35228505bfd118e1e86c864c84413b"
     },
     {
+     "appSlug": "radsupervisorpass",
+     "title": "방사선취급감독자면허 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 507094,
+     "sha256": "30a49d7bb73aba0d48cc54cc8ede13d8e3a0f1047c5b27f0cc72624dbd83bea8"
+    },
+    {
+     "appSlug": "rispecialpass",
+     "title": "방사성동위원소취급자특수면허 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 531744,
+     "sha256": "0b371465a5cd3ff93bb035fa77a9b0d9cd622ad32e9429ac1fe6f92f77b88ee3"
+    },
+    {
      "appSlug": "broadcastcommcraftpass",
      "title": "방송통신기능사패스",
      "questions": 4061,
@@ -1675,12 +1779,20 @@
      "sha256": "1d3081f39d590400a850c5187a1abcfb6666962317a1322d6ce713c3ed890b4e"
     },
     {
-     "appSlug": "waterproofind",
-     "title": "방수산업기사 마스터",
-     "questions": 3240,
+     "appSlug": "waterproofindpass",
+     "title": "방수산업기사패스",
+     "questions": 3956,
      "subjects": 3,
-     "bytes": 432552,
-     "sha256": "5cf9b4024757a3edc6b58bcec91d877f341daf5b9989358f5f9d9fc37569ecbc"
+     "bytes": 391591,
+     "sha256": "92ec1c42f0d9114a9bdd76e9d21bd63a6c39254f4032f49cf8967a93b5f8cfee"
+    },
+    {
+     "appSlug": "disasterprevpass",
+     "title": "방재기사 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 533391,
+     "sha256": "a09d1f7155c82d545cb0a6c37c94bf7adec48bf59f110fb7a910894316b3f193"
     },
     {
      "appSlug": "spinningcraft",
@@ -1939,6 +2051,14 @@
      "sha256": "5dc633f12d26529457a83a0fcdb538b8566e25d3e6131d2626ac1006dbb871cd"
     },
     {
+     "appSlug": "injectionmoldpass",
+     "title": "사출금형기사 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 505872,
+     "sha256": "ee2fda90b4aa344da85a870b704fc70701f43a49784977eab0c38b4d42ffe46e"
+    },
+    {
      "appSlug": "injectionmoldindpass",
      "title": "사출금형산업기사패스",
      "questions": 3680,
@@ -1979,12 +2099,12 @@
      "sha256": "5c7f5767d0ba23368e36a3cf833613b973e5e7e8cdf6d14e900486d0c594f909"
     },
     {
-     "appSlug": "forestmaster",
-     "title": "산림기능장",
-     "questions": 2520,
-     "subjects": 4,
-     "bytes": 777385,
-     "sha256": "911629127cb08637ff7ddb9047d61c26af5d0a3dd1f8c22c713dadf57f8da993"
+     "appSlug": "masterforestpass",
+     "title": "산림기능장패스",
+     "questions": 3500,
+     "subjects": 5,
+     "bytes": 330163,
+     "sha256": "fc7c22ff72ca0e1a4ef7bdc47161d0047bce50ae999cc524f4eb30906cdbd869"
     },
     {
      "appSlug": "app5-forest-plant",
@@ -2139,12 +2259,36 @@
      "sha256": "05b2618b949972654d5ae5cad0da343943a9bec240eb2cd9a7c6d2bcab87e570"
     },
     {
+     "appSlug": "bioclassanimalpass",
+     "title": "생물분류기사(동물) 마스터",
+     "questions": 3240,
+     "subjects": 5,
+     "bytes": 510410,
+     "sha256": "1e24bc2151f53188efa8418d688c06d4f72690aa2c8abc37b4836f5f0f857a0d"
+    },
+    {
+     "appSlug": "bioclassplantpass",
+     "title": "생물분류기사(식물) 마스터",
+     "questions": 3240,
+     "subjects": 5,
+     "bytes": 500341,
+     "sha256": "1c6dd4f477826cbbc0d488f2df564b399434a5e23e39c7d9c2f57b5118e65257"
+    },
+    {
      "appSlug": "autoprodcraftpass",
      "title": "생산자동화기능사패스",
      "questions": 3473,
      "subjects": 4,
      "bytes": 373737,
      "sha256": "6b57f0790d2b4d9936a300ef55c81e70d95598e3c449eca504375d2ead121639"
+    },
+    {
+     "appSlug": "krprodautoind",
+     "title": "생산자동화산업기사 필기 2026",
+     "questions": 3428,
+     "subjects": 3,
+     "bytes": 396255,
+     "sha256": "7d23c2177c7e5103929e1955446731ab1a30261b15c0b182ff2370269e7b1e65"
     },
     {
      "appSlug": "05-인기생활창업3종-cbt",
@@ -2187,12 +2331,12 @@
      "sha256": "9dcb23bbb290dc7e440c148c1edf305aaab381e5c4472e09d081f9408ebb1c57"
     },
     {
-     "appSlug": "marineengmaintcraftpass",
+     "appSlug": "marineengcraftpass",
      "title": "선박기관정비기능사패스",
-     "questions": 3392,
+     "questions": 3968,
      "subjects": 4,
-     "bytes": 356688,
-     "sha256": "c64f87390ba68a6e4c1bdbdc5e8bd3aa5683fb561dec7460514fa560abc3d8b2"
+     "bytes": 391112,
+     "sha256": "1765124ad49473534a1751aadd09cc7b8a8b45d9f2b207bc5e673dfe3252a7f5"
     },
     {
      "appSlug": "shippainting",
@@ -2307,14 +2451,6 @@
      "sha256": "53df65e51b9412dd7d17ffa7440ed8b0f0ee9cc51df092f3e717ecc731212dbd"
     },
     {
-     "appSlug": "firemechgisapass",
-     "title": "소방설비기사 기계분야패스 2026",
-     "questions": 3240,
-     "subjects": 4,
-     "bytes": 529007,
-     "sha256": "1f1b7f5c0acd1e239d904c35f89254cc5cf89453126b0df6d1dced67903db3c2"
-    },
-    {
      "appSlug": "fireeng-json",
      "title": "소방설비기사 전기·기계",
      "questions": 2079,
@@ -2323,12 +2459,20 @@
      "sha256": "fa43c196a839f21510bda8ef1863f8a29cc57b4bb5ce9432bd2bdb65445417ca"
     },
     {
-     "appSlug": "fireelecgisapass",
-     "title": "소방설비기사 전기분야패스 2026",
-     "questions": 3240,
+     "appSlug": "krfiremech",
+     "title": "소방설비기사(기계분야) 필기 2026",
+     "questions": 3337,
      "subjects": 4,
-     "bytes": 582277,
-     "sha256": "69a825f7a759a807c3410fcc6fede05a7e0748aa3f2111a943db7d2c9a5ec7c5"
+     "bytes": 339319,
+     "sha256": "244cd0a0fbd45dc2d62ba0fcb42835154febe3b591d810b2c29cd46840b5d968"
+    },
+    {
+     "appSlug": "krfireelec",
+     "title": "소방설비기사(전기분야) 필기 2026",
+     "questions": 3395,
+     "subjects": 4,
+     "bytes": 357911,
+     "sha256": "d923e27574f00931fac482e88fd75c3171e8160aa94c69f509936e5ad6d4da4c"
     },
     {
      "appSlug": "firemechindpass",
@@ -2387,12 +2531,12 @@
      "sha256": "593911b7c4c51c34a642341d964930a8652ee8f69471d9a38d218b9682c69295"
     },
     {
-     "appSlug": "noisevibpass",
+     "appSlug": "noisevibgisapass",
      "title": "소음진동기사 마스터",
-     "questions": 2100,
+     "questions": 3240,
      "subjects": 4,
-     "bytes": 274250,
-     "sha256": "360bed06333b3f4a4936cb306a5f21346a76565cc3aed6e65b48837ceb880c9e"
+     "bytes": 478249,
+     "sha256": "b0515773f4baeabcf6ae1e9325e824bfd8c01707477a85add2f0ffd4933fbb5b"
     },
     {
      "appSlug": "noisevibpepass",
@@ -2483,12 +2627,28 @@
      "sha256": "bb11e6ec4e3d67006e98387bbdcf50447de43a854507756a43af1d1016493dcf"
     },
     {
+     "appSlug": "fisheryprocesspass",
+     "title": "수산제조기사 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 562929,
+     "sha256": "591e03ef6dcd43edde48b91663d8b1d790bdb25e6bb298dab32f47b0730b6c8e"
+    },
+    {
      "appSlug": "fisherymfgpepass",
      "title": "수산제조기술사패스 2026",
      "questions": 3312,
      "subjects": 12,
      "bytes": 597846,
      "sha256": "ab29b09f735147a6c88e461bcd744b1d6c92d8d211d6f3cece587391f8bba7fe"
+    },
+    {
+     "appSlug": "fishdiseasemanagerpass",
+     "title": "수산질병관리사 마스터",
+     "questions": 3240,
+     "subjects": 3,
+     "bytes": 485790,
+     "sha256": "64802849cef3f1412895100b569eff1ac3714ad4b6397eda2e189695a42ace94"
     },
     {
      "appSlug": "lifeguardpass",
@@ -2547,6 +2707,14 @@
      "sha256": "d8baa106ff5181c465c54df0540506ed86b42e2a4f895cd1871eb56755f57a75"
     },
     {
+     "appSlug": "smartfactorycraftpass",
+     "title": "스마트공장기능사패스",
+     "questions": 3545,
+     "subjects": 4,
+     "bytes": 327488,
+     "sha256": "5d561c7d467870ebd94a26e92eaa7c473c3f600f995c0370dd05b7668141379f"
+    },
+    {
      "appSlug": "smartfactoryindpass",
      "title": "스마트공장산업기사패스",
      "questions": 3579,
@@ -2587,12 +2755,12 @@
      "sha256": "dfe24989028cdb5f982f41cda5cec832503632acc507be8ae539a23c49ecb2a1"
     },
     {
-     "appSlug": "elevatorcraftpass",
+     "appSlug": "elevatorcraft99pass",
      "title": "승강기기능사패스",
-     "questions": 3200,
-     "subjects": 1,
-     "bytes": 545795,
-     "sha256": "c809e39291cd420e8cc241f6a24a122f30c83666ece85c7fa8325b096f735018"
+     "questions": 3834,
+     "subjects": 3,
+     "bytes": 387532,
+     "sha256": "6b82cf8a2013508104ac99eb8889c6e854473735718638114299a29e829de2f0"
     },
     {
      "appSlug": "elevatorpass",
@@ -2627,6 +2795,14 @@
      "sha256": "ef939608742b4c299c7afd3860e6bbc5c5f8bd2db2a300a9c9018e01f6b283d1"
     },
     {
+     "appSlug": "fachortgisapass",
+     "title": "시설원예기사 마스터",
+     "questions": 3240,
+     "subjects": 5,
+     "bytes": 502595,
+     "sha256": "a172f1479f222a4b61b852cd125defb1e352c299f37227df09dfbf23f5e327d2"
+    },
+    {
      "appSlug": "fachortpepass",
      "title": "시설원예기술사패스 2026",
      "questions": 3312,
@@ -2651,12 +2827,12 @@
      "sha256": "20d31fa66d8592478072dba84b9d4b0f75cb4b3929251e69dfcf99440dce974c"
     },
     {
-     "appSlug": "krplantprot",
-     "title": "식물보호기사 필기 2026",
-     "questions": 3225,
+     "appSlug": "plantprotectgisapass",
+     "title": "식물보호기사 마스터",
+     "questions": 3240,
      "subjects": 5,
-     "bytes": 344978,
-     "sha256": "cfadbb21bb4c053713c3edfe3ac5773e40fb7495790cfd815814775e174b20d0"
+     "bytes": 476108,
+     "sha256": "5109c2b7049a961d409dbfdd49cc8666bb1c4bd96eb0b19e1c97b448bed53b41"
     },
     {
      "appSlug": "plantprotectindpass",
@@ -2683,12 +2859,12 @@
      "sha256": "2db998d68afe526717bab1d4ef9a8db820dbccdea26d761086843692e5042ab1"
     },
     {
-     "appSlug": "foodprocessingpass",
+     "appSlug": "foodproccraftpass",
      "title": "식품가공기능사패스",
-     "questions": 3400,
+     "questions": 3968,
      "subjects": 3,
-     "bytes": 529957,
-     "sha256": "c8f22e9da731f865803475b357ed9afc7d3da56101e43b6e242d0470475132d4"
+     "bytes": 402803,
+     "sha256": "4d74ec8f9b816c1785fcbd50fe83780bb154718f6178ec90c26b316eff2baa5c"
     },
     {
      "appSlug": "foodpepass",
@@ -2705,6 +2881,14 @@
      "subjects": 3,
      "bytes": 501088,
      "sha256": "82d075c2c7f1e18a19e270053766cd8548c11a4456b692724816a9edf2fc7880"
+    },
+    {
+     "appSlug": "krfoodeng",
+     "title": "식품안전기사(구 식품기사) 필기 2026",
+     "questions": 3364,
+     "subjects": 4,
+     "bytes": 342398,
+     "sha256": "29938f0febdd6422ab146f039c8d17a67247878e3d7abcd12fe06d5cc573237c"
     },
     {
      "appSlug": "footwearcraftpass",
@@ -2859,12 +3043,12 @@
      "sha256": "9078df50a65d7e203b15ae63b10839363474c3b6de2c1f630f3328162ce4b006"
     },
     {
-     "appSlug": "cargohandling",
-     "title": "양화장치운전기능사",
-     "questions": 2560,
-     "subjects": 4,
-     "bytes": 574975,
-     "sha256": "ce418f9a274a87b8a1f6c8d6f9efc97d1b2996c3273bbca50ca2f717a54cad44"
+     "appSlug": "cargogearcraftpass",
+     "title": "양화장치운전기능사패스",
+     "questions": 3448,
+     "subjects": 5,
+     "bytes": 298541,
+     "sha256": "7128339edd2568c61de66977f8c88a1f20d39e95c614cbfa191848590b3844fb"
     },
     {
      "appSlug": "fisherygearpass",
@@ -2985,6 +3169,14 @@
      "subjects": 4,
      "bytes": 816531,
      "sha256": "4e27a519afb197ec9128e4edc96961ebc909108bd9a96c9848ca8717b18ecb6d"
+    },
+    {
+     "appSlug": "dyeingind",
+     "title": "염색산업기사",
+     "questions": 2600,
+     "subjects": 4,
+     "bytes": 889944,
+     "sha256": "c03e551c894ce830ebaf763cf74c210ea53489ca26b88da647575c5bd001889c"
     },
     {
      "appSlug": "projectionpass",
@@ -3115,12 +3307,12 @@
      "sha256": "163f72498eb95026b8e959ead4ab09122757975c51b357bdeb4948241c858f8e"
     },
     {
-     "appSlug": "nuclearpass",
+     "appSlug": "nuclearengpass",
      "title": "원자력기사 마스터",
-     "questions": 2100,
+     "questions": 3240,
      "subjects": 5,
-     "bytes": 308371,
-     "sha256": "f56995a7dc658d3978501957485bd9af0432f0cc511e29773cfd491e35ab5eea"
+     "bytes": 566176,
+     "sha256": "1f5c4c67de49a655966321ecbfa18b26061b9733f7c662314914d63ee3eeb22b"
     },
     {
      "appSlug": "nuclearpepass",
@@ -3185,6 +3377,14 @@
      "subjects": 3,
      "bytes": 377622,
      "sha256": "26c1562b003d60e5aed279bdedf2112f16702dd3c7126232ac17f69f77e7f06a"
+    },
+    {
+     "appSlug": "organicengpass",
+     "title": "유기농업기사 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 477433,
+     "sha256": "2e1e43fdd7e6c654ad2485fdd1c20ac528789fb129012151423949bb121d2757"
     },
     {
      "appSlug": "organicindpass",
@@ -3323,12 +3523,12 @@
      "sha256": "d262258295667e484101fd451bc9db081f7b17f89557dfa734f20e64ed483ca3"
     },
     {
-     "appSlug": "motorcyclemaintpass",
-     "title": "이륜자동차정비기능사 마스터",
-     "questions": 3240,
+     "appSlug": "motorcyclecraftpass",
+     "title": "이륜자동차정비기능사패스",
+     "questions": 3566,
      "subjects": 7,
-     "bytes": 460378,
-     "sha256": "ceed966bed8f63bb17a445d0dd0b9c86aa09e31f7cc128bef8fb04d2b0497cb6"
+     "bytes": 332463,
+     "sha256": "6ac5596ff6abc712c870ef0e0d2ba09e44b9a5dd67edaac4bd36b02c27816c98"
     },
     {
      "appSlug": "co2weldpass",
@@ -3401,6 +3601,14 @@
      "subjects": 3,
      "bytes": 373673,
      "sha256": "ce3d8c703632749072ece7797eb7999f01cd613dbf27e9532178abcdab2c2ed4"
+    },
+    {
+     "appSlug": "embeddedengpass",
+     "title": "임베디드기사 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 513116,
+     "sha256": "9c7c1decf8186fffc285fab65a713369555cd087e1a62db6d8c74a5f57c819d3"
     },
     {
      "appSlug": "forestproductspass",
@@ -3555,14 +3763,6 @@
      "sha256": "50b6928baf38d1645838c442e5a159c8ca9c9e7146f3125625a6a9f116a96197"
     },
     {
-     "appSlug": "automechindpass",
-     "title": "자동화설비산업기사패스",
-     "questions": 3442,
-     "subjects": 3,
-     "bytes": 324005,
-     "sha256": "f065ab0da6300a9c5897e611760daa06f91d2c503ac8f75bc4eb85d327752980"
-    },
-    {
      "appSlug": "assetpass",
      "title": "자산관리사 · 신용관리사",
      "questions": 174,
@@ -3577,6 +3777,14 @@
      "subjects": 4,
      "bytes": 277182,
      "sha256": "dfdb0aa478b3a2aff82fd663ef5e00acfd30d484fa362eeb76326e21fe5e0323"
+    },
+    {
+     "appSlug": "ecorestorepass",
+     "title": "자연생태복원기사 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 514170,
+     "sha256": "4f1440f25ac264806e8d3b87ad88f3db30cc8f3efca497e6fd296ef9373dd11d"
     },
     {
      "appSlug": "natenvpepass",
@@ -3907,12 +4115,12 @@
      "sha256": "f634c176cc926e373c223ec41f9de489390fa8298d5f0bffa652316ab0f2d75b"
     },
     {
-     "appSlug": "electronicequippass",
+     "appSlug": "electronicscraftpass",
      "title": "전자기능사패스",
-     "questions": 3600,
-     "subjects": 1,
-     "bytes": 589957,
-     "sha256": "cbae89868177517809e6bdd75a64b006da7186027ab952bd1cc2f3ae2f16bc15"
+     "questions": 3968,
+     "subjects": 2,
+     "bytes": 401715,
+     "sha256": "834d744f23304da24e4187cc5c85d0da8aa97e1d98a6141b562f406222aaa02e"
     },
     {
      "appSlug": "masterelectronicspass",
@@ -4001,6 +4209,14 @@
      "subjects": 8,
      "bytes": 369569,
      "sha256": "45f684efbb4bcb4b8a39e3c8277308d513531881922fcbd3330649b650aaecbe"
+    },
+    {
+     "appSlug": "radioelecengpass",
+     "title": "전파전자통신기사 마스터",
+     "questions": 3240,
+     "subjects": 5,
+     "bytes": 534872,
+     "sha256": "1f69fb5a734ff7d5b608915dac928b4872eeb3929154b345b709574d8a225d4b"
     },
     {
      "appSlug": "brailleproof",
@@ -4795,12 +5011,12 @@
      "sha256": "ac8861096b64c805b8927043589d98b55935752b89fad10309fe3019132ad4fe"
     },
     {
-     "appSlug": "surveycraftpass",
+     "appSlug": "surveying100pass",
      "title": "측량기능사패스",
-     "questions": 3200,
+     "questions": 3968,
      "subjects": 2,
-     "bytes": 496671,
-     "sha256": "ab6ece9aa0896ed5ccbdf7f4bf8e46909bb6ca2d498b27ae82bdd33dcc777cb4"
+     "bytes": 379608,
+     "sha256": "eb1ada6b97604f90df6a198cb4e8fb061c2d1da93bc6b62df874ba2740949782"
     },
     {
      "appSlug": "surveyinggeoengpass",
@@ -4899,12 +5115,20 @@
      "sha256": "1d8e97bec2d071195cf345e4e2a10debc13f824fdf9299441ed25f73d99f2274"
     },
     {
-     "appSlug": "containercranepass",
-     "title": "컨테이너크레인운전기능사 마스터",
-     "questions": 3240,
+     "appSlug": "containercranecraftpass",
+     "title": "컨테이너크레인운전기능사패스",
+     "questions": 3556,
      "subjects": 6,
-     "bytes": 529678,
-     "sha256": "04e5d7d3a6fd33d51f2f1517a335a30158272f32bd486c60e555f7fc5b341c09"
+     "bytes": 306435,
+     "sha256": "25a6425690f4b08bd35d857ee0a1472c544617b3670989b672ff1d74f756bc3b"
+    },
+    {
+     "appSlug": "coloristpass",
+     "title": "컬러리스트기사 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 498232,
+     "sha256": "0648f60faf4d9357ee33d972fa2e827ec5e4bf083fd441a6075f2a8475124ea0"
     },
     {
      "appSlug": "coloristindpass",
@@ -5059,12 +5283,12 @@
      "sha256": "94826af162cd6c3d70184dbf0b12b4a48a7964cf2aa744f38d8644478ed5c6bf"
     },
     {
-     "appSlug": "civilgisapass",
-     "title": "토목기사패스 2026",
-     "questions": 3240,
+     "appSlug": "krcivileng",
+     "title": "토목기사 필기 2026",
+     "questions": 3442,
      "subjects": 6,
-     "bytes": 634558,
-     "sha256": "41e46642dcaf04e5aab8cdc615b6906eaa2d4eb6fcb974a3435fb6f44d4bba2b"
+     "bytes": 345280,
+     "sha256": "89ed5ef26404c4a9d708df9f8cb564f28dfe5cd11bac71a95ffc199f27be75d9"
     },
     {
      "appSlug": "civilind94pass",
@@ -5347,12 +5571,12 @@
      "sha256": "ff59f4f905095622a9fb2eff12430180e670c68d573b97623faeee0f000a6b12"
     },
     {
-     "appSlug": "plasticwindowpass",
-     "title": "플라스틱창호기능사 마스터",
-     "questions": 3240,
+     "appSlug": "plasticwindowcraftpass",
+     "title": "플라스틱창호기능사패스",
+     "questions": 3968,
      "subjects": 4,
-     "bytes": 419199,
-     "sha256": "44f920ab7e259cd1d3179fa328d96ab8c5e2123899b9a21e7943c7f57664c45e"
+     "bytes": 409615,
+     "sha256": "bc1335b8382d90d32049a5e7ef7c974721618954c8ba368d9687f0f6ae86e8a9"
     },
     {
      "appSlug": "smawweldpass",
@@ -5491,6 +5715,14 @@
      "sha256": "b8eb92a9cd873f4c04bd909379d4ad58fa0dafce7eb97ce1368ad976f47e38d7"
     },
     {
+     "appSlug": "krderivatives",
+     "title": "한국 파생상품투자권유자문인력 2026",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 379630,
+     "sha256": "33e2fa09945c226577a5bdebc873fad4da5a836b7d1d8bc74f38306608dcf9da"
+    },
+    {
      "appSlug": "kr-history-pro",
      "title": "한국사능력검정시험",
      "questions": 3750,
@@ -5529,6 +5761,22 @@
      "subjects": 9,
      "bytes": 539294,
      "sha256": "d389d19653ec122342bbd36683441611b9603d1ecbbfa60adfeb36812d5c8fc5"
+    },
+    {
+     "appSlug": "masterhanbokpass",
+     "title": "한복기능장패스",
+     "questions": 3649,
+     "subjects": 2,
+     "bytes": 347178,
+     "sha256": "eed655d41891b687d0180e27bea6e756bb9b3f7a52e87f9db20169401d60f06e"
+    },
+    {
+     "appSlug": "hanbokind",
+     "title": "한복산업기사",
+     "questions": 2600,
+     "subjects": 3,
+     "bytes": 605232,
+     "sha256": "743a34a2e482fc0566881992c8f61dcb73079c42780c91761b4925d411782bfd"
     },
     {
      "appSlug": "hanbokpass",
@@ -5587,14 +5835,6 @@
      "sha256": "af670bfe266f36bf32dfc7d962772f9ce76cebe040ff0cbb238463aff00b27af"
     },
     {
-     "appSlug": "aeroengine",
-     "title": "항공기관정비기능사",
-     "questions": 2100,
-     "subjects": 4,
-     "bytes": 548339,
-     "sha256": "b0c5187fa313f08f36775d4ec62f908ac6b5c8f7e17849cfcd90982290e15c59"
-    },
-    {
      "appSlug": "aviationengpass",
      "title": "항공기사패스",
      "questions": 4110,
@@ -5619,20 +5859,12 @@
      "sha256": "569b5ec001537924f014569697f3b29842d275a32c2edeca11e885ac6bc1c329"
     },
     {
-     "appSlug": "aeroairframe",
-     "title": "항공기체정비기능사",
-     "questions": 2100,
+     "appSlug": "aeroradiopass",
+     "title": "항공무선통신사 마스터",
+     "questions": 3240,
      "subjects": 4,
-     "bytes": 623079,
-     "sha256": "651b432e2f93be66fb7cab44ca764d0192bb5ce9929d9b3a6fda2a847c83f96e"
-    },
-    {
-     "appSlug": "aeroradio",
-     "title": "항공무선통신사",
-     "questions": 2100,
-     "subjects": 4,
-     "bytes": 572415,
-     "sha256": "18a9ee52cef0c47f919b53a6f57c773fc107b4985dc04cae3fa85b56884a595e"
+     "bytes": 519322,
+     "sha256": "7a270b9f020d030ba923c98ce20798716e584c1b60de9a42926080074dcdc4c2"
     },
     {
      "appSlug": "aerialphoto",
@@ -5649,14 +5881,6 @@
      "subjects": 4,
      "bytes": 279169,
      "sha256": "e7da51771562a395c8df1ef02f5df9a4806f7c0d71f4a28efbb4fa6377a39381"
-    },
-    {
-     "appSlug": "aeroequip",
-     "title": "항공장비정비기능사",
-     "questions": 2100,
-     "subjects": 4,
-     "bytes": 518176,
-     "sha256": "38e6556fad4839f81ddaed2db0b0093e95f7ac2d0965d48b92c19cd6dc07339a"
     },
     {
      "appSlug": "aircrafteleccraftpass",
@@ -5753,6 +5977,14 @@
      "subjects": 5,
      "bytes": 364916,
      "sha256": "7a0a361fbe5e2ba1480e63515136d90e6e8015f422e2fb8951a84f90497a6efe"
+    },
+    {
+     "appSlug": "nuclearfuelpass",
+     "title": "핵연료물질취급자면허 마스터",
+     "questions": 3240,
+     "subjects": 4,
+     "bytes": 498313,
+     "sha256": "7bfe239d54587a9108f0d5831de3a03d3308237fabdc7e7ef4642754b9387e58"
     },
     {
      "appSlug": "adminscrivenerpass",
@@ -5883,6 +6115,14 @@
      "sha256": "1f2e0f2231b56f4f67819883f9d804f0a57a22669efd800e1e7058658911edec"
     },
     {
+     "appSlug": "floralgisapass",
+     "title": "화훼장식기사 마스터",
+     "questions": 3240,
+     "subjects": 5,
+     "bytes": 496610,
+     "sha256": "cab393b10416b4aeb6d82653b518205cd0ee267321e22e5dd3a94c8961f52070"
+    },
+    {
      "appSlug": "floralindpass",
      "title": "화훼장식산업기사패스",
      "questions": 3800,
@@ -5943,9 +6183,9 @@
   {
    "category": "02_공시의정석",
    "displayName": "공시의 정석",
-   "packCount": 35,
-   "questionCount": 68279,
-   "subjectCount": 236,
+   "packCount": 36,
+   "questionCount": 70533,
+   "subjectCount": 245,
    "packs": [
     {
      "appSlug": "psatpass",
@@ -5994,6 +6234,14 @@
      "subjects": 6,
      "bytes": 309450,
      "sha256": "8c874fdbb91d0b6f7e76d0c68ea8a7227201b9d3ec508ad4504e16f7c33bf843"
+    },
+    {
+     "appSlug": "gongsi-env-chem-land-2026",
+     "title": "공시의 정석 · 9급 기술직 미수록 3직렬(환경·화공·조경) 마스터",
+     "questions": 2254,
+     "subjects": 9,
+     "bytes": 190628,
+     "sha256": "83969bf19e9ecf1b3a772f2a3fef1ea0b0b4e25e896e13e01313f2e86b1a88d2"
     },
     {
      "appSlug": "gongsi-audit-election-immig-2026",
@@ -6497,9 +6745,9 @@
   {
    "category": "04_CertAtlas_US",
    "displayName": "CertAtlas US",
-   "packCount": 120,
-   "questionCount": 349774,
-   "subjectCount": 1222,
+   "packCount": 136,
+   "questionCount": 399924,
+   "subjectCount": 1328,
    "packs": [
     {
      "appSlug": "aicpa-2026",
@@ -6550,6 +6798,14 @@
      "sha256": "bf882185fd81de7c19d2de14e0da61c2255daac3869e05476740bc20beaa3854"
     },
     {
+     "appSlug": "medassistpass",
+     "title": "CMA (AAMA) 마스터 — 미국 의료보조사 인증시험 8개 섹션",
+     "questions": 3300,
+     "subjects": 8,
+     "bytes": 1077316,
+     "sha256": "2db2189974409bf52ffa9a989da1344501bf7da9bb9dd3a23784d19f7531b7ff"
+    },
+    {
      "appSlug": "us-cma-2026",
      "title": "CMA 2026 — 미국 공인관리회계사 Part 1·2",
      "questions": 2408,
@@ -6580,6 +6836,38 @@
      "subjects": 6,
      "bytes": 307406,
      "sha256": "ffbe485b7b6ec542dba8c7eb624243441955dd4126bfeda2abd7751589e59858"
+    },
+    {
+     "appSlug": "us-cmmc-nist800171-2026",
+     "title": "CertAtlas US · 미국 방산 사이버보안 CMMC·NIST 800-171·800-172·DFARS 마스터",
+     "questions": 2152,
+     "subjects": 5,
+     "bytes": 395577,
+     "sha256": "95188ccb3808729fe71364a9816196aa0e4197d53c3b4b63a094f3347c973e89"
+    },
+    {
+     "appSlug": "us-aswb-nce-counseling-2026",
+     "title": "CertAtlas US · 미국 사회복지사 면허(ASWB Masters·Clinical) · 국가상담사(NCE·NCMHCE) 마스터",
+     "questions": 2132,
+     "subjects": 4,
+     "bytes": 465725,
+     "sha256": "0ffbc6c7af2bcb6c4a8985a9beeb2eebfb7a3f1017f622505e9d8f3fdf77c360"
+    },
+    {
+     "appSlug": "us-ascp-mls-mlt-2026",
+     "title": "CertAtlas US · 미국 임상병리사 ASCP MLS·MLT 마스터 — 임상화학·혈액학·혈액은행·미생물·분자진단",
+     "questions": 2120,
+     "subjects": 5,
+     "bytes": 385255,
+     "sha256": "524f157b5bf7bb00601b5e8e403faef43d53dcccd338b5d66999344d32a6f2d5"
+    },
+    {
+     "appSlug": "us-dental-nbdhe-cda-2026",
+     "title": "CertAtlas US · 미국 치과위생사 면허(NBDHE) · 치과조무사(DANB CDA) 마스터",
+     "questions": 2144,
+     "subjects": 4,
+     "bytes": 392767,
+     "sha256": "0ee9706cd4389852b819b6119ead3690142430f001af2a0628ed933232ecd7ca"
     },
     {
      "appSlug": "us-ccrn-cen-fnp-2026",
@@ -6718,6 +7006,14 @@
      "sha256": "1a9f475d528f4df40b79ccf15374a92e65f8db520613f566b431dd1cb8374f8e"
     },
     {
+     "appSlug": "ptcbpass",
+     "title": "PTCB PTCE 마스터 — 미국 약국실무기술자 인증시험 4개 영역",
+     "questions": 3300,
+     "subjects": 4,
+     "bytes": 324211,
+     "sha256": "1b9c1822cab2ba34f6c643e0d3e8ee324f233eedadbcfa3ed403caae58afd2f1"
+    },
+    {
      "appSlug": "satactpass",
      "title": "SAT·ACT 마스터 — 미국 대학입학 표준시험",
      "questions": 3000,
@@ -6764,14 +7060,6 @@
      "subjects": 11,
      "bytes": 1159206,
      "sha256": "254954190518d07c95149f56f8fa9f08ee2254d6142b3ef98a3cdec40f2f7a97"
-    },
-    {
-     "appSlug": "usathletictrainingpro",
-     "title": "US Athletic Training & Sports Rehabilitation Pro",
-     "questions": 2150,
-     "subjects": 12,
-     "bytes": 1459645,
-     "sha256": "ef5aee17bdbd31931a5f88ad205aa9ea72e2c074e5363dbb7948dbc344d33ec0"
     },
     {
      "appSlug": "us-audiology-pro",
@@ -6838,12 +7126,28 @@
      "sha256": "af3cc98ff50b80fa65cd19978ab618d0751f87a6dc91848e2e635ab03be6f2c8"
     },
     {
+     "appSlug": "us-boc-atc-athletic-trainer-pro",
+     "title": "US Certified Athletic Trainer (BOC ATC) Pro — 미국 스포츠트레이너 12과목 통합 문제은행",
+     "questions": 3218,
+     "subjects": 12,
+     "bytes": 966660,
+     "sha256": "cf19fb33fbb0887a639a9e4853a46af1b0392b39f52bc1e6d409f27c2297aabd"
+    },
+    {
      "appSlug": "us-case-manager-pro",
      "title": "US Certified Case Manager & Rehabilitation Counselor (CCMC CCM / CRCC CRC) Pro — 미국 사례관리·재활상담 3트랙 통합 문제은행",
      "questions": 3492,
      "subjects": 3,
      "bytes": 749695,
      "sha256": "2494d7680fe3badfae6b152e6d1a0f9a37a00c915f2302f914a74e5b1a9cee7a"
+    },
+    {
+     "appSlug": "us-ccim-commercial-investment-pro",
+     "title": "US Certified Commercial Investment Member (CCIM) Pro — 미국 상업용부동산투자분석사 12과목 통합 문제은행",
+     "questions": 3526,
+     "subjects": 12,
+     "bytes": 1029815,
+     "sha256": "9f1d21490ab57777284fc587218d652b15aa777a1fdcc39776d9a33ef7223935"
     },
     {
      "appSlug": "us-ncchc-cchp-pro",
@@ -6862,6 +7166,22 @@
      "sha256": "797122109b53c42e29d9229b8dc363aedeee243620ab632a57ce7df733239040"
     },
     {
+     "appSlug": "us-iaem-cem-emergency-manager-pro",
+     "title": "US Certified Emergency Manager (IAEM CEM / AEM) Pro — 미국 재난응급관리사 12과목 통합 문제은행",
+     "questions": 3364,
+     "subjects": 12,
+     "bytes": 1092918,
+     "sha256": "b91dbf0e543e17a6cd00259e92a74a5f566f1f9047ad01372b311a333637efc3"
+    },
+    {
+     "appSlug": "us-hfma-crcr-chfp-pro",
+     "title": "US Certified Healthcare Financial & Revenue Cycle Specialist (HFMA CRCR / CHFP) Pro — 미국 의료재무·수익주기 통합 문제은행",
+     "questions": 3340,
+     "subjects": 12,
+     "bytes": 1153679,
+     "sha256": "4304374e4d9f2a5b21518515215fbe53dd5390658f5d39f9827a7612e187b6d5"
+    },
+    {
      "appSlug": "us-infection-cic-pro",
      "title": "US Certified Infection Control & Epidemiology (CBIC CIC) Pro — 미국 감염관리·역학 3트랙 통합 문제은행",
      "questions": 3384,
@@ -6878,12 +7198,36 @@
      "sha256": "8cca8e1748227e9f06e81b3a6e1a82dbc369bc8a76adf971cd5a850233db2629"
     },
     {
+     "appSlug": "us-nrpa-cprp-park-recreation-pro",
+     "title": "US Certified Park and Recreation Professional (NRPA CPRP) Pro — 미국 공원·레크리에이션 12과목 통합 문제은행",
+     "questions": 3465,
+     "subjects": 12,
+     "bytes": 1000681,
+     "sha256": "a029404e9cb5177505ef8e91e9052baf7d848584fd5141a1e1d417ac0e886d31"
+    },
+    {
      "appSlug": "us-perioperative-cnor-pro",
      "title": "US Certified Perioperative & Operating Room Nurse Pro — 미국 수술실·수술 전후 간호 3트랙 통합 문제은행",
      "questions": 3376,
      "subjects": 3,
      "bytes": 849509,
      "sha256": "504a150f6408550ed078667fd6d4122d6974474d3b7986fdbd81153dd8e27ae4"
+    },
+    {
+     "appSlug": "us-certified-professional-patient-safety-pro",
+     "title": "US Certified Professional in Patient Safety (IHI CBPPS CPPS) Pro — 미국 환자안전 전문가 12과목 통합 문제은행",
+     "questions": 3570,
+     "subjects": 12,
+     "bytes": 1071735,
+     "sha256": "0e9af84575457c825aea9dd9d9dfc06931c0d60123e93f41ff4041ee6ba20f33"
+    },
+    {
+     "appSlug": "us-atd-cptd-pro",
+     "title": "US Certified Professional in Talent Development (CPTD and APTD) Pro — 미국 인재개발 전문가 12과목 통합 문제은행",
+     "questions": 3268,
+     "subjects": 12,
+     "bytes": 980571,
+     "sha256": "1cb907b0914f76c8381ef4cecdd167a553a5719a41a0d69976e213cd5aa10426"
     },
     {
      "appSlug": "us-crna-nbcrna-pro",
@@ -7350,12 +7694,36 @@
      "sha256": "c4ef59dc9018d318f52daf88d168251906b81e59e0484182a920734f0ba93793"
     },
     {
+     "appSlug": "us-certified-legal-nurse-consultant-pro",
+     "title": "US 법률 간호 컨설턴트 Pro — 미국 법률 간호 컨설팅 12과목 통합 문제은행",
+     "questions": 3422,
+     "subjects": 1,
+     "bytes": 967526,
+     "sha256": "47e713d2b562eb4a2e2d0bd81c277400beb513a72aaf9733dc70dea020abd55a"
+    },
+    {
+     "appSlug": "us-certified-research-administrator-pro",
+     "title": "US 연구행정관리사 Pro — 미국 연구행정 12과목 통합 문제은행",
+     "questions": 3422,
+     "subjects": 1,
+     "bytes": 956913,
+     "sha256": "8d0bf64902577e7477ed936d3b4f2f158cc39da39b9d0b546683229ed15ef10d"
+    },
+    {
      "appSlug": "us-medical-court-interpreter-pro",
      "title": "US 의료·법정 통역사 Pro — 미국 의료·법정 통역 2트랙 통합 문제은행",
      "questions": 3441,
      "subjects": 2,
      "bytes": 1025483,
      "sha256": "ec4dbed56e19573d08cc92b4a059ba498c7b0f11602f369d9f68d73654db60b0"
+    },
+    {
+     "appSlug": "us-certified-provider-credentialing-medical-services-pro",
+     "title": "US 의료인 자격검증·의료서비스 관리 Pro — 미국 자격검증 12과목 통합 문제은행",
+     "questions": 3278,
+     "subjects": 1,
+     "bytes": 1040677,
+     "sha256": "093ecfc563b27d263110560245e53b4b8d347aa2e25df76764b4a2f184479522"
     },
     {
      "appSlug": "us-clinical-documentation-health-data-analytics-pro",
@@ -7438,6 +7806,14 @@
      "sha256": "db2c569b08bae42fa2dcb7a2d3cb3ebe217897943c67ea5b898e6208f1b507d0"
     },
     {
+     "appSlug": "us-certified-valuation-analyst-nacva-cva-pro",
+     "title": "미국 공인 기업가치평가 분석가 Pro — 기업가치평가 12과목 통합 문제은행",
+     "questions": 3279,
+     "subjects": 1,
+     "bytes": 1058893,
+     "sha256": "ab6f8b08ba3c08f1a5b44d0fb7ce02bb3ff1514ea4540749ecac41e6b5b06f73"
+    },
+    {
      "appSlug": "us-realestate-2026",
      "title": "미국 공인중개사 Real Estate License 2026",
      "questions": 2007,
@@ -7466,10 +7842,26 @@
   {
    "category": "05_ExamPass_Asia",
    "displayName": "ExamPass Asia",
-   "packCount": 46,
-   "questionCount": 158145,
-   "subjectCount": 429,
+   "packCount": 50,
+   "questionCount": 170145,
+   "subjectCount": 450,
    "packs": [
+    {
+     "appSlug": "clatpass",
+     "title": "CLAT 마스터 — 인도 법학 입학시험(UG) 5개 과목",
+     "questions": 3300,
+     "subjects": 5,
+     "bytes": 587234,
+     "sha256": "9d9d57fc7ea4645dc4db1ab0b60225fdb1f52524f5e6560801378e3b650ebd66"
+    },
+    {
+     "appSlug": "cscpass",
+     "title": "CSC 공무원시험 마스터 — 필리핀 CSE-PPT Professional",
+     "questions": 3300,
+     "subjects": 4,
+     "bytes": 423285,
+     "sha256": "5fd806100edd86fdfdf101adcf4e23fdda87408f9a4d1ac95d151347878960a5"
+    },
     {
      "appSlug": "ctetpass",
      "title": "CTET 인도 교원자격시험 마스터 — Paper I·II",
@@ -7501,6 +7893,14 @@
      "subjects": 6,
      "bytes": 103338,
      "sha256": "9436b8d15860fe0ecb0140b244adeb887e68ee2f9dbd4fa88518f365f2442108"
+    },
+    {
+     "appSlug": "jp-hoikushi-2026",
+     "title": "ExamPass Asia · 일본 보육사(保育士) 국가시험 마스터",
+     "questions": 2100,
+     "subjects": 9,
+     "bytes": 429677,
+     "sha256": "c84d276e1b23537d123772cd27f1f921259c5a6545732f394eba8d86f40dc992"
     },
     {
      "appSlug": "asia-jp-medical-pharma-nurse-2026",
@@ -7581,6 +7981,14 @@
      "subjects": 17,
      "bytes": 416440,
      "sha256": "e9961d3b59bb3e07747ae433ec49c0109ccb4b741b6321dd39594b079698a763"
+    },
+    {
+     "appSlug": "rrbntpcpass",
+     "title": "RRB NTPC 마스터 — 인도 철도 비기술직 공채시험 (CBT 1·2)",
+     "questions": 3300,
+     "subjects": 3,
+     "bytes": 361756,
+     "sha256": "09079cdf2bcf6a3472884bdaa0ebd11a4a34236d44aab7ccc3daa0a3d755f887"
     },
     {
      "appSlug": "jpkikenbutsu4",
@@ -7843,9 +8251,9 @@
   {
    "category": "06_EuroCert_Master",
    "displayName": "EuroCert Master",
-   "packCount": 53,
-   "questionCount": 124349,
-   "subjectCount": 435,
+   "packCount": 54,
+   "questionCount": 126616,
+   "subjectCount": 446,
    "packs": [
     {
      "appSlug": "skmvsr",
@@ -7950,6 +8358,14 @@
      "subjects": 6,
      "bytes": 255630,
      "sha256": "7958996cbb4c972d15c9a8917b366202b388d25bab7deb98c949781c4e2b6834"
+    },
+    {
+     "appSlug": "euro-eurocode-structural-2026",
+     "title": "EuroCert Master · 유로코드(Eurocode) 구조설계 마스터",
+     "questions": 2267,
+     "subjects": 11,
+     "bytes": 220683,
+     "sha256": "ff908256dc6685319a4ca2c8c438a5418adc38c0bcbf9f02d2ae05d2a3bcf937"
     },
     {
      "appSlug": "euro-sqe-crfpa-staatsexamen-2026",
@@ -8276,9 +8692,9 @@
   {
    "category": "07_GlobalPass",
    "displayName": "GlobalPass",
-   "packCount": 39,
-   "questionCount": 98852,
-   "subjectCount": 415,
+   "packCount": 41,
+   "questionCount": 103124,
+   "subjectCount": 427,
    "packs": [
     {
      "appSlug": "asispass",
@@ -8361,6 +8777,14 @@
      "sha256": "94c5d077bbf11f8c49dfae789500ecf70c1dc68a94b4694de84674ade8fd5d15"
     },
     {
+     "appSlug": "global-atc-atm-icao-2026",
+     "title": "GlobalPass · 국제 항공교통관제(ATC)·항공교통관리(ATM) 마스터",
+     "questions": 2112,
+     "subjects": 6,
+     "bytes": 292687,
+     "sha256": "67b73ad8f6ee82b922e7189b7856644af421a7c80b78de5520c2ab5eaa5fec3e"
+    },
+    {
      "appSlug": "global-trade-shipping-iata-2026",
      "title": "GlobalPass · 국제무역·해운·항공물류 마스터 (FIATA · IATA DGR · 해운용선 · WCO 관세)",
      "questions": 2100,
@@ -8375,6 +8799,14 @@
      "subjects": 6,
      "bytes": 268139,
      "sha256": "e43b44829771ca7157cc938a205b8da42050d17cdea883bcbafd5e26f4748ab4"
+    },
+    {
+     "appSlug": "global-iso-lead-auditor-2026",
+     "title": "GlobalPass · 글로벌 ISO 경영시스템 선임심사원 통합 마스터 (9001 품질·14001 환경·45001 안전보건·37001 부패방지·50001 에너지·19011 심사, 2026 최신판 반영)",
+     "questions": 2160,
+     "subjects": 6,
+     "bytes": 368433,
+     "sha256": "8c40f03b58de997e85e82858bb3683b9c801b1e7340839e104ac39fc51f511d0"
     },
     {
      "appSlug": "global-supply-quality-safety-2026",
@@ -8597,9 +9029,9 @@
   {
    "category": "08_TechCert_Pro",
    "displayName": "TechCert Pro",
-   "packCount": 60,
-   "questionCount": 159268,
-   "subjectCount": 580,
+   "packCount": 68,
+   "questionCount": 182306,
+   "subjectCount": 636,
    "packs": [
     {
      "appSlug": "aws-pro-specialty-master",
@@ -8608,6 +9040,14 @@
      "subjects": 1,
      "bytes": 180003,
      "sha256": "b9d1fc8165a09cc42969bc356e17c255f99d98a96abbee07ebea4bccb3d69e12"
+    },
+    {
+     "appSlug": "adobecppass",
+     "title": "Adobe Certified Professional 마스터 — Visual Design Using Adobe Photoshop",
+     "questions": 3300,
+     "subjects": 6,
+     "bytes": 664688,
+     "sha256": "b2ef83e032c35ce45fe43c41bc049793a927cc59ec31950dea6456e4d83a3a79"
     },
     {
      "appSlug": "cehpass",
@@ -8624,6 +9064,14 @@
      "subjects": 4,
      "bytes": 201664,
      "sha256": "4861a1b3a01ac6de4d1e6dca4f3bf37fa1246049e4d86fa3724f597d64ba0650"
+    },
+    {
+     "appSlug": "cwnapass",
+     "title": "CWNA 마스터 — 무선 네트워크 관리자 국제자격 (CWNA-110)",
+     "questions": 3300,
+     "subjects": 6,
+     "bytes": 573113,
+     "sha256": "a3924eff87f47e4bd0a5ab6728de0eacd97502a971787b9dfb32bf002cd1b224"
     },
     {
      "appSlug": "cisco-net-pro",
@@ -8690,6 +9138,14 @@
      "sha256": "1bed1bcfac79017758ff1f8d7209e165cedf04ec4f24245aaafc8dbaeeba3e9e"
     },
     {
+     "appSlug": "jnciapass",
+     "title": "JNCIA-Junos 마스터 — 주니퍼 네트웍스 준회원 자격 (JN0-106)",
+     "questions": 3300,
+     "subjects": 7,
+     "bytes": 708030,
+     "sha256": "1fe2a62ab10935ef1f969f027387ce5196c507f8b584803c243e2968966a82e6"
+    },
+    {
      "appSlug": "k8s-cncf-master-2026",
      "title": "Kubernetes & Cloud Native 마스터 (CKA·CKAD·CKS·KCNA)",
      "questions": 2100,
@@ -8728,6 +9184,14 @@
      "subjects": 4,
      "bytes": 1124835,
      "sha256": "dfd83f09a3cba760c52f52ddfc22a88100e3f7fd6fd36c1aca13f7be8d88cddb"
+    },
+    {
+     "appSlug": "mongodbadbapass",
+     "title": "MongoDB DBA 마스터 — MongoDB Certified Associate Database Administrator",
+     "questions": 3300,
+     "subjects": 7,
+     "bytes": 491319,
+     "sha256": "fc5f3a98e32d1c9d31a70358ad667055dd2c36868d2ce17be27eda3bec90d513"
     },
     {
      "appSlug": "oraclejavasql",
@@ -8778,6 +9242,14 @@
      "sha256": "c72522f796b00c5165c918fc242d34d391b31ee3f8dce21d5edc34b695e93762"
     },
     {
+     "appSlug": "tech-5g6g-core-ran-oran-2026",
+     "title": "TechCert Pro · 5G/6G 코어·RAN·O-RAN 무선통신 아키텍처 마스터 (3GPP NR·5GC·슬라이싱)",
+     "questions": 2112,
+     "subjects": 6,
+     "bytes": 252767,
+     "sha256": "7301ef14c648e054a4a38fd9022f0a02337f0e0175de1775c9bedcc4023e751b"
+    },
+    {
      "appSlug": "tech-gpu-cuda-distributed-ai-2026",
      "title": "TechCert Pro · GPU CUDA·분산학습·추론최적화·AI 인프라 마스터",
      "questions": 2100,
@@ -8818,12 +9290,28 @@
      "sha256": "77ed27e7382bc65e335d4de302251c5a16fa838aa53b8d4f63adaad11bc32754"
     },
     {
+     "appSlug": "tech-mobile-platform-internals-2026",
+     "title": "TechCert Pro · 모바일 플랫폼 내부구조·성능·보안 마스터 (Android·ART·Kotlin · iOS·Swift·UIKit)",
+     "questions": 2100,
+     "subjects": 6,
+     "bytes": 197000,
+     "sha256": "663e851ed9fca5c9aa2c5ad4f6369350170a43979f813829eaa90c06a3653ffd"
+    },
+    {
      "appSlug": "tech-semiconductor-vlsi-rtl-uvm-2026",
      "title": "TechCert Pro · 반도체 VLSI·SystemVerilog RTL·UVM 검증·STA 타이밍 마스터",
      "questions": 2112,
      "subjects": 6,
      "bytes": 265960,
      "sha256": "b917baea30de1fdd79934cb121a9f84d8cbed66c3d9c953307f939401baa0eb6"
+    },
+    {
+     "appSlug": "tech-distributed-db-consensus-2026",
+     "title": "TechCert Pro · 분산 데이터베이스·합의 알고리즘·스토리지 엔진 마스터",
+     "questions": 2100,
+     "subjects": 6,
+     "bytes": 189658,
+     "sha256": "e4007dbb714adc5bfc8abfabddddb12ebdcc11824f26697bdb158e156dc2b92d"
     },
     {
      "appSlug": "tech-streaming-kafka-flink-2026",
@@ -8888,6 +9376,14 @@
      "subjects": 1,
      "bytes": 1085516,
      "sha256": "02e0f3814c08ea40eb19c33baf3338cf3378de351c27b1e00f77e6aa65c30541"
+    },
+    {
+     "appSlug": "us-asfpm-cfm-floodplain-manager-pro",
+     "title": "US Certified Floodplain Manager (ASFPM CFM) Pro — 미국 홍수터 관리사 12과목 통합 문제은행",
+     "questions": 3526,
+     "subjects": 12,
+     "bytes": 1014516,
+     "sha256": "237d714a8de306c2368e3aaf2ca3d819601538e5b9cca8eed15150133f510366"
     },
     {
      "appSlug": "us-stle-cls-oma-pro",
@@ -9086,9 +9582,9 @@
   {
    "category": "09_LinguaPass_Global",
    "displayName": "LinguaPass Global",
-   "packCount": 44,
-   "questionCount": 110116,
-   "subjectCount": 447,
+   "packCount": 45,
+   "questionCount": 112242,
+   "subjectCount": 457,
    "packs": [
     {
      "appSlug": "celpippass",
@@ -9161,6 +9657,14 @@
      "subjects": 10,
      "bytes": 316170,
      "sha256": "b390c71033baf2e4740380788ab8b9d18d1e946f2dbd124f586c85f7a2ffe190"
+    },
+    {
+     "appSlug": "lingua-linguaskill-bulats-biz-2026",
+     "title": "LinguaPass Global · Cambridge Linguaskill Business & BULATS 비즈니스 영어 마스터 — 10과목",
+     "questions": 2126,
+     "subjects": 10,
+     "bytes": 235784,
+     "sha256": "9573f4167c0c80bfb74fb340cf7654e3d239cc21f7f9b9538df3b42c3c5d4ac2"
     },
     {
      "appSlug": "lingua-toefl-junior-2026",
