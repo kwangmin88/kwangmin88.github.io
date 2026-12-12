@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 60,
-  "questionCount": 159268,
-  "subjectCount": 580,
+  "packCount": 68,
+  "questionCount": 182306,
+  "subjectCount": 636,
   "packs": [
     {
       "appSlug": "aws-pro-specialty-master",
@@ -88,6 +88,114 @@
       "encoding": "gzip",
       "bytesRaw": 2013025,
       "sha256Gz": "b9d1fc8165a09cc42969bc356e17c255f99d98a96abbee07ebea4bccb3d69e12"
+    },
+    {
+      "appSlug": "adobecppass",
+      "appId": "adobecppass",
+      "packageId": "kr.workinvision.adobecppass",
+      "title": "Adobe Certified Professional 마스터 — Visual Design Using Adobe Photoshop",
+      "subtitle": "Working in the Design Industry · Project Setup and Interface · Layers, Masks, and Adjustments · Adding Content to a Document · Modifying Visual Elements · Publishing Digital Media — 6개 공식 영역 · 4지선다 3,300문항",
+      "tagline": "Adobe Certified Professional 2025 시험 목표 6개 영역을 그대로 옮긴 3,300문항 — 30문항·50분·700/1,000 합격 기준의 선택형 지식을 집중 훈련",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "adobe-acp-ps",
+          "name": "Adobe Certified Professional — Visual Design Using Adobe Photoshop (2025 objectives) — Adobe, delivered through Certiport (Pearson VUE)",
+          "short": "Adobe ACP (Photoshop)",
+          "org": "Adobe Inc. — Adobe Certified Professional program (Certiport / Pearson VUE)",
+          "subjectCount": 6,
+          "minutes": 50,
+          "pass": {
+            "percent": 70
+          }
+        }
+      ],
+      "examNames": [
+        "Adobe Certified Professional — Visual Design Using Adobe Photoshop (2025 objectives) — Adobe, delivered through Certiport (Pearson VUE)"
+      ],
+      "subjects": [
+        {
+          "key": "adobe-acp-ps:Working in the Design Industry",
+          "exam": "adobe-acp-ps",
+          "name": "Working in the Design Industry",
+          "short": "디자인 산업",
+          "no": 1,
+          "q": 300
+        },
+        {
+          "key": "adobe-acp-ps:Project Setup and Interface",
+          "exam": "adobe-acp-ps",
+          "name": "Project Setup and Interface",
+          "short": "문서 설정·인터페이스",
+          "no": 2,
+          "q": 400
+        },
+        {
+          "key": "adobe-acp-ps:Layers, Masks, and Adjustments",
+          "exam": "adobe-acp-ps",
+          "name": "Layers, Masks, and Adjustments",
+          "short": "레이어·마스크·조정",
+          "no": 3,
+          "q": 650
+        },
+        {
+          "key": "adobe-acp-ps:Adding Content to a Document",
+          "exam": "adobe-acp-ps",
+          "name": "Adding Content to a Document",
+          "short": "콘텐츠 추가",
+          "no": 4,
+          "q": 700
+        },
+        {
+          "key": "adobe-acp-ps:Modifying Visual Elements",
+          "exam": "adobe-acp-ps",
+          "name": "Modifying Visual Elements",
+          "short": "비주얼 요소 수정",
+          "no": 5,
+          "q": 800
+        },
+        {
+          "key": "adobe-acp-ps:Publishing Digital Media",
+          "exam": "adobe-acp-ps",
+          "name": "Publishing Digital Media",
+          "short": "퍼블리싱",
+          "no": 6,
+          "q": 450
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/adobecppass_pack.json.gz",
+      "bytes": 664688,
+      "sha256": "f66c7523b74495f0b151425cdd8cf5c44f831f782dc33bffd632b7d5f7c5c1ec",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T08:12:15+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380c",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "adobecppass_pack.json",
+        "sha256": "f66c7523b74495f0b151425cdd8cf5c44f831f782dc33bffd632b7d5f7c5c1ec",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4962026,
+      "sha256Gz": "b2ef83e032c35ce45fe43c41bc049793a927cc59ec31950dea6456e4d83a3a79"
     },
     {
       "appSlug": "cehpass",
@@ -308,6 +416,112 @@
       "encoding": "gzip",
       "bytesRaw": 3101861,
       "sha256Gz": "4861a1b3a01ac6de4d1e6dca4f3bf37fa1246049e4d86fa3724f597d64ba0650"
+    },
+    {
+      "appSlug": "cwnapass",
+      "appId": "cwnapass",
+      "packageId": "kr.workinvision.cwnapass",
+      "title": "CWNA 마스터 — 무선 네트워크 관리자 국제자격 (CWNA-110)",
+      "subtitle": "Radio Frequency (RF) Technologies · WLAN Regulations and Standards · WLAN Protocols and Devices · WLAN Network Architecture and Design Concepts · WLAN Network Security · RF Validation and Remediation — 6개 공식 지식 영역 · 4지선다 3,300문항",
+      "tagline": "CWNP CWNA-110 Objectives 6개 지식 영역 가중치 그대로 3,300문항 — RF 15% · 규정·표준 20% · 프로토콜·장비 20% · 아키텍처·설계 15% · 보안 10% · RF 검증·교정 20%",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "cwna-110",
+          "name": "Certified Wireless Network Administrator (CWNA-110) — CWNP",
+          "short": "CWNA-110",
+          "org": "CWNP (Certified Wireless Network Professional), USA",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": 70
+        }
+      ],
+      "examNames": [
+        "Certified Wireless Network Administrator (CWNA-110) — CWNP"
+      ],
+      "subjects": [
+        {
+          "key": "cwna-110:Radio Frequency (RF) Technologies",
+          "exam": "cwna-110",
+          "name": "Radio Frequency (RF) Technologies",
+          "short": "RF 기술",
+          "no": 1,
+          "q": 495
+        },
+        {
+          "key": "cwna-110:WLAN Regulations and Standards",
+          "exam": "cwna-110",
+          "name": "WLAN Regulations and Standards",
+          "short": "규정·표준",
+          "no": 2,
+          "q": 660
+        },
+        {
+          "key": "cwna-110:WLAN Protocols and Devices",
+          "exam": "cwna-110",
+          "name": "WLAN Protocols and Devices",
+          "short": "프로토콜·장비",
+          "no": 3,
+          "q": 660
+        },
+        {
+          "key": "cwna-110:WLAN Network Architecture and Design Concepts",
+          "exam": "cwna-110",
+          "name": "WLAN Network Architecture and Design Concepts",
+          "short": "아키텍처·설계",
+          "no": 4,
+          "q": 495
+        },
+        {
+          "key": "cwna-110:WLAN Network Security",
+          "exam": "cwna-110",
+          "name": "WLAN Network Security",
+          "short": "보안",
+          "no": 5,
+          "q": 330
+        },
+        {
+          "key": "cwna-110:RF Validation and Remediation",
+          "exam": "cwna-110",
+          "name": "RF Validation and Remediation",
+          "short": "RF 검증·교정",
+          "no": 6,
+          "q": 660
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/cwnapass_pack.json.gz",
+      "bytes": 573113,
+      "sha256": "1c2015c936a6b00ba2270ff18db9cc60556ebb882d9eed6f0bd4c523b06b2a88",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:31:55+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cwnapass_pack.json",
+        "sha256": "1c2015c936a6b00ba2270ff18db9cc60556ebb882d9eed6f0bd4c523b06b2a88",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4398954,
+      "sha256Gz": "a3924eff87f47e4bd0a5ab6728de0eacd97502a971787b9dfb32bf002cd1b224"
     },
     {
       "appSlug": "cisco-net-pro",
@@ -1256,6 +1470,120 @@
       "encoding": "gzip",
       "bytesRaw": 4946766,
       "sha256Gz": "1bed1bcfac79017758ff1f8d7209e165cedf04ec4f24245aaafc8dbaeeba3e9e"
+    },
+    {
+      "appSlug": "jnciapass",
+      "appId": "jnciapass",
+      "packageId": "kr.workinvision.jnciapass",
+      "title": "JNCIA-Junos 마스터 — 주니퍼 네트웍스 준회원 자격 (JN0-106)",
+      "subtitle": "Networking Fundamentals · Junos OS Fundamentals · User Interfaces · Configuration Basics · Operational Monitoring and Maintenance · Routing Fundamentals · Routing Policy and Firewall Filters — 7개 공식 시험 영역 · 4지선다 3,300문항",
+      "tagline": "JNCIA-Junos(JN0-106) 공개 시험 목표 7개 영역을 그대로 옮긴 3,300문항 — 65문항·90분·Junos OS 21.2 기준",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "jncia-junos",
+          "name": "Juniper Networks Certified Associate, Junos (JNCIA-Junos) — Exam JN0-106, Juniper Networks (HPE Juniper Networking)",
+          "short": "JNCIA-Junos",
+          "org": "Juniper Networks (HPE Juniper Networking)",
+          "subjectCount": 7,
+          "minutes": 90,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Juniper Networks Certified Associate, Junos (JNCIA-Junos) — Exam JN0-106, Juniper Networks (HPE Juniper Networking)"
+      ],
+      "subjects": [
+        {
+          "key": "jncia-junos:Networking Fundamentals",
+          "exam": "jncia-junos",
+          "name": "Networking Fundamentals",
+          "short": "네트워킹 기초",
+          "no": 1,
+          "q": 476
+        },
+        {
+          "key": "jncia-junos:Junos OS Fundamentals",
+          "exam": "jncia-junos",
+          "name": "Junos OS Fundamentals",
+          "short": "Junos OS 기초",
+          "no": 2,
+          "q": 446
+        },
+        {
+          "key": "jncia-junos:User Interfaces",
+          "exam": "jncia-junos",
+          "name": "User Interfaces",
+          "short": "사용자 인터페이스",
+          "no": 3,
+          "q": 385
+        },
+        {
+          "key": "jncia-junos:Configuration Basics",
+          "exam": "jncia-junos",
+          "name": "Configuration Basics",
+          "short": "설정 기초",
+          "no": 4,
+          "q": 596
+        },
+        {
+          "key": "jncia-junos:Operational Monitoring and Maintenance",
+          "exam": "jncia-junos",
+          "name": "Operational Monitoring and Maintenance",
+          "short": "운영 모니터링·유지보수",
+          "no": 5,
+          "q": 416
+        },
+        {
+          "key": "jncia-junos:Routing Fundamentals",
+          "exam": "jncia-junos",
+          "name": "Routing Fundamentals",
+          "short": "라우팅 기초",
+          "no": 6,
+          "q": 476
+        },
+        {
+          "key": "jncia-junos:Routing Policy and Firewall Filters",
+          "exam": "jncia-junos",
+          "name": "Routing Policy and Firewall Filters",
+          "short": "라우팅 정책·방화벽 필터",
+          "no": 7,
+          "q": 505
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/jnciapass_pack.json.gz",
+      "bytes": 708030,
+      "sha256": "1dea30897b101114325c8ca3dbd205eca517c40128b16f4c578d0d845f83b14c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T08:12:19+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380c",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "jnciapass_pack.json",
+        "sha256": "1dea30897b101114325c8ca3dbd205eca517c40128b16f4c578d0d845f83b14c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4888386,
+      "sha256Gz": "1fe2a62ab10935ef1f969f027387ce5196c507f8b584803c243e2968966a82e6"
     },
     {
       "appSlug": "k8s-cncf-master-2026",
@@ -2255,6 +2583,120 @@
       "sha256Gz": "dfd83f09a3cba760c52f52ddfc22a88100e3f7fd6fd36c1aca13f7be8d88cddb"
     },
     {
+      "appSlug": "mongodbadbapass",
+      "appId": "mongodbadbapass",
+      "packageId": "kr.workinvision.mongodbadbapass",
+      "title": "MongoDB DBA 마스터 — MongoDB Certified Associate Database Administrator",
+      "subtitle": "CRUD Operations · Indexes · Security · Replication · Server Administration · Monitoring and Performance Tuning · Philosophy and Features — 7개 공식 도메인 · 4지선다 3,300문항",
+      "tagline": "MongoDB 공식 Associate DBA 스터디 가이드 7개 도메인 가중치 그대로 — 75문항·90분 시험의 3,300문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "mongodba",
+          "name": "MongoDB Certified Associate Database Administrator — MongoDB DBA 자격",
+          "short": "MongoDB DBA",
+          "org": "MongoDB, Inc. (Pearson VUE 감독 시험)",
+          "subjectCount": 7,
+          "minutes": 90,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "MongoDB Certified Associate Database Administrator — MongoDB DBA 자격"
+      ],
+      "subjects": [
+        {
+          "key": "mongodba:CRUD Operations",
+          "exam": "mongodba",
+          "name": "CRUD Operations",
+          "short": "CRUD",
+          "no": 1,
+          "q": 891
+        },
+        {
+          "key": "mongodba:Indexes",
+          "exam": "mongodba",
+          "name": "Indexes",
+          "short": "인덱스",
+          "no": 2,
+          "q": 594
+        },
+        {
+          "key": "mongodba:Security",
+          "exam": "mongodba",
+          "name": "Security",
+          "short": "보안",
+          "no": 3,
+          "q": 495
+        },
+        {
+          "key": "mongodba:Replication",
+          "exam": "mongodba",
+          "name": "Replication",
+          "short": "복제",
+          "no": 4,
+          "q": 462
+        },
+        {
+          "key": "mongodba:Server Administration",
+          "exam": "mongodba",
+          "name": "Server Administration",
+          "short": "서버 운영",
+          "no": 5,
+          "q": 330
+        },
+        {
+          "key": "mongodba:Monitoring and Performance Tuning",
+          "exam": "mongodba",
+          "name": "Monitoring and Performance Tuning",
+          "short": "모니터링",
+          "no": 6,
+          "q": 297
+        },
+        {
+          "key": "mongodba:Philosophy and Features",
+          "exam": "mongodba",
+          "name": "Philosophy and Features",
+          "short": "철학·기능",
+          "no": 7,
+          "q": 231
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/mongodbadbapass_pack.json.gz",
+      "bytes": 491319,
+      "sha256": "3b3841164d61bad27f0122b3d5b1a6dd0ad70387c4860ab20b21e01e24ea0749",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T07:32:13+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "mongodbadbapass_pack.json",
+        "sha256": "3b3841164d61bad27f0122b3d5b1a6dd0ad70387c4860ab20b21e01e24ea0749",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4229634,
+      "sha256Gz": "fc5f3a98e32d1c9d31a70358ad667055dd2c36868d2ce17be27eda3bec90d513"
+    },
+    {
       "appSlug": "oraclejavasql",
       "appId": "oraclejavasql",
       "packageId": "com.workinvision.oraclejavasql",
@@ -3130,6 +3572,174 @@
       "encoding": "gzip",
       "bytesRaw": 4494872,
       "sha256Gz": "c72522f796b00c5165c918fc242d34d391b31ee3f8dce21d5edc34b695e93762"
+    },
+    {
+      "appSlug": "tech-5g6g-core-ran-oran-2026",
+      "appId": "tech-5g6g-core-ran-oran-2026",
+      "packageId": "kr.workinvision.tech-5g6g-core-ran-oran-2026",
+      "title": "TechCert Pro · 5G/6G 코어·RAN·O-RAN 무선통신 아키텍처 마스터 (3GPP NR·5GC·슬라이싱)",
+      "subtitle": "NR 프레임·PRB·빔·HARQ, 5GC 서비스 기반 구조·AMF·SMF·UPF·QoS, gNB·CU/DU·O-RAN RIC, 슬라이싱·엣지·사설망, 6G 비전·상위 대역·비지상, 링크버짓·처리율·지연·용량 6과목 2,112문항 · 4지선다",
+      "tagline": "대역폭에서 PRB를 세고, 링크버짓에서 셀 반경을 뽑고, 슬롯과 터널 머리말로 지연과 처리율을 계산하는 무선 아키텍처 마스터 팩 — 288개 계산·판정 문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "5G NR 무선접속·프레임 구조·PRB·물리계층",
+          "short": "5G NR 물리계층",
+          "org": "3GPP TS 38.101·38.211·38.213 · ITU IMT-2020",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "5G 코어(5GC)·서비스 기반 구조·세션·QoS",
+          "short": "5G 코어·세션·QoS",
+          "org": "3GPP TS 23.501·23.502·29.244 · IETF HTTP/2",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "RAN 아키텍처·gNB·CU/DU 분리·O-RAN",
+          "short": "RAN·O-RAN",
+          "org": "O-RAN Alliance · 3GPP TS 38.401 · eCPRI",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "네트워크 슬라이싱·이동성·엣지·사설망",
+          "short": "슬라이싱·엣지",
+          "org": "3GPP TS 23.501 슬라이싱 · GSMA 5G SA · ETSI MEC",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "6G 비전·표준화·상위 대역·신기술",
+          "short": "6G 비전·신기술",
+          "org": "ITU IMT-2030 · 3GPP Rel-19/20 · ETSI ISG",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "링크버짓·처리율·지연·용량·측정 최적화",
+          "short": "성능·용량·최적화",
+          "org": "3GPP TS 38.300 · ITU-R P.525 · ETSI 측정 지침",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "5G NR 무선접속·프레임 구조·PRB·물리계층",
+        "5G 코어(5GC)·서비스 기반 구조·세션·QoS",
+        "RAN 아키텍처·gNB·CU/DU 분리·O-RAN",
+        "네트워크 슬라이싱·이동성·엣지·사설망",
+        "6G 비전·표준화·상위 대역·신기술",
+        "링크버짓·처리율·지연·용량·측정 최적화"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:5G NR 무선접속·프레임 구조·PRB·물리계층",
+          "exam": "ex1",
+          "name": "5G NR 무선접속·프레임 구조·PRB·물리계층",
+          "short": "5G NR 물리계층",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex2:5G 코어(5GC)·서비스 기반 구조·세션·QoS",
+          "exam": "ex2",
+          "name": "5G 코어(5GC)·서비스 기반 구조·세션·QoS",
+          "short": "5G 코어·세션·QoS",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex3:RAN 아키텍처·gNB·CU/DU 분리·O-RAN",
+          "exam": "ex3",
+          "name": "RAN 아키텍처·gNB·CU/DU 분리·O-RAN",
+          "short": "RAN·O-RAN",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex4:네트워크 슬라이싱·이동성·엣지·사설망",
+          "exam": "ex4",
+          "name": "네트워크 슬라이싱·이동성·엣지·사설망",
+          "short": "슬라이싱·엣지",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex5:6G 비전·표준화·상위 대역·신기술",
+          "exam": "ex5",
+          "name": "6G 비전·표준화·상위 대역·신기술",
+          "short": "6G 비전·신기술",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex6:링크버짓·처리율·지연·용량·측정 최적화",
+          "exam": "ex6",
+          "name": "링크버짓·처리율·지연·용량·측정 최적화",
+          "short": "성능·용량·최적화",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/tech-5g6g-core-ran-oran-2026_pack.json.gz",
+      "bytes": 252767,
+      "sha256": "d743d58a06f97164c8253ec1561f35829944a654f7e3add075ef2b04f2b8504f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:32:23+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-5g6g-core-ran-oran-2026-pack.json",
+        "sha256": "d743d58a06f97164c8253ec1561f35829944a654f7e3add075ef2b04f2b8504f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2566600,
+      "sha256Gz": "7301ef14c648e054a4a38fd9022f0a02337f0e0175de1775c9bedcc4023e751b"
     },
     {
       "appSlug": "tech-gpu-cuda-distributed-ai-2026",
@@ -4008,6 +4618,114 @@
       "sha256Gz": "77ed27e7382bc65e335d4de302251c5a16fa838aa53b8d4f63adaad11bc32754"
     },
     {
+      "appSlug": "tech-mobile-platform-internals-2026",
+      "appId": "tech-mobile-platform-internals-2026",
+      "packageId": "kr.workinvision.tech-mobile-platform-internals-2026",
+      "title": "TechCert Pro · 모바일 플랫폼 내부구조·성능·보안 마스터 (Android·ART·Kotlin · iOS·Swift·UIKit)",
+      "subtitle": "ART·Zygote·Binder·LMK, Kotlin 코루틴·Flow·JVM GC, Swift ARC·dyld·Mach-O·Core Animation, 프레임 예산·비트맵 메모리·Vitals, Keystore·키체인·앱 서명, Gradle·R8·AAB·단계적 출시 6과목 2,100문항",
+      "tagline": "TechCert Pro · 앱이 뜨고 그려지고 지켜지는 과정을 수치로 따지는 2,100문항 마스터 팩",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "모바일 플랫폼 아키텍트(Android·iOS 내부구조·성능·보안)",
+          "short": "모바일 플랫폼 아키텍트",
+          "org": "ART·Binder·LMK · Kotlin 코루틴·JVM · Swift ARC·UIKit·Core Animation · 프레임·메모리 최적화 · Keystore·앱 서명 · Gradle·R8·AAB·스토어 운영",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "모바일 플랫폼 아키텍트(Android·iOS 내부구조·성능·보안)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:Android 런타임·프로세스·생명주기·Binder·LMK",
+          "exam": "ex1",
+          "name": "Android 런타임·프로세스·생명주기·Binder·LMK",
+          "short": "Android 런타임·Binder",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex1:Kotlin 언어·코루틴·동시성·JVM 메모리",
+          "exam": "ex1",
+          "name": "Kotlin 언어·코루틴·동시성·JVM 메모리",
+          "short": "Kotlin·코루틴",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "ex1:iOS 런타임·Swift 메모리·UIKit·Core Animation",
+          "exam": "ex1",
+          "name": "iOS 런타임·Swift 메모리·UIKit·Core Animation",
+          "short": "iOS·Swift 런타임",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ex1:모바일 성능·프로파일링·프레임·메모리 최적화",
+          "exam": "ex1",
+          "name": "모바일 성능·프로파일링·프레임·메모리 최적화",
+          "short": "성능·프로파일링",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "ex1:모바일 보안·샌드박스·키 관리·앱 서명",
+          "exam": "ex1",
+          "name": "모바일 보안·샌드박스·키 관리·앱 서명",
+          "short": "모바일 보안·키 관리",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex1:빌드·배포·릴리스 엔지니어링(Gradle·R8·AAB·스토어 운영)",
+          "exam": "ex1",
+          "name": "빌드·배포·릴리스 엔지니어링(Gradle·R8·AAB·스토어 운영)",
+          "short": "빌드·배포·릴리스",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/tech-mobile-platform-internals-2026_pack.json.gz",
+      "bytes": 197000,
+      "sha256": "6930427a8ba484650bb9666c6b90aaa56a3bf3c6fd36f674c1b90aa7d0edd934",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T06:18:40+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming40_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-mobile-platform-internals-2026-pack.json",
+        "sha256": "6930427a8ba484650bb9666c6b90aaa56a3bf3c6fd36f674c1b90aa7d0edd934",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1950185,
+      "sha256Gz": "663e851ed9fca5c9aa2c5ad4f6369350170a43979f813829eaa90c06a3653ffd"
+    },
+    {
       "appSlug": "tech-semiconductor-vlsi-rtl-uvm-2026",
       "appId": "tech-semiconductor-vlsi-rtl-uvm-2026",
       "packageId": "kr.workinvision.tech-semiconductor-vlsi-rtl-uvm-2026",
@@ -4174,6 +4892,114 @@
       "encoding": "gzip",
       "bytesRaw": 2567327,
       "sha256Gz": "b917baea30de1fdd79934cb121a9f84d8cbed66c3d9c953307f939401baa0eb6"
+    },
+    {
+      "appSlug": "tech-distributed-db-consensus-2026",
+      "appId": "tech-distributed-db-consensus-2026",
+      "packageId": "kr.workinvision.tech-distributed-db-consensus-2026",
+      "title": "TechCert Pro · 분산 데이터베이스·합의 알고리즘·스토리지 엔진 마스터",
+      "subtitle": "Raft·Paxos·Zab 합의, 2PC·Saga·TCC·MVCC, LSM-Tree·B-Tree·블룸필터, Spanner·CockroachDB·TiDB·Cassandra, CAP·CRDT·논리 시계, 용량·SLO·장애 대응 6과목 2,100문항",
+      "tagline": "TechCert Pro · 합의와 복제부터 LSM 컴팩션·정족수 튜닝·용량 산정까지 2,100문항 마스터 팩",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "분산 데이터베이스·합의·스토리지 엔진 아키텍트",
+          "short": "분산 DB·합의·스토리지",
+          "org": "Raft·Paxos·Zab · 2PC·Saga·TCC · LSM-Tree·B-Tree · Spanner·CockroachDB·TiDB·Cassandra · CAP·CRDT · SRE",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "분산 데이터베이스·합의·스토리지 엔진 아키텍트"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:합의 프로토콜·Raft·Paxos·Zab·리더 선출·로그 복제",
+          "exam": "ex1",
+          "name": "합의 프로토콜·Raft·Paxos·Zab·리더 선출·로그 복제",
+          "short": "합의 프로토콜 Raft·Paxos",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex1:분산 트랜잭션·2PC·Saga·TCC·MVCC·격리 수준·동시성 제어",
+          "exam": "ex1",
+          "name": "분산 트랜잭션·2PC·Saga·TCC·MVCC·격리 수준·동시성 제어",
+          "short": "분산 트랜잭션 2PC·Saga",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "ex1:스토리지 엔진·B-Tree·LSM-Tree·SSTable·WAL·블룸필터·컴팩션",
+          "exam": "ex1",
+          "name": "스토리지 엔진·B-Tree·LSM-Tree·SSTable·WAL·블룸필터·컴팩션",
+          "short": "스토리지 엔진 LSM·B-Tree",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ex1:분산 데이터베이스 아키텍처·샤딩·복제·Spanner·CockroachDB·TiDB·Cassandra·DynamoDB·etcd",
+          "exam": "ex1",
+          "name": "분산 데이터베이스 아키텍처·샤딩·복제·Spanner·CockroachDB·TiDB·Cassandra·DynamoDB·etcd",
+          "short": "분산 DB 아키텍처",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "ex1:분산 시스템 이론·CAP·정합성 모델·논리 시계·CRDT·가십·고장 감지",
+          "exam": "ex1",
+          "name": "분산 시스템 이론·CAP·정합성 모델·논리 시계·CRDT·가십·고장 감지",
+          "short": "분산 이론 CAP·CRDT",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex1:분산 데이터베이스 운영·성능·용량 산정·SLO·캐시·장애 대응",
+          "exam": "ex1",
+          "name": "분산 데이터베이스 운영·성능·용량 산정·SLO·캐시·장애 대응",
+          "short": "운영·용량·SLO",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/tech-distributed-db-consensus-2026_pack.json.gz",
+      "bytes": 189658,
+      "sha256": "bfd81f156b89cb5c5e678b97c53a17e0936f954ff171470564de00f8045191f0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T06:18:40+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming40_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-distributed-db-consensus-2026-pack.json",
+        "sha256": "bfd81f156b89cb5c5e678b97c53a17e0936f954ff171470564de00f8045191f0",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1923278,
+      "sha256Gz": "e4007dbb714adc5bfc8abfabddddb12ebdcc11824f26697bdb158e156dc2b92d"
     },
     {
       "appSlug": "tech-streaming-kafka-flink-2026",
@@ -5540,6 +6366,187 @@
       "encoding": "gzip",
       "bytesRaw": 13850229,
       "sha256Gz": "02e0f3814c08ea40eb19c33baf3338cf3378de351c27b1e00f77e6aa65c30541"
+    },
+    {
+      "appSlug": "us-asfpm-cfm-floodplain-manager-pro",
+      "appId": "us-asfpm-cfm-floodplain-manager-pro",
+      "packageId": "com.workinvision.usasfpmcfmpro",
+      "title": "US Certified Floodplain Manager (ASFPM CFM) Pro — 미국 홍수터 관리사 12과목 통합 문제은행",
+      "subtitle": "US Certified Floodplain Manager (ASFPM CFM) Pro",
+      "tagline": "US Certified Floodplain Manager (ASFPM CFM) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Certified Floodplain Manager Practice Track",
+          "short": "CERTIFIED FLOODPLAIN MANAGER",
+          "org": null,
+          "subjectCount": 12,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Floodplain Manager Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:National Flood Insurance Program Foundations and Legislation",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "National Flood Insurance Program Foundations and Legislation",
+          "short": null,
+          "no": null,
+          "q": 318
+        },
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:Flood Insurance Rate Maps and Base Flood Elevations",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Flood Insurance Rate Maps and Base Flood Elevations",
+          "short": null,
+          "no": null,
+          "q": 285
+        },
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:Floodway Encroachment and Hydraulic Modeling",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Floodway Encroachment and Hydraulic Modeling",
+          "short": null,
+          "no": null,
+          "q": 300
+        },
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:Coastal High Hazard Areas and Wave Action Standards",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Coastal High Hazard Areas and Wave Action Standards",
+          "short": null,
+          "no": null,
+          "q": 279
+        },
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:Local Floodplain Ordinance Administration and Permitting",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Local Floodplain Ordinance Administration and Permitting",
+          "short": null,
+          "no": null,
+          "q": 286
+        },
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:Substantial Improvement and Substantial Damage Determinations",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Substantial Improvement and Substantial Damage Determinations",
+          "short": null,
+          "no": null,
+          "q": 296
+        },
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:Elevation Certificates and Lowest Floor Verification",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Elevation Certificates and Lowest Floor Verification",
+          "short": null,
+          "no": null,
+          "q": 285
+        },
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:Manufactured Homes, Recreational Vehicles and Accessory Structures",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Manufactured Homes, Recreational Vehicles and Accessory Structures",
+          "short": null,
+          "no": null,
+          "q": 264
+        },
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:Floodproofing, Anchoring and Utility Protection",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Floodproofing, Anchoring and Utility Protection",
+          "short": null,
+          "no": null,
+          "q": 307
+        },
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:Floodplain Variance Procedures and Appeals",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Floodplain Variance Procedures and Appeals",
+          "short": null,
+          "no": null,
+          "q": 286
+        },
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:Community Rating System and Hazard Mitigation Planning",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Community Rating System and Hazard Mitigation Planning",
+          "short": null,
+          "no": null,
+          "q": 323
+        },
+        {
+          "key": "CERTIFIED FLOODPLAIN MANAGER:Post-Disaster Inspection, Enforcement and Violation Remedies",
+          "exam": "CERTIFIED FLOODPLAIN MANAGER",
+          "name": "Post-Disaster Inspection, Enforcement and Violation Remedies",
+          "short": null,
+          "no": null,
+          "q": 297
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 3526,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 882,
+        "2": 882,
+        "3": 881,
+        "4": 881
+      },
+      "file": "packs/us-asfpm-cfm-floodplain-manager-pro_pack.json.gz",
+      "bytes": 1014516,
+      "sha256": "ac6879192424353d32fcdb04880b89122763d9ddaffa5eb6322fadd65a863f4d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:32:25+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-asfpm-cfm-pro-pack.json",
+        "sha256": "ac6879192424353d32fcdb04880b89122763d9ddaffa5eb6322fadd65a863f4d",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_QUESTION_EXAM",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 15196328,
+      "sha256Gz": "237d714a8de306c2368e3aaf2ca3d819601538e5b9cca8eed15150133f510366"
     },
     {
       "appSlug": "us-stle-cls-oma-pro",
@@ -9644,11 +10651,11 @@
       "sha256Gz": "1968d89c999329b28fc516551e769f3dcc1ff146fad9ff4b909e8d314e5bd1cb"
     }
   ],
-  "updatedAt": "2026-12-13T05:33:08+09:00",
+  "updatedAt": "2026-12-13T08:12:28+09:00",
   "categoryNo": 8,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 467,
-  "bundleVersion": "3.6.0",
+  "roundCount": 532,
+  "bundleVersion": "3.8.0",
   "cdnProfile": "gzip"
 }
