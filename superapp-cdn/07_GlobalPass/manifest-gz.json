@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 39,
-  "questionCount": 98852,
-  "subjectCount": 415,
+  "packCount": 41,
+  "questionCount": 103124,
+  "subjectCount": 427,
   "packs": [
     {
       "appSlug": "asispass",
@@ -1283,6 +1283,174 @@
       "sha256Gz": "94c5d077bbf11f8c49dfae789500ecf70c1dc68a94b4694de84674ade8fd5d15"
     },
     {
+      "appSlug": "global-atc-atm-icao-2026",
+      "appId": "global-atc-atm-icao-2026",
+      "packageId": "kr.workinvision.global-atc-atm-icao-2026",
+      "title": "GlobalPass · 국제 항공교통관제(ATC)·항공교통관리(ATM) 마스터",
+      "subtitle": "ICAO Annex 1·2·11·14·15와 PANS-ATM(Doc 4444) 기준 관제사 자격·허가·분리·웨이크·기상·ATM 6개 과목 2,112문항 · 4지선다",
+      "tagline": "관제사 면허와 공역 등급, 허가·복창, 5·3해리 레이더 분리와 RVSM, 웨이크터뷸런스 시간 간격, RVR·저시정, PBN과 고도계, ATFM·SMS·인적요인까지 계산형·판정형 문항으로 훈련하는 국제 ATC 마스터 팩",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "ICAO 항공법·관제사 자격·ATS 체계·비행장 운영",
+          "short": "법·자격·비행장",
+          "org": "ICAO · Annex 1·2·11·14·15 · Doc 4444",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "관제 허가·출발·접근·지상관제·비행계획·순서화",
+          "short": "허가·절차",
+          "org": "ICAO · PANS-ATM · PANS-OPS",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "수직·레이더·절차적 분리와 감시 시스템",
+          "short": "분리·레이더",
+          "org": "ICAO · Doc 4444 · RVSM",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "웨이크터뷸런스·활주로 안전·비상·저시정·활주로 상태",
+          "short": "웨이크·비상",
+          "org": "ICAO · Doc 4444 · Annex 14",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "항공기상·항행시설·PBN·계기접근도·고도계",
+          "short": "기상·항행",
+          "org": "ICAO · Annex 3·10·14 · PBN",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "ATFM 흐름관리·공역 용량·안전관리·인적요인·성과",
+          "short": "ATM·안전",
+          "org": "ICAO · Doc 4444 · Doc 9859",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "ICAO 항공법·관제사 자격·ATS 체계·비행장 운영",
+        "관제 허가·출발·접근·지상관제·비행계획·순서화",
+        "수직·레이더·절차적 분리와 감시 시스템",
+        "웨이크터뷸런스·활주로 안전·비상·저시정·활주로 상태",
+        "항공기상·항행시설·PBN·계기접근도·고도계",
+        "ATFM 흐름관리·공역 용량·안전관리·인적요인·성과"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:ICAO 항공법·관제사 자격·ATS 체계·비행장 운영",
+          "exam": "ex1",
+          "name": "ICAO 항공법·관제사 자격·ATS 체계·비행장 운영",
+          "short": "법·자격·비행장",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex2:관제 허가·출발·접근·지상관제·비행계획·순서화",
+          "exam": "ex2",
+          "name": "관제 허가·출발·접근·지상관제·비행계획·순서화",
+          "short": "허가·절차",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex3:수직·레이더·절차적 분리와 감시 시스템",
+          "exam": "ex3",
+          "name": "수직·레이더·절차적 분리와 감시 시스템",
+          "short": "분리·레이더",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex4:웨이크터뷸런스·활주로 안전·비상·저시정·활주로 상태",
+          "exam": "ex4",
+          "name": "웨이크터뷸런스·활주로 안전·비상·저시정·활주로 상태",
+          "short": "웨이크·비상",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex5:항공기상·항행시설·PBN·계기접근도·고도계",
+          "exam": "ex5",
+          "name": "항공기상·항행시설·PBN·계기접근도·고도계",
+          "short": "기상·항행",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex6:ATFM 흐름관리·공역 용량·안전관리·인적요인·성과",
+          "exam": "ex6",
+          "name": "ATFM 흐름관리·공역 용량·안전관리·인적요인·성과",
+          "short": "ATM·안전",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/global-atc-atm-icao-2026_pack.json.gz",
+      "bytes": 292687,
+      "sha256": "3e5c537a85c7f3396d0c9095107e43f9619abd0a8c1193ab4c3e06ce0240743d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T06:18:32+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming40_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-atc-atm-icao-2026-pack.json",
+        "sha256": "3e5c537a85c7f3396d0c9095107e43f9619abd0a8c1193ab4c3e06ce0240743d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2851757,
+      "sha256Gz": "67b73ad8f6ee82b922e7189b7856644af421a7c80b78de5520c2ab5eaa5fec3e"
+    },
+    {
       "appSlug": "global-trade-shipping-iata-2026",
       "appId": "global-trade-shipping-iata-2026",
       "packageId": "kr.workinvision.global-trade-shipping-iata-2026",
@@ -1701,6 +1869,174 @@
       "encoding": "gzip",
       "bytesRaw": 4282000,
       "sha256Gz": "e43b44829771ca7157cc938a205b8da42050d17cdea883bcbafd5e26f4748ab4"
+    },
+    {
+      "appSlug": "global-iso-lead-auditor-2026",
+      "appId": "global-iso-lead-auditor-2026",
+      "packageId": "kr.workinvision.global-iso-lead-auditor-2026",
+      "title": "GlobalPass · 글로벌 ISO 경영시스템 선임심사원 통합 마스터 (9001 품질·14001 환경·45001 안전보건·37001 부패방지·50001 에너지·19011 심사, 2026 최신판 반영)",
+      "subtitle": "ISO 9001:2026·14001:2026·45001:2018·37001:2025·50001:2018·19011:2026 6과목 48단원 2,160문항 · 4지선다 · 계산·판정 48문항",
+      "tagline": "품질에서 환경, 안전보건, 부패방지, 에너지까지 다섯 경영시스템을 하나의 심사 논리로 꿰고, 심사 지침과 인증 프로세스까지 마무리하는 선임심사원 통합 마스터 팩입니다",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "ISO 9001:2026 품질경영시스템 — 맥락·리더십·기획·지원·운용·성과평가",
+          "short": "ISO 9001 QMS",
+          "org": "ISO/TC 176 · 품질경영 및 품질보증 기술위원회",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "ISO 14001:2026 환경경영시스템 — 측면·의무·운용관리·성과평가",
+          "short": "ISO 14001 EMS",
+          "org": "ISO/TC 207 · 환경경영 기술위원회",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "ISO 45001:2018 안전보건경영시스템 — 위험성평가·참여·사고·산업위생",
+          "short": "ISO 45001 OH&S",
+          "org": "ISO/TC 283 · 안전보건경영 기술위원회",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "ISO 37001:2025 부패방지경영시스템 — 리스크·실사·신고·내부통제",
+          "short": "ISO 37001 ABMS",
+          "org": "ISO/TC 309 · 조직 거버넌스 기술위원회",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "ISO 50001:2018 에너지경영시스템 — 성과지표·베이스라인·리뷰·M&V",
+          "short": "ISO 50001 EnMS",
+          "org": "ISO/TC 301 · 에너지관리 기술위원회",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "ISO 19011:2026 심사 지침 — 심사 원칙·역량·프로그램·인증 프로세스",
+          "short": "ISO 19011 심사",
+          "org": "ISO/TC 176/SC 3 · 심사 지원",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "ISO 9001:2026 품질경영시스템 — 맥락·리더십·기획·지원·운용·성과평가",
+        "ISO 14001:2026 환경경영시스템 — 측면·의무·운용관리·성과평가",
+        "ISO 45001:2018 안전보건경영시스템 — 위험성평가·참여·사고·산업위생",
+        "ISO 37001:2025 부패방지경영시스템 — 리스크·실사·신고·내부통제",
+        "ISO 50001:2018 에너지경영시스템 — 성과지표·베이스라인·리뷰·M&V",
+        "ISO 19011:2026 심사 지침 — 심사 원칙·역량·프로그램·인증 프로세스"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:ISO 9001:2026 품질경영시스템 — 맥락·리더십·기획·지원·운용·성과평가",
+          "exam": "ex1",
+          "name": "ISO 9001:2026 품질경영시스템 — 맥락·리더십·기획·지원·운용·성과평가",
+          "short": "ISO 9001 QMS",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex2:ISO 14001:2026 환경경영시스템 — 측면·의무·운용관리·성과평가",
+          "exam": "ex2",
+          "name": "ISO 14001:2026 환경경영시스템 — 측면·의무·운용관리·성과평가",
+          "short": "ISO 14001 EMS",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex3:ISO 45001:2018 안전보건경영시스템 — 위험성평가·참여·사고·산업위생",
+          "exam": "ex3",
+          "name": "ISO 45001:2018 안전보건경영시스템 — 위험성평가·참여·사고·산업위생",
+          "short": "ISO 45001 OH&S",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex4:ISO 37001:2025 부패방지경영시스템 — 리스크·실사·신고·내부통제",
+          "exam": "ex4",
+          "name": "ISO 37001:2025 부패방지경영시스템 — 리스크·실사·신고·내부통제",
+          "short": "ISO 37001 ABMS",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex5:ISO 50001:2018 에너지경영시스템 — 성과지표·베이스라인·리뷰·M&V",
+          "exam": "ex5",
+          "name": "ISO 50001:2018 에너지경영시스템 — 성과지표·베이스라인·리뷰·M&V",
+          "short": "ISO 50001 EnMS",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex6:ISO 19011:2026 심사 지침 — 심사 원칙·역량·프로그램·인증 프로세스",
+          "exam": "ex6",
+          "name": "ISO 19011:2026 심사 지침 — 심사 원칙·역량·프로그램·인증 프로세스",
+          "short": "ISO 19011 심사",
+          "no": 1,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/global-iso-lead-auditor-2026_pack.json.gz",
+      "bytes": 368433,
+      "sha256": "140b9ff384b60726e98f67542072f0b885c675297f0810e757071265d8445e29",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:31:59+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-iso-lead-auditor-2026-pack.json",
+        "sha256": "140b9ff384b60726e98f67542072f0b885c675297f0810e757071265d8445e29",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4310295,
+      "sha256Gz": "8c40f03b58de997e85e82858bb3683b9c801b1e7340839e104ac39fc51f511d0"
     },
     {
       "appSlug": "global-supply-quality-safety-2026",
@@ -6414,11 +6750,11 @@
       "sha256Gz": "6f416d1515de36fa87d29f23d3d34a8a2da7b7176a8a568202432607b54c9130"
     }
   ],
-  "updatedAt": "2026-12-13T05:33:08+09:00",
+  "updatedAt": "2026-12-13T08:12:28+09:00",
   "categoryNo": 7,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 318,
-  "bundleVersion": "3.6.0",
+  "roundCount": 336,
+  "bundleVersion": "3.8.0",
   "cdnProfile": "gzip"
 }
