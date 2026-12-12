@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 43,
-  "questionCount": 107859,
-  "subjectCount": 440,
+  "packCount": 44,
+  "questionCount": 110116,
+  "subjectCount": 447,
   "packs": [
     {
       "appSlug": "celpippass",
@@ -1300,6 +1300,120 @@
       "encoding": "gzip",
       "bytesRaw": 4779623,
       "sha256Gz": "b390c71033baf2e4740380788ab8b9d18d1e946f2dbd124f586c85f7a2ffe190"
+    },
+    {
+      "appSlug": "lingua-toefl-junior-2026",
+      "appId": "lingua-toefl-junior-2026",
+      "packageId": "kr.workinvision.lingua-toefl-junior-2026",
+      "title": "LinguaPass Global · TOEFL Junior Standard 마스터 — 듣기·언어형식·읽기 7과목",
+      "subtitle": "TOEFL Junior Standard(ETS) 대비 듣기 안내 방송·짧은 대화·학술 강의 · 언어 형식(문법)·언어 의미(어휘) · 읽기 학술 지문·실용문 2,257문항 · 4지선다 · 한국어 해설",
+      "tagline": "중학생 수준 영어로 학교 안내·대화·강의를 듣고, 문법과 어휘를 문맥에서 고르고, 학술 지문과 실용문을 읽는 힘을 2,257제로 훈련하는 TOEFL Junior Standard 대비 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "tjr",
+          "name": "TOEFL Junior Standard (ETS) — 중학생 대상 영어 능력 평가",
+          "short": "TOEFL Junior Standard",
+          "org": "ETS(Educational Testing Service) · Listening Comprehension / Language Form and Meaning / Reading Comprehension",
+          "subjectCount": 7,
+          "minutes": 115,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "TOEFL Junior Standard (ETS) — 중학생 대상 영어 능력 평가"
+      ],
+      "subjects": [
+        {
+          "key": "tjr:듣기 · 학교 안내 방송(교실·도서관·행사·규칙)",
+          "exam": "tjr",
+          "name": "듣기 · 학교 안내 방송(교실·도서관·행사·규칙)",
+          "short": "듣기 안내 방송",
+          "no": 1,
+          "q": 250
+        },
+        {
+          "key": "tjr:듣기 · 짧은 대화(학생·교사·학교 직원)",
+          "exam": "tjr",
+          "name": "듣기 · 짧은 대화(학생·교사·학교 직원)",
+          "short": "듣기 짧은 대화",
+          "no": 2,
+          "q": 210
+        },
+        {
+          "key": "tjr:듣기 · 학술 강의와 토론(과학·사회·인문)",
+          "exam": "tjr",
+          "name": "듣기 · 학술 강의와 토론(과학·사회·인문)",
+          "short": "듣기 학술 강의",
+          "no": 3,
+          "q": 210
+        },
+        {
+          "key": "tjr:언어 형식 · 문법과 문장 구조(동사·수일치·관계사·비교·전치사)",
+          "exam": "tjr",
+          "name": "언어 형식 · 문법과 문장 구조(동사·수일치·관계사·비교·전치사)",
+          "short": "언어 형식(문법)",
+          "no": 4,
+          "q": 396
+        },
+        {
+          "key": "tjr:언어 의미 · 문맥 속 어휘(동사·명사·형용사·부사)",
+          "exam": "tjr",
+          "name": "언어 의미 · 문맥 속 어휘(동사·명사·형용사·부사)",
+          "short": "언어 의미(어휘)",
+          "no": 5,
+          "q": 771
+        },
+        {
+          "key": "tjr:읽기 · 학술 지문(과학·사회·인문)",
+          "exam": "tjr",
+          "name": "읽기 · 학술 지문(과학·사회·인문)",
+          "short": "읽기 학술 지문",
+          "no": 6,
+          "q": 210
+        },
+        {
+          "key": "tjr:읽기 · 실용문(이메일·안내문·광고·기사)",
+          "exam": "tjr",
+          "name": "읽기 · 실용문(이메일·안내문·광고·기사)",
+          "short": "읽기 실용문",
+          "no": 7,
+          "q": 210
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2257,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 567,
+        "2": 567,
+        "3": 562,
+        "4": 561
+      },
+      "file": "packs/lingua-toefl-junior-2026_pack.json.gz",
+      "bytes": 302444,
+      "sha256": "c8634c680cbde7a03b65594c723b6ebd23f37c7aabb99cb45e217848becdf95e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T05:30:29+09:00",
+      "source": {
+        "folder": "local:downloads/incoming38_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-toefl-junior-2026-pack.json",
+        "sha256": "c8634c680cbde7a03b65594c723b6ebd23f37c7aabb99cb45e217848becdf95e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2891103,
+      "sha256Gz": "58f882444e139c92293abf8c93527be280214809cf400478c8fffb42b6135ba5"
     },
     {
       "appSlug": "lingua-nordic-celtic-c1-2026",
@@ -6923,11 +7037,11 @@
       "sha256Gz": "0f199f094f62f89be9dab62160bebe535bb79d94bb5289d634667a87dc9b0824"
     }
   ],
-  "updatedAt": "2026-12-12T23:21:22+09:00",
+  "updatedAt": "2026-12-13T05:33:08+09:00",
   "categoryNo": 9,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 400,
-  "bundleVersion": "3.4.0",
+  "roundCount": 404,
+  "bundleVersion": "3.6.0",
   "cdnProfile": "gzip"
 }
