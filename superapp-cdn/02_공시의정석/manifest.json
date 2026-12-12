@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 35,
-  "questionCount": 68279,
-  "subjectCount": 236,
+  "packCount": 36,
+  "questionCount": 70533,
+  "subjectCount": 245,
   "packs": [
     {
       "appSlug": "psatpass",
@@ -1026,6 +1026,136 @@
       "encoding": "gzip",
       "bytesRaw": 3759575,
       "sha256Gz": "8c874fdbb91d0b6f7e76d0c68ea8a7227201b9d3ec508ad4504e16f7c33bf843"
+    },
+    {
+      "appSlug": "gongsi-env-chem-land-2026",
+      "appId": "gongsi-env-chem-land-2026",
+      "packageId": "kr.workinvision.gongsi-env-chem-land-2026",
+      "title": "공시의 정석 · 9급 기술직 미수록 3직렬(환경·화공·조경) 마스터",
+      "subtitle": "환경직(화학·환경공학·수질·대기·폐기물), 화공직(화학공학일반·공업화학), 조경직(조경학·조경계획·생태계관리) 9과목 2,254문항",
+      "tagline": "환경·화공·조경직 9급 대비 9과목 2,254문항 · 물환경보전법·대기환경보전법·폐기물관리법·도시공원법 조문 · BOD·집진효율·레이놀즈수·LMTD·객토량 전수 Python 검산 · 연도·회차 태깅 · 과목별 모의고사 3회",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "지방직·국가직 9급 기술직(환경직·화공직·조경직) 공개경쟁채용",
+          "short": "9급 기술직",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 9,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "지방직·국가직 9급 기술직(환경직·화공직·조경직) 공개경쟁채용"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:환경직 · 화학",
+          "exam": "ex1",
+          "name": "환경직 · 화학",
+          "short": "화학",
+          "no": 1,
+          "q": 280
+        },
+        {
+          "key": "ex1:환경직 · 환경공학개론",
+          "exam": "ex1",
+          "name": "환경직 · 환경공학개론",
+          "short": "환경공학개론",
+          "no": 2,
+          "q": 249
+        },
+        {
+          "key": "ex1:환경직 · 수질오염개론",
+          "exam": "ex1",
+          "name": "환경직 · 수질오염개론",
+          "short": "수질오염개론",
+          "no": 3,
+          "q": 250
+        },
+        {
+          "key": "ex1:환경직 · 대기오염개론",
+          "exam": "ex1",
+          "name": "환경직 · 대기오염개론",
+          "short": "대기오염개론",
+          "no": 4,
+          "q": 247
+        },
+        {
+          "key": "ex1:환경직 · 폐기물처리개론",
+          "exam": "ex1",
+          "name": "환경직 · 폐기물처리개론",
+          "short": "폐기물처리개론",
+          "no": 5,
+          "q": 243
+        },
+        {
+          "key": "ex1:화공직 · 화학공학일반",
+          "exam": "ex1",
+          "name": "화공직 · 화학공학일반",
+          "short": "화학공학일반",
+          "no": 6,
+          "q": 256
+        },
+        {
+          "key": "ex1:화공직 · 공업화학",
+          "exam": "ex1",
+          "name": "화공직 · 공업화학",
+          "short": "공업화학",
+          "no": 7,
+          "q": 243
+        },
+        {
+          "key": "ex1:조경직 · 조경학",
+          "exam": "ex1",
+          "name": "조경직 · 조경학",
+          "short": "조경학",
+          "no": 8,
+          "q": 241
+        },
+        {
+          "key": "ex1:조경직 · 조경계획 및 생태계관리",
+          "exam": "ex1",
+          "name": "조경직 · 조경계획 및 생태계관리",
+          "short": "조경계획·생태계관리",
+          "no": 9,
+          "q": 245
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 2254,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 564,
+        "2": 564,
+        "3": 563,
+        "4": 563
+      },
+      "file": "packs/gongsi-env-chem-land-2026_pack.json.gz",
+      "bytes": 190628,
+      "sha256": "667f618484c860125f11b9066de6cc4cc5825c24521fddfbfe79bc43789d259d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T07:32:00+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v380",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-env-chem-land-2026-pack.json",
+        "sha256": "667f618484c860125f11b9066de6cc4cc5825c24521fddfbfe79bc43789d259d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2579536,
+      "sha256Gz": "83969bf19e9ecf1b3a772f2a3fef1ea0b0b4e25e896e13e01313f2e86b1a88d2"
     },
     {
       "appSlug": "gongsi-audit-election-immig-2026",
@@ -4841,11 +4971,11 @@
       "sha256Gz": "70c3318ea8a65e498f6bd6b8cdf20c12bf057d5cd30b2df0aa28650c7cc13c5b"
     }
   ],
-  "updatedAt": "2026-12-13T05:33:08+09:00",
+  "updatedAt": "2026-12-13T08:12:28+09:00",
   "categoryNo": 2,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 186,
-  "bundleVersion": "3.6.0",
+  "roundCount": 189,
+  "bundleVersion": "3.8.0",
   "cdnProfile": "gzip"
 }
