@@ -1,0 +1,69 @@
+{
+  "generatedFor": "superapp shell v1.3.0",
+  "publishTo": "https://kwangmin88.github.io/superapp-cdn/privacy/",
+  "apps": [
+    {
+      "slug": "jagyeok-jeongseok",
+      "app": "자격의 정석",
+      "lang": "ko",
+      "page": "privacy/jagyeok-jeongseok/index.html",
+      "policyUrl": "https://kwangmin88.github.io/superapp-cdn/privacy/jagyeok-jeongseok/"
+    },
+    {
+      "slug": "gongsi-jeongseok",
+      "app": "공시의 정석",
+      "lang": "ko",
+      "page": "privacy/gongsi-jeongseok/index.html",
+      "policyUrl": "https://kwangmin88.github.io/superapp-cdn/privacy/gongsi-jeongseok/"
+    },
+    {
+      "slug": "suneung-nonsul",
+      "app": "수능·논술의 정석",
+      "lang": "ko",
+      "page": "privacy/suneung-nonsul/index.html",
+      "policyUrl": "https://kwangmin88.github.io/superapp-cdn/privacy/suneung-nonsul/"
+    },
+    {
+      "slug": "certatlas-us",
+      "app": "CertAtlas US",
+      "lang": "en",
+      "page": "privacy/certatlas-us/index.html",
+      "policyUrl": "https://kwangmin88.github.io/superapp-cdn/privacy/certatlas-us/"
+    },
+    {
+      "slug": "exampass-asia",
+      "app": "ExamPass Asia",
+      "lang": "en",
+      "page": "privacy/exampass-asia/index.html",
+      "policyUrl": "https://kwangmin88.github.io/superapp-cdn/privacy/exampass-asia/"
+    },
+    {
+      "slug": "eurocert-master",
+      "app": "EuroCert Master",
+      "lang": "en",
+      "page": "privacy/eurocert-master/index.html",
+      "policyUrl": "https://kwangmin88.github.io/superapp-cdn/privacy/eurocert-master/"
+    },
+    {
+      "slug": "globalpass",
+      "app": "GlobalPass",
+      "lang": "en",
+      "page": "privacy/globalpass/index.html",
+      "policyUrl": "https://kwangmin88.github.io/superapp-cdn/privacy/globalpass/"
+    },
+    {
+      "slug": "techcert-pro",
+      "app": "TechCert Pro",
+      "lang": "en",
+      "page": "privacy/techcert-pro/index.html",
+      "policyUrl": "https://kwangmin88.github.io/superapp-cdn/privacy/techcert-pro/"
+    },
+    {
+      "slug": "linguapass-global",
+      "app": "LinguaPass Global",
+      "lang": "en",
+      "page": "privacy/linguapass-global/index.html",
+      "policyUrl": "https://kwangmin88.github.io/superapp-cdn/privacy/linguapass-global/"
+    }
+  ]
+}
