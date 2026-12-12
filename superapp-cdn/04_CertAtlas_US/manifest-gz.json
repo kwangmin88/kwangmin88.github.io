@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 116,
-  "questionCount": 338590,
-  "subjectCount": 1197,
+  "packCount": 120,
+  "questionCount": 349774,
+  "subjectCount": 1222,
   "packs": [
     {
       "appSlug": "aicpa-2026",
@@ -1225,6 +1225,174 @@
       "sha256Gz": "13733b5ed9a503a383d1c59747a05c528371d72d3032bd7ea68c46c66ce8879b"
     },
     {
+      "appSlug": "us-ncees-pe-elec-mech-2026",
+      "appId": "us-ncees-pe-elec-mech-2026",
+      "packageId": "kr.workinvision.us-ncees-pe-elec-mech-2026",
+      "title": "CertAtlas US · NCEES PE 전기·컴퓨터(Power·E&E·CompE)·기계(TFS·HVAC&R·MDM) 마스터",
+      "subtitle": "Power 전력계통 / E&E 전자설계 / CompE 컴퓨터 / TFS·HVAC 열유체 / MDM 기계설계 / PE 공통 실무 6개 과목 2,112문항 · 4지선다",
+      "tagline": "NCEES PE 전기·컴퓨터와 PE 기계의 5개 depth area에 PE 공통 실무를 더해, 3상·역률·단락전류·전압강하, RC/RL·연산증폭기·ADC, 파이프라인·AMAT·서브넷, 열역학·LMTD·냉동 COP, 응력·처짐·베어링 수명, NPV·CPM·윤리를 계산형·판정형 문항으로 훈련하는 미국 PE 마스터 팩",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "PE Electrical & Computer: Power — 발전·송배전·전력계통·보호",
+          "short": "Power 전력계통",
+          "org": "NCEES · PE Electrical and Computer: Power",
+          "subjectCount": 1,
+          "minutes": 480,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "PE Electrical & Electronics — 회로·반도체·아날로그·디지털 설계",
+          "short": "E&E 전자설계",
+          "org": "NCEES · PE Electrical and Computer: Electrical and Electronics",
+          "subjectCount": 1,
+          "minutes": 480,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "PE Computer Engineering — 컴퓨터 구조·운영체제·네트워크·임베디드",
+          "short": "CompE 컴퓨터",
+          "org": "NCEES · PE Electrical and Computer: Computer Engineering",
+          "subjectCount": 1,
+          "minutes": 480,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "PE Mechanical: Thermal & Fluid + HVAC&R — 열역학·유체·공조냉동",
+          "short": "TFS·HVAC 열유체",
+          "org": "NCEES · PE Mechanical: Thermal and Fluid Systems / HVAC and Refrigeration",
+          "subjectCount": 1,
+          "minutes": 480,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "PE Mechanical: Machine Design & Materials — 재료역학·기계요소·제조",
+          "short": "MDM 기계설계",
+          "org": "NCEES · PE Mechanical: Machine Design and Materials",
+          "subjectCount": 1,
+          "minutes": 480,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "PE 공통 실무 — 공학경제·프로젝트관리·통계·윤리·안전·기술문서",
+          "short": "공통 실무",
+          "org": "NCEES · PE 공통(전문가 실무·윤리)",
+          "subjectCount": 1,
+          "minutes": 480,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "PE Electrical & Computer: Power — 발전·송배전·전력계통·보호",
+        "PE Electrical & Electronics — 회로·반도체·아날로그·디지털 설계",
+        "PE Computer Engineering — 컴퓨터 구조·운영체제·네트워크·임베디드",
+        "PE Mechanical: Thermal & Fluid + HVAC&R — 열역학·유체·공조냉동",
+        "PE Mechanical: Machine Design & Materials — 재료역학·기계요소·제조",
+        "PE 공통 실무 — 공학경제·프로젝트관리·통계·윤리·안전·기술문서"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:PE Electrical & Computer: Power — 발전·송배전·전력계통·보호",
+          "exam": "ex1",
+          "name": "PE Electrical & Computer: Power — 발전·송배전·전력계통·보호",
+          "short": "Power 전력계통",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex2:PE Electrical & Electronics — 회로·반도체·아날로그·디지털 설계",
+          "exam": "ex2",
+          "name": "PE Electrical & Electronics — 회로·반도체·아날로그·디지털 설계",
+          "short": "E&E 전자설계",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex3:PE Computer Engineering — 컴퓨터 구조·운영체제·네트워크·임베디드",
+          "exam": "ex3",
+          "name": "PE Computer Engineering — 컴퓨터 구조·운영체제·네트워크·임베디드",
+          "short": "CompE 컴퓨터",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex4:PE Mechanical: Thermal & Fluid + HVAC&R — 열역학·유체·공조냉동",
+          "exam": "ex4",
+          "name": "PE Mechanical: Thermal & Fluid + HVAC&R — 열역학·유체·공조냉동",
+          "short": "TFS·HVAC 열유체",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex5:PE Mechanical: Machine Design & Materials — 재료역학·기계요소·제조",
+          "exam": "ex5",
+          "name": "PE Mechanical: Machine Design & Materials — 재료역학·기계요소·제조",
+          "short": "MDM 기계설계",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex6:PE 공통 실무 — 공학경제·프로젝트관리·통계·윤리·안전·기술문서",
+          "exam": "ex6",
+          "name": "PE 공통 실무 — 공학경제·프로젝트관리·통계·윤리·안전·기술문서",
+          "short": "공통 실무",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/us-ncees-pe-elec-mech-2026_pack.json.gz",
+      "bytes": 283966,
+      "sha256": "5a38c040432e1ed818dc63f08793d519e2e20d4b271a8589db9f8e31f0370e4b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T05:30:42+09:00",
+      "source": {
+        "folder": "local:downloads/incoming38_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ncees-pe-elec-mech-2026-pack.json",
+        "sha256": "5a38c040432e1ed818dc63f08793d519e2e20d4b271a8589db9f8e31f0370e4b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2664049,
+      "sha256Gz": "2714462b80909f0aec42d936f772da4eb35dc8166b51eb6e43a417ea3d7ce532"
+    },
+    {
       "appSlug": "us-ncarb-are5-leed-ibc-2026",
       "appId": "us-ncarb-are5-leed-ibc-2026",
       "packageId": "kr.workinvision.us-ncarb-are5-leed-ibc-2026",
@@ -1391,6 +1559,174 @@
       "encoding": "gzip",
       "bytesRaw": 2795332,
       "sha256Gz": "ffbe485b7b6ec542dba8c7eb624243441955dd4126bfeda2abd7751589e59858"
+    },
+    {
+      "appSlug": "us-ccrn-cen-fnp-2026",
+      "appId": "us-ccrn-cen-fnp-2026",
+      "packageId": "kr.workinvision.us-ccrn-cen-fnp-2026",
+      "title": "CertAtlas US · 중환자(CCRN)·응급(CEN)·가족전문간호사(FNP) 마스터",
+      "subtitle": "CCRN 심혈관·호흡·신경·다발성 장기 / CEN 중증도 분류·ACLS·외상·중독 / FNP 성인 만성질환·소아·여성·노인·예방 6개 과목 2,112문항 · 4지선다",
+      "tagline": "혈역학·산소화·뇌관류·산염기 계산과 임상 판단을 함께 훈련하는 미국 전문간호 3트랙 마스터 팩 — 중환자실에서 응급실, 1차진료 외래까지 같은 환자를 이어 보는 시선으로 구성했습니다",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "CCRN 중환자간호 · 심혈관계(혈역학·부정맥·허혈·심부전·쇼크)",
+          "short": "CCRN 심혈관",
+          "org": "AACN · CCRN (Adult)",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "CCRN 중환자간호 · 호흡계·신경계(인공호흡·산소화·ICP·진정)",
+          "short": "CCRN 호흡·신경",
+          "org": "AACN · CCRN Respiratory/Neuro",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "CCRN 중환자간호 · 신장·내분비·소화기·패혈증·외상",
+          "short": "CCRN 다발성",
+          "org": "AACN · CCRN Multisystem",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "CEN 응급간호 · 중증도 분류·ACLS·외상·중독·환경·소아·재난",
+          "short": "CEN 응급",
+          "org": "BCEN · CEN (Emergency Nursing)",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "FNP 1차진료 · 성인 만성질환·감염·근골격·정신·약물요법",
+          "short": "FNP 성인",
+          "org": "AANP · FNP-C / ANCC · FNP-BC",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "FNP 1차진료 · 소아·여성·노인·예방서비스·상급실무",
+          "short": "FNP 생애주기",
+          "org": "AANP · FNP-C / ANCC · FNP-BC",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "CCRN 중환자간호 · 심혈관계(혈역학·부정맥·허혈·심부전·쇼크)",
+        "CCRN 중환자간호 · 호흡계·신경계(인공호흡·산소화·ICP·진정)",
+        "CCRN 중환자간호 · 신장·내분비·소화기·패혈증·외상",
+        "CEN 응급간호 · 중증도 분류·ACLS·외상·중독·환경·소아·재난",
+        "FNP 1차진료 · 성인 만성질환·감염·근골격·정신·약물요법",
+        "FNP 1차진료 · 소아·여성·노인·예방서비스·상급실무"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:CCRN 중환자간호 · 심혈관계(혈역학·부정맥·허혈·심부전·쇼크)",
+          "exam": "ex1",
+          "name": "CCRN 중환자간호 · 심혈관계(혈역학·부정맥·허혈·심부전·쇼크)",
+          "short": "CCRN 심혈관",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex2:CCRN 중환자간호 · 호흡계·신경계(인공호흡·산소화·ICP·진정)",
+          "exam": "ex2",
+          "name": "CCRN 중환자간호 · 호흡계·신경계(인공호흡·산소화·ICP·진정)",
+          "short": "CCRN 호흡·신경",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex3:CCRN 중환자간호 · 신장·내분비·소화기·패혈증·외상",
+          "exam": "ex3",
+          "name": "CCRN 중환자간호 · 신장·내분비·소화기·패혈증·외상",
+          "short": "CCRN 다발성",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex4:CEN 응급간호 · 중증도 분류·ACLS·외상·중독·환경·소아·재난",
+          "exam": "ex4",
+          "name": "CEN 응급간호 · 중증도 분류·ACLS·외상·중독·환경·소아·재난",
+          "short": "CEN 응급",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex5:FNP 1차진료 · 성인 만성질환·감염·근골격·정신·약물요법",
+          "exam": "ex5",
+          "name": "FNP 1차진료 · 성인 만성질환·감염·근골격·정신·약물요법",
+          "short": "FNP 성인",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex6:FNP 1차진료 · 소아·여성·노인·예방서비스·상급실무",
+          "exam": "ex6",
+          "name": "FNP 1차진료 · 소아·여성·노인·예방서비스·상급실무",
+          "short": "FNP 생애주기",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/us-ccrn-cen-fnp-2026_pack.json.gz",
+      "bytes": 283127,
+      "sha256": "6bfad6d2a14747a42755d8f4f9fccf068565fc249bc30e25992d0710f84499be",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T04:43:13+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v350",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ccrn-cen-fnp-2026-pack.json",
+        "sha256": "6bfad6d2a14747a42755d8f4f9fccf068565fc249bc30e25992d0710f84499be",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2776334,
+      "sha256Gz": "9e9a7e87891c2ad9d64c1ce213fefa07aa010ac210e5612f66d16b5799f3d201"
     },
     {
       "appSlug": "us-trades-hvac-nec-pro",
@@ -7277,7 +7613,7 @@
       "appSlug": "us-asae-cae-pro",
       "appId": "us-asae-cae-pro",
       "packageId": "com.workinvision.usasaecaepro",
-      "title": "US Association Executive Pro — 미국 협회 경영 임원(CAE)·비영리 거버넌스 통합 문제은행",
+      "title": "US Association Executive Pro — 미국 협회 경영 임원(CAE)·비영리 거버넌스 11과목 문제은행",
       "subtitle": "US Certified Association Executive & Nonprofit Governance (ASAE CAE) Pro",
       "tagline": "US Certified Association Executive & Nonprofit Governance (ASAE CAE) Pro",
       "category": "4. CertAtlas US",
@@ -7287,7 +7623,7 @@
           "name": "Certified Association Executive",
           "short": "CERTIFIED ASSOCIATION EXECUTIVE",
           "org": null,
-          "subjectCount": 1,
+          "subjectCount": 11,
           "minutes": 180,
           "pass": null
         }
@@ -7297,15 +7633,95 @@
       ],
       "subjects": [
         {
-          "key": "CERTIFIED ASSOCIATION EXECUTIVE:협회 경영 임원 (CAE)",
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:Association Governance",
           "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
-          "name": "협회 경영 임원 (CAE)",
-          "short": "협회 경영 임원 (CAE)",
-          "no": 1,
-          "q": 3424
+          "name": "Association Governance",
+          "short": null,
+          "no": null,
+          "q": 362
+        },
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:Board Relations and Bylaw Design",
+          "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "Board Relations and Bylaw Design",
+          "short": null,
+          "no": null,
+          "q": 286
+        },
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:Strategic Planning, Environmental Scanning and Future Foresight",
+          "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "Strategic Planning, Environmental Scanning and Future Foresight",
+          "short": null,
+          "no": null,
+          "q": 297
+        },
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:Membership Acquisition, Retention and Engagement Strategy",
+          "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "Membership Acquisition, Retention and Engagement Strategy",
+          "short": null,
+          "no": null,
+          "q": 366
+        },
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:Financial Management, Reserve Policy and Non-Dues Revenue",
+          "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "Financial Management, Reserve Policy and Non-Dues Revenue",
+          "short": null,
+          "no": null,
+          "q": 355
+        },
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:Legal Compliance, Antitrust and Tax-Exempt Governance",
+          "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "Legal Compliance, Antitrust and Tax-Exempt Governance",
+          "short": null,
+          "no": null,
+          "q": 333
+        },
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:Public Policy, Lobbying, Political Action and Advocacy",
+          "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "Public Policy, Lobbying, Political Action and Advocacy",
+          "short": null,
+          "no": null,
+          "q": 302
+        },
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:Credentialing, Standards Setting and Continuing Education",
+          "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "Credentialing, Standards Setting and Continuing Education",
+          "short": null,
+          "no": null,
+          "q": 296
+        },
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:Publications, Sponsorships, Meetings and Trade Show Operations",
+          "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "Publications, Sponsorships, Meetings and Trade Show Operations",
+          "short": null,
+          "no": null,
+          "q": 295
+        },
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:Organizational Leadership, Staff Culture and Volunteer Management",
+          "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "Organizational Leadership, Staff Culture and Volunteer Management",
+          "short": null,
+          "no": null,
+          "q": 258
+        },
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:Technology, Data Privacy, Member Analytics and Digital Transformation",
+          "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "Technology, Data Privacy, Member Analytics and Digital Transformation",
+          "short": null,
+          "no": null,
+          "q": 274
         }
       ],
-      "subjectCount": 1,
+      "subjectCount": 11,
       "questionCount": 3424,
       "choiceCount": 4,
       "years": [
@@ -7320,16 +7736,16 @@
         "4": 856
       },
       "file": "packs/us-asae-cae-pro_pack.json.gz",
-      "bytes": 1150337,
-      "sha256": "ffc72c7df0ea989ed9e2118f320a9d17dc9c9f61ea0e48dbe0b5d9baa7444654",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T17:07:16+09:00",
+      "bytes": 1159206,
+      "sha256": "20e9a9dcc13d7731f7cd852a32eae96714a8b5b84c469fab408bf69ca2cf46f3",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T04:43:13+09:00",
       "source": {
-        "folder": "local:downloads/incoming30_stage",
+        "folder": "local:products/superapp-packs/_staging/v350",
         "fileId": null,
         "modifiedTime": null,
         "fileName": "us-asae-cae-pro-pack.json",
-        "sha256": "ffc72c7df0ea989ed9e2118f320a9d17dc9c9f61ea0e48dbe0b5d9baa7444654",
+        "sha256": "20e9a9dcc13d7731f7cd852a32eae96714a8b5b84c469fab408bf69ca2cf46f3",
         "normalized": true,
         "normalizationVersion": "1.1.0",
         "normalizationFixes": [
@@ -7348,9 +7764,7 @@
           "N_QUESTION_STEM",
           "N_QUESTION_CHOICES",
           "N_EXAMS",
-          "N_SUBJECTS",
           "N_QUESTION_EXAM",
-          "N_SUBJECT_SHORT",
           "N_ANSWER_BASE",
           "N_ANSWER_VALUE",
           "N_QUESTION_COUNT",
@@ -7365,8 +7779,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 13177951,
-      "sha256Gz": "b799bcca9cfa06bfe25b3891579f66642b5e0fb469f98d5f2b8bddc37f9636ea"
+      "bytesRaw": 13314119,
+      "sha256Gz": "254954190518d07c95149f56f8fa9f08ee2254d6142b3ef98a3cdec40f2f7a97"
     },
     {
       "appSlug": "usathletictrainingpro",
@@ -8654,6 +9068,119 @@
       "encoding": "gzip",
       "bytesRaw": 8755380,
       "sha256Gz": "2494d7680fe3badfae6b152e6d1a0f9a37a00c915f2302f914a74e5b1a9cee7a"
+    },
+    {
+      "appSlug": "us-ncchc-cchp-pro",
+      "appId": "us-ncchc-cchp-pro",
+      "packageId": "com.workinvision.usncchccchppro",
+      "title": "US Certified Correctional Health Professional (NCCHC CCHP) Pro — 미국 교정보건 전문가 2트랙 통합 문제은행",
+      "subtitle": "US Certified Correctional Health Professional (NCCHC CCHP) Pro",
+      "tagline": "US Certified Correctional Health Professional (NCCHC CCHP) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "Clinical care and special populations",
+          "name": "Clinical Care and Special Populations",
+          "short": "Clinical care and special populations",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "Administration, medication and safeguards",
+          "name": "Administration, Medication and Safeguards",
+          "short": "Administration, medication and safeguards",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Clinical Care and Special Populations",
+        "Administration, Medication and Safeguards"
+      ],
+      "subjects": [
+        {
+          "key": "Administration, medication and safeguards:행정·투약·안전장치",
+          "exam": "Administration, medication and safeguards",
+          "name": "행정·투약·안전장치",
+          "short": "행정·투약·안전장치",
+          "no": 1,
+          "q": 1782
+        },
+        {
+          "key": "Clinical care and special populations:임상 진료와 특수 집단",
+          "exam": "Clinical care and special populations",
+          "name": "임상 진료와 특수 집단",
+          "short": "임상 진료와 특수 집단",
+          "no": 2,
+          "q": 1782
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3564,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 892,
+        "2": 892,
+        "3": 890,
+        "4": 890
+      },
+      "file": "packs/us-ncchc-cchp-pro_pack.json.gz",
+      "bytes": 957425,
+      "sha256": "f19135be9ff35722d389b366dee11675d42743adf7afb80cb6204be906a3c22f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T05:30:42+09:00",
+      "source": {
+        "folder": "local:downloads/incoming38_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ncchc-cchp-pro-pack.json",
+        "sha256": "f19135be9ff35722d389b366dee11675d42743adf7afb80cb6204be906a3c22f",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12534235,
+      "sha256Gz": "57c5db1ffb48aff500fb456c35c9dce68d7df306c9d8fdac119b4d736528ead6"
     },
     {
       "appSlug": "us-diabetes-cdces-pro",
@@ -14172,6 +14699,101 @@
       "sha256Gz": "214d551800970185b946448be88a262f18e9b46cb53e37bcea71194989fe516c"
     },
     {
+      "appSlug": "us-nbcsn-school-nurse-pro",
+      "appId": "us-nbcsn-school-nurse-pro",
+      "packageId": "com.workinvision.usnbcsnncsnpro",
+      "title": "US Nationally Certified School Nurse (NBCSN NCSN) Pro — 미국 학교 간호 통합 문제은행",
+      "subtitle": "US Nationally Certified School Nurse (NBCSN NCSN) Pro",
+      "tagline": "US Nationally Certified School Nurse (NBCSN NCSN) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "SCHOOL NURSING",
+          "name": "School Nursing Practice Track",
+          "short": "SCHOOL NURSING",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "School Nursing Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "SCHOOL NURSING:학교 간호 실무 (학교 간호사의 역할과 기준, 건강 사정과 선별, 급성 질환과 응급 돌봄, 천식·당뇨를 포함한 만성질환, 개별 건강관리 계획과 특수교육 협력, 투약과 위임 안전, 감염병 관리와 예방접종 준수, 정신건강과 위기 개입, 환경 안전과 부상 예방, 건강 증진과 가족 교육, 기록·개인정보·전문 윤리, 리더십·돌봄 조정·프로그램 평가)",
+          "exam": "SCHOOL NURSING",
+          "name": "학교 간호 실무 (학교 간호사의 역할과 기준, 건강 사정과 선별, 급성 질환과 응급 돌봄, 천식·당뇨를 포함한 만성질환, 개별 건강관리 계획과 특수교육 협력, 투약과 위임 안전, 감염병 관리와 예방접종 준수, 정신건강과 위기 개입, 환경 안전과 부상 예방, 건강 증진과 가족 교육, 기록·개인정보·전문 윤리, 리더십·돌봄 조정·프로그램 평가)",
+          "short": "학교 간호 실무 (학교 간호사의 역할과 기준, 건강 사정과 선별, 급성 질환과 응급 돌봄, 천식·당뇨를 포함한 만성질환, 개별 건강관리 계획과 특수교육 협력, 투약과 위임 안전, 감염병 관리와 예방접종 준수, 정신건강과 위기 개입, 환경 안전과 부상 예방, 건강 증진과 가족 교육, 기록·개인정보·전문 윤리, 리더십·돌봄 조정·프로그램 평가)",
+          "no": 1,
+          "q": 3396
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3396,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 849,
+        "2": 849,
+        "3": 849,
+        "4": 849
+      },
+      "file": "packs/us-nbcsn-school-nurse-pro_pack.json.gz",
+      "bytes": 1008977,
+      "sha256": "3447995c83916c5f4531689a5a278920773f95d85b7519a66b288e3613d3a2e9",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T05:30:41+09:00",
+      "source": {
+        "folder": "local:downloads/incoming38_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-nbcsn-school-nurse-pro-pack.json",
+        "sha256": "3447995c83916c5f4531689a5a278920773f95d85b7519a66b288e3613d3a2e9",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 15910613,
+      "sha256Gz": "1ebf4a2cf55874a972504a6ce7406ff216c0498bb7996fd9a822b6027333d7ac"
+    },
+    {
       "appSlug": "us-neonatal-ob-pro",
       "appId": "us-neonatal-ob-pro",
       "packageId": "com.workinvision.usneonatalobpro",
@@ -19681,11 +20303,11 @@
       "sha256Gz": "8ebef2b84b5ca8c7ed870f01fd17c763e5154a5275537be9bc4919f68bf11eb5"
     }
   ],
-  "updatedAt": "2026-12-12T23:21:22+09:00",
+  "updatedAt": "2026-12-13T05:33:08+09:00",
   "categoryNo": 4,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 1239,
-  "bundleVersion": "3.4.0",
+  "roundCount": 1300,
+  "bundleVersion": "3.6.0",
   "cdnProfile": "gzip"
 }
