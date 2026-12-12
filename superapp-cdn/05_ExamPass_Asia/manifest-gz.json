@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 33,
-  "questionCount": 123392,
-  "subjectCount": 328,
+  "packCount": 46,
+  "questionCount": 158145,
+  "subjectCount": 429,
   "packs": [
     {
       "appSlug": "ctetpass",
@@ -110,7 +110,7 @@
         "4": 525
       },
       "file": "packs/ctetpass_pack.json.gz",
-      "bytes": 183190,
+      "bytes": 178557,
       "sha256": "a125c935d35e6feb9a37f79807931d1f0617c651d83d7803ec1648dc329bea91",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T13:43:45+09:00",
@@ -127,7 +127,319 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2146559,
-      "sha256Gz": "91b91b460e1023c153ea5c1f478e674f54f71b6ff268fc84d0da971dcec16354"
+      "sha256Gz": "b4ae4142782f32df99f4aa20819a0cdf4b685d13c2c515558b32159149b92625"
+    },
+    {
+      "appSlug": "asia-tw-hk-sg-labor-tax-2026",
+      "appId": "asia-tw-hk-sg-labor-tax-2026",
+      "packageId": "kr.workinvision.asia-tw-hk-sg-labor-tax-2026",
+      "title": "ExamPass Asia · 대만·홍콩·싱가포르·말레이시아 세무·노동·상법 마스터",
+      "subtitle": "싱가포르 고용법·CPF·EP/SP/WP·CIT·GST · 홍콩 EO·MPF·양층 이윤세·회사법 · 대만 LSA·건강보험·영리사업소득세·외국인투자 · 말레이시아 고용법·EPF·SOCSO·SST · 태국·베트남 외국인투자·노동허가·원천징수·조세조약 · 아시아 크로스보더 급여·퇴직·연차 계산 6과목 2,100문항 · 4지선다 · 한국어 해설",
+      "tagline": "CPF 37%와 상한임금 8,000달러, 홍콩 468 연속계약과 3분의 2 보상금, 대만 특별휴가 3~30일과 6개월 퇴직금 상한, 말레이시아 EPF 13%와 상한 6,000링깃, 태국 퇴직금 400일분과 베트남 외국인계약자세까지 2,100제로 계산·개념·사례를 훈련하는 아시아 세무·노동법 팩",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "싱가포르 고용법·CPF·취업허가·세제 실무 (Employment Act·CPF Act·CIT·GST)",
+          "short": "싱가포르",
+          "org": "Ministry of Manpower(MOM) · Central Provident Fund Board · IRAS",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "홍콩 고용조례·강제성퇴직금·이윤세·회사법 실무 (EO Cap.57·MPF Cap.485·IRO)",
+          "short": "홍콩",
+          "org": "Labour Department · Mandatory Provident Fund Schemes Authority · Inland Revenue Department",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "대만 노동기준법·노동보험·건강보험·영리사업소득세·외국인투자 실무",
+          "short": "대만",
+          "org": "勞動部 · 勞動部勞工保險局 · 中央健康保險署 · 財政部 · 經濟部投資審議司",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "말레이시아 고용법 1955·EPF·SOCSO·SST·법인세 실무",
+          "short": "말레이시아",
+          "org": "Ministry of Human Resources · KWSP(EPF) · PERKESO · LHDN · MySST",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex5",
+          "name": "태국 외국인사업법·노동보호법·세제 / 베트남 투자법·노동법·세제 실무",
+          "short": "태국·베트남",
+          "org": "태국 상무부(DBD)·투자위원회(BOI)·노동부 / 베트남 기획투자부·세무총국",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex6",
+          "name": "아시아 5개국 크로스보더 급여·원천세·퇴직·연차 계산 실무",
+          "short": "크로스보더",
+          "org": "OECD·UN 모델협약 · 각국 세무·노동 당국",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "싱가포르 고용법·CPF·취업허가·세제 실무 (Employment Act·CPF Act·CIT·GST)",
+        "홍콩 고용조례·강제성퇴직금·이윤세·회사법 실무 (EO Cap.57·MPF Cap.485·IRO)",
+        "대만 노동기준법·노동보험·건강보험·영리사업소득세·외국인투자 실무",
+        "말레이시아 고용법 1955·EPF·SOCSO·SST·법인세 실무",
+        "태국 외국인사업법·노동보호법·세제 / 베트남 투자법·노동법·세제 실무",
+        "아시아 5개국 크로스보더 급여·원천세·퇴직·연차 계산 실무"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:싱가포르 고용법·CPF·취업허가(EP·SP·WP)·법인세·GST 실무",
+          "exam": "ex1",
+          "name": "싱가포르 고용법·CPF·취업허가(EP·SP·WP)·법인세·GST 실무",
+          "short": "싱가포르",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex2:홍콩 고용조례(EO)·MPF·양층 이윤세·회사법 실무",
+          "exam": "ex2",
+          "name": "홍콩 고용조례(EO)·MPF·양층 이윤세·회사법 실무",
+          "short": "홍콩",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "ex3:대만 노동기준법(LSA)·건강보험·영리사업소득세·외국인투자 실무",
+          "exam": "ex3",
+          "name": "대만 노동기준법(LSA)·건강보험·영리사업소득세·외국인투자 실무",
+          "short": "대만",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ex4:말레이시아 고용법·EPF·SOCSO·SST·법인세 실무",
+          "exam": "ex4",
+          "name": "말레이시아 고용법·EPF·SOCSO·SST·법인세 실무",
+          "short": "말레이시아",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "ex5:태국·베트남 외국인투자·노동허가·원천징수·조세조약 실무",
+          "exam": "ex5",
+          "name": "태국·베트남 외국인투자·노동허가·원천징수·조세조약 실무",
+          "short": "태국·베트남",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex6:아시아 크로스보더 급여·원천세·퇴직금·연차 계산과 사례 판정",
+          "exam": "ex6",
+          "name": "아시아 크로스보더 급여·원천세·퇴직금·연차 계산과 사례 판정",
+          "short": "크로스보더",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 5,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 522,
+        "4": 522
+      },
+      "file": "packs/asia-tw-hk-sg-labor-tax-2026_pack.json.gz",
+      "bytes": 186284,
+      "sha256": "b591ab38ecf3281d2e719974699d5220b5274c8339d739a6e56db203523decaf",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T23:18:09+09:00",
+      "source": {
+        "folder": "local:downloads/incoming34_passD",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-tw-hk-sg-labor-tax-2026-pack.json",
+        "sha256": "b591ab38ecf3281d2e719974699d5220b5274c8339d739a6e56db203523decaf",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3034662,
+      "sha256Gz": "2c11e646103abcb478dad8b4901bfab0739587d04142f17d15d7ff64f27ac308"
+    },
+    {
+      "appSlug": "asia-india-asean-ca-tax-law-2026",
+      "appId": "asia-india-asean-ca-tax-law-2026",
+      "packageId": "kr.workinvision.asia-india-asean-ca-tax-law-2026",
+      "title": "ExamPass Asia · 인도 ICAI CA·싱가포르·아세안 세무·외투법·GST 마스터",
+      "subtitle": "인도 ICAI CA·Ind AS·기업법·SEBI 공시 · 인도 소득세·TDS·MAT·GST·관세 · 싱가포르 ISCA·법인세 17%·GST 9%·MAS 규제 · 베트남 투자법·CIT·VAT·FCT·노동법 · 인도네시아·말레이시아 PPh·PPN·SST·OSS·할랄 · 아세안+인도 조세조약·PE·RCEP 원산지 6과목 2,100문항 · 4지선다 · 한국어 해설",
+      "tagline": "Ind AS 115 5단계와 Ind AS 116 리스부채, GST ITC 상계 순서와 180일 규칙, 인도 22%·15%·MAT 15%, 싱가포르 부분면세와 9% GST, 베트남 FCT 총액환산, 인도네시아 11/12 과세표준과 PPh 23, 말레이시아 15%·17% 구간, RCEP RVC 40%와 누적 기준까지 2,100제로 계산·개념·사례를 훈련하는 아시아 세무·외투법 팩",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "ICAI Chartered Accountancy (Foundation·Intermediate·Final)",
+          "short": "ICAI CA",
+          "org": "Institute of Chartered Accountants of India(ICAI) · NFRA · SEBI",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "인도 소득세·GST·관세 실무 (Income-tax Act·CGST Act·Customs Act)",
+          "short": "인도 세무",
+          "org": "Central Board of Direct Taxes(CBDT) · GST Council · CBIC",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "ISCA CA (Singapore) · SFRS(I) · IRAS 세무 · MAS 규제",
+          "short": "ISCA·GST",
+          "org": "Institute of Singapore Chartered Accountants(ISCA) · IRAS · MAS",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "베트남 투자·세무·노동 실무 (Investment Law·CIT·VAT·FCT·Labor Code)",
+          "short": "베트남",
+          "org": "Ministry of Planning and Investment(MPI) · General Department of Taxation",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex5",
+          "name": "인도네시아·말레이시아 투자허가·세무·할랄·통관 실무",
+          "short": "인니·말련",
+          "org": "BKPM · DJP · LHDN · MySST · BPJPH · JAKIM",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex6",
+          "name": "조세조약(OECD·UN 모델)·고정사업장·RCEP/ATIGA 원산지 실무",
+          "short": "조약·RCEP",
+          "org": "OECD·UN 모델협약 · RCEP Secretariat · ASEAN(ATIGA)",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "ICAI Chartered Accountancy (Foundation·Intermediate·Final)",
+        "인도 소득세·GST·관세 실무 (Income-tax Act·CGST Act·Customs Act)",
+        "ISCA CA (Singapore) · SFRS(I) · IRAS 세무 · MAS 규제",
+        "베트남 투자·세무·노동 실무 (Investment Law·CIT·VAT·FCT·Labor Code)",
+        "인도네시아·말레이시아 투자허가·세무·할랄·통관 실무",
+        "조세조약(OECD·UN 모델)·고정사업장·RCEP/ATIGA 원산지 실무"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:인도 ICAI CA · Ind AS·기업법·SEBI 공시",
+          "exam": "ex1",
+          "name": "인도 ICAI CA · Ind AS·기업법·SEBI 공시",
+          "short": "ICAI CA",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex2:인도 세무 실무 · 소득세(TDS·MAT)·GST·관세",
+          "exam": "ex2",
+          "name": "인도 세무 실무 · 소득세(TDS·MAT)·GST·관세",
+          "short": "인도 세무",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "ex3:싱가포르 ISCA CA · 법인세 17%·GST·MAS 규제",
+          "exam": "ex3",
+          "name": "싱가포르 ISCA CA · 법인세 17%·GST·MAS 규제",
+          "short": "ISCA·GST",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ex4:베트남 세무·투자법 · CIT·VAT·FCT·노동법",
+          "exam": "ex4",
+          "name": "베트남 세무·투자법 · CIT·VAT·FCT·노동법",
+          "short": "베트남",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "ex5:인도네시아·말레이시아 · PPh·PPN·SST·OSS·할랄",
+          "exam": "ex5",
+          "name": "인도네시아·말레이시아 · PPh·PPN·SST·OSS·할랄",
+          "short": "인니·말련",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex6:아세안+인도 조세조약·PE·RCEP 원산지",
+          "exam": "ex6",
+          "name": "아세안+인도 조세조약·PE·RCEP 원산지",
+          "short": "조약·RCEP",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 5,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 522,
+        "4": 522
+      },
+      "file": "packs/asia-india-asean-ca-tax-law-2026_pack.json.gz",
+      "bytes": 196785,
+      "sha256": "6d0d872fa5f2a8ff23277bc7768bb3d5e846cedbf0f7ac696eb1204c49116fe0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:39:29+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage6",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-india-asean-ca-tax-law-2026-pack.json",
+        "sha256": "6d0d872fa5f2a8ff23277bc7768bb3d5e846cedbf0f7ac696eb1204c49116fe0",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3228158,
+      "sha256Gz": "e489efd05159bf63e1f93f1248bc587c1448fc8f07ddb87ea9a58b151e890369"
     },
     {
       "appSlug": "in-jee-neet-2026",
@@ -225,7 +537,7 @@
         "4": 525
       },
       "file": "packs/in-jee-neet-2026_pack.json.gz",
-      "bytes": 107574,
+      "bytes": 103338,
       "sha256": "4901554232cb43a9ed6067bed1b2dbeda977c95c4c141aabec3a7a7a171b733f",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:44+09:00",
@@ -242,7 +554,789 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1093377,
-      "sha256Gz": "247ba29877c17cf4d1b46bac38284a4f1cfb7255e1c6576fa23c135ef4a1c8e7"
+      "sha256Gz": "9436b8d15860fe0ecb0140b244adeb887e68ee2f9dbd4fa88518f365f2442108"
+    },
+    {
+      "appSlug": "asia-jp-medical-pharma-nurse-2026",
+      "appId": "asia-jp-medical-pharma-nurse-2026",
+      "packageId": "kr.workinvision.asia-jp-medical-pharma-nurse-2026",
+      "title": "ExamPass Asia · 일본 의사·약제사·간호사 국가시험 마스터",
+      "subtitle": "의사국가시험 기초의학·임상의학 · 약제사국가시험 약물동태·약리·제제·병태약물치료·의약품안전·법규 · 간호사국가시험 필수·성인·모성·소아간호 · 공중위생·사회보장·의료관계법규 2,160문항 · 4지선다",
+      "tagline": "일본 3대 보건의료 국가시험(医師·薬剤師·看護師)의 공식 출제범위를 해부·생리·병리, 내과·외과·응급, 약물동태 계산과 투여량·수액 점적, 감도·특이도·NPV, 개호보험·의료법규까지 2,160제로 훈련하는 통합 대비 팩",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "md",
+          "name": "医師国家試験(일본 의사국가시험)",
+          "short": "医師",
+          "org": "厚生労働省(후생노동성) 의사시험위원회",
+          "subjectCount": 3,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ph",
+          "name": "薬剤師国家試験(일본 약제사국가시험)",
+          "short": "薬剤師",
+          "org": "厚生労働省(후생노동성) 약제사시험위원회",
+          "subjectCount": 2,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "rn",
+          "name": "看護師国家試験(일본 간호사국가시험)",
+          "short": "看護師",
+          "org": "厚生労働省(후생노동성) 간호사시험위원회",
+          "subjectCount": 1,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "医師国家試験(일본 의사국가시험)",
+        "薬剤師国家試験(일본 약제사국가시험)",
+        "看護師国家試験(일본 간호사국가시험)"
+      ],
+      "subjects": [
+        {
+          "key": "md:일본 의사국가시험 · 기초의학·해부·생리·병리",
+          "exam": "md",
+          "name": "일본 의사국가시험 · 기초의학·해부·생리·병리",
+          "short": "医師 기초의학",
+          "no": 1,
+          "q": 362
+        },
+        {
+          "key": "md:일본 의사국가시험 · 임상의학·내과·외과·응급",
+          "exam": "md",
+          "name": "일본 의사국가시험 · 임상의학·내과·외과·응급",
+          "short": "医師 임상의학",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ph:일본 약제사국가시험 · 약물동태학(PK)·약리·제제",
+          "exam": "ph",
+          "name": "일본 약제사국가시험 · 약물동태학(PK)·약리·제제",
+          "short": "薬剤師 물리·약리",
+          "no": 3,
+          "q": 361
+        },
+        {
+          "key": "ph:일본 약제사국가시험 · 병태약물치료·의약품안전·법규",
+          "exam": "ph",
+          "name": "일본 약제사국가시험 · 병태약물치료·의약품안전·법규",
+          "short": "薬剤師 병태·법규",
+          "no": 4,
+          "q": 358
+        },
+        {
+          "key": "rn:일본 간호사국가시험 · 필수문제·성인·모성·소아간호",
+          "exam": "rn",
+          "name": "일본 간호사국가시험 · 필수문제·성인·모성·소아간호",
+          "short": "看護師 간호",
+          "no": 5,
+          "q": 358
+        },
+        {
+          "key": "md:공중위생·사회보장·의료관계법규(일본)",
+          "exam": "md",
+          "name": "공중위생·사회보장·의료관계법규(일본)",
+          "short": "공중위생·법규",
+          "no": 6,
+          "q": 361
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 18,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/asia-jp-medical-pharma-nurse-2026_pack.json.gz",
+      "bytes": 178682,
+      "sha256": "82c5352b82013ba5ec12426c682a3cf3b11cd7b59ca358912bb4bb876556f06d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:26:35+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-jp-medical-pharma-nurse-2026-pack.json",
+        "sha256": "82c5352b82013ba5ec12426c682a3cf3b11cd7b59ca358912bb4bb876556f06d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2357717,
+      "sha256Gz": "e6f3380df8722785b9cfb776a8f3a8133f48033658d5dec800845e0b8fba8b7e"
+    },
+    {
+      "appSlug": "asia-jp-it-sec-nw-2026",
+      "appId": "asia-jp-it-sec-nw-2026",
+      "packageId": "kr.workinvision.asia-jp-it-sec-nw-2026",
+      "title": "ExamPass Asia · 일본 정보처리기술자 심화 마스터 (AP·SC·NW·DB)",
+      "subtitle": "응용정보기술자(AP) 테크놀로지·매니지먼트 · 정보처리안전확보지원사(SC) 보안 · 네트워크(NW) · 데이터베이스(DB) · PM·SA 실무 2,191문항 · 4지선다",
+      "tagline": "IPA 실러버스(Ver.7.2·4.1·2.1)의 고도 구분을 서브네팅·가용성·RAID·캐시·EVM·정규화·실행계획 계산까지 2,191제로 훈련하는 일본 IT 국가시험 대비 팩",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "ap",
+          "name": "応用情報技術者試験(AP) · 응용정보기술자",
+          "short": "AP",
+          "org": "情報処理推進機構(IPA) 독립행정법인",
+          "subjectCount": 2,
+          "minutes": 300,
+          "pass": {
+            "score": 60,
+            "perSubject": 60
+          }
+        },
+        {
+          "key": "sc",
+          "name": "情報処理安全確保支援士試験(SC) · 등록 보안 전문가",
+          "short": "SC",
+          "org": "情報処理推進機構(IPA) · 정보처리안전확보지원사(등록제)",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": 60,
+            "perSubject": 60
+          }
+        },
+        {
+          "key": "nw",
+          "name": "ネットワークスペシャリスト試験(NW) · 네트워크 전문가",
+          "short": "NW",
+          "org": "情報処理推進機構(IPA) 고도시험",
+          "subjectCount": 1,
+          "minutes": 300,
+          "pass": {
+            "score": 60,
+            "perSubject": 60
+          }
+        },
+        {
+          "key": "db",
+          "name": "データベーススペシャリスト試験(DB) · 데이터베이스 전문가",
+          "short": "DB",
+          "org": "情報処理推進機構(IPA) 고도시험",
+          "subjectCount": 1,
+          "minutes": 300,
+          "pass": {
+            "score": 60,
+            "perSubject": 60
+          }
+        },
+        {
+          "key": "pmsa",
+          "name": "システムアーキテクト試験(SA)·プロジェクトマネージャ試験(PM) 실무",
+          "short": "PM·SA",
+          "org": "情報処理推進機構(IPA) 고도시험",
+          "subjectCount": 1,
+          "minutes": 300,
+          "pass": {
+            "score": 60,
+            "perSubject": 60
+          }
+        }
+      ],
+      "examNames": [
+        "応用情報技術者試験(AP) · 응용정보기술자",
+        "情報処理安全確保支援士試験(SC) · 등록 보안 전문가",
+        "ネットワークスペシャリスト試験(NW) · 네트워크 전문가",
+        "データベーススペシャリスト試験(DB) · 데이터베이스 전문가",
+        "システムアーキテクト試験(SA)·プロジェクトマネージャ試験(PM) 실무"
+      ],
+      "subjects": [
+        {
+          "key": "ap:応用情報技術者(AP) · 테크놀로지 심화",
+          "exam": "ap",
+          "name": "応用情報技術者(AP) · 테크놀로지 심화",
+          "short": "AP 테크놀로지",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ap:応用情報技術者(AP) · 매니지먼트·스트래티지",
+          "exam": "ap",
+          "name": "応用情報技術者(AP) · 매니지먼트·스트래티지",
+          "short": "AP 매니지먼트",
+          "no": 2,
+          "q": 361
+        },
+        {
+          "key": "sc:情報処理安全確保支援士(SC) · 정보보안·암호·취약점",
+          "exam": "sc",
+          "name": "情報処理安全確保支援士(SC) · 정보보안·암호·취약점",
+          "short": "SC 보안",
+          "no": 3,
+          "q": 355
+        },
+        {
+          "key": "nw:ネットワークスペシャリスト(NW) · TCP/IP·라우팅·보안프로토콜",
+          "exam": "nw",
+          "name": "ネットワークスペシャリスト(NW) · TCP/IP·라우팅·보안프로토콜",
+          "short": "NW 네트워크",
+          "no": 4,
+          "q": 411
+        },
+        {
+          "key": "db:データベーススペシャリスト(DB) · 정규화·트랜잭션·SQL튜닝",
+          "exam": "db",
+          "name": "データベーススペシャリスト(DB) · 정규화·트랜잭션·SQL튜닝",
+          "short": "DB 데이터베이스",
+          "no": 5,
+          "q": 352
+        },
+        {
+          "key": "pmsa:프로젝트 매니저(PM)·시스템 아키텍트(SA) 실무",
+          "exam": "pmsa",
+          "name": "프로젝트 매니저(PM)·시스템 아키텍트(SA) 실무",
+          "short": "PM·SA 실무",
+          "no": 6,
+          "q": 362
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2191,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 548,
+        "2": 548,
+        "3": 548,
+        "4": 547
+      },
+      "file": "packs/asia-jp-it-sec-nw-2026_pack.json.gz",
+      "bytes": 186198,
+      "sha256": "3e4948fa23ad3b202167486a3d341e276129afef844b519c53e127e690d026ab",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:47:51+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-jp-it-sec-nw-2026-pack.json",
+        "sha256": "3e4948fa23ad3b202167486a3d341e276129afef844b519c53e127e690d026ab",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2466775,
+      "sha256Gz": "e1b3efbf8eccfe389ab9642329d24dec1ebc6041d212877a3c11d6ea406d0ed5"
+    },
+    {
+      "appSlug": "asia-cn-hk-sg-finance-cpa-2026",
+      "appId": "asia-cn-hk-sg-finance-cpa-2026",
+      "packageId": "kr.workinvision.asia-cn-hk-sg-finance-cpa-2026",
+      "title": "ExamPass Asia · 중국·홍콩·싱가포르 금융·회계·증권 마스터 (CICPA·HKSI·CMFAS·SAC)",
+      "subtitle": "중국 공인회계사(CICPA)·기업회계준칙(CAS)·감사 · 중국 증치세·기업소득세·경제법 · 증권업종사자(SAC)·기금종사자(AMAC) 규제 · 홍콩 HKSI LE Paper 1·7·8과 SFC 규제 · 싱가포르 CMFAS(RES 1A·RES 5·CM-EIP)와 MAS 규제 · 역외위안화(CNH)·크로스보더 자산관리 2,160문항 · 4지선다",
+      "tagline": "CICPA 60점 합격선과 5년 유효, CAS 14호 5단계 수익인식, 리스부채 현재가치, 기대신용손실, 증치세 13·9·6%와 2026년 시행 增值税法, 기업소득세 25%·5%·15%, HKSI LE 70% 합격선과 SFC 13개 규제활동, CMFAS 개편(RES 1A·RES 5·CM-EIP)과 MAS 7개 규제활동, CNH와 Bond Connect·Swap Connect까지 계산·개념·사례 2,160제",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "cn-cpa",
+          "name": "중국 공인회계사(CICPA) 시험",
+          "short": "CICPA",
+          "org": "中国注册会计师协会(CICPA) · 财政部注册会计师考试委员会",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "cn-tax",
+          "name": "중국 세법·경제법 (CICPA 税法·经济法 / 税务师)",
+          "short": "중국세법",
+          "org": "国家税务总局(STA) · 财政部 · 全国人大常委会",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "cn-sec",
+          "name": "중국 증권업종사자(SAC)·기금종사자(AMAC) 자격시험",
+          "short": "SAC·AMAC",
+          "org": "中国证券业协会(SAC) · 中国证券投资基金业协会(AMAC) · 中国证监会",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "hk-hksi",
+          "name": "홍콩 증권선물 자격시험(HKSI LE Paper 1·7·8) 및 SFC 규제",
+          "short": "HKSI",
+          "org": "Hong Kong Securities and Investment Institute(HKSI) · Securities and Futures Commission(SFC)",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "sg-cmfas",
+          "name": "싱가포르 자본시장·재무자문 자격시험(CMFAS M1A·M5·M6) 및 MAS 규제",
+          "short": "CMFAS",
+          "org": "Institute of Banking and Finance Singapore(IBF) · Monetary Authority of Singapore(MAS)",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "cnh-offshore",
+          "name": "동아시아 역외금융·역외위안화(CNH)·크로스보더 자산관리",
+          "short": "CNH",
+          "org": "Hong Kong Monetary Authority(HKMA) · 中国人民银行(PBOC) · 国家外汇管理局(SAFE) · SFC",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "중국 공인회계사(CICPA) 시험",
+        "중국 세법·경제법 (CICPA 税法·经济法 / 税务师)",
+        "중국 증권업종사자(SAC)·기금종사자(AMAC) 자격시험",
+        "홍콩 증권선물 자격시험(HKSI LE Paper 1·7·8) 및 SFC 규제",
+        "싱가포르 자본시장·재무자문 자격시험(CMFAS M1A·M5·M6) 및 MAS 규제",
+        "동아시아 역외금융·역외위안화(CNH)·크로스보더 자산관리"
+      ],
+      "subjects": [
+        {
+          "key": "cn-cpa:중국 공인회계사(CICPA) · 중국 기업회계준칙(CAS)·감사",
+          "exam": "cn-cpa",
+          "name": "중국 공인회계사(CICPA) · 중국 기업회계준칙(CAS)·감사",
+          "short": "CICPA",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "cn-tax:중국 세법(증치세·기업소득세)·경제법",
+          "exam": "cn-tax",
+          "name": "중국 세법(증치세·기업소득세)·경제법",
+          "short": "중국세법",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "cn-sec:중국 증권업종사자(SAC)·기금종사자(AMAC) 규제",
+          "exam": "cn-sec",
+          "name": "중국 증권업종사자(SAC)·기금종사자(AMAC) 규제",
+          "short": "SAC·AMAC",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "hk-hksi:홍콩 증권선물(HKSI LE Paper 1·7·8) · SFC 규제·자본시장",
+          "exam": "hk-hksi",
+          "name": "홍콩 증권선물(HKSI LE Paper 1·7·8) · SFC 규제·자본시장",
+          "short": "HKSI",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "sg-cmfas:싱가포르 자본시장(CMFAS M1A·M5·M6 → RES 1A·RES 5·CM-EIP) · MAS 규제·파생상품",
+          "exam": "sg-cmfas",
+          "name": "싱가포르 자본시장(CMFAS M1A·M5·M6 → RES 1A·RES 5·CM-EIP) · MAS 규제·파생상품",
+          "short": "CMFAS",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "cnh-offshore:동아시아 역외금융·위안화(CNH)·크로스보더 자산관리",
+          "exam": "cnh-offshore",
+          "name": "동아시아 역외금융·위안화(CNH)·크로스보더 자산관리",
+          "short": "CNH",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 18,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/asia-cn-hk-sg-finance-cpa-2026_pack.json.gz",
+      "bytes": 201204,
+      "sha256": "1c49e977c55939f9ebffd77aa9415012ff67a7d61795b0867583c16178b16e28",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:07:09+09:00",
+      "source": {
+        "folder": "local:downloads/incoming30_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-cn-hk-sg-finance-cpa-2026-pack.json",
+        "sha256": "1c49e977c55939f9ebffd77aa9415012ff67a7d61795b0867583c16178b16e28",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3029408,
+      "sha256Gz": "e8a90d282992e9bfe6185c7278b2b8726feea532b61321ea3027d3141d8a8f0b"
+    },
+    {
+      "appSlug": "asia-rcep-customs-trade-2026",
+      "appId": "asia-rcep-customs-trade-2026",
+      "packageId": "kr.workinvision.asia-rcep-customs-trade-2026",
+      "title": "ExamPass Asia · 한·중·일 RCEP·통관사·중국 해관·수출입 무역실무 마스터",
+      "subtitle": "일본 통관사(関税法·関税定率法·NACCS) · 중국 해관·보관원(加工贸易·出口退税) · RCEP 원산지(CTC/RVC·누적·증명) · HS 품목분류(한10·중10·일9자리)와 WTO 과세가격 · 아시아 해상항공 물류·Incoterms 2020·UCP 600 · 대만·홍콩·싱가포르·베트남 아세안 통관·검역·인증 6과목 2,100문항",
+      "tagline": "RVC 40% 직접법·공제법, CIF 과세가격과 로열티 가산, 중국 완세가격·증치세 13%·소비세, 지보금 0.5‰, 일본 관세·소비세 10%, 신용장 네고·충전중량·CBM·체선료까지 2,100제로 계산·개념·사례를 훈련하는 아시아 통관·무역실무 팩",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "일본 통관사(通関士) · 일본 관세법·관세정률법·수출입 신고실무(NACCS)",
+          "short": "일본 통관사",
+          "org": "財務省·세관(일본)",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "중국 해관(GACC)·보관원(报关员) · 중국 해관법·수출입 세칙·가공무역·수출관제",
+          "short": "중국 해관",
+          "org": "해관총서(중국)",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "RCEP·한중·한아세안·한일 FTA · 원산지 결정기준(CTC/RVC)·원산지증명서",
+          "short": "RCEP·FTA",
+          "org": "산업통상부·관세청·FTA 포털",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "HS 품목분류(한·중·일 10/8/9자리)·과세가격(WTO 평가협정)·로열티 가산",
+          "short": "HS·과세가격",
+          "org": "관세청·WCO·WTO",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex5",
+          "name": "아시아 해상/항공 물류·Incoterms 2020·신용장(UCP 600)·무역결제",
+          "short": "물류·결제",
+          "org": "ICC·IATA·관세청",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex6",
+          "name": "대만·홍콩·싱가포르·베트남 아세안 주요국 통관·검역(SPS)·인증(CCC/PSE/KC)",
+          "short": "아세안 통관",
+          "org": "재정부 관무서(대만)·싱가포르 세관 등",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "일본 통관사(通関士) · 일본 관세법·관세정률법·수출입 신고실무(NACCS)",
+        "중국 해관(GACC)·보관원(报关员) · 중국 해관법·수출입 세칙·가공무역·수출관제",
+        "RCEP·한중·한아세안·한일 FTA · 원산지 결정기준(CTC/RVC)·원산지증명서",
+        "HS 품목분류(한·중·일 10/8/9자리)·과세가격(WTO 평가협정)·로열티 가산",
+        "아시아 해상/항공 물류·Incoterms 2020·신용장(UCP 600)·무역결제",
+        "대만·홍콩·싱가포르·베트남 아세안 주요국 통관·검역(SPS)·인증(CCC/PSE/KC)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:일본 통관사(通関士) · 일본 관세법·관세정률법·수출입 신고실무(NACCS)",
+          "exam": "ex1",
+          "name": "일본 통관사(通関士) · 일본 관세법·관세정률법·수출입 신고실무(NACCS)",
+          "short": "일본 통관사",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex2:중국 해관(GACC)·보관원(报关员) · 중국 해관법·수출입 세칙·가공무역·수출관제",
+          "exam": "ex2",
+          "name": "중국 해관(GACC)·보관원(报关员) · 중국 해관법·수출입 세칙·가공무역·수출관제",
+          "short": "중국 해관",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "ex3:RCEP·한중·한아세안·한일 FTA · 원산지 결정기준(CTC/RVC)·원산지증명서",
+          "exam": "ex3",
+          "name": "RCEP·한중·한아세안·한일 FTA · 원산지 결정기준(CTC/RVC)·원산지증명서",
+          "short": "RCEP·FTA",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ex4:HS 품목분류(한·중·일 10/8/9자리)·과세가격(WTO 평가협정)·로열티 가산",
+          "exam": "ex4",
+          "name": "HS 품목분류(한·중·일 10/8/9자리)·과세가격(WTO 평가협정)·로열티 가산",
+          "short": "HS·과세가격",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "ex5:아시아 해상/항공 물류·Incoterms 2020·신용장(UCP 600)·무역결제",
+          "exam": "ex5",
+          "name": "아시아 해상/항공 물류·Incoterms 2020·신용장(UCP 600)·무역결제",
+          "short": "물류·결제",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex6:대만·홍콩·싱가포르·베트남 아세안 주요국 통관·검역(SPS)·인증(CCC/PSE/KC)",
+          "exam": "ex6",
+          "name": "대만·홍콩·싱가포르·베트남 아세안 주요국 통관·검역(SPS)·인증(CCC/PSE/KC)",
+          "short": "아세안 통관",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 5,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/asia-rcep-customs-trade-2026_pack.json.gz",
+      "bytes": 188347,
+      "sha256": "0fc600489d85eafe33763736070604ddfb90cc2117f00d166903bed61f70ea65",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:00:45+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-rcep-customs-trade-2026-pack.json",
+        "sha256": "0fc600489d85eafe33763736070604ddfb90cc2117f00d166903bed61f70ea65",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3198032,
+      "sha256Gz": "58d25852fcf5f696e29a979789d59e542ad82c21d6af5bb929ccab0179dfa74f"
+    },
+    {
+      "appSlug": "asia-kr-jp-cn-ip-patent-2026",
+      "appId": "asia-kr-jp-cn-ip-patent-2026",
+      "packageId": "kr.workinvision.asia-kr-jp-cn-ip-patent-2026",
+      "title": "ExamPass Asia · 한·중·일 지식재산권·특허·상표·PCT 국제출원 마스터",
+      "subtitle": "일본 변리사(특허법·실용신안법·의장법·상표법·부정경쟁방지법) · 중국 전리대리사(전리법·상표법·심사지남) · PCT 국제출원 · 파리조약·마드리드·헤이그 · 영업비밀·FRAND 라이선싱 2,142문항 · 4지선다",
+      "tagline": "파리 우선권 12·6개월, PCT 30개월 국내단계, 특허 존속기간 20년·연장 5년, 의장 25년, 마드리드 5년 종속기간, FRAND 교섭까지 기한과 요건을 2,142제로 훈련하는 한·중·일 IP 실무 대비 팩",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "jpben1",
+          "name": "일본 변리사(弁理士) 시험 · 특허법·실용신안법",
+          "short": "JP 변리사 1",
+          "org": "일본 특허청(JPO) · 변리사시험(단답식·논문식·구술식)",
+          "subjectCount": 1,
+          "minutes": 210,
+          "pass": {
+            "score": 65,
+            "perSubject": 40
+          }
+        },
+        {
+          "key": "jpben2",
+          "name": "일본 변리사(弁理士) 시험 · 의장법·상표법·부정경쟁방지법",
+          "short": "JP 변리사 2",
+          "org": "일본 특허청(JPO) · 변리사시험(단답식·논문식·구술식)",
+          "subjectCount": 1,
+          "minutes": 210,
+          "pass": {
+            "score": 65,
+            "perSubject": 40
+          }
+        },
+        {
+          "key": "cnagent",
+          "name": "중국 전리대리사(专利代理师) · 전리법·상표법·심사지남",
+          "short": "CN 전리대리사",
+          "org": "중국 국가지식산권국(CNIPA) · 专利代理师资格考试",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 60,
+            "perSubject": 60
+          }
+        },
+        {
+          "key": "pct",
+          "name": "PCT 특허협력조약 · 국제출원·국제조사·국내단계 실무",
+          "short": "PCT",
+          "org": "WIPO 국제사무국 · PCT 조약 및 규칙",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "paris",
+          "name": "파리조약·마드리드 상표·헤이그 디자인 국제등록",
+          "short": "Paris·Madrid·Hague",
+          "org": "WIPO · 파리조약(1883) · 마드리드 협정·의정서 · 헤이그 협정",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ippractice",
+          "name": "한·중·일 영업비밀·표준특허(FRAND)·IP 라이선싱 실무",
+          "short": "IP 실무",
+          "org": "한국·중국·일본 부정경쟁방지법 · 표준화기구 IPR 정책",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "일본 변리사(弁理士) 시험 · 특허법·실용신안법",
+        "일본 변리사(弁理士) 시험 · 의장법·상표법·부정경쟁방지법",
+        "중국 전리대리사(专利代理师) · 전리법·상표법·심사지남",
+        "PCT 특허협력조약 · 국제출원·국제조사·국내단계 실무",
+        "파리조약·마드리드 상표·헤이그 디자인 국제등록",
+        "한·중·일 영업비밀·표준특허(FRAND)·IP 라이선싱 실무"
+      ],
+      "subjects": [
+        {
+          "key": "jpben1:일본 변리사(弁理士) · 특허법·실용신안법·심사기준",
+          "exam": "jpben1",
+          "name": "일본 변리사(弁理士) · 특허법·실용신안법·심사기준",
+          "short": "일본 특허법",
+          "no": 1,
+          "q": 368
+        },
+        {
+          "key": "jpben2:일본 변리사(弁理士) · 의장법·상표법·부정경쟁방지법",
+          "exam": "jpben2",
+          "name": "일본 변리사(弁理士) · 의장법·상표법·부정경쟁방지법",
+          "short": "일본 의장·상표",
+          "no": 2,
+          "q": 355
+        },
+        {
+          "key": "cnagent:중국 전리대리사(专利代理师) · 전리법·상표법·심사지남",
+          "exam": "cnagent",
+          "name": "중국 전리대리사(专利代理师) · 전리법·상표법·심사지남",
+          "short": "중국 전리법",
+          "no": 3,
+          "q": 358
+        },
+        {
+          "key": "pct:PCT 특허협력조약 · 국제조사·국내단계 진입 실무",
+          "exam": "pct",
+          "name": "PCT 특허협력조약 · 국제조사·국내단계 진입 실무",
+          "short": "PCT 실무",
+          "no": 4,
+          "q": 363
+        },
+        {
+          "key": "paris:마드리드 상표·헤이그 디자인·파리조약 우선권",
+          "exam": "paris",
+          "name": "마드리드 상표·헤이그 디자인·파리조약 우선권",
+          "short": "파리·마드리드·헤이그",
+          "no": 5,
+          "q": 353
+        },
+        {
+          "key": "ippractice:한·중·일 영업비밀·표준특허(FRAND)·IP 라이선싱 실무",
+          "exam": "ippractice",
+          "name": "한·중·일 영업비밀·표준특허(FRAND)·IP 라이선싱 실무",
+          "short": "IP 실무",
+          "no": 6,
+          "q": 345
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2142,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 536,
+        "2": 536,
+        "3": 535,
+        "4": 535
+      },
+      "file": "packs/asia-kr-jp-cn-ip-patent-2026_pack.json.gz",
+      "bytes": 172644,
+      "sha256": "1d408744402d4f4cb800633087eea723efa24e0d8446f99064e08807f6b8aa38",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:47:49+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-kr-jp-cn-ip-patent-2026-pack.json",
+        "sha256": "1d408744402d4f4cb800633087eea723efa24e0d8446f99064e08807f6b8aa38",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2590891,
+      "sha256Gz": "509c43b18bf0bc2e7b5e2294c4e183e059349943afd098b6520a5835374ceb0c"
     },
     {
       "appSlug": "bdhscpass",
@@ -379,7 +1473,7 @@
         "4": 825
       },
       "file": "packs/bdhscpass_pack.json.gz",
-      "bytes": 449771,
+      "bytes": 421791,
       "sha256": "0d025b3dfe269a2366515e21a4c99631a110f7c139b9202d3ebc19d2a7a7e014",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:44:55+09:00",
@@ -396,7 +1490,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5210277,
-      "sha256Gz": "68bdf6d20d6c2683aacc8e1b419fedf76a33e47bca2dc14e60859aedc6e4b213"
+      "sha256Gz": "056da76804e44b188202e72da370955bef0672438ee8e4ada0a736ddb97e6098"
     },
     {
       "appSlug": "mdcatpass",
@@ -477,7 +1571,7 @@
         "4": 750
       },
       "file": "packs/mdcatpass_pack.json.gz",
-      "bytes": 225334,
+      "bytes": 216389,
       "sha256": "0557bddb7b5c093540307cc6a4bb788ff9cc57da5f7fadec23acfa99f438a071",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:16+09:00",
@@ -494,7 +1588,172 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3307088,
-      "sha256Gz": "f10f418137a421e60efabc5c65e86631ce298bfa24c2f1cde55c8476f96d97b4"
+      "sha256Gz": "802e698baefefcd938d250b1490550087bbd778afdcc74a9065786f7df167508"
+    },
+    {
+      "appSlug": "nismvapass",
+      "appId": "nismvapass",
+      "packageId": "kr.workinvision.nismvapass",
+      "title": "NISM V-A 마스터 — 인도 뮤추얼펀드 판매인 자격 12단원",
+      "subtitle": "Concept and Role of a Mutual Fund · Fund Structure and Constituents · Legal and Regulatory Environment · Offer Document · Fund Distribution and Channel Management Practices · Accounting, Valuation and Taxation · Investor Service · Return, Risk and Performance of Funds · Mutual Fund Scheme Selection · Selecting the Right Investment Products for Investors · Helping Investors with Financial Planning · Recommending Model Portfolios and Financial Plans — 12단원 · 4지선다 3,300문항",
+      "tagline": "NISM-Series-V-A — 100문항·2시간·50점 합격·감점 없음, 공식 12단원 가중치 그대로 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "nism-va",
+          "name": "NISM-Series-V-A: Mutual Fund Distributors Certification Examination — 인도 SEBI 의무 뮤추얼펀드 판매인 자격",
+          "short": "NISM V-A",
+          "org": "NISM (National Institute of Securities Markets) — SEBI 지정 인증기관",
+          "subjectCount": 12,
+          "minutes": 120,
+          "pass": {
+            "percent": 50,
+            "max": 100,
+            "items": "100문항·1점",
+            "negative": 0
+          }
+        }
+      ],
+      "examNames": [
+        "NISM-Series-V-A: Mutual Fund Distributors Certification Examination — 인도 SEBI 의무 뮤추얼펀드 판매인 자격"
+      ],
+      "subjects": [
+        {
+          "key": "nism-va:Concept and Role of a Mutual Fund",
+          "exam": "nism-va",
+          "name": "Concept and Role of a Mutual Fund",
+          "short": "뮤추얼펀드 개념",
+          "no": 1,
+          "q": 198
+        },
+        {
+          "key": "nism-va:Fund Structure and Constituents",
+          "exam": "nism-va",
+          "name": "Fund Structure and Constituents",
+          "short": "펀드 구조·구성원",
+          "no": 2,
+          "q": 132
+        },
+        {
+          "key": "nism-va:Legal and Regulatory Environment",
+          "exam": "nism-va",
+          "name": "Legal and Regulatory Environment",
+          "short": "법규 환경",
+          "no": 3,
+          "q": 330
+        },
+        {
+          "key": "nism-va:Offer Document",
+          "exam": "nism-va",
+          "name": "Offer Document",
+          "short": "설명서",
+          "no": 4,
+          "q": 198
+        },
+        {
+          "key": "nism-va:Fund Distribution and Channel Management Practices",
+          "exam": "nism-va",
+          "name": "Fund Distribution and Channel Management Practices",
+          "short": "판매·채널관리",
+          "no": 5,
+          "q": 264
+        },
+        {
+          "key": "nism-va:Accounting, Valuation and Taxation",
+          "exam": "nism-va",
+          "name": "Accounting, Valuation and Taxation",
+          "short": "회계·평가·세무",
+          "no": 6,
+          "q": 330
+        },
+        {
+          "key": "nism-va:Investor Service",
+          "exam": "nism-va",
+          "name": "Investor Service",
+          "short": "투자자 서비스",
+          "no": 7,
+          "q": 396
+        },
+        {
+          "key": "nism-va:Return, Risk and Performance of Funds",
+          "exam": "nism-va",
+          "name": "Return, Risk and Performance of Funds",
+          "short": "수익·위험·성과",
+          "no": 8,
+          "q": 330
+        },
+        {
+          "key": "nism-va:Mutual Fund Scheme Selection",
+          "exam": "nism-va",
+          "name": "Mutual Fund Scheme Selection",
+          "short": "스킴 선택",
+          "no": 9,
+          "q": 330
+        },
+        {
+          "key": "nism-va:Selecting the Right Investment Products for Investors",
+          "exam": "nism-va",
+          "name": "Selecting the Right Investment Products for Investors",
+          "short": "상품 적합성",
+          "no": 10,
+          "q": 297
+        },
+        {
+          "key": "nism-va:Helping Investors with Financial Planning",
+          "exam": "nism-va",
+          "name": "Helping Investors with Financial Planning",
+          "short": "재무설계 지원",
+          "no": 11,
+          "q": 231
+        },
+        {
+          "key": "nism-va:Recommending Model Portfolios and Financial Plans",
+          "exam": "nism-va",
+          "name": "Recommending Model Portfolios and Financial Plans",
+          "short": "모델 포트폴리오",
+          "no": 12,
+          "q": 264
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/nismvapass_pack.json.gz",
+      "bytes": 473768,
+      "sha256": "b94710e4dd6681cc4da3a2890bcb1142f7562425be1927630d7d51f4fe07907d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:01:54+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "nismvapass_pack.json",
+        "sha256": "b94710e4dd6681cc4da3a2890bcb1142f7562425be1927630d7d51f4fe07907d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5900200,
+      "sha256Gz": "37dda1cc95ce616e9161addd6db3e96977c184a137f325832184b53b91b09e9b"
     },
     {
       "appSlug": "nepalseepass",
@@ -599,7 +1858,7 @@
         "4": 825
       },
       "file": "packs/nepalseepass_pack.json.gz",
-      "bytes": 383606,
+      "bytes": 372973,
       "sha256": "952c0540bffd04d8cc60056e2b033e8e4e279ac1d3fe957426539a16bf00dffe",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T07:17:56+09:00",
@@ -616,7 +1875,211 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3298434,
-      "sha256Gz": "59c3af9b1da8b464bf21cd46c5e3f827a469c2bee279a2746632e3fd1720ddd9"
+      "sha256Gz": "d8271ea6229f5360beeb989ff601b407de3fc31a7e8889a8356adbc5c1b72690"
+    },
+    {
+      "appSlug": "letpass",
+      "appId": "letpass",
+      "packageId": "kr.workinvision.letpass",
+      "title": "PRC LET 마스터 — 필리핀 교사임용시험 17과목",
+      "subtitle": "Purposive Communication in English · Malayuning Komunikasyon sa Wikang Filipino · Science and Technology · Mathematics · Readings in Philippine History and Society · The Life and Works of Rizal · Ethics · The Contemporary World · Art Appreciation · Understanding the Self · Teaching Profession · The Teacher and the School Curriculum · Methods and Strategies of Teaching · Educational Technology · The Child and Adolescent Learners and Learning Principles · Assessment of Learning · Field Study and Teaching Internship — 17개 과목 · 4지선다 3,300문항",
+      "tagline": "PRC Licensure Examination for Professional Teachers — General Education 40% · Professional Education 60%, 17과목 배분 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "prc-let",
+          "name": "Licensure Examination for Professional Teachers (LET) — Professional Regulatory Board for Professional Teachers",
+          "short": "PRC LET",
+          "org": "Professional Regulation Commission (PRC), Philippines",
+          "subjectCount": 17,
+          "minutes": 300,
+          "pass": {
+            "percent": 75,
+            "floor": 50,
+            "items": "General Education 150문항·2시간 / Professional Education 150문항·3시간"
+          }
+        }
+      ],
+      "examNames": [
+        "Licensure Examination for Professional Teachers (LET) — Professional Regulatory Board for Professional Teachers"
+      ],
+      "subjects": [
+        {
+          "key": "prc-let:Purposive Communication in English",
+          "exam": "prc-let",
+          "name": "Purposive Communication in English",
+          "short": "영어 목적적 의사소통",
+          "no": 1,
+          "q": 132
+        },
+        {
+          "key": "prc-let:Malayuning Komunikasyon sa Wikang Filipino",
+          "exam": "prc-let",
+          "name": "Malayuning Komunikasyon sa Wikang Filipino",
+          "short": "필리핀어 심화 의사소통",
+          "no": 2,
+          "q": 132
+        },
+        {
+          "key": "prc-let:Science and Technology",
+          "exam": "prc-let",
+          "name": "Science and Technology",
+          "short": "과학과 기술",
+          "no": 3,
+          "q": 132
+        },
+        {
+          "key": "prc-let:Mathematics",
+          "exam": "prc-let",
+          "name": "Mathematics",
+          "short": "수학",
+          "no": 4,
+          "q": 132
+        },
+        {
+          "key": "prc-let:Readings in Philippine History and Society",
+          "exam": "prc-let",
+          "name": "Readings in Philippine History and Society",
+          "short": "필리핀사·사회 독해",
+          "no": 5,
+          "q": 132
+        },
+        {
+          "key": "prc-let:The Life and Works of Rizal",
+          "exam": "prc-let",
+          "name": "The Life and Works of Rizal",
+          "short": "리잘의 생애와 작품",
+          "no": 6,
+          "q": 132
+        },
+        {
+          "key": "prc-let:Ethics",
+          "exam": "prc-let",
+          "name": "Ethics",
+          "short": "윤리학",
+          "no": 7,
+          "q": 132
+        },
+        {
+          "key": "prc-let:The Contemporary World",
+          "exam": "prc-let",
+          "name": "The Contemporary World",
+          "short": "현대 세계",
+          "no": 8,
+          "q": 132
+        },
+        {
+          "key": "prc-let:Art Appreciation",
+          "exam": "prc-let",
+          "name": "Art Appreciation",
+          "short": "예술 감상",
+          "no": 9,
+          "q": 132
+        },
+        {
+          "key": "prc-let:Understanding the Self",
+          "exam": "prc-let",
+          "name": "Understanding the Self",
+          "short": "자아 이해",
+          "no": 10,
+          "q": 132
+        },
+        {
+          "key": "prc-let:Teaching Profession",
+          "exam": "prc-let",
+          "name": "Teaching Profession",
+          "short": "교직 전문성",
+          "no": 11,
+          "q": 297
+        },
+        {
+          "key": "prc-let:The Teacher and the School Curriculum",
+          "exam": "prc-let",
+          "name": "The Teacher and the School Curriculum",
+          "short": "교사와 학교 교육과정",
+          "no": 12,
+          "q": 198
+        },
+        {
+          "key": "prc-let:Methods and Strategies of Teaching",
+          "exam": "prc-let",
+          "name": "Methods and Strategies of Teaching",
+          "short": "교수 방법과 전략",
+          "no": 13,
+          "q": 198
+        },
+        {
+          "key": "prc-let:Educational Technology",
+          "exam": "prc-let",
+          "name": "Educational Technology",
+          "short": "교육공학",
+          "no": 14,
+          "q": 198
+        },
+        {
+          "key": "prc-let:The Child and Adolescent Learners and Learning Principles",
+          "exam": "prc-let",
+          "name": "The Child and Adolescent Learners and Learning Principles",
+          "short": "아동·청소년 학습자와 학습원리",
+          "no": 15,
+          "q": 396
+        },
+        {
+          "key": "prc-let:Assessment of Learning",
+          "exam": "prc-let",
+          "name": "Assessment of Learning",
+          "short": "학습 평가",
+          "no": 16,
+          "q": 297
+        },
+        {
+          "key": "prc-let:Field Study and Teaching Internship",
+          "exam": "prc-let",
+          "name": "Field Study and Teaching Internship",
+          "short": "현장연구와 교육실습",
+          "no": 17,
+          "q": 396
+        }
+      ],
+      "subjectCount": 17,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/letpass_pack.json.gz",
+      "bytes": 416440,
+      "sha256": "636a309bb91224807ff812052eaf3fca843b0981a5418bc66038013282f6ed4c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T23:12:13+09:00",
+      "source": {
+        "folder": "local:downloads/incoming34_passB",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "letpass_pack.json",
+        "sha256": "636a309bb91224807ff812052eaf3fca843b0981a5418bc66038013282f6ed4c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5968867,
+      "sha256Gz": "e9961d3b59bb3e07747ae433ec49c0109ccb4b741b6321dd39594b079698a763"
     },
     {
       "appSlug": "jpkikenbutsu4",
@@ -681,7 +2144,7 @@
         "5": 448
       },
       "file": "packs/jpkikenbutsu4_pack.json.gz",
-      "bytes": 240560,
+      "bytes": 237616,
       "sha256": "ced12797884b700a4a304264f02713ca7840ed25349db3d3071a6850767431a4",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T11:09:31+09:00",
@@ -701,7 +2164,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4904066,
-      "sha256Gz": "f75f548ab88170f4d71b73cd5c1ddeb22bf3cab1976a7d21fae4443115e8cc4d"
+      "sha256Gz": "1a2ad5edf77f27273ffab0285f8ded3999d6404a8888b89bf53637763d889970"
     },
     {
       "appSlug": "jp-takken-fp-pro",
@@ -1525,7 +2988,7 @@
         "4": 900
       },
       "file": "packs/jp-takken-fp-pro_pack.json.gz",
-      "bytes": 254593,
+      "bytes": 248098,
       "sha256": "7d92802da366997044bd099298f25fb7f2b5af85b8e7cec2d4fd06290baec1df",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:19+09:00",
@@ -1535,7 +2998,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2628960,
-      "sha256Gz": "6d78f5b093962db216891beac4008ef099546f315fa78a261a433ebb12592da3"
+      "sha256Gz": "a3e2c7ca521e9c6cfa6c357f91c22bdcda9fd1eef256a71a36737631e2967ea3"
     },
     {
       "appSlug": "12-ttalki-jp-nisshoboki-3000",
@@ -1618,7 +3081,7 @@
         "4": 930
       },
       "file": "packs/12-ttalki-jp-nisshoboki-3000_pack.json.gz",
-      "bytes": 286134,
+      "bytes": 276200,
       "sha256": "ba70f22d7e1c29750d9761f1241b7b3a70eff6aca264f9edcbc3f0f97e3f279e",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:18+09:00",
@@ -1628,7 +3091,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2914678,
-      "sha256Gz": "c061883069460a3d4249d2745d9ffe1f19a633c4969baa9bb848497a2b19d863"
+      "sha256Gz": "27792a5a0b71f1eba0dfa8485bcf042832b27fc584e29cc11d3c78d8f9ad4b8b"
     },
     {
       "appSlug": "jpfutsumenkyo",
@@ -1740,7 +3203,7 @@
         "4": 572
       },
       "file": "packs/jpfutsumenkyo_pack.json.gz",
-      "bytes": 217083,
+      "bytes": 212887,
       "sha256": "77648308cf819966366343da5ce58db2663c0a078b10c5d24adb84ed0a01f880",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T11:22:37+09:00",
@@ -1757,7 +3220,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4592507,
-      "sha256Gz": "01bfea80b126f777ad71b0fcff1f6b59db6bcac01411975ce6a1fa4b0d95b0f1"
+      "sha256Gz": "7ad77b15813b3c4b7cb5eb608103e9234691562677c6070fb2667bb63e731fb9"
     },
     {
       "appSlug": "china-question-bank",
@@ -1957,7 +3420,7 @@
         "4": 11242
       },
       "file": "packs/china-question-bank_pack.json.gz",
-      "bytes": 5371245,
+      "bytes": 5268940,
       "sha256": "d94d4d54e9fc47544231bc3e49ce696596b43cbb5db28023b7a8a4b73bc01d99",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:19+09:00",
@@ -1967,7 +3430,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 39347063,
-      "sha256Gz": "d8c956957b85ea8e878d67f38e7481f44fa515274563589b7e18806bdf02deac"
+      "sha256Gz": "236cd81169aef346b1a6c834d478ede5732f5fad7a4c448f3c324ae0c2ab8738"
     },
     {
       "appSlug": "jpdenki2",
@@ -2063,7 +3526,7 @@
         "4": 528
       },
       "file": "packs/jpdenki2_pack.json.gz",
-      "bytes": 185188,
+      "bytes": 183887,
       "sha256": "8ae19b35b1b867596098a07a282b03f75f9882b8ca30f2005042c2647085e88c",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T05:27:10+09:00",
@@ -2083,7 +3546,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4000666,
-      "sha256Gz": "30c074b0861031ceb3d7a3b0ec258063c0600ca518773af00a8c01b7ae2edc56"
+      "sha256Gz": "a5f43d71823f1ec89f82a31e3a81e0a949910157e3410e3a5460e5575bb0e783"
     },
     {
       "appSlug": "denken3pass",
@@ -2157,7 +3620,7 @@
         "5": 420
       },
       "file": "packs/denken3pass_pack.json.gz",
-      "bytes": 206177,
+      "bytes": 201186,
       "sha256": "e829c25638bfc33003e93627bafcc673957909b8daf1cbcb473b63ab0216a23c",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:39+09:00",
@@ -2174,7 +3637,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3410891,
-      "sha256Gz": "45d5f80812dad2bd06d8dc399c1d839603a78a1597b07465b9d09a1cf19128e7"
+      "sha256Gz": "8f927d7e11a04772c5eb20e18823268dc693715ddcdface3dd0dbb69507ff094"
     },
     {
       "appSlug": "asia-gcc-id-driving-2026",
@@ -2284,7 +3747,7 @@
         "4": 525
       },
       "file": "packs/asia-gcc-id-driving-2026_pack.json.gz",
-      "bytes": 142013,
+      "bytes": 138459,
       "sha256": "8b5ad17c591e0fa75b42ba35a4f00c370e86fcc55755e8f06a74451deba13c51",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T13:43:43+09:00",
@@ -2301,7 +3764,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2228588,
-      "sha256Gz": "509456e57768ece663f352a1677cbec9bb26ccbb397e4cfc7dca2a60cbd994eb"
+      "sha256Gz": "aeecc01ec4fed14a3b2640407e5d67544508a8bab1a136b31d7318d8985594e8"
     },
     {
       "appSlug": "tw-driving-gsat-2026",
@@ -2379,7 +3842,7 @@
         "4": 535
       },
       "file": "packs/tw-driving-gsat-2026_pack.json.gz",
-      "bytes": 121031,
+      "bytes": 114293,
       "sha256": "b6eecc7ee3ca17939a3e2a3279f4d3e030ccb95140f14ef0c780e7672048b757",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:50+09:00",
@@ -2396,7 +3859,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1796569,
-      "sha256Gz": "6c20b76b855855032e791bdbd46f629aefbd6ea758c718d27fd326eabf2edba6"
+      "sha256Gz": "3ad8664511a9fdff1553d5d3bb4292795e440fb17839fdf5fd176c3ba82eb9ab"
     },
     {
       "appSlug": "sea-sg-hk-my-driving-2026",
@@ -2486,7 +3949,7 @@
         "4": 525
       },
       "file": "packs/sea-sg-hk-my-driving-2026_pack.json.gz",
-      "bytes": 138799,
+      "bytes": 134534,
       "sha256": "3d4bb5d1ebb7c63d5ae94c314a7143a3771b336165e1899822caecde2772ea6d",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:39+09:00",
@@ -2503,7 +3966,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1573064,
-      "sha256Gz": "e61cb70afbc25da4459adcaf2aed4c6ffea07a445a7ad63040915a219a027340"
+      "sha256Gz": "ccc383fae16a468a97c8d3cc09861f94b82872edde8d782083b73d685b59b02b"
     },
     {
       "appSlug": "thptpass",
@@ -2624,7 +4087,7 @@
         "4": 825
       },
       "file": "packs/thptpass_pack.json.gz",
-      "bytes": 218884,
+      "bytes": 214456,
       "sha256": "07d1992ea9038ef9044da040ffa3d55909ad769fedcbb1a949b290b77a217926",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:26+09:00",
@@ -2641,7 +4104,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2534104,
-      "sha256Gz": "15b6243a78f3599993c53cac3ebaf8efe082b8bef19ae87ce2dd18f169a4cc52"
+      "sha256Gz": "e03c140f37b9b86bdc745b1c4fdd3adc0632f22f8c827725bb86700067fe45d0"
     },
     {
       "appSlug": "quduratpass",
@@ -2747,7 +4210,7 @@
         "4": 825
       },
       "file": "packs/quduratpass_pack.json.gz",
-      "bytes": 402903,
+      "bytes": 382985,
       "sha256": "6cbc17f3422334dae10b666036413ad67b246564af498cf2c70dd5358e393e25",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:36+09:00",
@@ -2764,7 +4227,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4154975,
-      "sha256Gz": "52f86046ef6c27d2218d8c1dc4a11bf0e07aba69b2d86da407da98ef7e60643f"
+      "sha256Gz": "2f7dc81208cbc3302188be3648b6907f5252edae2af92966cf0c3207061cd04d"
     },
     {
       "appSlug": "ch-autotheorie-2026",
@@ -2917,7 +4380,7 @@
         "4": 528
       },
       "file": "packs/ch-autotheorie-2026_pack.json.gz",
-      "bytes": 295149,
+      "bytes": 289810,
       "sha256": "2299b356809f0419ac3e76899728ab14485303a47954b36c460aeabcc8acf85e",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:46:44+09:00",
@@ -2963,7 +4426,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3264652,
-      "sha256Gz": "b58788b9463c109f4c1a7a154b668edd7962996cf6dc11206be74731a56f1ddc"
+      "sha256Gz": "1f19cd1146dc96e4ab6edb4281395d0bc42bbc0910563c2ad0455db26839606e"
     },
     {
       "appSlug": "asia-dlt-lto-upsc-2026",
@@ -3073,7 +4536,7 @@
         "4": 525
       },
       "file": "packs/asia-dlt-lto-upsc-2026_pack.json.gz",
-      "bytes": 161233,
+      "bytes": 156208,
       "sha256": "c4e0d2156c174fd194a94161bd28ce9bb851679cb2ed352289a04940a98877f2",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:23+09:00",
@@ -3090,7 +4553,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1998799,
-      "sha256Gz": "59a5a6c21eda0dda2aacb2a8227bc83143671443ed485d91c3364f39af9650e9"
+      "sha256Gz": "1e58855696e89be2ae703e7c72e7a47661c274159d027993aae47a8238ad56a1"
     },
     {
       "appSlug": "gatepass",
@@ -3244,7 +4707,7 @@
         "4": 825
       },
       "file": "packs/gatepass_pack.json.gz",
-      "bytes": 428876,
+      "bytes": 421466,
       "sha256": "97a7e96c1c1bbd25fabf62f22b0e41e94e1cb03e9afcc0a45e5760fc5cc3de69",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:46:56+09:00",
@@ -3261,7 +4724,299 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4395997,
-      "sha256Gz": "661d11aad321c0824ce24a1c12a7704020795fd0852e7f1f3ca36cd65307b14b"
+      "sha256Gz": "9c321ffb652b26d599dceb2babc8daeaaf1883bdec79eb438ef0650cf21a6b99"
+    },
+    {
+      "appSlug": "ugcnetpass",
+      "appId": "ugcnetpass",
+      "packageId": "kr.workinvision.ugcnetpass",
+      "title": "인도 대학강사·박사과정 자격시험 마스터 — University Grants Commission National Eligibility Test (UGC-NET) 일반논문 Paper I",
+      "subtitle": "Teaching Aptitude · Research Aptitude · Comprehension · Communication · Mathematical Reasoning and Aptitude · Logical Reasoning · Data Interpretation · Information and Communication Technology · People, Development and Environment · Higher Education System — 10개 단원 · 4지선다",
+      "tagline": "UGC-NET Paper I — 단원별 5문항·50문항·100점, 오답 감점 없음, 10개 단원 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "ugc-net-paper1",
+          "name": "University Grants Commission National Eligibility Test (UGC-NET) — General Paper on Teaching and Research Aptitude (Paper I)",
+          "short": "UGC-NET Paper I",
+          "org": "National Testing Agency (NTA) on behalf of the University Grants Commission (UGC), India",
+          "subjectCount": 10,
+          "minutes": 60,
+          "pass": {
+            "aggregate_general": 40,
+            "aggregate_reserved": 35
+          }
+        }
+      ],
+      "examNames": [
+        "University Grants Commission National Eligibility Test (UGC-NET) — General Paper on Teaching and Research Aptitude (Paper I)"
+      ],
+      "subjects": [
+        {
+          "key": "ugc-net-paper1:Teaching Aptitude",
+          "exam": "ugc-net-paper1",
+          "name": "Teaching Aptitude",
+          "short": "교수적성",
+          "no": 1,
+          "q": 330
+        },
+        {
+          "key": "ugc-net-paper1:Research Aptitude",
+          "exam": "ugc-net-paper1",
+          "name": "Research Aptitude",
+          "short": "연구적성",
+          "no": 2,
+          "q": 330
+        },
+        {
+          "key": "ugc-net-paper1:Comprehension",
+          "exam": "ugc-net-paper1",
+          "name": "Comprehension",
+          "short": "독해",
+          "no": 3,
+          "q": 330
+        },
+        {
+          "key": "ugc-net-paper1:Communication",
+          "exam": "ugc-net-paper1",
+          "name": "Communication",
+          "short": "의사소통",
+          "no": 4,
+          "q": 330
+        },
+        {
+          "key": "ugc-net-paper1:Mathematical Reasoning and Aptitude",
+          "exam": "ugc-net-paper1",
+          "name": "Mathematical Reasoning and Aptitude",
+          "short": "수리추론",
+          "no": 5,
+          "q": 330
+        },
+        {
+          "key": "ugc-net-paper1:Logical Reasoning",
+          "exam": "ugc-net-paper1",
+          "name": "Logical Reasoning",
+          "short": "논리추론",
+          "no": 6,
+          "q": 330
+        },
+        {
+          "key": "ugc-net-paper1:Data Interpretation",
+          "exam": "ugc-net-paper1",
+          "name": "Data Interpretation",
+          "short": "자료해석",
+          "no": 7,
+          "q": 330
+        },
+        {
+          "key": "ugc-net-paper1:Information and Communication Technology",
+          "exam": "ugc-net-paper1",
+          "name": "Information and Communication Technology",
+          "short": "정보통신기술",
+          "no": 8,
+          "q": 330
+        },
+        {
+          "key": "ugc-net-paper1:People, Development and Environment",
+          "exam": "ugc-net-paper1",
+          "name": "People, Development and Environment",
+          "short": "인간·개발·환경",
+          "no": 9,
+          "q": 330
+        },
+        {
+          "key": "ugc-net-paper1:Higher Education System",
+          "exam": "ugc-net-paper1",
+          "name": "Higher Education System",
+          "short": "고등교육체계",
+          "no": 10,
+          "q": 330
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 18,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/ugcnetpass_pack.json.gz",
+      "bytes": 370485,
+      "sha256": "525945699116916e9e24d60cffb3e4dbc0219d928cea817d3801dc5dd8296fd0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:48:04+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "ugcnetpass_pack.json",
+        "sha256": "525945699116916e9e24d60cffb3e4dbc0219d928cea817d3801dc5dd8296fd0",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_ANSWER_DISTRIBUTION"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3884988,
+      "sha256Gz": "24391fb2ad455d2c6a6a1508c7fd420ed661dcac5e94648dffcc13c2d9c72d32"
+    },
+    {
+      "appSlug": "cuetugpass",
+      "appId": "cuetugpass",
+      "packageId": "kr.workinvision.cuetugpass",
+      "title": "인도 중앙대학 입학시험 마스터 — CUET (UG) 2026 · 일반적성·상경·인문·사회 10과목",
+      "subtitle": "General Aptitude Test · English · Accountancy / Book Keeping · Business Studies · Economics / Business Economics · History · Political Science · Psychology · Sociology · Environmental Science — 10개 과목 · 4지선다",
+      "tagline": "CUET(UG) 2026 — 과목별 50문항·250점·60분, +5/−1 채점, 10개 과목 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "cuet-ug",
+          "name": "Common University Entrance Test (Undergraduate) — CUET (UG) 2026",
+          "short": "인도 CUET(UG)",
+          "org": "National Testing Agency (NTA) on behalf of the Ministry of Education, India",
+          "subjectCount": 10,
+          "minutes": 60,
+          "pass": {
+            "correct": 5,
+            "incorrect": -1,
+            "maxMarks": 250
+          }
+        }
+      ],
+      "examNames": [
+        "Common University Entrance Test (Undergraduate) — CUET (UG) 2026"
+      ],
+      "subjects": [
+        {
+          "key": "cuet-ug:General Aptitude Test",
+          "exam": "cuet-ug",
+          "name": "General Aptitude Test",
+          "short": "일반적성",
+          "no": 1,
+          "q": 330
+        },
+        {
+          "key": "cuet-ug:English",
+          "exam": "cuet-ug",
+          "name": "English",
+          "short": "영어",
+          "no": 2,
+          "q": 330
+        },
+        {
+          "key": "cuet-ug:Accountancy / Book Keeping",
+          "exam": "cuet-ug",
+          "name": "Accountancy / Book Keeping",
+          "short": "회계",
+          "no": 3,
+          "q": 330
+        },
+        {
+          "key": "cuet-ug:Business Studies",
+          "exam": "cuet-ug",
+          "name": "Business Studies",
+          "short": "경영학",
+          "no": 4,
+          "q": 330
+        },
+        {
+          "key": "cuet-ug:Economics / Business Economics",
+          "exam": "cuet-ug",
+          "name": "Economics / Business Economics",
+          "short": "경제학",
+          "no": 5,
+          "q": 330
+        },
+        {
+          "key": "cuet-ug:History",
+          "exam": "cuet-ug",
+          "name": "History",
+          "short": "역사",
+          "no": 6,
+          "q": 330
+        },
+        {
+          "key": "cuet-ug:Political Science",
+          "exam": "cuet-ug",
+          "name": "Political Science",
+          "short": "정치학",
+          "no": 7,
+          "q": 330
+        },
+        {
+          "key": "cuet-ug:Psychology",
+          "exam": "cuet-ug",
+          "name": "Psychology",
+          "short": "심리학",
+          "no": 8,
+          "q": 330
+        },
+        {
+          "key": "cuet-ug:Sociology",
+          "exam": "cuet-ug",
+          "name": "Sociology",
+          "short": "사회학",
+          "no": 9,
+          "q": 330
+        },
+        {
+          "key": "cuet-ug:Environmental Science",
+          "exam": "cuet-ug",
+          "name": "Environmental Science",
+          "short": "환경과학",
+          "no": 10,
+          "q": 330
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2022,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/cuetugpass_pack.json.gz",
+      "bytes": 442571,
+      "sha256": "923af796ba0488ce1cfc22e0186a9881a5734a9e4dc5f3b4ccc5b9237e5017a6",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:23:03+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage4",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cuetugpass_pack.json",
+        "sha256": "923af796ba0488ce1cfc22e0186a9881a5734a9e4dc5f3b4ccc5b9237e5017a6",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4830532,
+      "sha256Gz": "daa9fd44ccf9a037358971236a3d3f4e337fcddf3e5e509f32e4e56eba008a88"
     },
     {
       "appSlug": "kenchikushi1pass",
@@ -3341,7 +5096,7 @@
         "4": 525
       },
       "file": "packs/kenchikushi1pass_pack.json.gz",
-      "bytes": 213571,
+      "bytes": 204533,
       "sha256": "023bf56c2640db6ffe3f0b3f926739497cf4dbf7a1cf9df61e55feae63ae70d7",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:32+09:00",
@@ -3358,7 +5113,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3562345,
-      "sha256Gz": "61c6505fc15be04032c4a7ec28c6326915ea05b7d18e4595f3d1f4d5e36617ee"
+      "sha256Gz": "7789b3e1a36cceec10f3c3a78c561cc3ae9296870f4a2adaee69d967ff321506"
     },
     {
       "appSlug": "02-ttalki-jp-itpassport-fe",
@@ -3430,7 +5185,7 @@
         "4": 490
       },
       "file": "packs/02-ttalki-jp-itpassport-fe_pack.json.gz",
-      "bytes": 191889,
+      "bytes": 188783,
       "sha256": "e44d4a0ee5ec5da1b8713d8f240944db50fd981c014c5c25c57b47a1b3f3039b",
       "version": "1.0.1",
       "updatedAt": "2026-12-12T00:00:56+09:00",
@@ -3440,7 +5195,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1359913,
-      "sha256Gz": "2502d82165d3180146a1d78369955f262423902611b8c7a9009f4b24375baf60"
+      "sha256Gz": "9ddde22dd2a93a6ce9a87f0007cc97d487a51854a94498e90c62b2c4ab160d2c"
     },
     {
       "appSlug": "jp-kaigo-2026",
@@ -3499,7 +5254,7 @@
         "4": 317
       },
       "file": "packs/jp-kaigo-2026_pack.json.gz",
-      "bytes": 255574,
+      "bytes": 252208,
       "sha256": "7925a80dc1d1d4b5502a111c29a1ed16896a167b74a71fe36f409369d488ff5c",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:19+09:00",
@@ -3509,7 +5264,100 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1784118,
-      "sha256Gz": "fdad4815df451f4316d1e6016d6f426b873bcec130aaecc219777094b1f64aef"
+      "sha256Gz": "f82027440d48cfb38b6f056d2262ace81540e322202b534a3eb0d7ead4ad60fe"
+    },
+    {
+      "appSlug": "caremanagerpass",
+      "appId": "caremanagerpass",
+      "packageId": "kr.workinvision.caremanagerpass",
+      "title": "일본 개호지원전문원 실무연수 수강시험 마스터 — 介護支援専門員実務研修受講試験",
+      "subtitle": "介護支援分野 · 保健医療サービスの知識等 · 福祉サービスの知識等 — 3분야 4지선다",
+      "tagline": "第28回 受験者50,601명·합격률25.6% 일본 케어매네저 시험 — 3분야 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "cmj",
+          "name": "介護支援専門員実務研修受講試験",
+          "short": "ケアマネジャー",
+          "org": "都道府県（指定試験実施機関：公益財団法人 長寿社会開発センター）",
+          "subjectCount": 3,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "介護支援専門員実務研修受講試験"
+      ],
+      "subjects": [
+        {
+          "key": "cmj:介護支援分野",
+          "exam": "cmj",
+          "name": "介護支援分野",
+          "short": "介護支援",
+          "no": 1,
+          "q": 1375
+        },
+        {
+          "key": "cmj:保健医療サービスの知識等",
+          "exam": "cmj",
+          "name": "保健医療サービスの知識等",
+          "short": "보건의료",
+          "no": 2,
+          "q": 1100
+        },
+        {
+          "key": "cmj:福祉サービスの知識等",
+          "exam": "cmj",
+          "name": "福祉サービスの知識等",
+          "short": "복지서비스",
+          "no": 3,
+          "q": 825
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 11,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/caremanagerpass_pack.json.gz",
+      "bytes": 379894,
+      "sha256": "9a4e0c50fecd1cd74435ee12105603a91a6954fb065cc040d6c680d74e5c98f3",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:26:35+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "caremanagerpass_pack.json",
+        "sha256": "9a4e0c50fecd1cd74435ee12105603a91a6954fb065cc040d6c680d74e5c98f3",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5594707,
+      "sha256Gz": "3a016ac927c97205ae1a1f17c48add1c6b59717e8051fef4e0b86b1eef7de23d"
     },
     {
       "appSlug": "kanrishuninpass",
@@ -3589,7 +5437,7 @@
         "4": 525
       },
       "file": "packs/kanrishuninpass_pack.json.gz",
-      "bytes": 219507,
+      "bytes": 214156,
       "sha256": "97cf8115eaf47ba3f66b40bae523b2ad4a5a46a1120f15753baf89121e5b2e28",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:32+09:00",
@@ -3606,7 +5454,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3951356,
-      "sha256Gz": "fc121a77f6ee9956e3217c59b470e76d8e33881d4984980283279f1e055affe9"
+      "sha256Gz": "fd5eb19a2ca76afc90f707090d50669dd4948d4cac062c7dc3b048dc60ce4dfa"
     },
     {
       "appSlug": "kanrieiyoushipass",
@@ -3727,7 +5575,7 @@
         "5": 420
       },
       "file": "packs/kanrieiyoushipass_pack.json.gz",
-      "bytes": 249994,
+      "bytes": 246735,
       "sha256": "eb4a3d8354306ea604548a6e3bc4187743f0ab5203f45f3fecd2095ac48d203f",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:31+09:00",
@@ -3744,7 +5592,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3205175,
-      "sha256Gz": "2ee8122190f9ca4cfee3cdeae3460dd49ee203ec630d4916351fc08fc7b9680e"
+      "sha256Gz": "1ed17f1d6bf4d31bea9a8318b0d3f3b94b35fcd612256071ed9598bc9a17ac9b"
     },
     {
       "appSlug": "japancommonpass",
@@ -3890,7 +5738,7 @@
         "4": 825
       },
       "file": "packs/japancommonpass_pack.json.gz",
-      "bytes": 393842,
+      "bytes": 384888,
       "sha256": "eb33f676bec6c9e3a6c7b2a71ac5a8eff34d876cf79ced338584dd022230848f",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:02+09:00",
@@ -3907,7 +5755,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5053124,
-      "sha256Gz": "c0ebb457f424e4a5fa3b77114367c961ac436f63f41dc7ccf58a26425daad4e1"
+      "sha256Gz": "5f1181827d482debe0618d15d346394098e2bf7c471ec73fd14cf4eeaea5e64c"
     },
     {
       "appSlug": "shafukupass",
@@ -4100,7 +5948,7 @@
         "5": 420
       },
       "file": "packs/shafukupass_pack.json.gz",
-      "bytes": 244105,
+      "bytes": 240412,
       "sha256": "d96470d876fdc08f599d6723e45d956061ab808f313bb7a86f631aa4a31df99d",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:39+09:00",
@@ -4117,7 +5965,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3426249,
-      "sha256Gz": "89bd326711694906c0519e8a979ea065a38d6e73b3ee868a6ab5eed9366cb472"
+      "sha256Gz": "9d5d765d05c1b20d82b3708b0da2b2d8e2f230966c4e27f4392889d406cd2fbf"
     },
     {
       "appSlug": "jp-sonpo-2026",
@@ -4176,7 +6024,7 @@
         "4": 355
       },
       "file": "packs/jp-sonpo-2026_pack.json.gz",
-      "bytes": 104547,
+      "bytes": 101506,
       "sha256": "6d266de155e7c81958136b9ae456a2f6337d56d5c3912b7c8a1c9922ab5023e0",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:19+09:00",
@@ -4186,7 +6034,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1378357,
-      "sha256Gz": "40d7e99ac447b2aa1c25010d10a52742ccd9762020176e9bd0f40edbefaf0559"
+      "sha256Gz": "9a72cec6daceafde2e202430827cb2d89faff171dde52ede339fd6a91830f87e"
     },
     {
       "appSlug": "travelmgrpass",
@@ -4292,7 +6140,7 @@
         "4": 525
       },
       "file": "packs/travelmgrpass_pack.json.gz",
-      "bytes": 217849,
+      "bytes": 209498,
       "sha256": "f8793f709dbbf52655ce0ae8ea17cca18f406457fb172e31f24bdc2daed119e5",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:41+09:00",
@@ -4309,7 +6157,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3535415,
-      "sha256Gz": "90db58f9c3f68992dc2cbbd0705eb0f71027483eccf7b581f42b09aba11c682e"
+      "sha256Gz": "119ffe2b3b8fba50c29589281002440bcbe2c546485a8186e7a9d36cc7e4896f"
     },
     {
       "appSlug": "chourishipass",
@@ -4397,7 +6245,7 @@
         "4": 525
       },
       "file": "packs/chourishipass_pack.json.gz",
-      "bytes": 185329,
+      "bytes": 181847,
       "sha256": "5c8b8c957ba3b41a3cfba434857488c40de4d8f5fd6605c632b0c18b995b5216",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:25+09:00",
@@ -4414,7 +6262,133 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2967202,
-      "sha256Gz": "b941ce384f3801c594dd82e9927902b7d613501356b842be624dd974dd5c32c8"
+      "sha256Gz": "597849691efef5e8141f0b75ed7d324f195e2ba12f61b98a3aa477d22cda5d22"
+    },
+    {
+      "appSlug": "shindanshipass",
+      "appId": "shindanshipass",
+      "packageId": "kr.workinvision.shindanshipass",
+      "title": "일본 중소기업 진단사 1차 마스터 — 中小企業診断士 第1次試験",
+      "subtitle": "経済学・経済政策 · 財務・会計 · 企業経営理論 · 運営管理 · 経営法務 · 経営情報システム · 中小企業経営・中小企業政策 — 7과목 4지선다",
+      "tagline": "令和7年度 申込者26,211명·1차 합격률 23.7%의 일본 국가자격 — 7과목 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "sds1",
+          "name": "中小企業診断士 第1次試験",
+          "short": "診断士1次",
+          "org": "一般社団法人日本中小企業診断士協会連合会（経済産業大臣指定試験機関）",
+          "subjectCount": 7,
+          "minutes": 510,
+          "pass": {
+            "score": 60,
+            "perSubject": 40
+          }
+        }
+      ],
+      "examNames": [
+        "中小企業診断士 第1次試験"
+      ],
+      "subjects": [
+        {
+          "key": "sds1:経済学・経済政策",
+          "exam": "sds1",
+          "name": "経済学・経済政策",
+          "short": "経済学",
+          "no": 1,
+          "q": 470
+        },
+        {
+          "key": "sds1:財務・会計",
+          "exam": "sds1",
+          "name": "財務・会計",
+          "short": "財務会計",
+          "no": 2,
+          "q": 480
+        },
+        {
+          "key": "sds1:企業経営理論",
+          "exam": "sds1",
+          "name": "企業経営理論",
+          "short": "経営理論",
+          "no": 3,
+          "q": 520
+        },
+        {
+          "key": "sds1:運営管理（オペレーション・マネジメント）",
+          "exam": "sds1",
+          "name": "運営管理（オペレーション・マネジメント）",
+          "short": "運営管理",
+          "no": 4,
+          "q": 500
+        },
+        {
+          "key": "sds1:経営法務",
+          "exam": "sds1",
+          "name": "経営法務",
+          "short": "法務",
+          "no": 5,
+          "q": 400
+        },
+        {
+          "key": "sds1:経営情報システム",
+          "exam": "sds1",
+          "name": "経営情報システム",
+          "short": "情報システム",
+          "no": 6,
+          "q": 400
+        },
+        {
+          "key": "sds1:中小企業経営・中小企業政策",
+          "exam": "sds1",
+          "name": "中小企業経営・中小企業政策",
+          "short": "中小企業政策",
+          "no": 7,
+          "q": 530
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 11,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/shindanshipass_pack.json.gz",
+      "bytes": 360559,
+      "sha256": "ebb93f8de1bbd660ecfaeeac53602f211dec93d193696ed83bf3bc11ea2fc878",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:15+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "shindanshipass_pack.json",
+        "sha256": "ebb93f8de1bbd660ecfaeeac53602f211dec93d193696ed83bf3bc11ea2fc878",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5928996,
+      "sha256Gz": "f4e625efd01be8e66df700d16f9be69f30fc66b7fd57ba5194e36ec26c859b48"
     },
     {
       "appSlug": "jp-gyosei-sharoshi-boki-2026",
@@ -4525,7 +6499,7 @@
         "5": 273
       },
       "file": "packs/jp-gyosei-sharoshi-boki-2026_pack.json.gz",
-      "bytes": 394716,
+      "bytes": 389276,
       "sha256": "60a39031976d5845ad1f2a337cbebcf265e39a9325b1d2437f8f81ac2c9edf43",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:46:27+09:00",
@@ -4542,7 +6516,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2220271,
-      "sha256Gz": "4cfb089a5f0089a5c55a768a0d06e84edddcf22c39ea3e247b71870dd2100916"
+      "sha256Gz": "20f3fb5d2de564fc1cc6fb70f9241d6c5db7c7dff9bce85eaac1106ab17b94cb"
     },
     {
       "appSlug": "일본-행정서사-15개년-실제기출-앱",
@@ -4647,7 +6621,7 @@
         "5": 163
       },
       "file": "packs/일본-행정서사-15개년-실제기출-앱_pack.json.gz",
-      "bytes": 363248,
+      "bytes": 360239,
       "sha256": "52d3b0b77219d12f33ab71c99f96e22abba570d810810751c584e55d23f62a86",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:19+09:00",
@@ -4657,7 +6631,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1459462,
-      "sha256Gz": "6498187ec3f98357e329dcb7f1744bafee0d2e5328aed88a55a7e618996dfc62"
+      "sha256Gz": "5d63be2643be459689c900f2c5bafb5f0e0f8b765c63cc4fa8c775d588c203fa"
     },
     {
       "appSlug": "asia-hk-sg-tw-pro-2026",
@@ -4767,7 +6741,7 @@
         "4": 525
       },
       "file": "packs/asia-hk-sg-tw-pro-2026_pack.json.gz",
-      "bytes": 130857,
+      "bytes": 127962,
       "sha256": "81e6a2e38ba8826701f30ffe08223ab25ff56cbe79a44c21c79d2105a93385f0",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T15:11:53+09:00",
@@ -4784,14 +6758,14 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2019568,
-      "sha256Gz": "970e443ced7b1b32cfe80b6512eb4a943eea776499a4bdcb92819169e72926b1"
+      "sha256Gz": "661d678807a08ce50dce8596261d3cbf594e50f79385cf2326198afd42c94363"
     }
   ],
-  "updatedAt": "2026-12-12T12:05:46+09:00",
+  "updatedAt": "2026-12-12T23:21:22+09:00",
   "categoryNo": 5,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 500,
-  "bundleVersion": "2.7.0",
+  "roundCount": 609,
+  "bundleVersion": "3.4.0",
   "cdnProfile": "gzip"
 }
