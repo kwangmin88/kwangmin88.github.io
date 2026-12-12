@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 93,
-  "questionCount": 263361,
-  "subjectCount": 1140,
+  "packCount": 116,
+  "questionCount": 338590,
+  "subjectCount": 1197,
   "packs": [
     {
       "appSlug": "aicpa-2026",
@@ -149,7 +149,7 @@
         "4": 1277
       },
       "file": "packs/aicpa-2026_pack.json.gz",
-      "bytes": 434251,
+      "bytes": 422824,
       "sha256": "1ce727dd77afaac2de1159179b9fdb93d8da06d468ba5df2a1a85c29006e9c3a",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:17+09:00",
@@ -159,7 +159,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4400182,
-      "sha256Gz": "77cc86f5ced69a7c7366d3fedb41b45424b2a6512df50664ccb428af1ddc8aba"
+      "sha256Gz": "d744ae6b86eaff3341b92d82e2440a5aac3261277e8f2e2cf3c3bf49978a4fee"
     },
     {
       "appSlug": "usap2026",
@@ -304,7 +304,7 @@
         "4": 525
       },
       "file": "packs/usap2026_pack.json.gz",
-      "bytes": 223281,
+      "bytes": 218858,
       "sha256": "c600c2da7c88a5f899753610c1bd31de6c1e3361be2a46b8f72b13e7e48d97cc",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T14:29:17+09:00",
@@ -321,7 +321,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2158806,
-      "sha256Gz": "d8feade6bef4d8147ae0c88503c74e5cdc82d957227466dae2e6de74483bb347"
+      "sha256Gz": "0416e25f95c3d5fe6568537f99ef4f309bc16accca738374789fd56982da5b82"
     },
     {
       "appSlug": "arrt-ardms-2026",
@@ -497,7 +497,7 @@
         "4": 537
       },
       "file": "packs/arrt-ardms-2026_pack.json.gz",
-      "bytes": 132188,
+      "bytes": 128157,
       "sha256": "c52a416b353c56c0be4b085f8fde58ba0c083b536a3580825f9e04c1504063d8",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:17+09:00",
@@ -507,7 +507,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1207837,
-      "sha256Gz": "78b911ba528180a6abd22cb86ca4acde7cf11fdd9a64168e90f8d17be0a063e4"
+      "sha256Gz": "2f7647b9722a451b65a5e2097fe8cb75418f83fc30fd05949dfab2f453a6bab4"
     },
     {
       "appSlug": "us-asvab-2026",
@@ -622,7 +622,7 @@
         "4": 543
       },
       "file": "packs/us-asvab-2026_pack.json.gz",
-      "bytes": 95431,
+      "bytes": 93091,
       "sha256": "77df6d66e6d241f4ef600666ca7a7e7df049dd7d4f0433fdf1d2b017ccc8bb20",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:18+09:00",
@@ -632,7 +632,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1060826,
-      "sha256Gz": "73458fa2bc6521d6a0cf6c586343851b7fb6327b9df146ca424aa37b357043b0"
+      "sha256Gz": "c6de9ad39210518dd60f80658220b0434d75af5dc8c0120f8ab25c7bad07085a"
     },
     {
       "appSlug": "arborist-hort-pro",
@@ -717,7 +717,7 @@
         "4": 583
       },
       "file": "packs/arborist-hort-pro_pack.json.gz",
-      "bytes": 435362,
+      "bytes": 431323,
       "sha256": "24b243b9a6a944a8f24aaa28b8a95cc66291966dfa4dd657aeef2a229d37ec7e",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:46:42+09:00",
@@ -761,7 +761,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5601700,
-      "sha256Gz": "ca6494eb8b7c249d26cf59f670d966318c83b55477b57136a73f398c295ad5e4"
+      "sha256Gz": "5cd07f9872e291c5c88cbee25d0ed9bd103fb5f718e1af2b825f07859415540e"
     },
     {
       "appSlug": "cfa-2026",
@@ -881,7 +881,7 @@
         "4": 320
       },
       "file": "packs/cfa-2026_pack.json.gz",
-      "bytes": 208421,
+      "bytes": 203700,
       "sha256": "8fa4d54263ebaf9c44e3e3072c5345dd34a7d53d56378b58ab72bf0232ad80d5",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:17+09:00",
@@ -891,7 +891,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1306823,
-      "sha256Gz": "39b5965d47caa9b65afe8c492532bbf0ccd4587984070d4a9a1f95ea25ac4094"
+      "sha256Gz": "bf882185fd81de7c19d2de14e0da61c2255daac3869e05476740bc20beaa3854"
     },
     {
       "appSlug": "us-cma-2026",
@@ -1037,7 +1037,7 @@
         "4": 602
       },
       "file": "packs/us-cma-2026_pack.json.gz",
-      "bytes": 406434,
+      "bytes": 400226,
       "sha256": "5bfe2fb3d807c1971add7b84b4cf352ec997ad541c89a7bb57d932508354e129",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T05:27:31+09:00",
@@ -1054,7 +1054,343 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4236596,
-      "sha256Gz": "84eecf2686a51525a75e6867df04cb8596ca2dd1295bc4f66ec6995fbaf9cd57"
+      "sha256Gz": "eca8c5b16a8c8f965039c31eb2989947e7d7484fb20ec32bda5b7c13d761c06e"
+    },
+    {
+      "appSlug": "us-faa-aviation-atp-amt-2026",
+      "appId": "us-faa-aviation-atp-amt-2026",
+      "packageId": "kr.workinvision.us-faa-aviation-atp-amt-2026",
+      "title": "CertAtlas US · FAA 항공 조종사(IFR/ATP)·항공정비(A&P)·Part 107 마스터",
+      "subtitle": "미국 항공법규·공역·비행시간 / IFR·ILS·RNAV·기상 / 항법·중량평형·성능 / A&P 기체·발동기 / Part 107·ADX·MEL 6개 과목 2,112문항 · 4지선다",
+      "tagline": "14 CFR Part 61/91/117/121/135와 ILS·RNAV 접근, 중량평형·밀도고도 계산, 여압·유압·NDT, 터보팬·프로펠러, Part 107·운항관리사·MEL/AD를 계산형·판정형 문항으로 훈련하는 미국 FAA 항공 마스터 팩",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "FAA Part 61/91/121/135 · 미국 항공법규·공역(Class A~G)·비행시간 제한",
+          "short": "항공법규·공역",
+          "org": "FAA · 14 CFR",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "계기비행(IFR) · ILS/RNAV/RNP 접근·홀딩·METAR/TAF 항공기상",
+          "short": "IFR·항공기상",
+          "org": "FAA · Instrument Procedures",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "항법·비행성능 · 중량평형(Weight & Balance)·밀도고도·V-speed",
+          "short": "항법·성능",
+          "org": "FAA · 비행성능",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "FAA 항공정비사(A&P) · 기체(Airframe)·여압·유압·비파괴검사",
+          "short": "A&P 기체",
+          "org": "FAA · A&P Airframe",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "FAA 항공정비사(A&P) · 발동기(Powerplant)·터보팬·왕복엔진·프로펠러",
+          "short": "A&P 발동기",
+          "org": "FAA · A&P Powerplant",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "FAA Part 107 상업드론·운항관리사(ADX)·MEL/AD 감항성지시",
+          "short": "Part107·ADX",
+          "org": "FAA · UAS·Dispatch",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "FAA Part 61/91/121/135 · 미국 항공법규·공역(Class A~G)·비행시간 제한",
+        "계기비행(IFR) · ILS/RNAV/RNP 접근·홀딩·METAR/TAF 항공기상",
+        "항법·비행성능 · 중량평형(Weight & Balance)·밀도고도·V-speed",
+        "FAA 항공정비사(A&P) · 기체(Airframe)·여압·유압·비파괴검사",
+        "FAA 항공정비사(A&P) · 발동기(Powerplant)·터보팬·왕복엔진·프로펠러",
+        "FAA Part 107 상업드론·운항관리사(ADX)·MEL/AD 감항성지시"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:FAA Part 61/91/121/135 · 미국 항공법규·공역(Class A~G)·비행시간 제한",
+          "exam": "ex1",
+          "name": "FAA Part 61/91/121/135 · 미국 항공법규·공역(Class A~G)·비행시간 제한",
+          "short": "항공법규·공역",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex2:계기비행(IFR) · ILS/RNAV/RNP 접근·홀딩·METAR/TAF 항공기상",
+          "exam": "ex2",
+          "name": "계기비행(IFR) · ILS/RNAV/RNP 접근·홀딩·METAR/TAF 항공기상",
+          "short": "IFR·항공기상",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex3:항법·비행성능 · 중량평형(Weight & Balance)·밀도고도·V-speed",
+          "exam": "ex3",
+          "name": "항법·비행성능 · 중량평형(Weight & Balance)·밀도고도·V-speed",
+          "short": "항법·성능",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex4:FAA 항공정비사(A&P) · 기체(Airframe)·여압·유압·비파괴검사",
+          "exam": "ex4",
+          "name": "FAA 항공정비사(A&P) · 기체(Airframe)·여압·유압·비파괴검사",
+          "short": "A&P 기체",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex5:FAA 항공정비사(A&P) · 발동기(Powerplant)·터보팬·왕복엔진·프로펠러",
+          "exam": "ex5",
+          "name": "FAA 항공정비사(A&P) · 발동기(Powerplant)·터보팬·왕복엔진·프로펠러",
+          "short": "A&P 발동기",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex6:FAA Part 107 상업드론·운항관리사(ADX)·MEL/AD 감항성지시",
+          "exam": "ex6",
+          "name": "FAA Part 107 상업드론·운항관리사(ADX)·MEL/AD 감항성지시",
+          "short": "Part107·ADX",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/us-faa-aviation-atp-amt-2026_pack.json.gz",
+      "bytes": 243892,
+      "sha256": "2b197e941738335eb58ec4173fe583798f63485f877ed0b6ca6b02a576fc3a9c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:39:38+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage6",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-faa-aviation-atp-amt-2026-pack.json",
+        "sha256": "2b197e941738335eb58ec4173fe583798f63485f877ed0b6ca6b02a576fc3a9c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2496991,
+      "sha256Gz": "13733b5ed9a503a383d1c59747a05c528371d72d3032bd7ea68c46c66ce8879b"
+    },
+    {
+      "appSlug": "us-ncarb-are5-leed-ibc-2026",
+      "appId": "us-ncarb-are5-leed-ibc-2026",
+      "packageId": "kr.workinvision.us-ncarb-are5-leed-ibc-2026",
+      "title": "CertAtlas US · 미국 건축사 NCARB ARE 5.0·IBC·ADA·LEED AP 마스터",
+      "subtitle": "ARE 5.0 PcM/PjM·PA·PPD·PDD/CE 6개 부문, AIA B101·A201 계약, IBC·NFPA 101 피난, ADA 접근성, LEED AP BD+C 6개 과목 2,112문항 · 4지선다",
+      "tagline": "공사비 비율 수수료·가동률·순배수, FAR·건폐율·태양고도·합리식 유출량, 보 휨·처짐·열관류율, G702 기성·유치금·변경지시, 수용인원·출구 폭·경사로 참, LEED 등급·에너지 절감률·외기량까지 계산형·판정형으로 훈련하는 건축사 마스터 팩",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "ARE 5.0 PcM/PjM · AIA B101·A201 계약·건축사무소 재무/리스크 관리",
+          "short": "PcM/PjM 계약·재무",
+          "org": "NCARB · AIA",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "ARE 5.0 PA · 대지분석·조닝(FAR/건폐율)·미기후·지반·지속가능성",
+          "short": "PA 대지·조닝",
+          "org": "NCARB · 지방 조닝 조례",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "ARE 5.0 PPD · 구조시스템(강재/RC/목구조)·MEP·외피·음향/조명",
+          "short": "PPD 구조·설비",
+          "org": "NCARB · ASCE · ASHRAE",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "ARE 5.0 PDD/CE · 시공도서·CSI MasterFormat·입찰·기성·변경지시(Change Order)",
+          "short": "PDD/CE 문서·시공",
+          "org": "NCARB · CSI · AIA",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "IBC 국제건축법규·NFPA 101 피난·방화구획·ADA 장애인접근성 기준",
+          "short": "IBC·NFPA·ADA",
+          "org": "ICC · NFPA · US Access Board",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "LEED AP BD+C · 친환경 건축물 에너지·수자원·실내환경(IEQ)·탄소저감",
+          "short": "LEED AP BD+C",
+          "org": "USGBC · GBCI",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "ARE 5.0 PcM/PjM · AIA B101·A201 계약·건축사무소 재무/리스크 관리",
+        "ARE 5.0 PA · 대지분석·조닝(FAR/건폐율)·미기후·지반·지속가능성",
+        "ARE 5.0 PPD · 구조시스템(강재/RC/목구조)·MEP·외피·음향/조명",
+        "ARE 5.0 PDD/CE · 시공도서·CSI MasterFormat·입찰·기성·변경지시(Change Order)",
+        "IBC 국제건축법규·NFPA 101 피난·방화구획·ADA 장애인접근성 기준",
+        "LEED AP BD+C · 친환경 건축물 에너지·수자원·실내환경(IEQ)·탄소저감"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:ARE 5.0 PcM/PjM · AIA B101·A201 계약·건축사무소 재무/리스크 관리",
+          "exam": "ex1",
+          "name": "ARE 5.0 PcM/PjM · AIA B101·A201 계약·건축사무소 재무/리스크 관리",
+          "short": "PcM/PjM 계약·재무",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex2:ARE 5.0 PA · 대지분석·조닝(FAR/건폐율)·미기후·지반·지속가능성",
+          "exam": "ex2",
+          "name": "ARE 5.0 PA · 대지분석·조닝(FAR/건폐율)·미기후·지반·지속가능성",
+          "short": "PA 대지·조닝",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex3:ARE 5.0 PPD · 구조시스템(강재/RC/목구조)·MEP·외피·음향/조명",
+          "exam": "ex3",
+          "name": "ARE 5.0 PPD · 구조시스템(강재/RC/목구조)·MEP·외피·음향/조명",
+          "short": "PPD 구조·설비",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex4:ARE 5.0 PDD/CE · 시공도서·CSI MasterFormat·입찰·기성·변경지시(Change Order)",
+          "exam": "ex4",
+          "name": "ARE 5.0 PDD/CE · 시공도서·CSI MasterFormat·입찰·기성·변경지시(Change Order)",
+          "short": "PDD/CE 문서·시공",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex5:IBC 국제건축법규·NFPA 101 피난·방화구획·ADA 장애인접근성 기준",
+          "exam": "ex5",
+          "name": "IBC 국제건축법규·NFPA 101 피난·방화구획·ADA 장애인접근성 기준",
+          "short": "IBC·NFPA·ADA",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex6:LEED AP BD+C · 친환경 건축물 에너지·수자원·실내환경(IEQ)·탄소저감",
+          "exam": "ex6",
+          "name": "LEED AP BD+C · 친환경 건축물 에너지·수자원·실내환경(IEQ)·탄소저감",
+          "short": "LEED AP BD+C",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 36,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/us-ncarb-are5-leed-ibc-2026_pack.json.gz",
+      "bytes": 307406,
+      "sha256": "af07fc3dca2c43df85d636d389648ef23061296db0ad7ef67ee003b5c2bcd072",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:02:35+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ncarb-are5-leed-ibc-2026-pack.json",
+        "sha256": "af07fc3dca2c43df85d636d389648ef23061296db0ad7ef67ee003b5c2bcd072",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2795332,
+      "sha256Gz": "ffbe485b7b6ec542dba8c7eb624243441955dd4126bfeda2abd7751589e59858"
     },
     {
       "appSlug": "us-trades-hvac-nec-pro",
@@ -1230,7 +1566,7 @@
         "4": 756
       },
       "file": "packs/us-trades-hvac-nec-pro_pack.json.gz",
-      "bytes": 216190,
+      "bytes": 209751,
       "sha256": "be6c694afbfb71902c896df4da554d8ae1f48974e525e8d8a85f056bcf9d7ef4",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:18+09:00",
@@ -1240,7 +1576,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1932508,
-      "sha256Gz": "f6f2187d5eb43f2b46ffcb5be97894b4e425c226639b2c5ab66596328c51c8e7"
+      "sha256Gz": "5891a9c2ec986fd79719788befaa06c80951e6e02c0874bd3ac0f3e306df0370"
     },
     {
       "appSlug": "us-epa608-2026",
@@ -1323,7 +1659,7 @@
         "4": 544
       },
       "file": "packs/us-epa608-2026_pack.json.gz",
-      "bytes": 117485,
+      "bytes": 114014,
       "sha256": "a17c9dc622791b37bd4f9a218c97b656c439e78e0ea530c7d673d846cc8fc61f",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:18+09:00",
@@ -1333,7 +1669,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1339243,
-      "sha256Gz": "ef6c8a0ae90cf7f29833c7093dde43d596c2bb6e561470e1f7d8f665ffc2a3aa"
+      "sha256Gz": "cc8c3dd701bb5b34b7aebaa6c3f7fae80c6ae11569a0d812e54965e8a1621399"
     },
     {
       "appSlug": "us-faa-part107-2026",
@@ -1424,7 +1760,7 @@
         "4": 524
       },
       "file": "packs/us-faa-part107-2026_pack.json.gz",
-      "bytes": 107768,
+      "bytes": 104897,
       "sha256": "f9cace5fb719c32231f4614a28e1369f99e3c3c40642c7408a48bcf3c27ceb13",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:18+09:00",
@@ -1434,7 +1770,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1364996,
-      "sha256Gz": "7a5cfe1243aebf79657e3025e81323b83933aa62ddb3a5f0a9fd9fc80697c3f1"
+      "sha256Gz": "1a8f0634ed2a725a64e5dee9fd0d100c219053b4a496e8aad4cbd6687d6e7317"
     },
     {
       "appSlug": "us-ncees-fe-2026",
@@ -1586,7 +1922,7 @@
         "4": 816
       },
       "file": "packs/us-ncees-fe-2026_pack.json.gz",
-      "bytes": 351856,
+      "bytes": 343325,
       "sha256": "de7137ec222ccfada73dbb1140a0b36d71f88fe962383216a9742f5b8b3f5e3a",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T06:30:59+09:00",
@@ -1603,7 +1939,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4383545,
-      "sha256Gz": "5bf3d2cd2e15b4de039bca46225bfc262309c1577380acb120d1b30e9511c03c"
+      "sha256Gz": "ac2fe88db21e136e109024f1cf8eb307009858401965764ef8468af441a07c35"
     },
     {
       "appSlug": "us-finra-series-pro",
@@ -1843,7 +2179,7 @@
         "4": 1859
       },
       "file": "packs/us-finra-series-pro_pack.json.gz",
-      "bytes": 792943,
+      "bytes": 780575,
       "sha256": "4c059425bf8a41da3a9ef21bbb94e4849187fd1f4215875e18413ae6a008c8f5",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:18+09:00",
@@ -1853,7 +2189,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5741315,
-      "sha256Gz": "c0d00e996022e5282c64ededb28e82997930d23e3bd6a0030377359e93549b5f"
+      "sha256Gz": "9ce993ff7997ef10119082b6981399016137b5fd79446bd8354de7f6cb7c3305"
     },
     {
       "appSlug": "03-cbt-frm-pro",
@@ -1965,7 +2301,7 @@
         "4": 809
       },
       "file": "packs/03-cbt-frm-pro_pack.json.gz",
-      "bytes": 243696,
+      "bytes": 234842,
       "sha256": "a08e2685a89891461b778b075416e2df92f37056c2f0c71e83dc0c7b4938e1ae",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:17+09:00",
@@ -1975,7 +2311,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2010971,
-      "sha256Gz": "6e6beb38cc2b09fcc06b20d32748161880103ba14cb4579ab99a53f670bbc752"
+      "sha256Gz": "0041b42ded8f33068ce820ac61b8f0da89a9fc5192e34a85c2cf5e7b983b94d4"
     },
     {
       "appSlug": "gedpass",
@@ -2048,7 +2384,7 @@
         "4": 825
       },
       "file": "packs/gedpass_pack.json.gz",
-      "bytes": 347875,
+      "bytes": 338529,
       "sha256": "6f7efc14f935ccbbb2c6d7ec00fb283f7504f6462c38e957af8c8a3db7fabb08",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T06:07:47+09:00",
@@ -2065,7 +2401,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3786856,
-      "sha256Gz": "9d9e31d4817d63307444eb70baa3e23ac06fe871aa1d86f1c25dabea4d67be1b"
+      "sha256Gz": "974abea0b6a137f55cb3ff20bf3c8135739e4ffdd1dfa99dda8db962164312a6"
     },
     {
       "appSlug": "02-미국-inbde-치과",
@@ -2265,7 +2601,7 @@
         "4": 579
       },
       "file": "packs/02-미국-inbde-치과_pack.json.gz",
-      "bytes": 178181,
+      "bytes": 173181,
       "sha256": "83f6fa08fbba0f082eea611e5c4c454449b1e06abccad783648ed8216fd3af9b",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:17+09:00",
@@ -2275,7 +2611,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1960683,
-      "sha256Gz": "d2527dc903668ac7d6ed1fe4418c21e796b1fc1b1facc8544bc85377a92cfa08"
+      "sha256Gz": "c8e8edfc4e13a3126a9c4ba11332a1bf8961c42999ff61f3cc7c62965d42c802"
     },
     {
       "appSlug": "us-ea-cma-pro",
@@ -2515,7 +2851,7 @@
         "4": 735
       },
       "file": "packs/us-ea-cma-pro_pack.json.gz",
-      "bytes": 284325,
+      "bytes": 278988,
       "sha256": "b9de7dd5003f4d406838843b8a2a0e89bfad56c772fb73cbcef2e564aaab3846",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:18+09:00",
@@ -2525,7 +2861,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1751564,
-      "sha256Gz": "389b6b190558a0a912e42e96461bc1e66c55e48e107e9f119647e15d90a817c3"
+      "sha256Gz": "ddf9be81827b253d88c8a4e2ec55952be4d894dd95bbc2baa0a7650e9a619cfd"
     },
     {
       "appSlug": "03-미국-navle-수의사",
@@ -5181,7 +5517,7 @@
         "4": 541
       },
       "file": "packs/03-미국-navle-수의사_pack.json.gz",
-      "bytes": 275062,
+      "bytes": 271157,
       "sha256": "b34b99aa4c851c4dceb54f154e4b8ef22bc0f0d8e050abf6e96742d4034cbb5a",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:17+09:00",
@@ -5191,7 +5527,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3276297,
-      "sha256Gz": "b25cdf3284f4f5826ecae122f30753630ac7068badf2aa40611dbda8bd40e2ee"
+      "sha256Gz": "6a081774943de44000eb6802e226f2dcd72ada8cc50dc2d633496136d1d36b41"
     },
     {
       "appSlug": "04-cbt-nclex-rn-pro",
@@ -5295,7 +5631,7 @@
         "4": 754
       },
       "file": "packs/04-cbt-nclex-rn-pro_pack.json.gz",
-      "bytes": 254999,
+      "bytes": 249503,
       "sha256": "c4561ed9844dbb69412db3445788ccae4c83055785ac63848529ace5f422759b",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:17+09:00",
@@ -5305,7 +5641,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2235976,
-      "sha256Gz": "6fa8339621382080949d9cfcd760912f6e2b3d00186ffabff5a928128dcb49f4"
+      "sha256Gz": "c705ca55e0606c5cb68d8f2ee1e35936c13d4a99cb4226c10c44e9a2a9262f14"
     },
     {
       "appSlug": "ndtweldingpro",
@@ -5434,7 +5770,7 @@
         "4": 570
       },
       "file": "packs/ndtweldingpro_pack.json.gz",
-      "bytes": 376421,
+      "bytes": 372097,
       "sha256": "85bc70a7dc9271084a3ab0510cf273e799f0e82b84c60783833680df6f0dcd18",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:46:59+09:00",
@@ -5475,7 +5811,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4634380,
-      "sha256Gz": "b6079246a3b8597e9574cfc091203e19f6823a854f920ba9df865862807a8964"
+      "sha256Gz": "f7fe6cf16f1d3a88cb875481868b29c0c1740d91dee1a6f2c6dd4767494a6b7a"
     },
     {
       "appSlug": "us-prop-mlo-pc-pro",
@@ -5659,7 +5995,7 @@
         "4": 773
       },
       "file": "packs/us-prop-mlo-pc-pro_pack.json.gz",
-      "bytes": 261024,
+      "bytes": 255297,
       "sha256": "3bd94e97450ab2144cbf8e96d7896ab97ac64ad4364e3033e0eee4929005e50e",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:18+09:00",
@@ -5669,7 +6005,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1559023,
-      "sha256Gz": "b0a42ff67b3ffb3dc49e14b4b0aff041f2d30e5e36e40340c34fa9ee5a0097b1"
+      "sha256Gz": "6349391b46bd3ce4c1b56b13c1c06bbd09e60808e0133f611bb64a9f12d91431"
     },
     {
       "appSlug": "06-nmls-safe-3021",
@@ -5749,7 +6085,7 @@
         "4": 754
       },
       "file": "packs/06-nmls-safe-3021_pack.json.gz",
-      "bytes": 266913,
+      "bytes": 261032,
       "sha256": "03fd8b3bb75d3b94a90406100c17a44be5e319de254b1ca62cf079e82afe93d4",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:17+09:00",
@@ -5759,7 +6095,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2342340,
-      "sha256Gz": "c0cb0d7a8ed413bccf62108689b7778be0333434d8d6f375c18e4726b3d0708f"
+      "sha256Gz": "8c967dbfc3f88d687ce32da181607303bd3f01be85e8183d4a91bd86ef7ab4aa"
     },
     {
       "appSlug": "npte-2026",
@@ -5911,7 +6247,7 @@
         "4": 551
       },
       "file": "packs/npte-2026_pack.json.gz",
-      "bytes": 307607,
+      "bytes": 302793,
       "sha256": "43838048fe4a38e003fccead69cc5deb3e2684f246f91845a5245cbcfbc86776",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:17+09:00",
@@ -5921,7 +6257,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2502886,
-      "sha256Gz": "716f2c1b51105733c2b3f0a088b8bb5ffb750616b5ca621a109f95ba21a2f18a"
+      "sha256Gz": "f10dd8fd166eec9761530082bdd3eff862437146ddf41a83e723a3df381bf0f6"
     },
     {
       "appSlug": "pmp-cbt-pro",
@@ -5985,7 +6321,7 @@
         "4": 757
       },
       "file": "packs/pmp-cbt-pro_pack.json.gz",
-      "bytes": 388581,
+      "bytes": 382293,
       "sha256": "d21bff3f3f47a541de76c20a51d546e588397c34403638315578c9b6df949aa2",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:18+09:00",
@@ -5995,7 +6331,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1925289,
-      "sha256Gz": "d0284750002a2889a47e8699446f1005894264316b973340f53468e048986e34"
+      "sha256Gz": "1a9f475d528f4df40b79ccf15374a92e65f8db520613f566b431dd1cb8374f8e"
     },
     {
       "appSlug": "satactpass",
@@ -6142,7 +6478,7 @@
         "4": 750
       },
       "file": "packs/satactpass_pack.json.gz",
-      "bytes": 300733,
+      "bytes": 291727,
       "sha256": "184b7c630ff20bd726099151d7f32bbc718ed3c12128b0a25fb8948e6761874b",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:21+09:00",
@@ -6159,7 +6495,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3326794,
-      "sha256Gz": "db95ac27b596e043e762bc333cd4d7bc648d84e9065fa08c1ff77ef6895d6ad0"
+      "sha256Gz": "33bd7520defbb10bc86467f04810f07bade4432f3ebafbd88741ea7038e71fc1"
     },
     {
       "appSlug": "us-shrm-hr-2026",
@@ -6383,7 +6719,7 @@
         "4": 518
       },
       "file": "packs/us-shrm-hr-2026_pack.json.gz",
-      "bytes": 316355,
+      "bytes": 312791,
       "sha256": "247bcbfb276c5be3ba395dec644eda87124b87d35c4044ed093d0a8fe4e18468",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T06:30:59+09:00",
@@ -6417,7 +6753,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4008975,
-      "sha256Gz": "2d74b6481f04e05df09817aca719b68b8a15da4994b6612111334cf3f8b91516"
+      "sha256Gz": "4a19765209c85e1bfd0b703e951ebc99da852b4bdd86712e97672748a52fc868"
     },
     {
       "appSlug": "us-hr-shrm-pro",
@@ -6617,7 +6953,7 @@
         "4": 812
       },
       "file": "packs/us-hr-shrm-pro_pack.json.gz",
-      "bytes": 398761,
+      "bytes": 393151,
       "sha256": "1a30beb168f35e758c5339b32cc3e6e2d6674b6ddcc05ab7d462460df19a9311",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:18+09:00",
@@ -6627,7 +6963,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2252156,
-      "sha256Gz": "df610800ed7e5c514525742cd2ddd27a8daaa19d3224688340ac4a3755752e31"
+      "sha256Gz": "d6720131ff52f98f902d2c2cdaf5e56d60d98907979b5e96bfe63b724167a18d"
     },
     {
       "appSlug": "usamusementsafetypro",
@@ -6783,7 +7119,7 @@
         "4": 540
       },
       "file": "packs/usamusementsafetypro_pack.json.gz",
-      "bytes": 1448883,
+      "bytes": 1436919,
       "sha256": "9acd1b6b312d43771cd55310b1ab3229791fc27b6225becccfe50302ac6b7327",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:47:58+09:00",
@@ -6806,7 +7142,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9075721,
-      "sha256Gz": "ae02b6152ca06bba279223112800339c7ff2463cefae96961b87f712fdad1860"
+      "sha256Gz": "822947101e750c0b59c1368c61734e20ada54468729c46d7258c876e3a60a5b7"
     },
     {
       "appSlug": "us-arch-interior-pro",
@@ -6891,7 +7227,7 @@
         "4": 536
       },
       "file": "packs/us-arch-interior-pro_pack.json.gz",
-      "bytes": 402870,
+      "bytes": 395631,
       "sha256": "9c109cff4a8c09c95c501fd64bf15c35192d3a7a79b3f4f1bc87db6bc88db78d",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T05:27:31+09:00",
@@ -6935,7 +7271,102 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4234288,
-      "sha256Gz": "4162d0467ca6cc9cd97392dac610ded07deea41402cab6512ee9e9136221bb5f"
+      "sha256Gz": "589ee3b38f18a62dc49182af57d0d785a4db12fcba29078b4e225fc317d2c7ff"
+    },
+    {
+      "appSlug": "us-asae-cae-pro",
+      "appId": "us-asae-cae-pro",
+      "packageId": "com.workinvision.usasaecaepro",
+      "title": "US Association Executive Pro — 미국 협회 경영 임원(CAE)·비영리 거버넌스 통합 문제은행",
+      "subtitle": "US Certified Association Executive & Nonprofit Governance (ASAE CAE) Pro",
+      "tagline": "US Certified Association Executive & Nonprofit Governance (ASAE CAE) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "Certified Association Executive",
+          "short": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Association Executive"
+      ],
+      "subjects": [
+        {
+          "key": "CERTIFIED ASSOCIATION EXECUTIVE:협회 경영 임원 (CAE)",
+          "exam": "CERTIFIED ASSOCIATION EXECUTIVE",
+          "name": "협회 경영 임원 (CAE)",
+          "short": "협회 경영 임원 (CAE)",
+          "no": 1,
+          "q": 3424
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3424,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 856,
+        "2": 856,
+        "3": 856,
+        "4": 856
+      },
+      "file": "packs/us-asae-cae-pro_pack.json.gz",
+      "bytes": 1150337,
+      "sha256": "ffc72c7df0ea989ed9e2118f320a9d17dc9c9f61ea0e48dbe0b5d9baa7444654",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:07:16+09:00",
+      "source": {
+        "folder": "local:downloads/incoming30_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-asae-cae-pro-pack.json",
+        "sha256": "ffc72c7df0ea989ed9e2118f320a9d17dc9c9f61ea0e48dbe0b5d9baa7444654",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 13177951,
+      "sha256Gz": "b799bcca9cfa06bfe25b3891579f66642b5e0fb469f98d5f2b8bddc37f9636ea"
     },
     {
       "appSlug": "usathletictrainingpro",
@@ -7097,7 +7528,7 @@
         "4": 537
       },
       "file": "packs/usathletictrainingpro_pack.json.gz",
-      "bytes": 1486421,
+      "bytes": 1459645,
       "sha256": "8ebdb03bc4c7f41afb777531b787fc05c81a6ab633d4189c5729b1e99c1f828c",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T14:29:14+09:00",
@@ -7117,7 +7548,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 11090693,
-      "sha256Gz": "c51191dbbd139c49f1cc923442fb46201fd2c593631bf0d0e331f686b57e7018"
+      "sha256Gz": "ef5aee17bdbd31931a5f88ad205aa9ea72e2c074e5363dbb7948dbc344d33ec0"
     },
     {
       "appSlug": "us-audiology-pro",
@@ -7202,7 +7633,7 @@
         "4": 822
       },
       "file": "packs/us-audiology-pro_pack.json.gz",
-      "bytes": 796597,
+      "bytes": 784704,
       "sha256": "ab948717b4b808b9f7a3ed31590880c836ccec359cc2aaf2df82bf839fc1331e",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:47:59+09:00",
@@ -7248,7 +7679,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9796249,
-      "sha256Gz": "19377545888f241a5ab89ad503d488f2b53aed214a74b83114b07e27cb4d1aeb"
+      "sha256Gz": "629c01801abc6c894718a1985901554b03872d767ab6fb38afb54f5b677b02ba"
     },
     {
       "appSlug": "us-aba-therapy-pro",
@@ -7333,7 +7764,7 @@
         "4": 586
       },
       "file": "packs/us-aba-therapy-pro_pack.json.gz",
-      "bytes": 430056,
+      "bytes": 425150,
       "sha256": "c3387260cab7e65bb71be3d25ff60ad2c370eff274acef66cd7608ec731ee8e8",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:13+09:00",
@@ -7377,7 +7808,721 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6553760,
-      "sha256Gz": "16fffe4063ea59e0eb2b0f5edbd71b509bf6221e41a89501fcc30024154f7d80"
+      "sha256Gz": "eee6db30554f6b488b1376800bd66e0e337ddd9b53dec80ed8bcf8544b519f26"
+    },
+    {
+      "appSlug": "us-dri-cbcp-pro",
+      "appId": "us-dri-cbcp-pro",
+      "packageId": "com.workinvision.usdricbcppro",
+      "title": "US Business Continuity & Disaster Recovery (DRI CBCP) Pro — 미국 업무연속성·재해복구 2트랙 통합 문제은행",
+      "subtitle": "US Business Continuity & Disaster Recovery (DRI CBCP) Pro",
+      "tagline": "US Business Continuity & Disaster Recovery (DRI CBCP) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "Program design and analysis",
+          "name": "Business Continuity Program Design and Analysis",
+          "short": "Program design and analysis",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "Readiness, exercise and crisis coordination",
+          "name": "Business Continuity Readiness, Exercise and Crisis Coordination",
+          "short": "Readiness, exercise and crisis coordination",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Business Continuity Program Design and Analysis",
+        "Business Continuity Readiness, Exercise and Crisis Coordination"
+      ],
+      "subjects": [
+        {
+          "key": "Program design and analysis:업무연속성 프로그램 설계·분석 (프로그램 착수·위험평가·업무영향분석·전략·계획 개발)",
+          "exam": "Program design and analysis",
+          "name": "업무연속성 프로그램 설계·분석 (프로그램 착수·위험평가·업무영향분석·전략·계획 개발)",
+          "short": "업무연속성 프로그램 설계·분석 (프로그램 착수·위험평가·업무영향분석·전략·계획 개발)",
+          "no": 1,
+          "q": 1669
+        },
+        {
+          "key": "Readiness, exercise and crisis coordination:연속성 대비·훈련·위기 조정 (비상 대응·교육·훈련·위기 커뮤니케이션·외부 기관 조정)",
+          "exam": "Readiness, exercise and crisis coordination",
+          "name": "연속성 대비·훈련·위기 조정 (비상 대응·교육·훈련·위기 커뮤니케이션·외부 기관 조정)",
+          "short": "연속성 대비·훈련·위기 조정 (비상 대응·교육·훈련·위기 커뮤니케이션·외부 기관 조정)",
+          "no": 2,
+          "q": 1608
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3277,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 820,
+        "2": 819,
+        "3": 819,
+        "4": 819
+      },
+      "file": "packs/us-dri-cbcp-pro_pack.json.gz",
+      "bytes": 1047321,
+      "sha256": "ab3de40fb0f78f94b685336154d85b8a31ba47ea83f381c441fca9468950a8e0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:48:06+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-dri-cbcp-pro-pack.json",
+        "sha256": "ab3de40fb0f78f94b685336154d85b8a31ba47ea83f381c441fca9468950a8e0",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 11436540,
+      "sha256Gz": "f9f80c14287d72dc259e8187a2fcb01fc232252cf1cb3e7bb938a3fa793ffaab"
+    },
+    {
+      "appSlug": "us-cas-actuary-pro",
+      "appId": "us-cas-actuary-pro",
+      "packageId": "com.workinvision.uscasactuarypro",
+      "title": "US CAS Property and Casualty Actuary (ACAS / FCAS) Pro — 미국 손해보험계리사 3트랙 통합 문제은행",
+      "subtitle": "US CAS Property and Casualty Actuary (ACAS / FCAS) Pro",
+      "tagline": "US CAS Property and Casualty Actuary (ACAS / FCAS) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CAS CORE TECHNIQUES",
+          "name": "Property and Casualty Core Techniques and Modeling",
+          "short": "CAS CORE TECHNIQUES",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "CAS ADVANCED RATEMAKING",
+          "name": "Advanced Ratemaking and Risk Transfer",
+          "short": "CAS ADVANCED RATEMAKING",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "CAS REGULATION AND CAPITAL",
+          "name": "Regulation, Financial Reporting and Enterprise Risk",
+          "short": "CAS REGULATION AND CAPITAL",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Property and Casualty Core Techniques and Modeling",
+        "Advanced Ratemaking and Risk Transfer",
+        "Regulation, Financial Reporting and Enterprise Risk"
+      ],
+      "subjects": [
+        {
+          "key": "CAS ADVANCED RATEMAKING:고급 요율과 위험 이전",
+          "exam": "CAS ADVANCED RATEMAKING",
+          "name": "고급 요율과 위험 이전",
+          "short": "고급 요율과 위험 이전",
+          "no": 1,
+          "q": 1088
+        },
+        {
+          "key": "CAS CORE TECHNIQUES:손해보험 계리 핵심 기법과 모형",
+          "exam": "CAS CORE TECHNIQUES",
+          "name": "손해보험 계리 핵심 기법과 모형",
+          "short": "손해보험 계리 핵심 기법과 모형",
+          "no": 2,
+          "q": 1104
+        },
+        {
+          "key": "CAS REGULATION AND CAPITAL:규제·재무 보고·기업 위험",
+          "exam": "CAS REGULATION AND CAPITAL",
+          "name": "규제·재무 보고·기업 위험",
+          "short": "규제·재무 보고·기업 위험",
+          "no": 3,
+          "q": 1060
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3252,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 813,
+        "2": 813,
+        "3": 813,
+        "4": 813
+      },
+      "file": "packs/us-cas-actuary-pro_pack.json.gz",
+      "bytes": 802279,
+      "sha256": "fe17424d40bb30fcf526a3780500251337dd22c52f1941938dbb6c950ed57a86",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:27+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-cas-actuary-pro-pack.json",
+        "sha256": "fe17424d40bb30fcf526a3780500251337dd22c52f1941938dbb6c950ed57a86",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 9643922,
+      "sha256Gz": "07d7f875ea09ade835a054b3e1f4cece75259cc324ae883854d1f78e3ea6451c"
+    },
+    {
+      "appSlug": "us-ccep-compliance-pro",
+      "appId": "us-ccep-compliance-pro",
+      "packageId": "com.workinvision.uscceppro",
+      "title": "US CCEP Corporate Compliance & Ethics (SCCE / HCCA) Pro — 미국 기업 준법·윤리 전문가 자격 전 과목 통합 문제은행",
+      "subtitle": "US CCEP Corporate Compliance & Ethics (SCCE / HCCA) Pro",
+      "tagline": "US CCEP Corporate Compliance & Ethics (SCCE / HCCA) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "Corporate Compliance and Ethics",
+          "name": "Corporate Compliance and Ethics Professional Program",
+          "short": "Corporate Compliance and Ethics",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Corporate Compliance and Ethics Professional Program"
+      ],
+      "subjects": [
+        {
+          "key": "Corporate Compliance and Ethics:기업 준법·윤리 실무",
+          "exam": "Corporate Compliance and Ethics",
+          "name": "기업 준법·윤리 실무",
+          "short": "기업 준법·윤리 실무",
+          "no": 1,
+          "q": 3415
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3415,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 854,
+        "2": 854,
+        "3": 854,
+        "4": 853
+      },
+      "file": "packs/us-ccep-compliance-pro_pack.json.gz",
+      "bytes": 964132,
+      "sha256": "5d4b1cf0ba618a3b30563bee9ba5f4a5e159c236b86253d57824a64e24b38c74",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:29+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ccep-compliance-pro-pack.json",
+        "sha256": "5d4b1cf0ba618a3b30563bee9ba5f4a5e159c236b86253d57824a64e24b38c74",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 11562562,
+      "sha256Gz": "1e57ad4ca04930bbe109aed1f2484231ad8fc70c5570ec54fd2436cc91832067"
+    },
+    {
+      "appSlug": "us-cebs-benefits-pro",
+      "appId": "us-cebs-benefits-pro",
+      "packageId": "com.workinvision.uscebspro",
+      "title": "US CEBS Certified Employee Benefit Specialist Pro — 미국 종업원급여·퇴직·보상 2트랙 통합 문제은행",
+      "subtitle": "US CEBS Certified Employee Benefit Specialist (IFEBP / Wharton Full Program) Pro",
+      "tagline": "US CEBS Certified Employee Benefit Specialist (IFEBP / Wharton Full Program) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "GROUP HEALTH AND WELFARE",
+          "name": "Group Health and Welfare Benefits",
+          "short": "GROUP HEALTH AND WELFARE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "RETIREMENT, LAW AND COMPENSATION",
+          "name": "Retirement Plans, Benefits Law and Compensation",
+          "short": "RETIREMENT, LAW AND COMPENSATION",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Group Health and Welfare Benefits",
+        "Retirement Plans, Benefits Law and Compensation"
+      ],
+      "subjects": [
+        {
+          "key": "GROUP HEALTH AND WELFARE:단체 건강·복지 급여",
+          "exam": "GROUP HEALTH AND WELFARE",
+          "name": "단체 건강·복지 급여",
+          "short": "단체 건강·복지 급여",
+          "no": 1,
+          "q": 1702
+        },
+        {
+          "key": "RETIREMENT, LAW AND COMPENSATION:퇴직제도, 급여 법률, 보상",
+          "exam": "RETIREMENT, LAW AND COMPENSATION",
+          "name": "퇴직제도, 급여 법률, 보상",
+          "short": "퇴직제도, 급여 법률, 보상",
+          "no": 2,
+          "q": 1646
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3348,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 838,
+        "2": 838,
+        "3": 836,
+        "4": 836
+      },
+      "file": "packs/us-cebs-benefits-pro_pack.json.gz",
+      "bytes": 887652,
+      "sha256": "2ab991d63d1c83dc9e1396dfcbb8626356369f75bbbe9ce8d6d26385643f7ecf",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:30+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-cebs-benefits-pro-pack.json",
+        "sha256": "2ab991d63d1c83dc9e1396dfcbb8626356369f75bbbe9ce8d6d26385643f7ecf",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 11145296,
+      "sha256Gz": "e55479c8cd879efdd6f5bd7db2d91900566a1cea2a0bc84f236b9899d4fa7791"
+    },
+    {
+      "appSlug": "us-clu-chfc-pro",
+      "appId": "us-clu-chfc-pro",
+      "packageId": "com.workinvision.uscluchfcpro",
+      "title": "US CLU & ChFC Chartered Life Underwriter & Financial Consultant Pro — 미국 생명보험 인수·재무 컨설턴트 자격 전 과목 통합 문제은행",
+      "subtitle": "US CLU & ChFC Chartered Life Underwriter & Financial Consultant Pro",
+      "tagline": "US CLU & ChFC Chartered Life Underwriter & Financial Consultant Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CORE PLANNING",
+          "name": "Life Insurance, Tax and Estate Foundations",
+          "short": "CORE PLANNING",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "WEALTH PLANNING",
+          "name": "Investments, Retirement and Business Succession",
+          "short": "WEALTH PLANNING",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "PROFESSIONAL PRACTICE",
+          "name": "Advisory Practice and Personal Risk Management",
+          "short": "PROFESSIONAL PRACTICE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Life Insurance, Tax and Estate Foundations",
+        "Investments, Retirement and Business Succession",
+        "Advisory Practice and Personal Risk Management"
+      ],
+      "subjects": [
+        {
+          "key": "CORE PLANNING:생명보험·세무·상속 기초",
+          "exam": "CORE PLANNING",
+          "name": "생명보험·세무·상속 기초",
+          "short": "생명보험·세무·상속 기초",
+          "no": 1,
+          "q": 1226
+        },
+        {
+          "key": "PROFESSIONAL PRACTICE:사례·윤리·장애·단체 급부·신인의무",
+          "exam": "PROFESSIONAL PRACTICE",
+          "name": "사례·윤리·장애·단체 급부·신인의무",
+          "short": "사례·윤리·장애·단체 급부·신인의무",
+          "no": 2,
+          "q": 1124
+        },
+        {
+          "key": "WEALTH PLANNING:투자·은퇴·자산 이전·임원 보상",
+          "exam": "WEALTH PLANNING",
+          "name": "투자·은퇴·자산 이전·임원 보상",
+          "short": "투자·은퇴·자산 이전·임원 보상",
+          "no": 3,
+          "q": 1258
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3608,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 903,
+        "2": 903,
+        "3": 901,
+        "4": 901
+      },
+      "file": "packs/us-clu-chfc-pro_pack.json.gz",
+      "bytes": 987459,
+      "sha256": "42e74388e47aba5acb2defa370514a8e2e657aa887bec298a5dc266d6c03b787",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:32+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-clu-chfc-pro-pack.json",
+        "sha256": "42e74388e47aba5acb2defa370514a8e2e657aa887bec298a5dc266d6c03b787",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 11367446,
+      "sha256Gz": "0504542630750bdfc28a27cfeb514ec8dc753d421a7f79cefb0644eef89dae8c"
+    },
+    {
+      "appSlug": "us-cpcu-pro",
+      "appId": "us-cpcu-pro",
+      "packageId": "com.workinvision.uscpcupro",
+      "title": "US CPCU Chartered Property Casualty Underwriter (The Institutes) Pro — 미국 손해보험 인수 전문자격 전 과목 통합 문제은행",
+      "subtitle": "US CPCU Chartered Property Casualty Underwriter (The Institutes) Pro",
+      "tagline": "US CPCU Chartered Property Casualty Underwriter (The Institutes) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CORE PRINCIPLES",
+          "name": "Risk, Insurance and Insurer Finance",
+          "short": "CORE PRINCIPLES",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "COVERAGE LINES",
+          "name": "Commercial and Personal Coverage Lines",
+          "short": "COVERAGE LINES",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ADVANCED PRACTICE",
+          "name": "Advanced Underwriting and Enterprise Risk",
+          "short": "ADVANCED PRACTICE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Risk, Insurance and Insurer Finance",
+        "Commercial and Personal Coverage Lines",
+        "Advanced Underwriting and Enterprise Risk"
+      ],
+      "subjects": [
+        {
+          "key": "ADVANCED PRACTICE:재보험·전사 위험·인수·청구",
+          "exam": "ADVANCED PRACTICE",
+          "name": "재보험·전사 위험·인수·청구",
+          "short": "재보험·전사 위험·인수·청구",
+          "no": 1,
+          "q": 1142
+        },
+        {
+          "key": "CORE PRINCIPLES:위험 관리·보험 운영·보험법·보험사 재무",
+          "exam": "CORE PRINCIPLES",
+          "name": "위험 관리·보험 운영·보험법·보험사 재무",
+          "short": "위험 관리·보험 운영·보험법·보험사 재무",
+          "no": 2,
+          "q": 1148
+        },
+        {
+          "key": "COVERAGE LINES:상업 재물·배상·개인 담보·산재",
+          "exam": "COVERAGE LINES",
+          "name": "상업 재물·배상·개인 담보·산재",
+          "short": "상업 재물·배상·개인 담보·산재",
+          "no": 3,
+          "q": 1136
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3426,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 857,
+        "2": 857,
+        "3": 856,
+        "4": 856
+      },
+      "file": "packs/us-cpcu-pro_pack.json.gz",
+      "bytes": 926990,
+      "sha256": "0ce3fe6eb7216f760f2229ec75c7a85be3b88dc986641840fe7770adeb7df8c0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:33+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-cpcu-pro-pack.json",
+        "sha256": "0ce3fe6eb7216f760f2229ec75c7a85be3b88dc986641840fe7770adeb7df8c0",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 10819264,
+      "sha256Gz": "af3cc98ff50b80fa65cd19978ab618d0751f87a6dc91848e2e635ab03be6f2c8"
     },
     {
       "appSlug": "us-case-manager-pro",
@@ -7462,7 +8607,7 @@
         "4": 873
       },
       "file": "packs/us-case-manager-pro_pack.json.gz",
-      "bytes": 756407,
+      "bytes": 749695,
       "sha256": "28af846540da65171d9bdbe0352aec4b2c8d6d4124191e05ed2c708de805db0e",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:48:01+09:00",
@@ -7508,7 +8653,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 8755380,
-      "sha256Gz": "8073d46bda4d944b8f2e4719ee277757f35d0088c204c25a9feb1654f231ce88"
+      "sha256Gz": "2494d7680fe3badfae6b152e6d1a0f9a37a00c915f2302f914a74e5b1a9cee7a"
     },
     {
       "appSlug": "us-diabetes-cdces-pro",
@@ -7593,7 +8738,7 @@
         "4": 901
       },
       "file": "packs/us-diabetes-cdces-pro_pack.json.gz",
-      "bytes": 762054,
+      "bytes": 755945,
       "sha256": "cd4a41b1b3c01c8747b50093875c29da04f4c0e7d26bd6e18334cff57d53d569",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:48:02+09:00",
@@ -7639,7 +8784,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9482085,
-      "sha256Gz": "aca93b95a6f80990e5ae8e95c94bf7d2c8f58acecb3c0788615a45b45a809270"
+      "sha256Gz": "797122109b53c42e29d9229b8dc363aedeee243620ab632a57ce7df733239040"
     },
     {
       "appSlug": "us-infection-cic-pro",
@@ -7724,7 +8869,7 @@
         "4": 846
       },
       "file": "packs/us-infection-cic-pro_pack.json.gz",
-      "bytes": 733896,
+      "bytes": 727630,
       "sha256": "c086e521444de620d8209215be3ddaecb8ee4af6ba9cd6a8f956cef405ef33ab",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:48:05+09:00",
@@ -7770,7 +8915,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 8587332,
-      "sha256Gz": "da203a26d00f6edb92614c47f076fb39a8f8c9462bcec417d7172a6ff0e1c6c2"
+      "sha256Gz": "5bf7d35602f3a6674813d13e7d829fbdfc512cc65d700ad9bf2315b7691924f0"
     },
     {
       "appSlug": "us-oncology-ocn-pro",
@@ -7855,7 +9000,7 @@
         "4": 817
       },
       "file": "packs/us-oncology-ocn-pro_pack.json.gz",
-      "bytes": 817018,
+      "bytes": 808818,
       "sha256": "28e653cf2fc3023d57538351e34729cf4f67dff62aa3aebad6b7903956f75e6e",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:42:14+09:00",
@@ -7901,7 +9046,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9876546,
-      "sha256Gz": "9de9dd133af34ae4013439dd6a3bf54ad3f87bfb6a223da473a52ee8cbac855b"
+      "sha256Gz": "8cca8e1748227e9f06e81b3a6e1a82dbc369bc8a76adf971cd5a850233db2629"
     },
     {
       "appSlug": "us-perioperative-cnor-pro",
@@ -7986,7 +9131,7 @@
         "4": 844
       },
       "file": "packs/us-perioperative-cnor-pro_pack.json.gz",
-      "bytes": 854369,
+      "bytes": 849509,
       "sha256": "0cd512ee467cfc4218a3d21d1037dd24e2fbb4c91a850d69caa1551b4e2ad8ed",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:42:15+09:00",
@@ -8032,7 +9177,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9663488,
-      "sha256Gz": "83bd57c6e248681c6fd94fed6838fedf6983d6032fc14c16f7187699ec377e84"
+      "sha256Gz": "504a150f6408550ed078667fd6d4122d6974474d3b7986fdbd81153dd8e27ae4"
     },
     {
       "appSlug": "us-crna-nbcrna-pro",
@@ -8117,7 +9262,7 @@
         "4": 806
       },
       "file": "packs/us-crna-nbcrna-pro_pack.json.gz",
-      "bytes": 723165,
+      "bytes": 717874,
       "sha256": "53b521bbbb9c0ce433d8152655159535ffec5666994f3cb0e07476d51220e3a8",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:42:12+09:00",
@@ -8163,7 +9308,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 8476237,
-      "sha256Gz": "d5b988cf261b629c22589be03d312917a948e1a9b7c53571c94664b7d60c09b0"
+      "sha256Gz": "7717efd857f5b06c366231a5667de870cd05ac018543b8e477d4ba5a61e4ab56"
     },
     {
       "appSlug": "uschiropracticpro",
@@ -8325,7 +9470,7 @@
         "4": 544
       },
       "file": "packs/uschiropracticpro_pack.json.gz",
-      "bytes": 1304792,
+      "bytes": 1281080,
       "sha256": "5e9eacd3182d630cf9317e18aad03ccbcf5d6227a1d481ba96049442a7ee41d1",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T15:12:17+09:00",
@@ -8345,7 +9490,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 11808210,
-      "sha256Gz": "c9c4eafce17e9d5298521dc5c407af4e364bb945d9664add15f85f2412c18a2a"
+      "sha256Gz": "de7b2eddd47e39d2bd485c9f5176326857420263fa9f8af315bbbba177fbcf8f"
     },
     {
       "appSlug": "us-clinical-nutrition-cdm-pro",
@@ -8430,7 +9575,7 @@
         "4": 804
       },
       "file": "packs/us-clinical-nutrition-cdm-pro_pack.json.gz",
-      "bytes": 753114,
+      "bytes": 748274,
       "sha256": "4ab075b5371d41f94c69afc68587b4f1b1aa6d4a5bcb0c31b7db7ebbe383b0de",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:44+09:00",
@@ -8476,7 +9621,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 8768174,
-      "sha256Gz": "99c72c670014db3ace5d8e5d693cd1e022c2945e296f7afe15177f2447bfece4"
+      "sha256Gz": "1f79de7f1c4645f6fe4ecc208a99672ae1e5af27db398b48f73c4409554ea146"
     },
     {
       "appSlug": "usclinicalresearchpro",
@@ -8649,7 +9794,7 @@
         "4": 562
       },
       "file": "packs/usclinicalresearchpro_pack.json.gz",
-      "bytes": 473807,
+      "bytes": 463991,
       "sha256": "af0b62c04602d6f4b383473b541d01189dd80155335bc24d014813c69d78a79a",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:52+09:00",
@@ -8670,7 +9815,138 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6208043,
-      "sha256Gz": "4a1e3eda3b5cf13158bd617173d7dc7657c6ef8433acfada68e25394b816a657"
+      "sha256Gz": "b2d8a5b98c4e3d38db24d26861e7357c70b2d804b8a5a6e9c8e518498f4d7162"
+    },
+    {
+      "appSlug": "us-cai-cmca-ams-pcam-pro",
+      "appId": "us-cai-cmca-ams-pcam-pro",
+      "packageId": "com.workinvision.uscaicmcapro",
+      "title": "US Community Association Management Pro — 미국 커뮤니티 자산관리사(CMCA·AMS·PCAM) 통합 문제은행",
+      "subtitle": "US Community Association Management (CAI CMCA / AMS / PCAM) Pro",
+      "tagline": "US Community Association Management (CAI CMCA / AMS / PCAM) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CERTIFIED MANAGER",
+          "name": "Certified Manager of Community Associations",
+          "short": "CERTIFIED MANAGER",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "MANAGEMENT SPECIALIST",
+          "name": "Association Management Specialist",
+          "short": "MANAGEMENT SPECIALIST",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "PROFESSIONAL MANAGER",
+          "name": "Professional Community Association Manager",
+          "short": "PROFESSIONAL MANAGER",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Manager of Community Associations",
+        "Association Management Specialist",
+        "Professional Community Association Manager"
+      ],
+      "subjects": [
+        {
+          "key": "CERTIFIED MANAGER:커뮤니티 협회 관리자 (CMCA)",
+          "exam": "CERTIFIED MANAGER",
+          "name": "커뮤니티 협회 관리자 (CMCA)",
+          "short": "커뮤니티 협회 관리자 (CMCA)",
+          "no": 1,
+          "q": 1145
+        },
+        {
+          "key": "MANAGEMENT SPECIALIST:협회 관리 전문가 (AMS)",
+          "exam": "MANAGEMENT SPECIALIST",
+          "name": "협회 관리 전문가 (AMS)",
+          "short": "협회 관리 전문가 (AMS)",
+          "no": 2,
+          "q": 1115
+        },
+        {
+          "key": "PROFESSIONAL MANAGER:전문 커뮤니티 협회 관리자 (PCAM)",
+          "exam": "PROFESSIONAL MANAGER",
+          "name": "전문 커뮤니티 협회 관리자 (PCAM)",
+          "short": "전문 커뮤니티 협회 관리자 (PCAM)",
+          "no": 3,
+          "q": 1070
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3330,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 834,
+        "2": 833,
+        "3": 832,
+        "4": 831
+      },
+      "file": "packs/us-cai-cmca-ams-pcam-pro_pack.json.gz",
+      "bytes": 1066606,
+      "sha256": "d3154c7ce79ae8dfa4bbafd29c9151fdffcccfde784b7521593931b26bfe70d8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:27:09+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-cai-cmca-ams-pcam-pro-pack.json",
+        "sha256": "d3154c7ce79ae8dfa4bbafd29c9151fdffcccfde784b7521593931b26bfe70d8",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12395838,
+      "sha256Gz": "5c65a285eee3e93fd6d5ca903ca8538c2268262c9b9bad4c37db6b905021ac1c"
     },
     {
       "appSlug": "us-corporatetreasurypro",
@@ -8865,7 +10141,7 @@
         "4": 593
       },
       "file": "packs/us-corporatetreasurypro_pack.json.gz",
-      "bytes": 583679,
+      "bytes": 574374,
       "sha256": "db7f250362b0824d9a587d3f9daf7f2e7ec890a8c46c8618c0b3ecdb5a43de93",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:52+09:00",
@@ -8887,7 +10163,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 8044198,
-      "sha256Gz": "200d3129fb94979091dca21d1b378d9180c4ed005ab028e77a8930522ab87908"
+      "sha256Gz": "802444149e2108fd1c3d2d149930e45b3c82a451c911737cb00af672db465b23"
     },
     {
       "appSlug": "uscourtreportingpro",
@@ -9057,7 +10333,7 @@
         "4": 553
       },
       "file": "packs/uscourtreportingpro_pack.json.gz",
-      "bytes": 617311,
+      "bytes": 604054,
       "sha256": "d190923c14ad884f9be8d1be64f392f49d95ae54f1a2bf552c21b8c33bd2aabc",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:42+09:00",
@@ -9077,7 +10353,102 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5347980,
-      "sha256Gz": "3db02036164b23dc394f9e0e753834f79b525587c6039555aacc76dc01148008"
+      "sha256Gz": "c28c3b41ab3a34b53921287e0227af1c797cbff80868eaeb9a3d265346ef53e5"
+    },
+    {
+      "appSlug": "us-iai-ccsi-clpe-pro",
+      "appId": "us-iai-ccsi-clpe-pro",
+      "packageId": "com.workinvision.usiaiccslpepro",
+      "title": "US Crime Scene and Latent Print Forensics (IAI CCSI / CLPE) Pro — 미국 범죄현장·잠재지문 법과학 통합 문제은행",
+      "subtitle": "US Crime Scene and Latent Print Forensics (IAI CCSI / CLPE) Pro",
+      "tagline": "US Crime Scene and Latent Print Forensics (IAI CCSI / CLPE) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CRIME SCENE AND LATENT PRINT FORENSICS",
+          "name": "Crime Scene Investigator and Latent Print Examiner Practice Track",
+          "short": "CRIME SCENE AND LATENT PRINT FORENSICS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Crime Scene Investigator and Latent Print Examiner Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "CRIME SCENE AND LATENT PRINT FORENSICS:범죄현장·잠재지문 법과학 실무 (현장 무결성과 관리, 오염 제어와 증거보관연속성, 현장 촬영·조명, 약도·삼각측량·레이저 매핑, 혈흔 패턴 분석과 궤적 재구성, 잠재지문 화학·분말·대체 광원, 융선 형성·문형 분류, 분석·비교·평가·검증 감정 절차, 신발·타이어·공구 흔적, 총기·탄도·총기 잔류물, 생물학·미량·방화·디지털 증거 보존, 법정 증언·품질보증·오류 완화)",
+          "exam": "CRIME SCENE AND LATENT PRINT FORENSICS",
+          "name": "범죄현장·잠재지문 법과학 실무 (현장 무결성과 관리, 오염 제어와 증거보관연속성, 현장 촬영·조명, 약도·삼각측량·레이저 매핑, 혈흔 패턴 분석과 궤적 재구성, 잠재지문 화학·분말·대체 광원, 융선 형성·문형 분류, 분석·비교·평가·검증 감정 절차, 신발·타이어·공구 흔적, 총기·탄도·총기 잔류물, 생물학·미량·방화·디지털 증거 보존, 법정 증언·품질보증·오류 완화)",
+          "short": "범죄현장·잠재지문 법과학 실무 (현장 무결성과 관리, 오염 제어와 증거보관연속성, 현장 촬영·조명, 약도·삼각측량·레이저 매핑, 혈흔 패턴 분석과 궤적 재구성, 잠재지문 화학·분말·대체 광원, 융선 형성·문형 분류, 분석·비교·평가·검증 감정 절차, 신발·타이어·공구 흔적, 총기·탄도·총기 잔류물, 생물학·미량·방화·디지털 증거 보존, 법정 증언·품질보증·오류 완화)",
+          "no": 1,
+          "q": 3291
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3291,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 823,
+        "2": 823,
+        "3": 823,
+        "4": 822
+      },
+      "file": "packs/us-iai-ccsi-clpe-pro_pack.json.gz",
+      "bytes": 1133747,
+      "sha256": "0d8f3b72cfec12f0ff4ee6e9eb43e9a77ba5466866730b3e9afa58deec3b28bb",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:02:34+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-iai-ccsi-clpe-pro-pack.json",
+        "sha256": "0d8f3b72cfec12f0ff4ee6e9eb43e9a77ba5466866730b3e9afa58deec3b28bb",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 17099840,
+      "sha256Gz": "a54c9d7346af51e1bf8647a03f7086e39c66bb6a592df63bbf86e5cbd11fee5d"
     },
     {
       "appSlug": "uscustomstradepro",
@@ -9258,7 +10629,7 @@
         "4": 636
       },
       "file": "packs/uscustomstradepro_pack.json.gz",
-      "bytes": 407375,
+      "bytes": 399543,
       "sha256": "94adca29d68e0f5f0cf268a27ddea13de98a64628fd772415f55340a44d8016e",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:14+09:00",
@@ -9302,7 +10673,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5517306,
-      "sha256Gz": "fa84da5320d6a14f2d983fe46b9234ca4b84851e4e39468e6d34cfa7afce4ee1"
+      "sha256Gz": "fefe638d838ecca1d41e45c718229d5c0c66641c1648fb61dd5b42b02676f84b"
     },
     {
       "appSlug": "us-cytotech-pro",
@@ -9387,7 +10758,7 @@
         "4": 827
       },
       "file": "packs/us-cytotech-pro_pack.json.gz",
-      "bytes": 754865,
+      "bytes": 746253,
       "sha256": "0cd1bf175e7481fc12aea7be8bda7136acb96859343f589bc33b889f890dc4b7",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:27+09:00",
@@ -9433,7 +10804,233 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9047430,
-      "sha256Gz": "09c5d38916c7c22805fa493bacea4d77fa0859d560a60aa293f60c823b977c02"
+      "sha256Gz": "60a2f1be019026a8d40e5d6635f966d12d2a47abb933df7afa11cb6b26bab731"
+    },
+    {
+      "appSlug": "us-eic-cmp-pro",
+      "appId": "us-eic-cmp-pro",
+      "packageId": "com.workinvision.useiccmppro",
+      "title": "US Event Management Pro — 미국 국제회의기획사(CMP)·컨벤션·전시 운영 통합 문제은행",
+      "subtitle": "US Meeting, Convention & Event Management (EIC CMP) Pro",
+      "tagline": "US Meeting, Convention & Event Management (EIC CMP) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CERTIFIED MEETING PROFESSIONAL",
+          "name": "Certified Meeting Professional",
+          "short": "CERTIFIED MEETING PROFESSIONAL",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 210,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Meeting Professional"
+      ],
+      "subjects": [
+        {
+          "key": "CERTIFIED MEETING PROFESSIONAL:국제회의기획사 (CMP)",
+          "exam": "CERTIFIED MEETING PROFESSIONAL",
+          "name": "국제회의기획사 (CMP)",
+          "short": "국제회의기획사 (CMP)",
+          "no": 1,
+          "q": 3265
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3265,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 817,
+        "2": 816,
+        "3": 816,
+        "4": 816
+      },
+      "file": "packs/us-eic-cmp-pro_pack.json.gz",
+      "bytes": 1093776,
+      "sha256": "aec8361756b7f99a38b4df2a3943faa84ca0b900a5e20c261a0815a5fab03714",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:48:07+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-eic-cmp-pro-pack.json",
+        "sha256": "aec8361756b7f99a38b4df2a3943faa84ca0b900a5e20c261a0815a5fab03714",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12082823,
+      "sha256Gz": "60dc10c8c24afacfe8245a91538df2ae33c55f9aa7a98306dc60d839dd60e910"
+    },
+    {
+      "appSlug": "us-flmi-life-management-pro",
+      "appId": "us-flmi-life-management-pro",
+      "packageId": "com.workinvision.usflmilomapro",
+      "title": "US FLMI Fellow, Life Management Institute Pro — 미국 생명보험 관리·인수·계약관리 3트랙 통합 문제은행",
+      "subtitle": "US FLMI Fellow, Life Management Institute (LOMA Full Program) Pro",
+      "tagline": "US FLMI Fellow, Life Management Institute (LOMA Full Program) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "LIFE INSURANCE PRINCIPLES",
+          "name": "Life Insurance Principles and Products",
+          "short": "LIFE INSURANCE PRINCIPLES",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "UNDERWRITING AND CLAIMS",
+          "name": "Life Insurance Underwriting, Claims and Law",
+          "short": "UNDERWRITING AND CLAIMS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ADMINISTRATION AND STRATEGY",
+          "name": "Life Insurance Administration, Compliance and Strategy",
+          "short": "ADMINISTRATION AND STRATEGY",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Life Insurance Principles and Products",
+        "Life Insurance Underwriting, Claims and Law",
+        "Life Insurance Administration, Compliance and Strategy"
+      ],
+      "subjects": [
+        {
+          "key": "ADMINISTRATION AND STRATEGY:계약 관리, 연금, 준법과 전략",
+          "exam": "ADMINISTRATION AND STRATEGY",
+          "name": "계약 관리, 연금, 준법과 전략",
+          "short": "계약 관리, 연금, 준법과 전략",
+          "no": 1,
+          "q": 1131
+        },
+        {
+          "key": "LIFE INSURANCE PRINCIPLES:생명보험 원리와 상품, 운영과 판매",
+          "exam": "LIFE INSURANCE PRINCIPLES",
+          "name": "생명보험 원리와 상품, 운영과 판매",
+          "short": "생명보험 원리와 상품, 운영과 판매",
+          "no": 2,
+          "q": 1152
+        },
+        {
+          "key": "UNDERWRITING AND CLAIMS:생명보험 인수, 청구, 법률",
+          "exam": "UNDERWRITING AND CLAIMS",
+          "name": "생명보험 인수, 청구, 법률",
+          "short": "생명보험 인수, 청구, 법률",
+          "no": 3,
+          "q": 1167
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3450,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 863,
+        "2": 863,
+        "3": 863,
+        "4": 861
+      },
+      "file": "packs/us-flmi-life-management-pro_pack.json.gz",
+      "bytes": 965689,
+      "sha256": "2b1fc85a7be4ea06c3ac6e1977f577bb9e047d9926d3a72138b20e12382689f8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:36+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-flmi-life-management-pro-pack.json",
+        "sha256": "2b1fc85a7be4ea06c3ac6e1977f577bb9e047d9926d3a72138b20e12382689f8",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 10739691,
+      "sha256Gz": "734c25f691a2479dd63a5a08710021372597a4d7a81efa22dc59928fbda057d0"
     },
     {
       "appSlug": "usfederalcontractingpro",
@@ -9598,7 +11195,7 @@
         "4": 644
       },
       "file": "packs/usfederalcontractingpro_pack.json.gz",
-      "bytes": 526943,
+      "bytes": 517070,
       "sha256": "bb5bdf34280496cc50b3eadd8b9b31b0119b9ad96b1239fe5204211af6de8c4f",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:52+09:00",
@@ -9619,7 +11216,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 7114918,
-      "sha256Gz": "65ac76f41f2cb7305f41280727c2844d08b24709406b11d9241552f0fcbdc218"
+      "sha256Gz": "4dad45110079941e312fe1610be71e08a784cfc9a8393b9b8f039b619a16680b"
     },
     {
       "appSlug": "usfuneralmortuarypro",
@@ -9781,7 +11378,7 @@
         "4": 536
       },
       "file": "packs/usfuneralmortuarypro_pack.json.gz",
-      "bytes": 1209513,
+      "bytes": 1181781,
       "sha256": "eab233a422142bf4c6ab98869bf9a1c31709d8a3057ba13fc1ccc0e18379a1b8",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T13:43:58+09:00",
@@ -9801,7 +11398,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 10349381,
-      "sha256Gz": "f9d9260c385e0532b533a1a84d4b7aff1f533e75a2af5138dcbe64a59a4752f1"
+      "sha256Gz": "d0446ae94aebe53c4c13d4d35f25f1fe762b3ca75050e0c5fe378d1f49ad988a"
     },
     {
       "appSlug": "us-genetic-counseling-pro",
@@ -9886,7 +11483,7 @@
         "4": 889
       },
       "file": "packs/us-genetic-counseling-pro_pack.json.gz",
-      "bytes": 760160,
+      "bytes": 753767,
       "sha256": "6cb382eaabec8fd4222c438c22ba2d6e9b8f39f303bb6541a63badafdae95a9f",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:48:03+09:00",
@@ -9932,7 +11529,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9336847,
-      "sha256Gz": "a5ae62f043ccb67c415ad7a76ceab11c1c9384945595df10c8739171c47c7f31"
+      "sha256Gz": "9e38135797d25748b186b18545c80b68e18929e3da66cef3a18068906b7aa238"
     },
     {
       "appSlug": "usgeologyhydropro",
@@ -10094,7 +11691,7 @@
         "4": 562
       },
       "file": "packs/usgeologyhydropro_pack.json.gz",
-      "bytes": 684025,
+      "bytes": 670756,
       "sha256": "ccdec7ed29a73a567517e8f36021b67bb5e6a5e71d71b844f9cc36037685e386",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:53+09:00",
@@ -10114,7 +11711,251 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5550639,
-      "sha256Gz": "d7cdb84211154c750d4d3afc6832b7df602a8e01f1747340484969578160f23b"
+      "sha256Gz": "4fd3590f7af58e27baa4c82cb094a84037ce0ce0fa068b786d8286f55593323c"
+    },
+    {
+      "appSlug": "us-aga-cgfm-pro",
+      "appId": "us-aga-cgfm-pro",
+      "packageId": "com.workinvision.usagacgfmpro",
+      "title": "US Government Financial Manager Pro — 미국 정부재무관(CGFM) 12과목 통합 문제은행",
+      "subtitle": "US Certified Government Financial Manager (AGA CGFM) Pro",
+      "tagline": "US Certified Government Financial Manager (AGA CGFM) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "GOVERNMENTAL ENVIRONMENT",
+          "name": "Governmental Environment Practice",
+          "short": "GOVERNMENTAL ENVIRONMENT",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "ACCOUNTING, REPORTING AND BUDGETING",
+          "name": "Governmental Accounting, Financial Reporting and Budgeting Practice",
+          "short": "ACCOUNTING, REPORTING AND BUDGETING",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": null
+        },
+        {
+          "key": "FINANCIAL MANAGEMENT AND CONTROL",
+          "name": "Governmental Financial Management and Control Practice",
+          "short": "FINANCIAL MANAGEMENT AND CONTROL",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Governmental Environment Practice",
+        "Governmental Accounting, Financial Reporting and Budgeting Practice",
+        "Governmental Financial Management and Control Practice"
+      ],
+      "subjects": [
+        {
+          "key": "ACCOUNTING, REPORTING AND BUDGETING:정부재무관 2과목 — 정부 회계·재무보고·예산",
+          "exam": "ACCOUNTING, REPORTING AND BUDGETING",
+          "name": "정부재무관 2과목 — 정부 회계·재무보고·예산",
+          "short": "정부재무관 2과목 — 정부 회계·재무보고·예산",
+          "no": 1,
+          "q": 1711
+        },
+        {
+          "key": "FINANCIAL MANAGEMENT AND CONTROL:정부재무관 3과목 — 정부 재무관리·통제",
+          "exam": "FINANCIAL MANAGEMENT AND CONTROL",
+          "name": "정부재무관 3과목 — 정부 재무관리·통제",
+          "short": "정부재무관 3과목 — 정부 재무관리·통제",
+          "no": 2,
+          "q": 878
+        },
+        {
+          "key": "GOVERNMENTAL ENVIRONMENT:정부재무관 1과목 — 정부 환경",
+          "exam": "GOVERNMENTAL ENVIRONMENT",
+          "name": "정부재무관 1과목 — 정부 환경",
+          "short": "정부재무관 1과목 — 정부 환경",
+          "no": 3,
+          "q": 892
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3481,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 871,
+        "2": 871,
+        "3": 870,
+        "4": 869
+      },
+      "file": "packs/us-aga-cgfm-pro_pack.json.gz",
+      "bytes": 983056,
+      "sha256": "3ceb30503324b51cdd8e30284f9f61fe1299f87985cc64b346c64f8069bc5049",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:02:29+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-aga-cgfm-pro-pack.json",
+        "sha256": "3ceb30503324b51cdd8e30284f9f61fe1299f87985cc64b346c64f8069bc5049",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12352326,
+      "sha256Gz": "a9e6a1c75edd1a1d8a5cfb2ec97df1984d0108dcf9a0fcbd9458c8e47660888d"
+    },
+    {
+      "appSlug": "us-ache-fache-hospital-pro",
+      "appId": "us-ache-fache-hospital-pro",
+      "packageId": "com.workinvision.usachefachepro",
+      "title": "US Healthcare Executive & Hospital Administration (ACHE FACHE) Pro — 미국 병원경영·헬스케어 임원 2트랙 통합 문제은행",
+      "subtitle": "US Healthcare Executive & Hospital Administration (ACHE FACHE) Pro",
+      "tagline": "US Healthcare Executive & Hospital Administration (ACHE FACHE) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "HOSPITAL LEADERSHIP AND MANAGEMENT",
+          "name": "Hospital Leadership, Finance and Strategy",
+          "short": "HOSPITAL LEADERSHIP AND MANAGEMENT",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "CLINICAL QUALITY AND OPERATIONS",
+          "name": "Clinical Quality, Compliance and Operations",
+          "short": "CLINICAL QUALITY AND OPERATIONS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Hospital Leadership, Finance and Strategy",
+        "Clinical Quality, Compliance and Operations"
+      ],
+      "subjects": [
+        {
+          "key": "CLINICAL QUALITY AND OPERATIONS:임상 품질·준법·운영",
+          "exam": "CLINICAL QUALITY AND OPERATIONS",
+          "name": "임상 품질·준법·운영",
+          "short": "임상 품질·준법·운영",
+          "no": 1,
+          "q": 1680
+        },
+        {
+          "key": "HOSPITAL LEADERSHIP AND MANAGEMENT:병원 리더십·재무·전략",
+          "exam": "HOSPITAL LEADERSHIP AND MANAGEMENT",
+          "name": "병원 리더십·재무·전략",
+          "short": "병원 리더십·재무·전략",
+          "no": 2,
+          "q": 1690
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3370,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 843,
+        "2": 843,
+        "3": 842,
+        "4": 842
+      },
+      "file": "packs/us-ache-fache-hospital-pro_pack.json.gz",
+      "bytes": 1095496,
+      "sha256": "a393bf2762faa174e6f0d954c7d3d86714887a50db139a76a4655cae5ecf612d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:27:07+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ache-fache-hospital-pro-pack.json",
+        "sha256": "a393bf2762faa174e6f0d954c7d3d86714887a50db139a76a4655cae5ecf612d",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12934341,
+      "sha256Gz": "a0f1dfa35055a89bd413f50dfd2a0e18ecdf6b31bb9c8edf84bdcbf94c3a58aa"
     },
     {
       "appSlug": "us-quality-cphq-pro",
@@ -10199,7 +12040,7 @@
         "4": 884
       },
       "file": "packs/us-quality-cphq-pro_pack.json.gz",
-      "bytes": 815336,
+      "bytes": 809689,
       "sha256": "9812c447ee3791d3adb4a988d24c4647dec385fdf918f1d625bfba3accde296b",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:48:08+09:00",
@@ -10245,7 +12086,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9419622,
-      "sha256Gz": "78da0a7cea5809e36ab500f8dc57802e5d561ec818253310083521b4488248d5"
+      "sha256Gz": "fdf3a81d766b383181ae38c3d0b27d4cbefb3e9b4f073a28c4accb3ef4cf023a"
     },
     {
       "appSlug": "ushearingaidpro",
@@ -10410,7 +12251,7 @@
         "4": 562
       },
       "file": "packs/ushearingaidpro_pack.json.gz",
-      "bytes": 460448,
+      "bytes": 450864,
       "sha256": "aa5ae64222cf00b332e6aed4b3321b993f411e453fd7b1df57816f0521d564c9",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T11:30:28+09:00",
@@ -10431,7 +12272,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6241783,
-      "sha256Gz": "2698c82905bf529e61624a2efe6126b126ef46cf9dd82da60aeaad0196c5d276"
+      "sha256Gz": "1400fe775bcaed198df5744a8efbce37b7d043ede90d9cb9c35be1a3e0457c92"
     },
     {
       "appSlug": "us-histotech-pro",
@@ -10516,7 +12357,7 @@
         "4": 849
       },
       "file": "packs/us-histotech-pro_pack.json.gz",
-      "bytes": 762767,
+      "bytes": 756257,
       "sha256": "af92ab05579b83f2e94177caf066811eb9b7df2beb685b3facb774e5b465fe06",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:28+09:00",
@@ -10562,7 +12403,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9145546,
-      "sha256Gz": "cc1a91f54417d73d600059e21ae90946c58b710c1d901f7cafc4bf346e5db5f4"
+      "sha256Gz": "6a8d47ab2f1fde5e8349148a3549e7f04cb0a48e5a0764d413708bc62b28157d"
     },
     {
       "appSlug": "ushomeinspectorpro",
@@ -10748,7 +12589,7 @@
         "4": 537
       },
       "file": "packs/ushomeinspectorpro_pack.json.gz",
-      "bytes": 624630,
+      "bytes": 615334,
       "sha256": "73256627552cf5d3b9258e00873eb5cc67d37a40292290bfacb5b7448526b243",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T06:30:58+09:00",
@@ -10768,7 +12609,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5142329,
-      "sha256Gz": "2faf6d1f5efa121fbead9ec1531c30f5782cc026ec4037e7a3ac55d6e5020f5b"
+      "sha256Gz": "6b4df78d569e46562c354a154d48c9e24b1a742c393ea1cc60427fecd304bd4c"
     },
     {
       "appSlug": "us-hospice-chpn-pro",
@@ -10853,7 +12694,7 @@
         "4": 838
       },
       "file": "packs/us-hospice-chpn-pro_pack.json.gz",
-      "bytes": 788948,
+      "bytes": 783339,
       "sha256": "c30a0017344100792321d2fc2d0f349194a684018c260b91d553573e5e02ea8f",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:48:04+09:00",
@@ -10899,7 +12740,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9079283,
-      "sha256Gz": "aa2583adaf6a96d842ae29af654d8bee843d1a924b11a049b6a94ed883970d58"
+      "sha256Gz": "7fb165e7bb5024bf57bf701e4529fdcb5929880da17bb042142fde0fa3e3b00b"
     },
     {
       "appSlug": "us-insurance-pro",
@@ -10984,7 +12825,7 @@
         "4": 653
       },
       "file": "packs/us-insurance-pro_pack.json.gz",
-      "bytes": 520840,
+      "bytes": 514324,
       "sha256": "97ef67d4e079a911e9a276aca4d417303681eb372efe38fe83443e06b7418860",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:14+09:00",
@@ -11028,7 +12869,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 7838389,
-      "sha256Gz": "fe5235d47cf08cb90404509b2f9110ea2e634b51e960a9e4705885cac673fab4"
+      "sha256Gz": "4d5d92845f8ab8f6498a1bc81faa7fc4cf62e5f348b33df859c54f4893b7ac7c"
     },
     {
       "appSlug": "us-lactation-ibclc-pro",
@@ -11113,7 +12954,7 @@
         "4": 595
       },
       "file": "packs/us-lactation-ibclc-pro_pack.json.gz",
-      "bytes": 547090,
+      "bytes": 546110,
       "sha256": "97e68453b5724093370324e32b54bc2644c1e0410f0efffadd04f942da170848",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T22:38:24+09:00",
@@ -11159,7 +13000,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5268193,
-      "sha256Gz": "3ee3135e2e415213e3a64e56ec48fc44079823486895d172007fcdb42248a1cb"
+      "sha256Gz": "db2c6b82cd43eefd44534fa0f23b3d1b6dbbb40290ade4b8bb06b63d1be9c1a6"
     },
     {
       "appSlug": "uslandsurveygistpro",
@@ -11361,7 +13202,7 @@
         "4": 537
       },
       "file": "packs/uslandsurveygistpro_pack.json.gz",
-      "bytes": 407885,
+      "bytes": 399370,
       "sha256": "fd0c9b05817273de552ef67241ddf8e6eb4444279971cc8c4b243659b62a141f",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T06:30:58+09:00",
@@ -11381,7 +13222,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4788887,
-      "sha256Gz": "32ca9b7fd6f8f33cdcbc4b4ce141de58b49c79c84e2d12a9b4d2d0c6538ddc96"
+      "sha256Gz": "44f4bffd7c06b883b4b54bdc9d33d537f463fbd0046eb86977b93893c27b4812"
     },
     {
       "appSlug": "uslandmanpro",
@@ -11543,7 +13384,7 @@
         "4": 540
       },
       "file": "packs/uslandmanpro_pack.json.gz",
-      "bytes": 1359247,
+      "bytes": 1333363,
       "sha256": "1be325844059bd46b86fa1a03193fc83856324a129a6258d0726ee9ed95240b8",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:56+09:00",
@@ -11563,7 +13404,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 11295346,
-      "sha256Gz": "7e1be375cfa798895d63772f146db9608d247710aa486a6562ffd8c1f6db63dc"
+      "sha256Gz": "1959e4d4f962192ef1bdf3b322707538e392a7cf6f3a88d0ef556f4737e52e15"
     },
     {
       "appSlug": "uslibrarysciencepro",
@@ -11733,7 +13574,7 @@
         "4": 537
       },
       "file": "packs/uslibrarysciencepro_pack.json.gz",
-      "bytes": 1145783,
+      "bytes": 1120049,
       "sha256": "7961f479f313d87b93efd017536da4bd4810aa25fa70dd4aff0e94c78db4b089",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T14:29:16+09:00",
@@ -11753,7 +13594,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 10274770,
-      "sha256Gz": "36dc9acd606b896d54d2afb0c0fb6906edda0e6a36b90d751e303c5431141554"
+      "sha256Gz": "8e0a1a9d3998629c6ee58c3e2b3ebc2d55d7dd47329102faee199946a5fa6046"
     },
     {
       "appSlug": "us-mblex-pro",
@@ -11838,7 +13679,7 @@
         "4": 896
       },
       "file": "packs/us-mblex-pro_pack.json.gz",
-      "bytes": 707641,
+      "bytes": 698367,
       "sha256": "ce3462d36e551428a451c8f7e7cf081bec91fccce4dd7be845255588ad80b7e0",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:30+09:00",
@@ -11884,7 +13725,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 7676669,
-      "sha256Gz": "98e1fb511f8ba9c0b98b6c2b266a4c44f6c7d8bdc5292a44e9d5b43eede25991"
+      "sha256Gz": "e6b6a3a86aca7091225a2fe98bb540f2e73f974ed99fafc4669d315a8b670301"
     },
     {
       "appSlug": "usmediationcoachingpro",
@@ -12046,7 +13887,7 @@
         "4": 540
       },
       "file": "packs/usmediationcoachingpro_pack.json.gz",
-      "bytes": 655508,
+      "bytes": 641242,
       "sha256": "8a65bc535214483cbe330836d2e008a6a0fd876b716e8f3c0ac18ee50acd7be8",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:56+09:00",
@@ -12066,7 +13907,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5626015,
-      "sha256Gz": "c06dbfdb6e57e2b8641a8aa5efc516c483653f5497a2ab904d1d6b51622574db"
+      "sha256Gz": "4e49b590c7055f9489d08d06db5e9a1ae5411ec5270aeee06b3b2f119c5a4a30"
     },
     {
       "appSlug": "us-aapc-coding-pro",
@@ -12151,7 +13992,7 @@
         "4": 820
       },
       "file": "packs/us-aapc-coding-pro_pack.json.gz",
-      "bytes": 493386,
+      "bytes": 490641,
       "sha256": "9b1b110ccc42f48c7c4d00cb0cfef513226a4d843826e03b5627ebb4321b0ff2",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:42+09:00",
@@ -12197,7 +14038,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 7151768,
-      "sha256Gz": "1d222f44020922956ac931b29a089086a7f13f2d60c72977dad7ef5442495d7c"
+      "sha256Gz": "e702fe75ab5ec19e596f75dd937214f42345f83a0780d5e383f5527bf76e09d1"
     },
     {
       "appSlug": "us-dosimetry-mdcb-pro",
@@ -12282,7 +14123,7 @@
         "4": 893
       },
       "file": "packs/us-dosimetry-mdcb-pro_pack.json.gz",
-      "bytes": 626304,
+      "bytes": 616528,
       "sha256": "5c5e7f0f95f19901fa060186e840754fcbabc1c91931ed72519795f6ae79b3c4",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:28+09:00",
@@ -12328,7 +14169,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 8243591,
-      "sha256Gz": "9d5312648e19ad00e0cb28eeea248991f4a7d6b9d962ac739fda423ee9d09b33"
+      "sha256Gz": "214d551800970185b946448be88a262f18e9b46cb53e37bcea71194989fe516c"
     },
     {
       "appSlug": "us-neonatal-ob-pro",
@@ -12413,7 +14254,7 @@
         "4": 810
       },
       "file": "packs/us-neonatal-ob-pro_pack.json.gz",
-      "bytes": 795202,
+      "bytes": 788097,
       "sha256": "ceaf10366ef48bfe71ea485a040212913ffead68eb258338fe9f84e986371fc5",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:48:06+09:00",
@@ -12459,7 +14300,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9049221,
-      "sha256Gz": "51efd6f9415a6d259cc090dd4a6243c689c4a8fcac1d015fd00dc52c672c638b"
+      "sha256Gz": "c140197d3e238de1d518c81a45868fbf5c4dddf4d92f1d720c4c1d85922b66d4"
     },
     {
       "appSlug": "usnonprofitpro",
@@ -12629,7 +14470,7 @@
         "4": 543
       },
       "file": "packs/usnonprofitpro_pack.json.gz",
-      "bytes": 624749,
+      "bytes": 614467,
       "sha256": "d24f887a35c425a8c9fdaf8e4748baf0059f6c0f98cb89f79f4a85d6429b7ab1",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:57+09:00",
@@ -12649,7 +14490,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5318100,
-      "sha256Gz": "0bb4bd49d6be01006d645544febde1470e94476a9a9862ccfae5819e05184799"
+      "sha256Gz": "abf500c464518a5886d5813088d61c6fbfc092cbcdd31f06cc2e244ea1db7441"
     },
     {
       "appSlug": "us-nuclear-med-pro",
@@ -12734,7 +14575,7 @@
         "4": 902
       },
       "file": "packs/us-nuclear-med-pro_pack.json.gz",
-      "bytes": 780103,
+      "bytes": 771715,
       "sha256": "4c50f60fd80abbaaafbfee0491bc187fc3c8bb2782b07badd5183a9a259f1e6b",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:30+09:00",
@@ -12780,7 +14621,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9363122,
-      "sha256Gz": "254773b6690ea7f9e0ff893a3e4d6b7f071a4d4264ab5e406b3f1ecef43f777a"
+      "sha256Gz": "3024b90c6e3d58198602efb2b226afac99d112e7fe6438c0c5b0c39cf102a8c5"
     },
     {
       "appSlug": "us-optometry-pro",
@@ -12865,7 +14706,7 @@
         "4": 631
       },
       "file": "packs/us-optometry-pro_pack.json.gz",
-      "bytes": 539003,
+      "bytes": 533000,
       "sha256": "819533b91cfca5600bf3f71f871cd8c892f7672222453f39ffaeeb295de5d2c0",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:15+09:00",
@@ -12909,7 +14750,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6877258,
-      "sha256Gz": "713528721e150b3f554ae9e8c82485b9cd6e0112c64afc0406400e1da61fddfe"
+      "sha256Gz": "bb8bca995b26bbf9a5d33ef7d1f036708ee8edbad6f47ba149751a5213a1f0ce"
     },
     {
       "appSlug": "usorthoticspro",
@@ -13081,7 +14922,7 @@
         "4": 756
       },
       "file": "packs/usorthoticspro_pack.json.gz",
-      "bytes": 1896110,
+      "bytes": 1850769,
       "sha256": "af1c2191817be71fc2d29f18c80a2b8cfef95df14c2523b7de43bf4cf852ed8a",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:32+09:00",
@@ -13101,7 +14942,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 16838403,
-      "sha256Gz": "10c893dc79e27fceeff7a0fad833f9b927daaeebb34cf0347dd34b1d3cd57515"
+      "sha256Gz": "288d3d51c51798f07b9b38034ce361ed576877fc30c05cbf0febfc45fb8e02ec"
     },
     {
       "appSlug": "us-paralegal-pro",
@@ -13186,7 +15027,7 @@
         "4": 597
       },
       "file": "packs/us-paralegal-pro_pack.json.gz",
-      "bytes": 574282,
+      "bytes": 567280,
       "sha256": "0acb94e95a04d1d52f0cfe17c1d093739a8d18fbbfa5858e3c788d8d22c08434",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:15+09:00",
@@ -13230,7 +15071,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6990987,
-      "sha256Gz": "dc82b2c39b26fef9f6b844f5a26db841eeb1750a15a3779d4b11b26c2f4f0a2c"
+      "sha256Gz": "9e169e7f8e734847e1b07650e5d117574faaa61e61e7ec53af3d6d64f044eb4d"
     },
     {
       "appSlug": "usperfusionistpro",
@@ -13402,7 +15243,7 @@
         "4": 810
       },
       "file": "packs/usperfusionistpro_pack.json.gz",
-      "bytes": 2033454,
+      "bytes": 1998232,
       "sha256": "2fd638405c8070ebd64257005f93fb1361130d0df150e16a9715bf875e5b4ea6",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:33+09:00",
@@ -13422,7 +15263,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 16696989,
-      "sha256Gz": "633aa93c195ac3fa90babd4c378dffbe93e0e7738b0ca1e3b12f0beba5041fc3"
+      "sha256Gz": "d8b2ca7bfb2e9e2c3f44a681fe8215e3d4cce8422fc457b7f0a4d82c64e4372f"
     },
     {
       "appSlug": "usphlebotomyekgpro",
@@ -13594,7 +15435,7 @@
         "4": 756
       },
       "file": "packs/usphlebotomyekgpro_pack.json.gz",
-      "bytes": 1952112,
+      "bytes": 1913128,
       "sha256": "8b85f4114cd0665c1425faf695505c54c528208641514af00a0a7122e8938fbd",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:34+09:00",
@@ -13614,7 +15455,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 17166537,
-      "sha256Gz": "07400524652d95ee23e7c0c54e2253bcdcf7aaaee2aa2e013ee3e1005386ecad"
+      "sha256Gz": "1918d8f5d814ac221fc485db4f7a58e07fac038c74f3b4644868a9f21464dd61"
     },
     {
       "appSlug": "uspolygraphpro",
@@ -13786,7 +15627,7 @@
         "4": 756
       },
       "file": "packs/uspolygraphpro_pack.json.gz",
-      "bytes": 1900780,
+      "bytes": 1858601,
       "sha256": "d4fd21204773f551600e7222a9c69df8fd893d3561c16894d9b6ccfc54702cb6",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:35+09:00",
@@ -13806,7 +15647,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 16736034,
-      "sha256Gz": "0c2aadbbd7802277062ff212b492862e4a14b7205a0f254694a498acf4938fa5"
+      "sha256Gz": "c5f8d0457d8094fea28cbd7930436790238c2ae1a252dfede1d6225387dfc42c"
     },
     {
       "appSlug": "us-pmhnp-bc-pro",
@@ -13891,7 +15732,7 @@
         "4": 826
       },
       "file": "packs/us-pmhnp-bc-pro_pack.json.gz",
-      "bytes": 817902,
+      "bytes": 811480,
       "sha256": "f64c4dba6b83543a7ea70988078af988c18f84442a306e41b27f1cae969c64bc",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:42:16+09:00",
@@ -13937,7 +15778,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 10404232,
-      "sha256Gz": "b810bf12bac6474d36b5dd1fe824ae8abc0b5f47606c3eed83abce57e9b8677f"
+      "sha256Gz": "e8b30ca96c16001ae32e4ac6c70b0627f733ff720b7d2b470258936690f315ec"
     },
     {
       "appSlug": "us-public-procurement-pro",
@@ -14022,7 +15863,7 @@
         "4": 856
       },
       "file": "packs/us-public-procurement-pro_pack.json.gz",
-      "bytes": 916527,
+      "bytes": 909415,
       "sha256": "57428a62326f17604975b5c5641dd599e4efe43cb721dc6cb96940d3348bc8b0",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:50+09:00",
@@ -14068,7 +15909,233 @@
       },
       "encoding": "gzip",
       "bytesRaw": 10523601,
-      "sha256Gz": "8ebb504da4d99fcafffeb7d2a20f77ab642e7a61299a9e891e69edf3dc14c574"
+      "sha256Gz": "27256e345811d4e1b88b64f371f8bc6d3717af318e78dbab9e494b95c8482cd0"
+    },
+    {
+      "appSlug": "us-prsa-apr-communication-pro",
+      "appId": "us-prsa-apr-communication-pro",
+      "packageId": "com.workinvision.usprsaaprpro",
+      "title": "US Public Relations, Strategic and Crisis Communication Pro — 미국 전략 홍보·위기 커뮤니케이션 2트랙 통합 문제은행",
+      "subtitle": "US Public Relations, Strategic and Crisis Communication (PRSA APR) Pro",
+      "tagline": "US Public Relations, Strategic and Crisis Communication (PRSA APR) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "Public relations strategy, research and stewardship",
+          "name": "Public Relations Strategy, Research and Stewardship",
+          "short": "Public relations strategy, research and stewardship",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "Crisis, reputation and organizational communication",
+          "name": "Crisis, Reputation and Organizational Communication",
+          "short": "Crisis, reputation and organizational communication",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Public Relations Strategy, Research and Stewardship",
+        "Crisis, Reputation and Organizational Communication"
+      ],
+      "subjects": [
+        {
+          "key": "Crisis, reputation and organizational communication:위기·평판·조직 커뮤니케이션",
+          "exam": "Crisis, reputation and organizational communication",
+          "name": "위기·평판·조직 커뮤니케이션",
+          "short": "위기·평판·조직 커뮤니케이션",
+          "no": 1,
+          "q": 1596
+        },
+        {
+          "key": "Public relations strategy, research and stewardship:전략 홍보 전략·연구·윤리",
+          "exam": "Public relations strategy, research and stewardship",
+          "name": "전략 홍보 전략·연구·윤리",
+          "short": "전략 홍보 전략·연구·윤리",
+          "no": 2,
+          "q": 1650
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3246,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 812,
+        "2": 812,
+        "3": 811,
+        "4": 811
+      },
+      "file": "packs/us-prsa-apr-communication-pro_pack.json.gz",
+      "bytes": 842967,
+      "sha256": "c5dc0d6d565219b22597e90b310348f1bd5aa110723ceef78d77535e6618078a",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:27:12+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-prsa-apr-communication-pro-pack.json",
+        "sha256": "c5dc0d6d565219b22597e90b310348f1bd5aa110723ceef78d77535e6618078a",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 10692792,
+      "sha256Gz": "06cd7757eb46a7a4a6ef1a94591c146317648446f79f23872481da7067ce75ac"
+    },
+    {
+      "appSlug": "us-rims-crmp-risk-pro",
+      "appId": "us-rims-crmp-risk-pro",
+      "packageId": "com.workinvision.usrimscrmppro",
+      "title": "US RIMS-CRMP Certified Risk Management Professional Pro — 미국 전사 위험관리·위기관리 2트랙 통합 문제은행",
+      "subtitle": "US RIMS-CRMP Certified Risk Management Professional (Enterprise Risk Management) Pro",
+      "tagline": "US RIMS-CRMP Certified Risk Management Professional (Enterprise Risk Management) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "RISK STRATEGY AND APPETITE",
+          "name": "Enterprise Risk Strategy, Appetite and Governance",
+          "short": "RISK STRATEGY AND APPETITE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "RISK PROCESS AND RESILIENCE",
+          "name": "Risk Process, Resilience and Monitoring",
+          "short": "RISK PROCESS AND RESILIENCE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Enterprise Risk Strategy, Appetite and Governance",
+        "Risk Process, Resilience and Monitoring"
+      ],
+      "subjects": [
+        {
+          "key": "RISK PROCESS AND RESILIENCE:위험 프로세스·회복탄력성·모니터링",
+          "exam": "RISK PROCESS AND RESILIENCE",
+          "name": "위험 프로세스·회복탄력성·모니터링",
+          "short": "위험 프로세스·회복탄력성·모니터링",
+          "no": 1,
+          "q": 1732
+        },
+        {
+          "key": "RISK STRATEGY AND APPETITE:전사 위험 전략·선호·거버넌스",
+          "exam": "RISK STRATEGY AND APPETITE",
+          "name": "전사 위험 전략·선호·거버넌스",
+          "short": "전사 위험 전략·선호·거버넌스",
+          "no": 2,
+          "q": 1704
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3436,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 859,
+        "2": 859,
+        "3": 859,
+        "4": 859
+      },
+      "file": "packs/us-rims-crmp-risk-pro_pack.json.gz",
+      "bytes": 1042314,
+      "sha256": "236c422a122b9404b50e6958525b7d56642b1278e83a004d57152caa2b47bfdc",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:41+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-rims-crmp-risk-pro-pack.json",
+        "sha256": "236c422a122b9404b50e6958525b7d56642b1278e83a004d57152caa2b47bfdc",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12512662,
+      "sha256Gz": "67aded34f99e63886a89260bc8e6f147e19bd3507aa81c168f0ea436d0908b45"
     },
     {
       "appSlug": "usrecordsarchivalpro",
@@ -14238,7 +16305,7 @@
         "4": 537
       },
       "file": "packs/usrecordsarchivalpro_pack.json.gz",
-      "bytes": 1228802,
+      "bytes": 1207491,
       "sha256": "82d01d0d6d729b64874618ae4678961bebe8254e0e0c94dae3adfbd65a2d0a39",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T13:43:59+09:00",
@@ -14258,7 +16325,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 10231068,
-      "sha256Gz": "051e11fcdd5cfb5ce2e12a9d27d4390239928cb4ea2110ac38a7636fa2955edc"
+      "sha256Gz": "71895d00e21580e08ee1defb33bfe6a7b42a205d501e35ee433e41ec54e71272"
     },
     {
       "appSlug": "us-recreational-therapy-pro",
@@ -14343,7 +16410,7 @@
         "4": 941
       },
       "file": "packs/us-recreational-therapy-pro_pack.json.gz",
-      "bytes": 816591,
+      "bytes": 811104,
       "sha256": "114d0d58399e2d5d9633786e622e5e2f8f2c273fd1a1fa655689438dd15c214f",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:36+09:00",
@@ -14389,13 +16456,13 @@
       },
       "encoding": "gzip",
       "bytesRaw": 9569069,
-      "sha256Gz": "caf0de4e38c9ec10abf9d451032032c7010751dcc1503401a04e5cfd2ca1d215"
+      "sha256Gz": "309be103854ac9fb62695251684b3b6f93fe32a41213299724710df4d3b448d7"
     },
     {
       "appSlug": "us-crrn-scrn-pro",
       "appId": "us-crrn-scrn-pro",
       "packageId": "com.workinvision.uscrrnstrokepro",
-      "title": "US Rehabilitation Nursing & Stroke Care Pro — 미국 근력·컨디셔닝·임상 운동 생리 3트랙 통합 문제은행",
+      "title": "US Rehabilitation Nursing & Stroke Care Pro — 미국 재활간호·뇌졸중 간호(ARN CRRN / SCRN) 3트랙 통합 문제은행",
       "subtitle": "US Rehabilitation Nursing & Stroke Care (ARN CRRN / SCRN) Pro",
       "tagline": "US Rehabilitation Nursing & Stroke Care (ARN CRRN / SCRN) Pro",
       "category": "4. CertAtlas US",
@@ -14474,16 +16541,16 @@
         "4": 823
       },
       "file": "packs/us-crrn-scrn-pro_pack.json.gz",
-      "bytes": 739478,
-      "sha256": "66dea5479ef71dba8161952e20b51488f20e88beaffb96dd7bb473a8ac44ac29",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T11:47:45+09:00",
+      "bytes": 733384,
+      "sha256": "609e6bc4a41e933fb73a00a7585868a51aac5916795e7850d8540ca176964b0d",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T14:49:34+09:00",
       "source": {
-        "folder": "local:../../downloads/incoming27_ingest",
+        "folder": "local:../../downloads/incoming28_stage",
         "fileId": null,
         "modifiedTime": null,
         "fileName": "us-crrn-scrn-pro-pack.json",
-        "sha256": "66dea5479ef71dba8161952e20b51488f20e88beaffb96dd7bb473a8ac44ac29",
+        "sha256": "609e6bc4a41e933fb73a00a7585868a51aac5916795e7850d8540ca176964b0d",
         "normalized": true,
         "normalizationVersion": "1.1.0",
         "normalizationFixes": [
@@ -14519,8 +16586,139 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 9083140,
-      "sha256Gz": "a4cda7b96a8014aff9506a938f9d8ab2137cda3adfa80767c88d2dc8f945c6d4"
+      "bytesRaw": 9083089,
+      "sha256Gz": "137623f352422081c8d5a1c98e7518d40918a5a1ccd7a338e0eef2e928389281"
+    },
+    {
+      "appSlug": "us-soa-actuary-pro",
+      "appId": "us-soa-actuary-pro",
+      "packageId": "com.workinvision.ussoaactuarypro",
+      "title": "US SOA Actuarial Science (ASA & FSA Track) Pro — 미국 SOA 생명보험계리사 3트랙 통합 문제은행",
+      "subtitle": "US SOA Actuarial Science (ASA & FSA Track) Pro",
+      "tagline": "US SOA Actuarial Science (ASA & FSA Track) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "FOUNDATIONS",
+          "name": "Probability, Financial Mathematics and Quantitative Foundations",
+          "short": "FOUNDATIONS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "LONG-TERM",
+          "name": "Long-Term Actuarial Mathematics and Life Valuations",
+          "short": "LONG-TERM",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "RISK AND CAPITAL",
+          "name": "Retirement, Enterprise Risk, Health and Regulatory Capital",
+          "short": "RISK AND CAPITAL",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Probability, Financial Mathematics and Quantitative Foundations",
+        "Long-Term Actuarial Mathematics and Life Valuations",
+        "Retirement, Enterprise Risk, Health and Regulatory Capital"
+      ],
+      "subjects": [
+        {
+          "key": "FOUNDATIONS:확률·금융수학·금융경제학·위험모형 통계",
+          "exam": "FOUNDATIONS",
+          "name": "확률·금융수학·금융경제학·위험모형 통계",
+          "short": "확률·금융수학·금융경제학·위험모형 통계",
+          "no": 1,
+          "q": 1080
+        },
+        {
+          "key": "LONG-TERM:장기 계리수학·신뢰도·생명보험 평가",
+          "exam": "LONG-TERM",
+          "name": "장기 계리수학·신뢰도·생명보험 평가",
+          "short": "장기 계리수학·신뢰도·생명보험 평가",
+          "no": 2,
+          "q": 1064
+        },
+        {
+          "key": "RISK AND CAPITAL:퇴직연금·전사 위험·건강보험·규제 자본",
+          "exam": "RISK AND CAPITAL",
+          "name": "퇴직연금·전사 위험·건강보험·규제 자본",
+          "short": "퇴직연금·전사 위험·건강보험·규제 자본",
+          "no": 3,
+          "q": 1080
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3224,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 806,
+        "2": 806,
+        "3": 806,
+        "4": 806
+      },
+      "file": "packs/us-soa-actuary-pro_pack.json.gz",
+      "bytes": 889959,
+      "sha256": "bd4e8e8987020998bf42ba801e90c5f7c64ea3763d850e1c709afea38ff051e8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:43+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-soa-actuary-pro-pack.json",
+        "sha256": "bd4e8e8987020998bf42ba801e90c5f7c64ea3763d850e1c709afea38ff051e8",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 10904054,
+      "sha256Gz": "5e6e0530a18ea807444deffa3820edda2e27352f39ae643aec3d5bacc4b4634a"
     },
     {
       "appSlug": "ussafetycranepro",
@@ -14691,7 +16889,7 @@
         "4": 541
       },
       "file": "packs/ussafetycranepro_pack.json.gz",
-      "bytes": 455687,
+      "bytes": 443850,
       "sha256": "6218780eb62011e0f3c5d898256d96dcac7a66ddbfb004cf61aeaa8084595a7a",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T05:27:32+09:00",
@@ -14712,7 +16910,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6109356,
-      "sha256Gz": "5978ec6d561389f3beb8c8c5fbfdcef46da90ea8e968dde0398294caaafa5242"
+      "sha256Gz": "68a98b8b9098e40975ef1010ea7b5ca978e1fbb1ca4f5689358cd681387c7e65"
     },
     {
       "appSlug": "us-sleep-neuro-dialysis-pro",
@@ -14893,7 +17091,7 @@
         "4": 545
       },
       "file": "packs/us-sleep-neuro-dialysis-pro_pack.json.gz",
-      "bytes": 387978,
+      "bytes": 385056,
       "sha256": "27de5972e2cb939bd59ff9eb80dd9da1a03997e14141fd407d010a7ef3646fc9",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T06:31:00+09:00",
@@ -14939,7 +17137,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5496179,
-      "sha256Gz": "08acd3fdbcfda20ee6ac26ab83348670350c8cf25a0e00ecc73245d7fb9a418e"
+      "sha256Gz": "c07fa358c9c9912f55f40ebbaf612a635717b4a8fdf977da43d4ec9154216136"
     },
     {
       "appSlug": "us-nsca-acsm-pro",
@@ -15024,7 +17222,7 @@
         "4": 891
       },
       "file": "packs/us-nsca-acsm-pro_pack.json.gz",
-      "bytes": 855978,
+      "bytes": 849250,
       "sha256": "58aebfe89a0da30a9c57ba0deab2b72f80217ddc8d67cd7615f194e9a131d947",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:47+09:00",
@@ -15070,7 +17268,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 10101146,
-      "sha256Gz": "bec316eb3e4179ceead44338fadd21c353137d7718e58e3b93463403ef1dce9b"
+      "sha256Gz": "9d7ce86224514b88f56711248372a5f062dc4e00507a891bc27b2a4dc9e21bfd"
     },
     {
       "appSlug": "us-surgical-respiratory-pro",
@@ -15155,7 +17353,7 @@
         "4": 556
       },
       "file": "packs/us-surgical-respiratory-pro_pack.json.gz",
-      "bytes": 431124,
+      "bytes": 428642,
       "sha256": "8521f9c2d9ed3d9d3a2450510a009fe9ad27ccfbe1629fd2bde2c4146c1ce242",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T05:27:33+09:00",
@@ -15199,7 +17397,120 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5633006,
-      "sha256Gz": "503ec427331c04543c13bc6018129e65f81c557861879ac345ca2d4ec6a3a8c5"
+      "sha256Gz": "dff544f977bf8be47923d028baf4f0ccc95f7ea51cdb194c696ed42bd0d5374a"
+    },
+    {
+      "appSlug": "us-trust-fiduciary-wealth-administration-pro",
+      "appId": "us-trust-fiduciary-wealth-administration-pro",
+      "packageId": "com.workinvision.usctfatrustpro",
+      "title": "US Trust, Fiduciary & Wealth Administration (ABA CTFA) Pro — 미국 신탁·수탁 자산관리 통합 문제은행",
+      "subtitle": "US Trust, Fiduciary & Wealth Administration (ABA CTFA) Pro",
+      "tagline": "US Trust, Fiduciary & Wealth Administration (ABA CTFA) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "TRUST AND ESTATE ADMINISTRATION",
+          "name": "Trust and Estate Administration",
+          "short": "TRUST AND ESTATE ADMINISTRATION",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "FIDUCIARY TAXATION AND WEALTH STRATEGY",
+          "name": "Fiduciary Taxation and Wealth Strategy",
+          "short": "FIDUCIARY TAXATION AND WEALTH STRATEGY",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Trust and Estate Administration",
+        "Fiduciary Taxation and Wealth Strategy"
+      ],
+      "subjects": [
+        {
+          "key": "FIDUCIARY TAXATION AND WEALTH STRATEGY:수탁 세무·자산 전략",
+          "exam": "FIDUCIARY TAXATION AND WEALTH STRATEGY",
+          "name": "수탁 세무·자산 전략",
+          "short": "수탁 세무·자산 전략",
+          "no": 1,
+          "q": 1770
+        },
+        {
+          "key": "TRUST AND ESTATE ADMINISTRATION:신탁·상속 운용",
+          "exam": "TRUST AND ESTATE ADMINISTRATION",
+          "name": "신탁·상속 운용",
+          "short": "신탁·상속 운용",
+          "no": 2,
+          "q": 1746
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3516,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 880,
+        "2": 880,
+        "3": 878,
+        "4": 878
+      },
+      "file": "packs/us-trust-fiduciary-wealth-administration-pro_pack.json.gz",
+      "bytes": 1074568,
+      "sha256": "ece9d21b081d0e927c8b71b6b80001cfe77ce91d3988557454bfba6ce7b0ade9",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:27:10+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ctfa-trust-pro-pack.json",
+        "sha256": "ece9d21b081d0e927c8b71b6b80001cfe77ce91d3988557454bfba6ce7b0ade9",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 13974567,
+      "sha256Gz": "26b40c429f2e3f9f494e83dc1b0f369fc8e4c46e96c4fd222e7b00d59fd04c2a"
     },
     {
       "appSlug": "us-vet-tech-pro",
@@ -15284,7 +17595,7 @@
         "4": 580
       },
       "file": "packs/us-vet-tech-pro_pack.json.gz",
-      "bytes": 597192,
+      "bytes": 587131,
       "sha256": "32112484b753431dcb8a0cb38f7d025b58cff76632de060a1dba5a982b8413f0",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:16+09:00",
@@ -15328,7 +17639,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 10228726,
-      "sha256Gz": "250e0f3891305de3e2767cad47a8f388fb51ad8d0fe649560c942e0e7318cc65"
+      "sha256Gz": "1173cb2248212b19e69c5c381b479ad7a38b0dcae2f96697a284865677ec4193"
     },
     {
       "appSlug": "uswateropspro",
@@ -15501,7 +17812,7 @@
         "4": 582
       },
       "file": "packs/uswateropspro_pack.json.gz",
-      "bytes": 414100,
+      "bytes": 407510,
       "sha256": "b3a0fac0661373fb230cebcbb89323a178104c5fb78ab592d1b8d2a1116aa579",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:17+09:00",
@@ -15545,7 +17856,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5394025,
-      "sha256Gz": "5c0797b9789d1fe6d79ec6ada3413baf31318c7b3771eef7112671cc064bd14b"
+      "sha256Gz": "e5b9b56f0cd295bddc4fdad77d91b5be8ba397f4e1693ea60d101a36e692fede"
     },
     {
       "appSlug": "uswoundcarepro",
@@ -15594,7 +17905,7 @@
         "4": 771
       },
       "file": "packs/uswoundcarepro_pack.json.gz",
-      "bytes": 577761,
+      "bytes": 570987,
       "sha256": "aa198b3158fd83c84d219eb85ef53ff84c4175686c64d352f0fac29a41eecf88",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:37+09:00",
@@ -15637,7 +17948,328 @@
       },
       "encoding": "gzip",
       "bytesRaw": 7302943,
-      "sha256Gz": "1895f720e42031006477725071c70258bc4227ec1cfa46ffb16d0992e9a29957"
+      "sha256Gz": "c4ef59dc9018d318f52daf88d168251906b81e59e0484182a920734f0ba93793"
+    },
+    {
+      "appSlug": "us-medical-court-interpreter-pro",
+      "appId": "us-medical-court-interpreter-pro",
+      "packageId": "com.workinvision.usinterpreterpro",
+      "title": "US 의료·법정 통역사 Pro — 미국 의료·법정 통역 2트랙 통합 문제은행",
+      "subtitle": "US Medical & Court Interpreter (CCHI / NBCMI / FCICE) Pro",
+      "tagline": "US Medical & Court Interpreter (CCHI / NBCMI / FCICE) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "MEDICAL INTERPRETING",
+          "name": "Medical Interpreting Practice Track",
+          "short": "MEDICAL INTERPRETING",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "COURT INTERPRETING",
+          "name": "Court Interpreting Practice Track",
+          "short": "COURT INTERPRETING",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Medical Interpreting Practice Track",
+        "Court Interpreting Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "COURT INTERPRETING:법정 통역 실무 (절차·적법 절차·형법·민사·이민·법과학·증언·법률 어체·기준·공정성·기억·원격)",
+          "exam": "COURT INTERPRETING",
+          "name": "법정 통역 실무 (절차·적법 절차·형법·민사·이민·법과학·증언·법률 어체·기준·공정성·기억·원격)",
+          "short": "법정 통역 실무 (절차·적법 절차·형법·민사·이민·법과학·증언·법률 어체·기준·공정성·기억·원격)",
+          "no": 1,
+          "q": 1509
+        },
+        {
+          "key": "MEDICAL INTERPRETING:의료 통역 실무 (윤리·비밀 유지·해부·진단·약리·병원 흐름·동의·문화·문해력·즉석 번역·통역 역학)",
+          "exam": "MEDICAL INTERPRETING",
+          "name": "의료 통역 실무 (윤리·비밀 유지·해부·진단·약리·병원 흐름·동의·문화·문해력·즉석 번역·통역 역학)",
+          "short": "의료 통역 실무 (윤리·비밀 유지·해부·진단·약리·병원 흐름·동의·문화·문해력·즉석 번역·통역 역학)",
+          "no": 2,
+          "q": 1932
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3441,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 861,
+        "2": 860,
+        "3": 860,
+        "4": 860
+      },
+      "file": "packs/us-medical-court-interpreter-pro_pack.json.gz",
+      "bytes": 1025483,
+      "sha256": "c38695bf1cb77502af9be34721c3706908d5560114bb795b6b4148bb8fd75ba4",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:23:07+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage4",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-interpreter-pro-pack.json",
+        "sha256": "c38695bf1cb77502af9be34721c3706908d5560114bb795b6b4148bb8fd75ba4",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 13130471,
+      "sha256Gz": "ec4dbed56e19573d08cc92b4a059ba498c7b0f11602f369d9f68d73654db60b0"
+    },
+    {
+      "appSlug": "us-clinical-documentation-health-data-analytics-pro",
+      "appId": "us-clinical-documentation-health-data-analytics-pro",
+      "packageId": "com.workinvision.usahimacdipchdapro",
+      "title": "US 임상문서·의료데이터 분석 Pro — 미국 문서 개선·건강 데이터 분석 2트랙 통합 문제은행",
+      "subtitle": "US Clinical Documentation Integrity & Health Data Analytics (AHIMA CDIP / CHDA) Pro",
+      "tagline": "US Clinical Documentation Integrity & Health Data Analytics (AHIMA CDIP / CHDA) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CLINICAL DOCUMENTATION INTEGRITY",
+          "name": "Clinical Documentation Integrity Practice Track",
+          "short": "CLINICAL DOCUMENTATION INTEGRITY",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "HEALTH DATA ANALYTICS",
+          "name": "Health Data Analytics Practice Track",
+          "short": "HEALTH DATA ANALYTICS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Clinical Documentation Integrity Practice Track",
+        "Health Data Analytics Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "CLINICAL DOCUMENTATION INTEGRITY:임상문서 개선 실무 (쿼리 윤리·입원 검증·용어·병태생리·의사 참여·질 보고·지표·수술·중환자·산과소아)",
+          "exam": "CLINICAL DOCUMENTATION INTEGRITY",
+          "name": "임상문서 개선 실무 (쿼리 윤리·입원 검증·용어·병태생리·의사 참여·질 보고·지표·수술·중환자·산과소아)",
+          "short": "임상문서 개선 실무 (쿼리 윤리·입원 검증·용어·병태생리·의사 참여·질 보고·지표·수술·중환자·산과소아)",
+          "no": 1,
+          "q": 1710
+        },
+        {
+          "key": "HEALTH DATA ANALYTICS:의료데이터 분석 실무 (거버넌스·통계·지급·상호운용·규정·품질·등록체계·연구·시각화·개인정보)",
+          "exam": "HEALTH DATA ANALYTICS",
+          "name": "의료데이터 분석 실무 (거버넌스·통계·지급·상호운용·규정·품질·등록체계·연구·시각화·개인정보)",
+          "short": "의료데이터 분석 실무 (거버넌스·통계·지급·상호운용·규정·품질·등록체계·연구·시각화·개인정보)",
+          "no": 2,
+          "q": 1710
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3420,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 856,
+        "2": 856,
+        "3": 854,
+        "4": 854
+      },
+      "file": "packs/us-clinical-documentation-health-data-analytics-pro_pack.json.gz",
+      "bytes": 967763,
+      "sha256": "b1d6f61715e3cb0f0f1b04b2efe1e3f31b68ccd47ce83c6980eed96a08fb6665",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T19:11:10+09:00",
+      "source": {
+        "folder": "local:downloads/incoming32_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ahima-cdip-chda-pro-pack.json",
+        "sha256": "b1d6f61715e3cb0f0f1b04b2efe1e3f31b68ccd47ce83c6980eed96a08fb6665",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 13195679,
+      "sha256Gz": "7902b6ec40c79e3c6c86770bb7344d4fc88e50739c6c07adecfc013760c88eae"
+    },
+    {
+      "appSlug": "us-environmental-health-specialist-pro",
+      "appId": "us-environmental-health-specialist-pro",
+      "packageId": "com.workinvision.usneharehspro",
+      "title": "US 환경보건위생사 (NEHA REHS / RS) Pro — 미국 환경보건·위생 12과목 문제은행",
+      "subtitle": "US Environmental Health & Sanitarian Specialist (NEHA REHS / RS) Pro",
+      "tagline": "US Environmental Health & Sanitarian Specialist (NEHA REHS / RS) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ENVIRONMENTAL HEALTH PRACTICE TRACK",
+          "name": "Environmental Health and Sanitarian Practice Track",
+          "short": "ENVIRONMENTAL HEALTH PRACTICE TRACK",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Environmental Health and Sanitarian Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "ENVIRONMENTAL HEALTH PRACTICE TRACK:미국 환경보건위생사 실무 (식품·먹는물·하수·폐기물·벡터·실내공기·수영장·시설·직업안전·역학·법규)",
+          "exam": "ENVIRONMENTAL HEALTH PRACTICE TRACK",
+          "name": "미국 환경보건위생사 실무 (식품·먹는물·하수·폐기물·벡터·실내공기·수영장·시설·직업안전·역학·법규)",
+          "short": "미국 환경보건위생사 실무 (식품·먹는물·하수·폐기물·벡터·실내공기·수영장·시설·직업안전·역학·법규)",
+          "no": 1,
+          "q": 3317
+        }
+      ],
+      "subjectCount": 1,
+      "questionCount": 3317,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 830,
+        "2": 829,
+        "3": 829,
+        "4": 829
+      },
+      "file": "packs/us-environmental-health-specialist-pro_pack.json.gz",
+      "bytes": 1076172,
+      "sha256": "8a25be8f3bc92d4e60a96c9be73f10883a170a8acb47cc88dc2b180ffc34aa8c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:23:09+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage4",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-neharehs-pro-pack.json",
+        "sha256": "8a25be8f3bc92d4e60a96c9be73f10883a170a8acb47cc88dc2b180ffc34aa8c",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 13271391,
+      "sha256Gz": "24f61b692070aaec20efbda8818fdb30ed8efc022a5223f0aa0b155953b9fcd2"
     },
     {
       "appSlug": "usmle-step1-2ck-2026",
@@ -15821,7 +18453,7 @@
         "4": 501
       },
       "file": "packs/usmle-step1-2ck-2026_pack.json.gz",
-      "bytes": 259255,
+      "bytes": 255751,
       "sha256": "22df0640f238f61799b88377069da8a10334fc26363f4a03807d7cc3e912c4f4",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:18+09:00",
@@ -15831,7 +18463,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2213439,
-      "sha256Gz": "9113ba3768fbdd74ec015ae875788d7387ad878660d077338575657731b17075"
+      "sha256Gz": "10514ff901dca8019e6895c49e1b539d5e1974b7609bb061268bd9bca7050712"
     },
     {
       "appSlug": "globalcfa",
@@ -15911,7 +18543,7 @@
         "4": 814
       },
       "file": "packs/globalcfa_pack.json.gz",
-      "bytes": 328828,
+      "bytes": 320049,
       "sha256": "b7e5b13c5b3cc50c89ec496f6a81614add9dbf36770410735443fbc6f819de33",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:46:58+09:00",
@@ -15931,7 +18563,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 7582897,
-      "sha256Gz": "0480ec2274b973e295fc807f7b879b3ca36d1522a881b47c00169b770e20857c"
+      "sha256Gz": "9d75e93ab0c7668887a154ee9986614cae526d39ee5411ee19c79bac35c43232"
     },
     {
       "appSlug": "usaicpa",
@@ -16003,7 +18635,7 @@
         "4": 774
       },
       "file": "packs/usaicpa_pack.json.gz",
-      "bytes": 312484,
+      "bytes": 307109,
       "sha256": "c717f12003a6e96fff16d4a71d13c55955270637b57d588f72a350d32a9650d2",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:43+09:00",
@@ -16023,7 +18655,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 7049939,
-      "sha256Gz": "8db7010110521c3a67f289a182f3c9956edd13ed8aa077dc73de37a3bd9dacd0"
+      "sha256Gz": "4b40fd8cb7aaa100de50a71efbe2633cfec2a2f89794152aee7d100139042566"
     },
     {
       "appSlug": "usapstem",
@@ -16103,7 +18735,7 @@
         "4": 780
       },
       "file": "packs/usapstem_pack.json.gz",
-      "bytes": 322088,
+      "bytes": 316682,
       "sha256": "c3016dee81d2a63b02080e4f7d5aeee127cfd4675e4e9ab53c83550a7bfa9022",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:42:11+09:00",
@@ -16123,7 +18755,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 7198977,
-      "sha256Gz": "ed521cd2a4626900ab006b530b7b49bb7fd0013574e4dbd9339abe8e62519d26"
+      "sha256Gz": "ec24964a11be000a719ebbdfa3cb55c7017ea870290e0c6802c8c8024c6c4ad1"
     },
     {
       "appSlug": "uspecivil",
@@ -16203,7 +18835,7 @@
         "4": 775
       },
       "file": "packs/uspecivil_pack.json.gz",
-      "bytes": 352343,
+      "bytes": 343695,
       "sha256": "bce42549332a13f20fdaf450f5c7dcd4c5375791caf7b4591ef510c1ee5db6fb",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:42:13+09:00",
@@ -16223,7 +18855,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 7790114,
-      "sha256Gz": "9ec3b53c358cc465d7e63ba5389bdf26e45827dfaf6415859379bffd6594fff6"
+      "sha256Gz": "0a2c40bddd45940e660d00b76e13f93ba30df900a577571e4313873f5bc1f0b8"
     },
     {
       "appSlug": "nursingadmitpass",
@@ -16363,7 +18995,7 @@
         "4": 825
       },
       "file": "packs/nursingadmitpass_pack.json.gz",
-      "bytes": 874316,
+      "bytes": 864641,
       "sha256": "3bb13bae3e17d98cd9dea0adddff46af8ca85dc5ffaad09c80c97fe4a28922cd",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:42:05+09:00",
@@ -16380,7 +19012,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3891815,
-      "sha256Gz": "d0729899c97ff8ae1660f49f57703c4146602d2262d7d6d29b0594ef15cefb2a"
+      "sha256Gz": "715373175689602eaed90f98ccc5844c1090965d816424e75b518c6b6028f6a7"
     },
     {
       "appSlug": "cnapass",
@@ -16494,7 +19126,7 @@
         "4": 825
       },
       "file": "packs/cnapass_pack.json.gz",
-      "bytes": 949406,
+      "bytes": 936982,
       "sha256": "c7c217d5a04057941b58f80860b817b904de5053a4c09050445f422e7aae3f0c",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:46:46+09:00",
@@ -16511,7 +19143,138 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4873389,
-      "sha256Gz": "2e6092f17abf40d4a2f51c7c54dd212f47301892f9eb165a602817b13afae912"
+      "sha256Gz": "67141efb54b4f3154a413a567e72f209953120979365dc5eb0dc13b46efa474a"
+    },
+    {
+      "appSlug": "us-ncma-contract-management-pro",
+      "appId": "us-ncma-contract-management-pro",
+      "packageId": "com.workinvision.usncmacpcmpro",
+      "title": "미국 계약관리 전문가 3트랙 통합 — 계약 기준·사전 기획·입찰·협상·가격·이행 관리·하도급·변경·종결·해지·연방 규정·상용 계약·윤리·원가회계·공급망 문제은행",
+      "subtitle": "US NCMA Contract Management (CPCM / CFCM / CCCM) Pro",
+      "tagline": "US NCMA Contract Management (CPCM / CFCM / CCCM) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CPCM",
+          "name": "Certified Professional Contracts Manager",
+          "short": "CPCM",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "CFCM",
+          "name": "Certified Federal Contracts Manager",
+          "short": "CFCM",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "CCCM",
+          "name": "Certified Commercial Contracts Manager",
+          "short": "CCCM",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Professional Contracts Manager",
+        "Certified Federal Contracts Manager",
+        "Certified Commercial Contracts Manager"
+      ],
+      "subjects": [
+        {
+          "key": "CCCM:계약관리 전문가 (상업 계약 관리)",
+          "exam": "CCCM",
+          "name": "계약관리 전문가 (상업 계약 관리)",
+          "short": "계약관리 전문가 (상업 계약 관리)",
+          "no": 1,
+          "q": 1130
+        },
+        {
+          "key": "CFCM:계약관리 전문가 (연방 계약 관리)",
+          "exam": "CFCM",
+          "name": "계약관리 전문가 (연방 계약 관리)",
+          "short": "계약관리 전문가 (연방 계약 관리)",
+          "no": 2,
+          "q": 1178
+        },
+        {
+          "key": "CPCM:계약관리 전문가 (전문 계약 관리)",
+          "exam": "CPCM",
+          "name": "계약관리 전문가 (전문 계약 관리)",
+          "short": "계약관리 전문가 (전문 계약 관리)",
+          "no": 3,
+          "q": 1160
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3468,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 868,
+        "2": 868,
+        "3": 866,
+        "4": 866
+      },
+      "file": "packs/us-ncma-contract-management-pro_pack.json.gz",
+      "bytes": 1020664,
+      "sha256": "0c5df7536be41a5f226519822f88b8c747b9bef95db7957b67d1a164b5120bae",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:38+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ncma-contract-management-pro-pack.json",
+        "sha256": "0c5df7536be41a5f226519822f88b8c747b9bef95db7957b67d1a164b5120bae",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12363484,
+      "sha256Gz": "db2c569b08bae42fa2dcb7a2d3cb3ebe217897943c67ea5b898e6208f1b507d0"
     },
     {
       "appSlug": "us-realestate-2026",
@@ -16616,7 +19379,7 @@
         "4": 501
       },
       "file": "packs/us-realestate-2026_pack.json.gz",
-      "bytes": 195884,
+      "bytes": 190745,
       "sha256": "3e868ed67754ed9dd4d97611a62b642bc7a6d6a89a8a7dbb5e23a8c0fac55da1",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:16+09:00",
@@ -16660,7 +19423,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3087216,
-      "sha256Gz": "4a447e61cd93fd3ad27b19a6cf2149e1ac5e69249caf79054baefbeb37009e1e"
+      "sha256Gz": "ac3ca182b66c65b28278da7b753956f616b2bed5e2e22f6d9fd4fb398743d09f"
     },
     {
       "appSlug": "us-naplex-mpje-2026",
@@ -16765,7 +19528,7 @@
         "4": 527
       },
       "file": "packs/us-naplex-mpje-2026_pack.json.gz",
-      "bytes": 295744,
+      "bytes": 290280,
       "sha256": "c54b8dadc3739d2e245b674a2fe531e5b4a1cf0d50c24c760aeceacb5ed6e952",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T05:27:32+09:00",
@@ -16809,7 +19572,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3244285,
-      "sha256Gz": "8f673aa5ff30f4a24040ade7279d769fb5323a4b8441075a30fc3ebcfe260eb8"
+      "sha256Gz": "eaee960166300874a8c121cac2d64af915c83df957e7c630c9cea05feaf73433"
     },
     {
       "appSlug": "otr-slp-2026",
@@ -16905,7 +19668,7 @@
         "4": 581
       },
       "file": "packs/otr-slp-2026_pack.json.gz",
-      "bytes": 1092250,
+      "bytes": 1084017,
       "sha256": "ce977b29c2c51f3686b81b8b9610fe5fcbddbffd22796b76c0bc4869fda30bd1",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T22:50:44+09:00",
@@ -16915,14 +19678,14 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4296114,
-      "sha256Gz": "e782035e65d8d5aabd2c5c65ea455b419b37e7480162066a66720f7c2cd0b39a"
+      "sha256Gz": "8ebef2b84b5ca8c7ed870f01fd17c763e5154a5275537be9bc4919f68bf11eb5"
     }
   ],
-  "updatedAt": "2026-12-12T12:05:46+09:00",
+  "updatedAt": "2026-12-12T23:21:22+09:00",
   "categoryNo": 4,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 732,
-  "bundleVersion": "2.7.0",
+  "roundCount": 1239,
+  "bundleVersion": "3.4.0",
   "cdnProfile": "gzip"
 }
