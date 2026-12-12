@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 33,
-  "questionCount": 63867,
-  "subjectCount": 223,
+  "packCount": 35,
+  "questionCount": 68279,
+  "subjectCount": 236,
   "packs": [
     {
       "appSlug": "psatpass",
@@ -3023,6 +3023,226 @@
       "sha256Gz": "ad52bec766c72b7c0ee4a448fb63e574bc298149615563438c3cea946c6d3c41"
     },
     {
+      "appSlug": "gongsi-agri-forest-2026",
+      "appId": "gongsi-agri-forest-2026",
+      "packageId": "kr.workinvision.gongsi-agri-forest-2026",
+      "title": "공시의 정석 · 농업직(일반농업)·녹지직(산림자원) 9급 농림 마스터",
+      "subtitle": "재배학개론·식용작물·토양학·조림·임업경영·농림법령·계산 7과목 2,277문항",
+      "tagline": "농업직(일반농업)·녹지직(산림자원) 9급 대비 7과목 2,277문항 · 재배학개론·식용작물·조림·임업경영의 출제 범위 · 농지법·농약관리법·비료관리법·종자산업법·산림자원법·산림보호법 조문 · 시비량·파종량·재적·산림평가 전수 Python 검산 · 연도·회차 태깅",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "농업직(일반농업)·녹지직(산림자원) 9급 공개경쟁채용",
+          "short": "농업직·녹지직",
+          "org": "인사혁신처·농림축산식품부·산림청·행정안전부",
+          "subjectCount": 7,
+          "minutes": 110,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "농업직(일반농업)·녹지직(산림자원) 9급 공개경쟁채용"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:농업직 · 재배학개론(분류·생리·재배환경·재배기술)",
+          "exam": "ex1",
+          "name": "농업직 · 재배학개론(분류·생리·재배환경·재배기술)",
+          "short": "재배학개론",
+          "no": 1,
+          "q": 371
+        },
+        {
+          "key": "ex1:농업직 · 식용작물(벼·맥류·두류·잡곡·서류·유지작물)",
+          "exam": "ex1",
+          "name": "농업직 · 식용작물(벼·맥류·두류·잡곡·서류·유지작물)",
+          "short": "식용작물",
+          "no": 2,
+          "q": 357
+        },
+        {
+          "key": "ex1:녹지직 · 조림(종자·양묘·조림·숲가꾸기)",
+          "exam": "ex1",
+          "name": "녹지직 · 조림(종자·양묘·조림·숲가꾸기)",
+          "short": "조림",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ex1:녹지직 · 임업경영(산림평가·경영계획·임산물·정책)",
+          "exam": "ex1",
+          "name": "녹지직 · 임업경영(산림평가·경영계획·임산물·정책)",
+          "short": "임업경영",
+          "no": 4,
+          "q": 357
+        },
+        {
+          "key": "ex1:농업직·지도직 · 토양학(토양 물리·화학·비료)",
+          "exam": "ex1",
+          "name": "농업직·지도직 · 토양학(토양 물리·화학·비료)",
+          "short": "토양학",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex1:공통 · 농림 행정법령(농지·농약·비료·종자·산림)",
+          "exam": "ex1",
+          "name": "공통 · 농림 행정법령(농지·농약·비료·종자·산림)",
+          "short": "농림법령",
+          "no": 6,
+          "q": 378
+        },
+        {
+          "key": "ex1:농림 실무 · 계산(재배·시비·경영·임업)",
+          "exam": "ex1",
+          "name": "농림 실무 · 계산(재배·시비·경영·임업)",
+          "short": "농림계산",
+          "no": 7,
+          "q": 114
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2277,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 570,
+        "2": 569,
+        "3": 569,
+        "4": 569
+      },
+      "file": "packs/gongsi-agri-forest-2026_pack.json.gz",
+      "bytes": 222949,
+      "sha256": "dbc41ca317c0ead5085e20a1b1e773fc09fa271e81ab97375d18b11f2fc7a891",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T05:30:24+09:00",
+      "source": {
+        "folder": "local:downloads/incoming38_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-agri-forest-2026-pack.json",
+        "sha256": "dbc41ca317c0ead5085e20a1b1e773fc09fa271e81ab97375d18b11f2fc7a891",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3387324,
+      "sha256Gz": "8859853eb73511892e3e3ea1c0837b2039aa40d69cedc96a706c746b95021284"
+    },
+    {
+      "appSlug": "gongsi-bangjae-safety-2026",
+      "appId": "gongsi-bangjae-safety-2026",
+      "packageId": "kr.workinvision.gongsi-bangjae-safety-2026",
+      "title": "공시의 정석 · 방재안전직(재난안전직) 7·9급 마스터",
+      "subtitle": "재난관리론·재난안전 법령·안전관리론·시설화재안전·자연재해·재난대응 계산 6과목 2,135문항",
+      "tagline": "방재안전직(재난안전직) 7·9급 대비 6과목 2,135문항 · 재난기본법·자연재해대책법·시설물안전법 조문 · 위험성평가·사고이론 · 합리식·피난·재해통계 전수 Python 검산 · 연도·회차 태깅",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "방재안전직(재난안전직) 7·9급 공개경쟁채용",
+          "short": "방재안전직",
+          "org": "인사혁신처·행정안전부",
+          "subjectCount": 6,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "방재안전직(재난안전직) 7·9급 공개경쟁채용"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:방재안전직 · 재난관리론(개념·단계·조직·계획)",
+          "exam": "ex1",
+          "name": "방재안전직 · 재난관리론(개념·단계·조직·계획)",
+          "short": "재난관리론",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex1:방재안전직 · 재난안전 법령(재난기본법·자연재해대책법)",
+          "exam": "ex1",
+          "name": "방재안전직 · 재난안전 법령(재난기본법·자연재해대책법)",
+          "short": "재난안전 법령",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ex1:방재안전직 · 안전관리론(사고예방·위험성평가·안전문화)",
+          "exam": "ex1",
+          "name": "방재안전직 · 안전관리론(사고예방·위험성평가·안전문화)",
+          "short": "안전관리론",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "ex1:방재안전직 · 시설·화재·생활안전 관리",
+          "exam": "ex1",
+          "name": "방재안전직 · 시설·화재·생활안전 관리",
+          "short": "시설·화재안전",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "ex1:방재안전직 · 자연재해·기후위기 대응",
+          "exam": "ex1",
+          "name": "방재안전직 · 자연재해·기후위기 대응",
+          "short": "자연재해·기후",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "ex1:방재안전직 · 재난대응 실무·기준 계산",
+          "exam": "ex1",
+          "name": "방재안전직 · 재난대응 실무·기준 계산",
+          "short": "재난대응 계산",
+          "no": 6,
+          "q": 335
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2135,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 534,
+        "2": 534,
+        "3": 534,
+        "4": 533
+      },
+      "file": "packs/gongsi-bangjae-safety-2026_pack.json.gz",
+      "bytes": 170257,
+      "sha256": "a7a4b8ccf6fa5bef99e8dd15ae9cb0cf9cf55a151beafd78899673b79f31e804",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T04:42:28+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v350",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-bangjae-safety-2026-pack.json",
+        "sha256": "a7a4b8ccf6fa5bef99e8dd15ae9cb0cf9cf55a151beafd78899673b79f31e804",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2399540,
+      "sha256Gz": "db7ddac87b643ba7661630a58ec06dc7169d504e007b9b423cb2fb96ea95cafc"
+    },
+    {
       "appSlug": "gongsi-court-prosecution-2026",
       "appId": "gongsi-court-prosecution-2026",
       "packageId": "kr.workinvision.gongsi-court-prosecution-2026",
@@ -4621,11 +4841,11 @@
       "sha256Gz": "70c3318ea8a65e498f6bd6b8cdf20c12bf057d5cd30b2df0aa28650c7cc13c5b"
     }
   ],
-  "updatedAt": "2026-12-12T23:21:22+09:00",
+  "updatedAt": "2026-12-13T05:33:08+09:00",
   "categoryNo": 2,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 180,
-  "bundleVersion": "3.4.0",
+  "roundCount": 186,
+  "bundleVersion": "3.6.0",
   "cdnProfile": "gzip"
 }
