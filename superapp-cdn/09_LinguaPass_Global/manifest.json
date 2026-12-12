@@ -11,10 +11,152 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 29,
-  "questionCount": 69788,
-  "subjectCount": 344,
+  "packCount": 43,
+  "questionCount": 107859,
+  "subjectCount": 440,
   "packs": [
+    {
+      "appSlug": "celpippass",
+      "appId": "celpippass",
+      "packageId": "kr.workinvision.celpippass",
+      "title": "CELPIP-General 마스터 — 캐나다 CELPIP-General 10개 공식 파트",
+      "subtitle": "Listening to Problem Solving · Listening to a Daily Life Conversation · Listening for Information · Listening to a News Item · Listening to a Discussion · Listening for Viewpoints · Reading Correspondence · Reading to Apply a Diagram · Reading for Information · Reading for Viewpoints — 10개 파트 · 4지선다 3,300문항",
+      "tagline": "CELPIP-General — Listening 38문항·Reading 38문항, 4지선다·CLB 0~12, 파트별 배분 3,300문항",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "celpip-general",
+          "name": "CELPIP-General (Canadian English Language Proficiency Index Program — General Test)",
+          "short": "CELPIP-General",
+          "org": "Paragon Testing Enterprises (CELPIP 주관)",
+          "subjectCount": 10,
+          "minutes": 180,
+          "pass": {
+            "scale": "0~12",
+            "clb": "CLB 1~12 대응",
+            "items": "Listening 38 + Reading 38"
+          }
+        }
+      ],
+      "examNames": [
+        "CELPIP-General (Canadian English Language Proficiency Index Program — General Test)"
+      ],
+      "subjects": [
+        {
+          "key": "celpip-general:Listening to Problem Solving",
+          "exam": "celpip-general",
+          "name": "Listening to Problem Solving",
+          "short": "문제해결 듣기",
+          "no": 1,
+          "q": 347
+        },
+        {
+          "key": "celpip-general:Listening to a Daily Life Conversation",
+          "exam": "celpip-general",
+          "name": "Listening to a Daily Life Conversation",
+          "short": "일상대화 듣기",
+          "no": 2,
+          "q": 217
+        },
+        {
+          "key": "celpip-general:Listening for Information",
+          "exam": "celpip-general",
+          "name": "Listening for Information",
+          "short": "정보 듣기",
+          "no": 3,
+          "q": 261
+        },
+        {
+          "key": "celpip-general:Listening to a News Item",
+          "exam": "celpip-general",
+          "name": "Listening to a News Item",
+          "short": "뉴스 듣기",
+          "no": 4,
+          "q": 217
+        },
+        {
+          "key": "celpip-general:Listening to a Discussion",
+          "exam": "celpip-general",
+          "name": "Listening to a Discussion",
+          "short": "토론 듣기",
+          "no": 5,
+          "q": 347
+        },
+        {
+          "key": "celpip-general:Listening for Viewpoints",
+          "exam": "celpip-general",
+          "name": "Listening for Viewpoints",
+          "short": "관점 듣기",
+          "no": 6,
+          "q": 261
+        },
+        {
+          "key": "celpip-general:Reading Correspondence",
+          "exam": "celpip-general",
+          "name": "Reading Correspondence",
+          "short": "서신 읽기",
+          "no": 7,
+          "q": 478
+        },
+        {
+          "key": "celpip-general:Reading to Apply a Diagram",
+          "exam": "celpip-general",
+          "name": "Reading to Apply a Diagram",
+          "short": "도표 적용 읽기",
+          "no": 8,
+          "q": 347
+        },
+        {
+          "key": "celpip-general:Reading for Information",
+          "exam": "celpip-general",
+          "name": "Reading for Information",
+          "short": "정보 읽기",
+          "no": 9,
+          "q": 391
+        },
+        {
+          "key": "celpip-general:Reading for Viewpoints",
+          "exam": "celpip-general",
+          "name": "Reading for Viewpoints",
+          "short": "관점 읽기",
+          "no": 10,
+          "q": 434
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 12,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/celpippass_pack.json.gz",
+      "bytes": 1512577,
+      "sha256": "99aee1b6de213cacaa4da252330428610b443a174183946ce8c6a7347bbe52e3",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:00:48+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "celpippass_pack.json",
+        "sha256": "99aee1b6de213cacaa4da252330428610b443a174183946ce8c6a7347bbe52e3",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6196240,
+      "sha256Gz": "3d51c4b79a306bd13da0178f6d90c738fe59b5fa968e9ac75ed2815b22989c67"
+    },
     {
       "appSlug": "b2firstpass",
       "appId": "b2firstpass",
@@ -94,7 +236,7 @@
         "4": 825
       },
       "file": "packs/b2firstpass_pack.json.gz",
-      "bytes": 278253,
+      "bytes": 273127,
       "sha256": "26a353f1869fba4eda572a1901f41e431f6288e2f59b6c00362447ab13e6caec",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T07:17:17+09:00",
@@ -111,7 +253,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3683914,
-      "sha256Gz": "2f7300bbf46c082386d68a0ac2dbec905bbef06b68a5ae2c4028044658d75aea"
+      "sha256Gz": "bd0fa7aee8244a52864fa417ccb86d78af33d5c8e2e50bd710be479c75dd4e4e"
     },
     {
       "appSlug": "ejupass",
@@ -208,7 +350,7 @@
         "4": 525
       },
       "file": "packs/ejupass_pack.json.gz",
-      "bytes": 246435,
+      "bytes": 242783,
       "sha256": "39a20b43d540d7c1c8495b404769c1719fa4237edffffeddf756701b413f4ef7",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T13:06:57+09:00",
@@ -225,7 +367,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2732386,
-      "sha256Gz": "915692740f6001f20c3796d7e2cd7f94b4902ee2e67bcec887e49ed385718789"
+      "sha256Gz": "e1503409cddb18b669ecb6deac41b5e508c301fa9c3029fd0419266fb58cb2a6"
     },
     {
       "appSlug": "globalgmat",
@@ -345,7 +487,7 @@
         "4": 758
       },
       "file": "packs/globalgmat_pack.json.gz",
-      "bytes": 342180,
+      "bytes": 335415,
       "sha256": "b7d3f277686062de6a609f1335b5fd4973d800af5450e2aa5f1bdc203e43e647",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:41:58+09:00",
@@ -362,7 +504,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6774409,
-      "sha256Gz": "e94b52b63db2644864bc53a0bfe63508446a5dde1763ab865dac6c0be1a2ea4a"
+      "sha256Gz": "1a028f6a1a39afac5c9eba15907fa58d39b52bd6ac57bd9c543dc0f25df84477"
     },
     {
       "appSlug": "goethe-prep",
@@ -650,7 +792,7 @@
         "4": 653
       },
       "file": "packs/goethe-prep_pack.json.gz",
-      "bytes": 118960,
+      "bytes": 115223,
       "sha256": "b9dc19d2c101cf644da284803e573be7c0be2ab68fe9a94afb5f0de9d19d297e",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -660,7 +802,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 941251,
-      "sha256Gz": "4a3b5c2140b7ca45b5e8742ef459e33d6afc325dc177e7962d4241d7a1f29cbe"
+      "sha256Gz": "2334d7a5e93bf8af43d86860c717b2f9ec723d7f097c33122baea03acb5e147a"
     },
     {
       "appSlug": "globalielts",
@@ -780,7 +922,7 @@
         "4": 761
       },
       "file": "packs/globalielts_pack.json.gz",
-      "bytes": 337689,
+      "bytes": 334978,
       "sha256": "55ccf2d0893b805053bd660137642374bfd6fa25850a791268f4f724e89bd977",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T06:07:49+09:00",
@@ -797,7 +939,132 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5842726,
-      "sha256Gz": "9802898f1463df3e727821111cc7f72058c5cdfb84c0469a9c3e7c9ba06c06d9"
+      "sha256Gz": "48baadc8cee994b94a25a333038d07ca9eb71ad7bfb3cf78368b209acdf4f716"
+    },
+    {
+      "appSlug": "jtestpass",
+      "appId": "jtestpass",
+      "packageId": "kr.workinvision.jtestpass",
+      "title": "J.TEST 실용일본어검정 A-C 마스터 — 8분야 3,300문항",
+      "subtitle": "文法語彙問題 · 読解問題 · 漢字問題 · 記述問題 · 写真問題 · 聴読解問題 · 応答問題 · 会話・説明問題 — 8개 분야 · 4지선다 3,300문항",
+      "tagline": "J.TEST A-C 1,000점 만점 — 독해 80분·청해 45분, 600점 이상 인정(8분야 0점 없음), 8개 분야 3,300문항",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "jtest",
+          "name": "J.TEST 実用日本語検定 A-Cレベル (J.TEST Practical Japanese Test, A-C Level)",
+          "short": "J.TEST A-C",
+          "org": "日本語検定協会 (J.TEST事務局)",
+          "subjectCount": 8,
+          "minutes": 125,
+          "pass": {
+            "scoreMin": 600,
+            "scoreMax": 1000
+          }
+        }
+      ],
+      "examNames": [
+        "J.TEST 実用日本語検定 A-Cレベル (J.TEST Practical Japanese Test, A-C Level)"
+      ],
+      "subjects": [
+        {
+          "key": "jtest:文法語彙問題",
+          "exam": "jtest",
+          "name": "文法語彙問題",
+          "short": "문법·어휘",
+          "no": 1,
+          "q": 413
+        },
+        {
+          "key": "jtest:読解問題",
+          "exam": "jtest",
+          "name": "読解問題",
+          "short": "독해",
+          "no": 2,
+          "q": 413
+        },
+        {
+          "key": "jtest:漢字問題",
+          "exam": "jtest",
+          "name": "漢字問題",
+          "short": "한자",
+          "no": 3,
+          "q": 412
+        },
+        {
+          "key": "jtest:記述問題",
+          "exam": "jtest",
+          "name": "記述問題",
+          "short": "기술",
+          "no": 4,
+          "q": 412
+        },
+        {
+          "key": "jtest:写真問題",
+          "exam": "jtest",
+          "name": "写真問題",
+          "short": "사진",
+          "no": 5,
+          "q": 413
+        },
+        {
+          "key": "jtest:聴読解問題",
+          "exam": "jtest",
+          "name": "聴読解問題",
+          "short": "청독해",
+          "no": 6,
+          "q": 413
+        },
+        {
+          "key": "jtest:応答問題",
+          "exam": "jtest",
+          "name": "応答問題",
+          "short": "응답",
+          "no": 7,
+          "q": 412
+        },
+        {
+          "key": "jtest:会話・説明問題",
+          "exam": "jtest",
+          "name": "会話・説明問題",
+          "short": "회화·설명",
+          "no": 8,
+          "q": 412
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 6,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/jtestpass_pack.json.gz",
+      "bytes": 263188,
+      "sha256": "ba5987b8fce2f64c3533910d40efdcc3637c8af42ec1b9c93a4b6887c56ab657",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:01:26+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "jtestpass_pack.json",
+        "sha256": "ba5987b8fce2f64c3533910d40efdcc3637c8af42ec1b9c93a4b6887c56ab657",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3772622,
+      "sha256Gz": "bdd77f5c489a906dd8f46cc65d8c26bf02df70518e52617b344919ae9b6c1bf0"
     },
     {
       "appSlug": "jlptmaster",
@@ -877,7 +1144,7 @@
         "4": 575
       },
       "file": "packs/jlptmaster_pack.json.gz",
-      "bytes": 275800,
+      "bytes": 273217,
       "sha256": "22923d6e2806e5ec5fa0a991df42d8cb2f13c7b6cc2165b7072b09f1071a8e25",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:30+09:00",
@@ -894,7 +1161,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3005303,
-      "sha256Gz": "4d336358361974f9011d9303c38edaccf64d1617440b0a2dee6e5bb526911ade"
+      "sha256Gz": "13a45e5ca7b021ca99fdcbb9632c0c78f794afc00a52a450d75f2d078b522218"
     },
     {
       "appSlug": "kiipmaster",
@@ -1015,7 +1282,7 @@
         "4": 825
       },
       "file": "packs/kiipmaster_pack.json.gz",
-      "bytes": 325940,
+      "bytes": 316170,
       "sha256": "712d519d7ce43d51c59088ff695bca56cdee724604ae8d6cb06f8d5be0435902",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:06+09:00",
@@ -1032,7 +1299,645 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4779623,
-      "sha256Gz": "ef8d4badc4446fd85edcca764e96d976bc679deb1a8cb29b7a534548812f08d6"
+      "sha256Gz": "b390c71033baf2e4740380788ab8b9d18d1e946f2dbd124f586c85f7a2ffe190"
+    },
+    {
+      "appSlug": "lingua-nordic-celtic-c1-2026",
+      "appId": "lingua-nordic-celtic-c1-2026",
+      "packageId": "kr.workinvision.lingua-nordic-celtic-c1-2026",
+      "title": "LinguaPass Global · 북유럽·켈트어(스웨덴·노르웨이·덴마크·핀란드·아이슬란드·아일랜드) C1 마스터",
+      "subtitle": "스웨덴어 Swedex/TISUS C1 · 노르웨이어 Norskprøve B2/C1 · 덴마크어 PD3/Studieprøven · 핀란드어 YKI 고급 · 아이슬란드어·페로어 · 아일랜드어·웨일스어 2,145문항 · 4지선다 · 한국어 해설",
+      "tagline": "북유럽 5개 언어와 켈트 2개 언어의 어순·격굴절·자음변이·모음조화와 비즈니스·행정 실무 표현을 2,145제로 훈련하는 C1 인증 대비 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex-sv",
+          "name": "스웨덴어 Swedex C1 · TISUS 고급 독해·작문 기준",
+          "short": "스웨덴어 C1",
+          "org": "스웨덴어 능력시험 Swedex(고급 단계) · 대학 입학 스웨덴어 시험 TISUS · CEFR C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-nb",
+          "name": "노르웨이어 Norskprøve B2·C1 (Bokmål·Nynorsk)",
+          "short": "노르웨이어 C1",
+          "org": "노르웨이 고등교육·역량국(HK-dir) Norskprøve · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-da",
+          "name": "덴마크어 Prøve i Dansk 3 · Studieprøven (C1)",
+          "short": "덴마크어 C1",
+          "org": "덴마크어 국제시험 Prøve i Dansk(PD3·Studieprøven) · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-fi",
+          "name": "핀란드어 YKI 고급(4) · Yleinen kielitutkinto 상급",
+          "short": "핀란드어 C1",
+          "org": "핀란드 국가 언어시험 YKI(Yleinen kielitutkinto) 4단계 · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-is",
+          "name": "아이슬란드어 Íslenskupróf · 페로어 Faroyskt 3 단계",
+          "short": "아이슬란드·페로어 C1",
+          "org": "아이슬란드대학교 Íslenskupróf(외국인 대상 아이슬란드어 시험) · 페로어 Faroyskt 시험 · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-ce",
+          "name": "아일랜드어 Teastas Eorpach na Gaeilge(B2·C1) · 웨일스어 TGAU/Uwch Gymraeg 기준",
+          "short": "아일랜드·웨일스어 C1",
+          "org": "아일랜드어 유럽인증시험(TEG) · 웨일스어 Uwch Gymraeg(고급 웨일스어) 기준 · EU 공식어 문서 관행",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "스웨덴어 Swedex C1 · TISUS 고급 독해·작문 기준",
+        "노르웨이어 Norskprøve B2·C1 (Bokmål·Nynorsk)",
+        "덴마크어 Prøve i Dansk 3 · Studieprøven (C1)",
+        "핀란드어 YKI 고급(4) · Yleinen kielitutkinto 상급",
+        "아이슬란드어 Íslenskupróf · 페로어 Faroyskt 3 단계",
+        "아일랜드어 Teastas Eorpach na Gaeilge(B2·C1) · 웨일스어 TGAU/Uwch Gymraeg 기준"
+      ],
+      "subjects": [
+        {
+          "key": "ex-sv:스웨덴어 · Swedex/TISUS C1 V2 어순·관계절·비즈니스/행정/지속가능성 어휘",
+          "exam": "ex-sv",
+          "name": "스웨덴어 · Swedex/TISUS C1 V2 어순·관계절·비즈니스/행정/지속가능성 어휘",
+          "short": "스웨덴어 C1",
+          "no": 1,
+          "q": 356
+        },
+        {
+          "key": "ex-nb:노르웨이어 · Norskprøve B2/C1 Bokmål·Nynorsk 이중성격·합성어·해양/에너지/공공",
+          "exam": "ex-nb",
+          "name": "노르웨이어 · Norskprøve B2/C1 Bokmål·Nynorsk 이중성격·합성어·해양/에너지/공공",
+          "short": "노르웨이어 C1",
+          "no": 1,
+          "q": 356
+        },
+        {
+          "key": "ex-da:덴마크어 · Prøve i Dansk 3/Studieprøven C1 stød·관용표현·디자인/법률/복지",
+          "exam": "ex-da",
+          "name": "덴마크어 · Prøve i Dansk 3/Studieprøven C1 stød·관용표현·디자인/법률/복지",
+          "short": "덴마크어 C1",
+          "no": 1,
+          "q": 356
+        },
+        {
+          "key": "ex-fi:핀란드어 · YKI 고급(4) 15격 변화·모음조화·교착어 어미·IT/행정",
+          "exam": "ex-fi",
+          "name": "핀란드어 · YKI 고급(4) 15격 변화·모음조화·교착어 어미·IT/행정",
+          "short": "핀란드어 C1",
+          "no": 1,
+          "q": 364
+        },
+        {
+          "key": "ex-is:아이슬란드어·페로어 · 4격 굴절·순수어 조어·법률/지리/문학 표현",
+          "exam": "ex-is",
+          "name": "아이슬란드어·페로어 · 4격 굴절·순수어 조어·법률/지리/문학 표현",
+          "short": "아이슬란드·페로어 C1",
+          "no": 1,
+          "q": 368
+        },
+        {
+          "key": "ex-ce:아일랜드어·웨일스어 · 자음변이(Lenition/Eclipsis)·VSO 어순·EU 공식어 표현",
+          "exam": "ex-ce",
+          "name": "아일랜드어·웨일스어 · 자음변이(Lenition/Eclipsis)·VSO 어순·EU 공식어 표현",
+          "short": "아일랜드·웨일스어 C1",
+          "no": 1,
+          "q": 345
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2145,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 537,
+        "2": 536,
+        "3": 536,
+        "4": 536
+      },
+      "file": "packs/lingua-nordic-celtic-c1-2026_pack.json.gz",
+      "bytes": 163591,
+      "sha256": "a64aa1e815228f3e68db9acf3e035944e97c0c55cce7675b2518e07e54e43d26",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T23:12:13+09:00",
+      "source": {
+        "folder": "local:downloads/incoming34_passB",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-nordic-celtic-c1-2026-pack.json",
+        "sha256": "a64aa1e815228f3e68db9acf3e035944e97c0c55cce7675b2518e07e54e43d26",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1981601,
+      "sha256Gz": "2bee4d85c256137d201e5ae46a9e6e913ba691791f43084963f366af2b137a55"
+    },
+    {
+      "appSlug": "lingua-africa-amharic-hausa-yoruba-2026",
+      "appId": "lingua-africa-amharic-hausa-yoruba-2026",
+      "packageId": "kr.workinvision.lingua-africa-amharic-hausa-yoruba-2026",
+      "title": "LinguaPass Global · 암하라·하우사·요루바·줄루·아프리칸스어 마스터",
+      "subtitle": "암하라어 · 하우사어 · 요루바어 · 줄루어 · 아프리칸스어 5개 언어 게으즈 문자·성조·명사 부류·이중부정·외교 실무 2,160문항 · 4지선다 · 한국어 해설",
+      "tagline": "게으즈 아부기다 7차 형식, 하우사 3성조와 갈고리문자, 요루바 하점 문자와 동사 직렬화, 줄루어 명사 부류와 흡착음, 아프리칸스어 이중부정과 V2 어순을 2,160제로 훈련하고 아프리카 연합 공용어·ODA 문서 표현까지 잇는 실무 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex-am",
+          "name": "암하라어 B2/C1 (አማርኛ · Amharic) — 에티오피아 연방 행정·게으즈 문자",
+          "short": "암하라어 B2/C1",
+          "org": "에티오피아 연방 작업 공용어 · 게으즈(Ge'ez) 아부기다 정서법 · 연방정부 공문 표기 관행",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-ha",
+          "name": "하우사어 B2/C1 (Harshen Hausa) — 서아프리카 상업·무역 실무",
+          "short": "하우사어 B2/C1",
+          "org": "나이지리아·니제르 상업 링구아 프랑카 · 성조 3종과 장단모음 · 갈고리문자(ɓ ɗ ƙ)",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-yo",
+          "name": "요루바어 B2/C1 (Èdè Yorùbá) — 3성조·동사 직렬화·비즈니스 회화",
+          "short": "요루바어 B2/C1",
+          "org": "나이지리아 남서부·베냉 공용어 · 고·중·저 3성조와 하점 문자(ẹ ọ ṣ) · 동사 직렬화 구문",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-zu",
+          "name": "줄루어 B2/C1 (isiZulu) — 명사 부류·흡착음·직장 실무",
+          "short": "줄루어 B2/C1",
+          "org": "남아프리카공화국 최다 모어 · 명사 부류(Noun Class) 접두사 체계 · 흡착음(click) 3계열",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-af",
+          "name": "아프리칸스어 B2/C1 (Afrikaans) — 게르만계 문법·이중부정·법률·상업",
+          "short": "아프리칸스어 B2/C1",
+          "org": "남아프리카공화국·나미비아 공용어 · 게르만계 어순(V2)과 이중부정 · 법률·상업 문서 표기",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-au",
+          "name": "아프리카 연합 공용어·외교·ODA 실무 대조 (AU working languages & diplomatic practice)",
+          "short": "아프리카 공용어 대조",
+          "org": "아프리카 연합(AU) 작업어 체계 · 동·서·남아프리카 공용어 대조 · 공식 서한·ODA 문서 정형 표현",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "암하라어 B2/C1 (አማርኛ · Amharic) — 에티오피아 연방 행정·게으즈 문자",
+        "하우사어 B2/C1 (Harshen Hausa) — 서아프리카 상업·무역 실무",
+        "요루바어 B2/C1 (Èdè Yorùbá) — 3성조·동사 직렬화·비즈니스 회화",
+        "줄루어 B2/C1 (isiZulu) — 명사 부류·흡착음·직장 실무",
+        "아프리칸스어 B2/C1 (Afrikaans) — 게르만계 문법·이중부정·법률·상업",
+        "아프리카 연합 공용어·외교·ODA 실무 대조 (AU working languages & diplomatic practice)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-am:암하라어(에티오피아) · 게으즈 아부기다 문자·동사 어근·행정 표현",
+          "exam": "ex-am",
+          "name": "암하라어(에티오피아) · 게으즈 아부기다 문자·동사 어근·행정 표현",
+          "short": "암하라어 B2/C1",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex-ha:하우사어(나이지리아·서아프리카) · 성조/장단모음·상업·무역 어휘",
+          "exam": "ex-ha",
+          "name": "하우사어(나이지리아·서아프리카) · 성조/장단모음·상업·무역 어휘",
+          "short": "하우사어 B2/C1",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ex-yo:요루바어 · 3성조 부호(고/중/저)·동사 직렬화·비즈니스 회화",
+          "exam": "ex-yo",
+          "name": "요루바어 · 3성조 부호(고/중/저)·동사 직렬화·비즈니스 회화",
+          "short": "요루바어 B2/C1",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "ex-zu:줄루어(남아공) · 명사 부류(Noun Class) 접두사·흡착음·직장 표현",
+          "exam": "ex-zu",
+          "name": "줄루어(남아공) · 명사 부류(Noun Class) 접두사·흡착음·직장 표현",
+          "short": "줄루어 B2/C1",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "ex-af:아프리칸스어 · 게르만계 문법·이중부정·남아공 법률/상업",
+          "exam": "ex-af",
+          "name": "아프리칸스어 · 게르만계 문법·이중부정·남아공 법률/상업",
+          "short": "아프리칸스어 B2/C1",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "ex-au:동·서·남아프리카 공용어 대조 · 공식 서한·외교·ODA 실무 표현",
+          "exam": "ex-au",
+          "name": "동·서·남아프리카 공용어 대조 · 공식 서한·외교·ODA 실무 표현",
+          "short": "아프리카 공용어 대조",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/lingua-africa-amharic-hausa-yoruba-2026_pack.json.gz",
+      "bytes": 373272,
+      "sha256": "eb16a51a071b6c819ea9d316cf07b59bece761e2cb6e83b690ba292300ddcf64",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T19:13:35+09:00",
+      "source": {
+        "folder": "local:downloads/incoming32_stage2",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-africa-amharic-hausa-yoruba-2026-pack.json",
+        "sha256": "eb16a51a071b6c819ea9d316cf07b59bece761e2cb6e83b690ba292300ddcf64",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2956191,
+      "sha256Gz": "5772d30201ddeb4c87e6f326c91a6da7e5a80743d45ddbb3ff5717baefb2c4bc"
+    },
+    {
+      "appSlug": "lingua-sea-southasia-scripts-2026",
+      "appId": "lingua-sea-southasia-scripts-2026",
+      "packageId": "kr.workinvision.lingua-sea-southasia-scripts-2026",
+      "title": "LinguaPass Global · 태국·미얀마·크메르·라오·타밀·벵골어 문자·성조·비즈니스 마스터",
+      "subtitle": "태국어 CU-TFL · 미얀마어 · 크메르어 · 라오어 · 타밀어 · 벵골어 6개 언어 고유문자·성조·격변화·동사 활용·비즈니스 2,160문항 · 4지선다 · 한국어 해설",
+      "tagline": "태국 문자 3부류와 성조 산출, 미얀마어 문어/구어 이중 체계, 크메르어 두 계열 모음, 라오 문자·성조 부호, 타밀어 8격, 벵골어 인칭 활용을 2,160제로 훈련하는 동남아·남아시아 문자 실무 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex-th",
+          "name": "태국어 CU-TFL B2/C1 (Chulalongkorn University Thai as a Foreign Language)",
+          "short": "태국어 B2/C1",
+          "org": "쭐랄롱꼰대학 CU-TFL(태국어 능력시험) B2·C1 대응 · 태국 왕실·행정 문서 표기 관행",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-my",
+          "name": "미얀마어(버마어) B2/C1 문어·행정 실무 (Myanmar Language proficiency)",
+          "short": "미얀마어 B2/C1",
+          "org": "미얀마어 표준 문어(ရေးဟန်)와 구어(စကားပြော) 이중 체계 · 행정·공문 표기 관행",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-km",
+          "name": "크메르어(캄보디아어) B2/C1 문자·상업 실무 (Khmer Language proficiency)",
+          "short": "크메르어 B2/C1",
+          "org": "크메르 문자 두 계열(a계열·o계열) 체계 · 캄보디아 상업·행정 문서 표기 관행",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-lo",
+          "name": "라오어 B2/C1 문자·성조·무역 실무 (Lao Language proficiency)",
+          "short": "라오어 B2/C1",
+          "org": "라오 문자·성조 부호 체계 · 라오스 무역·행정 문서 표기 관행",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-ta",
+          "name": "타밀어 B2/C1 아부기다·격변화·공용어 실무 (Tamil Language proficiency)",
+          "short": "타밀어 B2/C1",
+          "org": "타밀나두·싱가포르 공용어 행정 실무 · 타밀어 문법(நன்னூல்) 전통 격 체계",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-bn",
+          "name": "벵골어 B2/C1 문자·동사 활용·산업 실무 (Bangla Language proficiency)",
+          "short": "벵골어 B2/C1",
+          "org": "방글라데시·서벵골 공식 표준어 · 의류·제약·IT 산업 문서 표기 관행",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "태국어 CU-TFL B2/C1 (Chulalongkorn University Thai as a Foreign Language)",
+        "미얀마어(버마어) B2/C1 문어·행정 실무 (Myanmar Language proficiency)",
+        "크메르어(캄보디아어) B2/C1 문자·상업 실무 (Khmer Language proficiency)",
+        "라오어 B2/C1 문자·성조·무역 실무 (Lao Language proficiency)",
+        "타밀어 B2/C1 아부기다·격변화·공용어 실무 (Tamil Language proficiency)",
+        "벵골어 B2/C1 문자·동사 활용·산업 실무 (Bangla Language proficiency)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-th:태국어 · CU-TFL B2/C1 자음 3부류·성조 규칙·왕실어/비즈니스",
+          "exam": "ex-th",
+          "name": "태국어 · CU-TFL B2/C1 자음 3부류·성조 규칙·왕실어/비즈니스",
+          "short": "태국어 B2/C1",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex-my:미얀마어(버마어) · 자모·성조·구어/문어체·행정 어휘",
+          "exam": "ex-my",
+          "name": "미얀마어(버마어) · 자모·성조·구어/문어체·행정 어휘",
+          "short": "미얀마어 B2/C1",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ex-km:크메르어(캄보디아어) · 장모음/단모음 계열·접두/접요사·상업",
+          "exam": "ex-km",
+          "name": "크메르어(캄보디아어) · 장모음/단모음 계열·접두/접요사·상업",
+          "short": "크메르어 B2/C1",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "ex-lo:라오어 · 문자·성조 부호·일상·무역 실무 표현",
+          "exam": "ex-lo",
+          "name": "라오어 · 문자·성조 부호·일상·무역 실무 표현",
+          "short": "라오어 B2/C1",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "ex-ta:타밀어 · 아부기다 문자·격변화·남인도/싱가포르 공용어 실무",
+          "exam": "ex-ta",
+          "name": "타밀어 · 아부기다 문자·격변화·남인도/싱가포르 공용어 실무",
+          "short": "타밀어 B2/C1",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "ex-bn:벵골어 · 문자·동사 활용·방글라데시/서벵골 산업·공식 표현",
+          "exam": "ex-bn",
+          "name": "벵골어 · 문자·동사 활용·방글라데시/서벵골 산업·공식 표현",
+          "short": "벵골어 B2/C1",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/lingua-sea-southasia-scripts-2026_pack.json.gz",
+      "bytes": 333821,
+      "sha256": "6355b318c62748793f41240683d16f4cb0645ea9897690e444eaa373e7abde8c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:23:05+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage4",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-sea-southasia-scripts-2026-pack.json",
+        "sha256": "6355b318c62748793f41240683d16f4cb0645ea9897690e444eaa373e7abde8c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2876340,
+      "sha256Gz": "af7e875e7ba828849078294e57ed5c2ea357019825c227382b15a07d54d1f84a"
+    },
+    {
+      "appSlug": "lingua-slavic-turkic-greek-c1-2026",
+      "appId": "lingua-slavic-turkic-greek-c1-2026",
+      "packageId": "kr.workinvision.lingua-slavic-turkic-greek-c1-2026",
+      "title": "LinguaPass Global · 폴란드·체코·튀르키예·그리스·우크라이나어 C1 마스터",
+      "subtitle": "폴란드어 Certyfikat C1 · 체코어 CCE B2/C1 · 튀르키예어 TÖMER C1 · 현대그리스어 Ελληνομάθεια B2/C1 · 우크라이나어 B2/C1 · 5개국어 대조 통번역 2,139문항 · 4지선다 · 한국어 해설",
+      "tagline": "서슬라브·튀르키예·그리스·우크라이나어의 격변화·상·교착어미·정서법과 비즈니스 실무 표현을 2,139제로 훈련하는 고급 인증 대비 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex-pl",
+          "name": "폴란드어 Państwowy Egzamin Certyfikatowy C1 · Certyfikat C1",
+          "short": "폴란드어 C1",
+          "org": "폴란드 국가 인증 폴란드어 시험(Państwowy Egzamin Certyfikatowy z Języka Polskiego) · 유럽언어공통참조기준(CEFR) C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-cs",
+          "name": "체코어 CCE(Czech Language Certificate Exam) B2·C1",
+          "short": "체코어 C1",
+          "org": "카를로바대학 ÚJOP(언어·전문교육원) 주관 CCE · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-tr",
+          "name": "튀르키예어 TÖMER C1 (Ankara Üniversitesi TÖMER)",
+          "short": "튀르키예어 C1",
+          "org": "앙카라대학교 TÖMER · 유럽언어공통참조기준(CEFR) C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-el",
+          "name": "현대그리스어 Πιστοποίηση Ελληνομάθειας(Ellinomatheia) B2·C1",
+          "short": "그리스어 C1",
+          "org": "그리스 교육부 산하 현대그리스어 인증(Ellinomatheia) · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-uk",
+          "name": "우크라이나어 B2·C1 (표준어 능력 기준 · 비즈니스 실무)",
+          "short": "우크라이나어 C1",
+          "org": "우크라이나 표준어 능력 기준(Загальне володіння мовою) · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-cont",
+          "name": "동남유럽·흑해권 통번역 실무(폴란드·체코·튀르키예·그리스·우크라이나어)",
+          "short": "5개국어 대조",
+          "org": "동남유럽·흑해권 공공·민간 통번역 실무 관행 · 외교·상업 공식 서한 정형",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "폴란드어 Państwowy Egzamin Certyfikatowy C1 · Certyfikat C1",
+        "체코어 CCE(Czech Language Certificate Exam) B2·C1",
+        "튀르키예어 TÖMER C1 (Ankara Üniversitesi TÖMER)",
+        "현대그리스어 Πιστοποίηση Ελληνομάθειας(Ellinomatheia) B2·C1",
+        "우크라이나어 B2·C1 (표준어 능력 기준 · 비즈니스 실무)",
+        "동남유럽·흑해권 통번역 실무(폴란드·체코·튀르키예·그리스·우크라이나어)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-pl:폴란드어 · Certyfikat C1 격변화·상(Aspekt)·비즈니스 독해",
+          "exam": "ex-pl",
+          "name": "폴란드어 · Certyfikat C1 격변화·상(Aspekt)·비즈니스 독해",
+          "short": "폴란드어 C1",
+          "no": 1,
+          "q": 358
+        },
+        {
+          "key": "ex-cs:체코어 · CCE B2/C1 문법·시사·행정 실무 표현",
+          "exam": "ex-cs",
+          "name": "체코어 · CCE B2/C1 문법·시사·행정 실무 표현",
+          "short": "체코어 C1",
+          "no": 1,
+          "q": 368
+        },
+        {
+          "key": "ex-tr:튀르키예어 · TÖMER C1 교착어 어미·모음조화·외교/상업",
+          "exam": "ex-tr",
+          "name": "튀르키예어 · TÖMER C1 교착어 어미·모음조화·외교/상업",
+          "short": "튀르키예어 C1",
+          "no": 1,
+          "q": 354
+        },
+        {
+          "key": "ex-el:현대그리스어 · Ellinomatheia B2/C1 법제·문화·구문",
+          "exam": "ex-el",
+          "name": "현대그리스어 · Ellinomatheia B2/C1 법제·문화·구문",
+          "short": "그리스어 C1",
+          "no": 1,
+          "q": 345
+        },
+        {
+          "key": "ex-uk:우크라이나어 · B2/C1 문법·언론·인도/재건 비즈니스",
+          "exam": "ex-uk",
+          "name": "우크라이나어 · B2/C1 문법·언론·인도/재건 비즈니스",
+          "short": "우크라이나어 C1",
+          "no": 1,
+          "q": 362
+        },
+        {
+          "key": "ex-cont:동남유럽·흑해권 통번역 · 5개국어 대조 관용·공식 서한",
+          "exam": "ex-cont",
+          "name": "동남유럽·흑해권 통번역 · 5개국어 대조 관용·공식 서한",
+          "short": "5개국어 대조",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2139,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 535,
+        "2": 535,
+        "3": 535,
+        "4": 534
+      },
+      "file": "packs/lingua-slavic-turkic-greek-c1-2026_pack.json.gz",
+      "bytes": 157489,
+      "sha256": "ee6864bf85cfc2e4da39d047a585d5e3bb83061f946ec8f4256b7591d77da5ea",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:47:57+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-slavic-turkic-greek-c1-2026-pack.json",
+        "sha256": "ee6864bf85cfc2e4da39d047a585d5e3bb83061f946ec8f4256b7591d77da5ea",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2100100,
+      "sha256Gz": "a8f6e7df00ad73dd97e0a7b5ebad93faf91b6f23543efed938cc768f665ef495"
     },
     {
       "appSlug": "lingua-sat-gre-etymology-2026",
@@ -1199,7 +2104,7 @@
         "4": 530
       },
       "file": "packs/lingua-sat-gre-etymology-2026_pack.json.gz",
-      "bytes": 276281,
+      "bytes": 273086,
       "sha256": "aefa8a1ae4f5e4d8c2829e831181aacd15bb842c9f0e5a73f03d57ec953c5bb6",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:46:50+09:00",
@@ -1216,7 +2121,389 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1777840,
-      "sha256Gz": "eeda85a2456c9fd4ddf7b60353beecc665100fc84eee4c8b80a9edb4eaea49c2"
+      "sha256Gz": "ab789229aa9b1f594c019bf1ff42ada29968befa434591d49fd38f0112d14ed5"
+    },
+    {
+      "appSlug": "lingua-classical-philology-2026",
+      "appId": "lingua-classical-philology-2026",
+      "packageId": "kr.workinvision.lingua-classical-philology-2026",
+      "title": "LinguaPass · 고전어·인문고전 마스터 (라틴어·고대 그리스어·산스크리트어·한문고전)",
+      "subtitle": "라틴어 곡용·활용/경구 · 고대 그리스어 격변화·시제 · 산스크리트어 데바나가리·산디 · 한문 허사·사서삼경 · 비교인도유럽어 어원 6과목 2,160문항 · 4지선다 · 한국어 해설",
+      "tagline": "라틴어 격어미와 동사 활용, 그리스어 아오리스트, 산스크리트 산디, 한문 허사, 인도유럽조어 어원까지 2,160제로 훈련하는 고전어·인문고전 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "고전어·인문고전 통합(라틴어·고대 그리스어·산스크리트어·한문고전)",
+          "short": "고전어·인문고전",
+          "org": "고전 라틴어·고대 그리스어(아티카/코이네)·산스크리트어(범어)·동아시아 한문고전·비교인도유럽어학 학습 커리큘럼",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "고전어·인문고전 통합(라틴어·고대 그리스어·산스크리트어·한문고전)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:고전 라틴어 · 명사 곡용(1~5격)·동사 활용·문법",
+          "exam": "ex1",
+          "name": "고전 라틴어 · 명사 곡용(1~5격)·동사 활용·문법",
+          "short": "라틴어 문법",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex1:라틴어 법률·의학·학술 경구와 명문",
+          "exam": "ex1",
+          "name": "라틴어 법률·의학·학술 경구와 명문",
+          "short": "라틴어 경구",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ex1:고대 그리스어(아티카/코이네) · 격변화·시제·철학용어",
+          "exam": "ex1",
+          "name": "고대 그리스어(아티카/코이네) · 격변화·시제·철학용어",
+          "short": "고대 그리스어",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "ex1:산스크리트어(범어) · 데바나가리·산디(연성법)·불교/철학어휘",
+          "exam": "ex1",
+          "name": "산스크리트어(범어) · 데바나가리·산디(연성법)·불교/철학어휘",
+          "short": "산스크리트어",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "ex1:동아시아 한문고전 · 허사(之·乎·者·也)·문법·사서삼경",
+          "exam": "ex1",
+          "name": "동아시아 한문고전 · 허사(之·乎·者·也)·문법·사서삼경",
+          "short": "한문고전",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "ex1:비교인도유럽어학·고전어 어원 연결 실전",
+          "exam": "ex1",
+          "name": "비교인도유럽어학·고전어 어원 연결 실전",
+          "short": "비교언어학",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/lingua-classical-philology-2026_pack.json.gz",
+      "bytes": 295155,
+      "sha256": "cb7109baec45e3e1d956b4483862cab99a9aedffb7c4ba7a2d73bbad3d0b8369",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:26:54+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-classical-philology-2026-pack.json",
+        "sha256": "cb7109baec45e3e1d956b4483862cab99a9aedffb7c4ba7a2d73bbad3d0b8369",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2452645,
+      "sha256Gz": "0e61eaf2cf41f3e639ef5aab7d93c145d500939edffaee7405eafbb3324c90dd"
+    },
+    {
+      "appSlug": "lingua-aviation-maritime-diplomatic-2026",
+      "appId": "lingua-aviation-maritime-diplomatic-2026",
+      "packageId": "kr.workinvision.lingua-aviation-maritime-diplomatic-2026",
+      "title": "LinguaPass · 국제항공(ICAO)·해사(IMO SMCP)·외교·통상 특수영어 마스터",
+      "subtitle": "ICAO 항공영어(ELP)·항공기상/NOTAM · IMO SMCP 해사통신 · 외교/조약 · Incoterms 2020/UCP 600 · 발음·콜사인 6과목 2,160문항 · 4지선다 · 한국어 해설",
+      "tagline": "관제·조난 교신, 해상 충돌예방, 의전·조약, 무역계약 서류의 특수영어를 2,160제로 훈련하는 국제실무 영어 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "국제 특수영어 통합(항공·해사·외교·통상)",
+          "short": "국제 특수영어",
+          "org": "ICAO(국제민간항공기구) · IMO(국제해사기구) · UN·WTO·OECD · ICC(국제상업회의소)",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "국제 특수영어 통합(항공·해사·외교·통상)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:ICAO 항공영어(ELP Level 4~6) · 관제·비상절차",
+          "exam": "ex1",
+          "name": "ICAO 항공영어(ELP Level 4~6) · 관제·비상절차",
+          "short": "ICAO 관제·비상",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex1:ICAO 항공기상·NOTAM·항행표준어휘",
+          "exam": "ex1",
+          "name": "ICAO 항공기상·NOTAM·항행표준어휘",
+          "short": "항공기상·NOTAM",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ex1:IMO SMCP 해사통신영어 · 항해·충돌예방·조난통신(GMDSS)",
+          "exam": "ex1",
+          "name": "IMO SMCP 해사통신영어 · 항해·충돌예방·조난통신(GMDSS)",
+          "short": "IMO SMCP 해사",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "ex1:외교·국제기구(UN·WTO·OECD) 의전·조약 영어",
+          "exam": "ex1",
+          "name": "외교·국제기구(UN·WTO·OECD) 의전·조약 영어",
+          "short": "외교·국제기구",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "ex1:국제통상·수출입 무역계약(Incoterms 2020·L/C) 실무영어",
+          "exam": "ex1",
+          "name": "국제통상·수출입 무역계약(Incoterms 2020·L/C) 실무영어",
+          "short": "무역계약·L/C",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "ex1:특수영어 발음·청취 함정·숫자/콜사인 표기",
+          "exam": "ex1",
+          "name": "특수영어 발음·청취 함정·숫자/콜사인 표기",
+          "short": "발음·콜사인",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/lingua-aviation-maritime-diplomatic-2026_pack.json.gz",
+      "bytes": 253027,
+      "sha256": "a2166b0d083130f492ac0c64e8239ccca112ebb731424dd9350d08f828ec5675",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:26:54+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-aviation-maritime-diplomatic-2026-pack.json",
+        "sha256": "a2166b0d083130f492ac0c64e8239ccca112ebb731424dd9350d08f828ec5675",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2001822,
+      "sha256Gz": "d09c01f951d65707bf78777a1b0411e315319cb970cd7d38d4f35f9122622d52"
+    },
+    {
+      "appSlug": "lingua-legal-medical-interp-2026",
+      "appId": "lingua-legal-medical-interp-2026",
+      "packageId": "kr.workinvision.lingua-legal-medical-interp-2026",
+      "title": "LinguaPass · 글로벌 법률·의료 통번역·전문어휘 인증 마스터",
+      "subtitle": "법원통역(FCICE) · 의료통역(CCHI·NBCMI) · UN 외교 · 특허·계약 · 제약·의료기기 규제 · 통역 윤리·노트테이킹 3,096문항 · 4지선다 · 한국어 해설",
+      "tagline": "법정·병동·회의장·계약서·규제 서류의 전문용어와 오역 함정을 3,096제로 훈련하는 통번역 인증 대비 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex-fcice",
+          "name": "법원통역인증 FCICE · 형사·민사 법정용어",
+          "short": "법원통역",
+          "org": "미국 연방법원 FCICE(Federal Court Interpreter Certification Examination) · 주 법원 법정통역 인증 제도",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-cchi",
+          "name": "의료통역인증 CCHI·NBCMI · 임상·해부·진단용어",
+          "short": "의료통역",
+          "org": "CCHI(Certification Commission for Healthcare Interpreters) · NBCMI(National Board of Certification for Medical Interpreters)",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-un",
+          "name": "UN·국제회의 통번역 용어",
+          "short": "UN·외교",
+          "org": "UN 사무국 회의·출판국(DGACM) 통역과 · 국제회의 통역사 협회(AIIC) 실무 기준",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-legal-doc",
+          "name": "특허·계약·국제상사 법률번역",
+          "short": "특허·계약",
+          "org": "WIPO 특허협력조약(PCT) 실무 · ICC·UNCITRAL 국제상사 규범 · 인코텀즈 2020",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-pharma",
+          "name": "제약·임상시험·의료기기 규제번역",
+          "short": "제약·규제",
+          "org": "ICH GCP · FDA · EMA · 식품의약품안전처 규제 문서 체계",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-ethics",
+          "name": "통역 윤리·노트테이킹·현장 전략",
+          "short": "윤리·노트",
+          "org": "AIIC 직업윤리강령 · NCIHC·IMIA 의료통역 윤리기준 · 법원 통역사 행동규범",
+          "subjectCount": 1,
+          "minutes": 80,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "법원통역인증 FCICE · 형사·민사 법정용어",
+        "의료통역인증 CCHI·NBCMI · 임상·해부·진단용어",
+        "UN·국제회의 통번역 용어",
+        "특허·계약·국제상사 법률번역",
+        "제약·임상시험·의료기기 규제번역",
+        "통역 윤리·노트테이킹·현장 전략"
+      ],
+      "subjects": [
+        {
+          "key": "ex-fcice:법원통역인증(FCICE) · 형사·민사 소송용어",
+          "exam": "ex-fcice",
+          "name": "법원통역인증(FCICE) · 형사·민사 소송용어",
+          "short": "법원통역",
+          "no": 1,
+          "q": 584
+        },
+        {
+          "key": "ex-cchi:의료통역인증(CCHI·NBCMI) · 임상·해부·진단어휘",
+          "exam": "ex-cchi",
+          "name": "의료통역인증(CCHI·NBCMI) · 임상·해부·진단어휘",
+          "short": "의료통역",
+          "no": 1,
+          "q": 570
+        },
+        {
+          "key": "ex-un:국제회의·외교·UN 통번역 용어",
+          "exam": "ex-un",
+          "name": "국제회의·외교·UN 통번역 용어",
+          "short": "UN·외교",
+          "no": 1,
+          "q": 526
+        },
+        {
+          "key": "ex-legal-doc:특허·계약·국제상사 법률번역 실무",
+          "exam": "ex-legal-doc",
+          "name": "특허·계약·국제상사 법률번역 실무",
+          "short": "특허·계약",
+          "no": 1,
+          "q": 494
+        },
+        {
+          "key": "ex-pharma:제약·임상시험·의료기기 규제번역",
+          "exam": "ex-pharma",
+          "name": "제약·임상시험·의료기기 규제번역",
+          "short": "제약·규제",
+          "no": 1,
+          "q": 498
+        },
+        {
+          "key": "ex-ethics:통번역 윤리·순차/동시통역 노트테이킹 전략",
+          "exam": "ex-ethics",
+          "name": "통번역 윤리·순차/동시통역 노트테이킹 전략",
+          "short": "윤리·노트",
+          "no": 1,
+          "q": 424
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 3096,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 774,
+        "2": 774,
+        "3": 774,
+        "4": 774
+      },
+      "file": "packs/lingua-legal-medical-interp-2026_pack.json.gz",
+      "bytes": 180909,
+      "sha256": "ba93b2acd0468365bc6d75d7bce4c548eaae820a709ca41d7baaad28c882613e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:48:52+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-legal-medical-interp-2026-pack.json",
+        "sha256": "ba93b2acd0468365bc6d75d7bce4c548eaae820a709ca41d7baaad28c882613e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2476058,
+      "sha256Gz": "d40b1990c052b42ccf3605f1df6ebb32eefa78ba8d8e0ecd42c4ffe52d15fea4"
     },
     {
       "appSlug": "lingua-global-strategic-lang-2026",
@@ -1536,7 +2823,7 @@
         "4": 552
       },
       "file": "packs/lingua-global-strategic-lang-2026_pack.json.gz",
-      "bytes": 186135,
+      "bytes": 182715,
       "sha256": "1dd00c65db428677b7778f424f8d2267d34f89f8ce756da8baf6d7d8e4b4accc",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:42:04+09:00",
@@ -1553,7 +2840,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1653896,
-      "sha256Gz": "6ee394258b53212a36b69411fa1081055dcc5901daa61f60481dbeef43375aa1"
+      "sha256Gz": "858fa9ff97a0389841b331b9066d816f14529df6e9f194f728443f6abb322369"
     },
     {
       "appSlug": "lingua-de-jp-eu-c1-biz-2026",
@@ -1825,7 +3112,7 @@
         "4": 528
       },
       "file": "packs/lingua-de-jp-eu-c1-biz-2026_pack.json.gz",
-      "bytes": 221201,
+      "bytes": 218855,
       "sha256": "6fe3c2ea08d33e6943ff6e27be9b6802fda20d21b6d71daa32e418da1b14ae95",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T07:17:49+09:00",
@@ -1842,7 +3129,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1512381,
-      "sha256Gz": "79612601a020586d50dc4164e9b12818fb69f1cdfe7d8979c02344d9b3567de3"
+      "sha256Gz": "b330e220ff80ca2dd556339a4acbe04bd40c382abdbed3526425ddb6b56c6d0c"
     },
     {
       "appSlug": "lingua-sea-asean-2026",
@@ -2016,7 +3303,7 @@
         "4": 538
       },
       "file": "packs/lingua-sea-asean-2026_pack.json.gz",
-      "bytes": 184854,
+      "bytes": 182590,
       "sha256": "40d328457742f0adb03fc1413e7b5734f700bf24684b08324277b07919de9e81",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T06:30:45+09:00",
@@ -2033,7 +3320,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1353659,
-      "sha256Gz": "5ec11c343e225d713ffc9eda4f00da4ddff41e38d7d52e75b2f753313b101fcf"
+      "sha256Gz": "ffbe6a92f1388557ae01f318b92e1f2d92ee966f254695720d391f3070838fb7"
     },
     {
       "appSlug": "lingua-russian-arabic-2026",
@@ -2223,7 +3510,7 @@
         "4": 538
       },
       "file": "packs/lingua-russian-arabic-2026_pack.json.gz",
-      "bytes": 172750,
+      "bytes": 170044,
       "sha256": "40c3feb0cedb6b818338d0ce00577c5cc68fd3c717da57c7b3fbfdaec4fd7e83",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T06:30:45+09:00",
@@ -2240,7 +3527,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1517260,
-      "sha256Gz": "6c74cc20b5d2a7bdbd17395c61c3f925134aeef429b658a7332e14ed556a11af"
+      "sha256Gz": "38027b340b493d7fbfcf55f9775aacbcacc9a57521d850ac831e6607ce3b8e65"
     },
     {
       "appSlug": "lingua-romance-c1c2-biz-2026",
@@ -2502,7 +3789,7 @@
         "4": 548
       },
       "file": "packs/lingua-romance-c1c2-biz-2026_pack.json.gz",
-      "bytes": 227731,
+      "bytes": 225409,
       "sha256": "781de86aabab2715faa376dafadd63ede63ccaaa9114eb7dd2f18eeed1e66815",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T06:08:00+09:00",
@@ -2519,7 +3806,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1587199,
-      "sha256Gz": "91df6a4e4b7c2a629bce8244e11c8f521c8d7b89468b0995fe8d5c1316abe279"
+      "sha256Gz": "242aa269cf8932c27b1632a508336e779432a6c69cef92cdf7e9a5b562aee74b"
     },
     {
       "appSlug": "lingua-nordic-celtic-2026",
@@ -2749,7 +4036,7 @@
         "4": 524
       },
       "file": "packs/lingua-nordic-celtic-2026_pack.json.gz",
-      "bytes": 190994,
+      "bytes": 187103,
       "sha256": "f92ffc590f2708a3832f3b455b8122f718cd19f1385da2aad53802471e23d130",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:45+09:00",
@@ -2766,7 +4053,163 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1289751,
-      "sha256Gz": "5962363e2ea38707074455391fb6e942770e9674d0d9fade5438b1534f8f6739"
+      "sha256Gz": "507a2723c42d0372dc2b2ac0fb292bcadce1df3e80b544c1d8384f74cc367ad9"
+    },
+    {
+      "appSlug": "lingua-ksl-braille-iaap-2026",
+      "appId": "lingua-ksl-braille-iaap-2026",
+      "packageId": "kr.workinvision.lingua-ksl-braille-iaap-2026",
+      "title": "LinguaPass · 수어통역·점역교정·접근성 인증 마스터 (한국수어·ASL·점자·IAAP CPACC·WAS)",
+      "subtitle": "한국수어(KSL) 문법·비수지신호 · 미국수어(ASL)·국제수어 · 한국점자규정 6점 점형·약자 · 통일영어점자(UEB)·네메스·음악점자 · IAAP CPACC · IAAP WAS(WCAG 2.2) 6과목 2,251문항 · 4지선다 · 한국어 해설",
+      "tagline": "수어 음운과 비수지신호, 한글 점자 약자와 점역교정, UEB·네메스·음악점자, CPACC 장애·보조공학, WCAG 2.2와 WAI-ARIA 실무까지 2,251제로 훈련하는 수어·점자·접근성 통합 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "한국수어 문법·비수지신호·수어통역사 필기",
+          "short": "한국수어·수어통역",
+          "org": "(사)한국농아인협회 국가공인 민간자격 수화통역사 시험 · 국립국어원 한국수어 문법·한국수화언어법(법률 제13978호) 연구 자료",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "미국수어(ASL)·국제수어(IS) 음운·공간문법·농문화",
+          "short": "ASL·국제수어",
+          "org": "William Stokoe(1960) 이후의 수어 언어학 연구 · Gallaudet University · World Federation of the Deaf · Registry of Interpreters for the Deaf",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "한국 점자 규정과 한글 점자 점역",
+          "short": "한국점자규정",
+          "org": "문화체육관광부 고시 제2024-0005호 「한국 점자 규정」(2024. 3. 1. 시행) · 사단법인 한국시각장애인연합회 점역·교정사 자격검정",
+          "subjectCount": 1,
+          "minutes": 80,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "통일영어점자(UEB)와 네메스·음악점자 점역",
+          "short": "UEB·Nemeth",
+          "org": "International Council on English Braille(ICEB) 통일영어점자 규정 · 국립국어원 통일영어점자 규정 고시 · 미국 점자 규정(BANA)의 네메스 수학점자",
+          "subjectCount": 1,
+          "minutes": 80,
+          "pass": null
+        },
+        {
+          "key": "ex5",
+          "name": "IAAP CPACC · 접근성 핵심 역량",
+          "short": "IAAP CPACC",
+          "org": "International Association of Accessibility Professionals(IAAP) · CPACC Body of Knowledge(2023) · G3ict",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex6",
+          "name": "IAAP WAS · 웹 접근성 전문 실무",
+          "short": "IAAP WAS",
+          "org": "International Association of Accessibility Professionals(IAAP) · W3C WAI WCAG 2.2(2023. 10.) · WAI-ARIA 1.2",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "한국수어 문법·비수지신호·수어통역사 필기",
+        "미국수어(ASL)·국제수어(IS) 음운·공간문법·농문화",
+        "한국 점자 규정과 한글 점자 점역",
+        "통일영어점자(UEB)와 네메스·음악점자 점역",
+        "IAAP CPACC · 접근성 핵심 역량",
+        "IAAP WAS · 웹 접근성 전문 실무"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:한국수어(KSL) 문법·비수지신호·수어통역사 필기",
+          "exam": "ex1",
+          "name": "한국수어(KSL) 문법·비수지신호·수어통역사 필기",
+          "short": "한국수어·수어통역",
+          "no": 1,
+          "q": 375
+        },
+        {
+          "key": "ex2:미국수어(ASL)·국제수어(IS) 음운·공간문법·농문화",
+          "exam": "ex2",
+          "name": "미국수어(ASL)·국제수어(IS) 음운·공간문법·농문화",
+          "short": "ASL·국제수어",
+          "no": 1,
+          "q": 375
+        },
+        {
+          "key": "ex3:한국점자규정 · 6점 점형·약자·수식/외국어 점역",
+          "exam": "ex3",
+          "name": "한국점자규정 · 6점 점형·약자·수식/외국어 점역",
+          "short": "한국점자규정",
+          "no": 1,
+          "q": 375
+        },
+        {
+          "key": "ex4:영어점자(UEB)·음악/수학(Nemeth) 점역교정 실무",
+          "exam": "ex4",
+          "name": "영어점자(UEB)·음악/수학(Nemeth) 점역교정 실무",
+          "short": "UEB·Nemeth",
+          "no": 1,
+          "q": 375
+        },
+        {
+          "key": "ex5:IAAP CPACC · 장애유형·보조공학·보편적 설계(UDL)",
+          "exam": "ex5",
+          "name": "IAAP CPACC · 장애유형·보조공학·보편적 설계(UDL)",
+          "short": "IAAP CPACC",
+          "no": 1,
+          "q": 375
+        },
+        {
+          "key": "ex6:IAAP WAS · WCAG 2.2·WAI-ARIA 웹/모바일 접근성 실무",
+          "exam": "ex6",
+          "name": "IAAP WAS · WCAG 2.2·WAI-ARIA 웹/모바일 접근성 실무",
+          "short": "IAAP WAS",
+          "no": 1,
+          "q": 376
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2251,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 564,
+        "2": 564,
+        "3": 564,
+        "4": 559
+      },
+      "file": "packs/lingua-ksl-braille-iaap-2026_pack.json.gz",
+      "bytes": 209764,
+      "sha256": "06b48d28a8a91527b73e16479c229fcd843b23ea2cfe3cb0c58afbd11b59f513",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:07:14+09:00",
+      "source": {
+        "folder": "local:downloads/incoming30_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-ksl-braille-iaap-2026-pack.json",
+        "sha256": "06b48d28a8a91527b73e16479c229fcd843b23ea2cfe3cb0c58afbd11b59f513",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2949798,
+      "sha256Gz": "b57427d73361d93bdc694879c333a6d91e4500092658dd0e192123e4884af647"
     },
     {
       "appSlug": "lingua-english-biz-cert-2026",
@@ -2940,7 +4383,7 @@
         "4": 525
       },
       "file": "packs/lingua-english-biz-cert-2026_pack.json.gz",
-      "bytes": 232720,
+      "bytes": 230224,
       "sha256": "3ac2b8222a295120de3e0d61ea6242e0fdadcae75b028575fe2ea6a9bc0b327a",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:41+09:00",
@@ -2957,7 +4400,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1805080,
-      "sha256Gz": "a65b3fb34074b1085e20ef4a35bd76e744ffdc892559298e5d4f2f9487810747"
+      "sha256Gz": "5e21ebd38d64a6e498e5b915770002c6599a52ca4971cf94f2c2401f1695e98f"
     },
     {
       "appSlug": "lingua-europe-romance-2026",
@@ -3129,7 +4572,7 @@
         "4": 525
       },
       "file": "packs/lingua-europe-romance-2026_pack.json.gz",
-      "bytes": 204898,
+      "bytes": 202449,
       "sha256": "9a0ea2fb38e0ff0a7cbfe91c0fef900fced53c13f0c90e0a28f4e40d1787e090",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T05:27:13+09:00",
@@ -3146,7 +4589,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1341892,
-      "sha256Gz": "f35825e5288fd7e62b1de0cd81f599598d5572c7b407aadc0fd0b33f7960f5eb"
+      "sha256Gz": "94079f168b90facf42d2f1d78077b006b61c5848ee95cf967470fdf4a942cc11"
     },
     {
       "appSlug": "lingua-chinese-hsk-tocfl-2026",
@@ -3320,7 +4763,7 @@
         "4": 525
       },
       "file": "packs/lingua-chinese-hsk-tocfl-2026_pack.json.gz",
-      "bytes": 201014,
+      "bytes": 197924,
       "sha256": "9e7daab1c6135705075cfd5cac64a57a69600caa786c9108fbff7dc415ad1545",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:33+09:00",
@@ -3337,7 +4780,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1314666,
-      "sha256Gz": "fe393f1243d23a343628495c43a3dbc839edc2dedb0cf4e35968d0323aeed061"
+      "sha256Gz": "c7b2d6b00bbf45061a6c3d2f76834bf30bca4c2f87861194fac1c2305808eff0"
     },
     {
       "appSlug": "lingua-east-euro-med-2026",
@@ -3601,7 +5044,7 @@
         "4": 525
       },
       "file": "packs/lingua-east-euro-med-2026_pack.json.gz",
-      "bytes": 183279,
+      "bytes": 179952,
       "sha256": "2e52f8dc95c10ee710406e8331bf040924c6486ea75b24270bd2e0b719078fed",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T13:43:47+09:00",
@@ -3618,7 +5061,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1285873,
-      "sha256Gz": "383adbad05206f466af693fc3259364e535fa8f48bef82da5fc088117d1dcc46"
+      "sha256Gz": "61f2822644146a7f09793378a2df47b568037ee33e7f3b8ecde83f6bc7b3c25e"
     },
     {
       "appSlug": "lingua-korean-topik-kbs-2026",
@@ -3710,7 +5153,7 @@
         "4": 525
       },
       "file": "packs/lingua-korean-topik-kbs-2026_pack.json.gz",
-      "bytes": 185612,
+      "bytes": 182672,
       "sha256": "f28cbfded34f61f3417c05201c193317a6f993dc9d838432edfb6859740fec5f",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T15:12:02+09:00",
@@ -3727,7 +5170,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1526053,
-      "sha256Gz": "2a331ba08f5679df2673ba702ab0fe5e0e51c984159e9d7a0ea8222f85d52bf2"
+      "sha256Gz": "96730c53da6299e916fba7d3c2896e952982572707e48a1ee4cac808ae2c5019"
     },
     {
       "appSlug": "oetmedical",
@@ -3861,7 +5304,7 @@
         "4": 587
       },
       "file": "packs/oetmedical_pack.json.gz",
-      "bytes": 267357,
+      "bytes": 263261,
       "sha256": "1fffa9f91285125489d10daff545cd06d7091d9d548543e41d7b89f1e274ab03",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:43+09:00",
@@ -3878,7 +5321,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5197672,
-      "sha256Gz": "17bf31c379dce54094f1f8873d73f1749e39c4595798a341b476e46a58d2c0e2"
+      "sha256Gz": "451e39879ff1adffbb1a4fe5cf62855c558f142b925b0191e82779088c9ed367"
     },
     {
       "appSlug": "tcftefpass",
@@ -3975,7 +5418,7 @@
         "4": 525
       },
       "file": "packs/tcftefpass_pack.json.gz",
-      "bytes": 240823,
+      "bytes": 236709,
       "sha256": "80fd4443f7f41ea086c985c1d9943a83ab067a19077aefeab0a4137dc8c3dbe2",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T15:12:15+09:00",
@@ -3992,7 +5435,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2290370,
-      "sha256Gz": "1ca8988985f2b31c4173511b97d7d1f521b6849f854d4f3c9ef516dc5ddb1f84"
+      "sha256Gz": "a823f826ff622f29757b580c0377ec04142996a769bcf26bd0613aea1e92b5bc"
     },
     {
       "appSlug": "globaltoefl",
@@ -4112,7 +5555,7 @@
         "4": 801
       },
       "file": "packs/globaltoefl_pack.json.gz",
-      "bytes": 378053,
+      "bytes": 371978,
       "sha256": "d0eeac719bf1eabbf0fd8b93bdcf865c9fccaf0b5286fe882a63a178e64e5e00",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T07:17:35+09:00",
@@ -4129,7 +5572,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 7688561,
-      "sha256Gz": "b2410d04ee4401a78b280954b30a8412dd8f22e8e61fbc584a0647f648f108e7"
+      "sha256Gz": "d9d9d55a3f1b1fdb91948516262a485069df72f0c68309aaa8062923bd0adcdf"
     },
     {
       "appSlug": "topik-db",
@@ -4185,7 +5628,7 @@
         "4": 507
       },
       "file": "packs/topik-db_pack.json.gz",
-      "bytes": 119371,
+      "bytes": 117819,
       "sha256": "3c7de08869789018f22da60c2573a0949a6e89d4a08bd3f41bb75e35be648f04",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -4195,7 +5638,150 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1007023,
-      "sha256Gz": "ec919bd1b293ebed08328f89c4e168cedc920b56978cc17fed20a6c0f80d585b"
+      "sha256Gz": "e9c7626e9cd2e92ecf95296576f15d1cbc1fd2e350139abea1bf607a96d8975b"
+    },
+    {
+      "appSlug": "ydspass",
+      "appId": "ydspass",
+      "packageId": "kr.workinvision.ydspass",
+      "title": "YDS 마스터 — 튀르키예 외국어 능력시험 10개 유형",
+      "subtitle": "Kelime ve Phrasal Verb · Dil Bilgisi · Cloze Test · Cümle Tamamlama · Çeviri · Okuma Parçaları · Diyalog Tamamlama · Anlamca En Yakın Cümle · Paragraf Tamamlama · Anlam Bütünlüğünü Bozan Cümle — 10개 유형 · 4지선다",
+      "tagline": "ÖSYM YDS — 80문항·180분·문항당 1.25점, 유형별 문항 수 비례 3,300문항",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "yds",
+          "name": "Yabancı Dil Bilgisi Seviye Tespit Sınavı (YDS) — ÖSYM Foreign Language Examination",
+          "short": "YDS",
+          "org": "ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi), Türkiye",
+          "subjectCount": 10,
+          "minutes": 180,
+          "pass": {
+            "scale": 100,
+            "perItem": "문항당 1.25점",
+            "penalty": "오답 감점 없음",
+            "items": "80문항·180분·5지선다(앱은 4지선다)"
+          }
+        }
+      ],
+      "examNames": [
+        "Yabancı Dil Bilgisi Seviye Tespit Sınavı (YDS) — ÖSYM Foreign Language Examination"
+      ],
+      "subjects": [
+        {
+          "key": "yds:Kelime ve Phrasal Verb",
+          "exam": "yds",
+          "name": "Kelime ve Phrasal Verb",
+          "short": "어휘·구동사",
+          "no": 1,
+          "q": 248
+        },
+        {
+          "key": "yds:Dil Bilgisi",
+          "exam": "yds",
+          "name": "Dil Bilgisi",
+          "short": "문법",
+          "no": 2,
+          "q": 412
+        },
+        {
+          "key": "yds:Cloze Test",
+          "exam": "yds",
+          "name": "Cloze Test",
+          "short": "빈칸 완성 지문",
+          "no": 3,
+          "q": 412
+        },
+        {
+          "key": "yds:Cümle Tamamlama",
+          "exam": "yds",
+          "name": "Cümle Tamamlama",
+          "short": "문장 완성",
+          "no": 4,
+          "q": 412
+        },
+        {
+          "key": "yds:Çeviri",
+          "exam": "yds",
+          "name": "Çeviri",
+          "short": "번역",
+          "no": 5,
+          "q": 248
+        },
+        {
+          "key": "yds:Okuma Parçaları",
+          "exam": "yds",
+          "name": "Okuma Parçaları",
+          "short": "독해 지문",
+          "no": 6,
+          "q": 825
+        },
+        {
+          "key": "yds:Diyalog Tamamlama",
+          "exam": "yds",
+          "name": "Diyalog Tamamlama",
+          "short": "대화 완성",
+          "no": 7,
+          "q": 206
+        },
+        {
+          "key": "yds:Anlamca En Yakın Cümle",
+          "exam": "yds",
+          "name": "Anlamca En Yakın Cümle",
+          "short": "의미가 가장 가까운 문장",
+          "no": 8,
+          "q": 165
+        },
+        {
+          "key": "yds:Paragraf Tamamlama",
+          "exam": "yds",
+          "name": "Paragraf Tamamlama",
+          "short": "문단 완성",
+          "no": 9,
+          "q": 165
+        },
+        {
+          "key": "yds:Anlam Bütünlüğünü Bozan Cümle",
+          "exam": "yds",
+          "name": "Anlam Bütünlüğünü Bozan Cümle",
+          "short": "문단 흐름을 깨는 문장",
+          "no": 10,
+          "q": 207
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2020,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/ydspass_pack.json.gz",
+      "bytes": 605984,
+      "sha256": "99d59b75f56fbda1805290122f6c1b6f56174b4c9ca1505eb1c72a9d17442ff7",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T23:12:25+09:00",
+      "source": {
+        "folder": "local:downloads/incoming34_passB",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "ydspass_pack.json",
+        "sha256": "99d59b75f56fbda1805290122f6c1b6f56174b4c9ca1505eb1c72a9d17442ff7",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4824312,
+      "sha256Gz": "c4ed100685d5005f9c3236ac803ed2447545f676e8047bc3b9ffd2bf7c30399e"
     },
     {
       "appSlug": "jp-hangul-2026",
@@ -4286,7 +5872,7 @@
         "4": 679
       },
       "file": "packs/jp-hangul-2026_pack.json.gz",
-      "bytes": 138651,
+      "bytes": 136077,
       "sha256": "286241897911b651aeb6a1d5f8dd04cbe5fbc8806a2013b6f95af7287b337cff",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -4296,7 +5882,142 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1214778,
-      "sha256Gz": "e0759a5d2960e60037be4a56e74c86c3cceac5343a1568baab68d204adbcf937"
+      "sha256Gz": "02a434b97f0ce5bd84c3f304c28607d6155be6049d85963852d72427e4e53991"
+    },
+    {
+      "appSlug": "epstopikpass",
+      "appId": "epstopikpass",
+      "packageId": "kr.workinvision.epstopikpass",
+      "title": "고용허가제 한국어능력시험 마스터 — Employment Permit System Test of Proficiency in Korean (EPS-TOPIK)",
+      "subtitle": "직장 어휘·문법 · 읽기 · 듣기 · 산업 안전 · 제조업 직무문항 · 한국 생활 — 8과목 · 4지선다",
+      "tagline": "한국산업인력공단 고용허가제 한국어능력시험 — 40문항·100점·50분, 8과목 3,300문항",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "epstopik",
+          "name": "고용허가제 한국어능력시험 (Employment Permit System Test of Proficiency in Korean)",
+          "short": "고용허가제 한국어",
+          "org": "한국산업인력공단 (Human Resources Development Service of Korea)",
+          "subjectCount": 8,
+          "minutes": 50,
+          "pass": {
+            "manufacturing": 60,
+            "others": 45,
+            "fishery": 30
+          }
+        }
+      ],
+      "examNames": [
+        "고용허가제 한국어능력시험 (Employment Permit System Test of Proficiency in Korean)"
+      ],
+      "subjects": [
+        {
+          "key": "epstopik:직장 어휘와 기초 문법",
+          "exam": "epstopik",
+          "name": "직장 어휘와 기초 문법",
+          "short": "어휘·문법",
+          "no": 1,
+          "q": 500
+        },
+        {
+          "key": "epstopik:읽기 — 실용 자료와 정보 이해",
+          "exam": "epstopik",
+          "name": "읽기 — 실용 자료와 정보 이해",
+          "short": "읽기(실용)",
+          "no": 2,
+          "q": 450
+        },
+        {
+          "key": "epstopik:읽기 — 지문 독해와 한국 문화",
+          "exam": "epstopik",
+          "name": "읽기 — 지문 독해와 한국 문화",
+          "short": "읽기(지문)",
+          "no": 3,
+          "q": 450
+        },
+        {
+          "key": "epstopik:듣기 — 소리·단어·숫자·그림",
+          "exam": "epstopik",
+          "name": "듣기 — 소리·단어·숫자·그림",
+          "short": "듣기(기초)",
+          "no": 4,
+          "q": 400
+        },
+        {
+          "key": "epstopik:듣기 — 대화와 이야기 이해",
+          "exam": "epstopik",
+          "name": "듣기 — 대화와 이야기 이해",
+          "short": "듣기(대화)",
+          "no": 5,
+          "q": 450
+        },
+        {
+          "key": "epstopik:산업 안전과 현장 한국어",
+          "exam": "epstopik",
+          "name": "산업 안전과 현장 한국어",
+          "short": "산업안전",
+          "no": 6,
+          "q": 450
+        },
+        {
+          "key": "epstopik:직무문항 — 제조업 8개 직무분류",
+          "exam": "epstopik",
+          "name": "직무문항 — 제조업 8개 직무분류",
+          "short": "제조업 직무",
+          "no": 7,
+          "q": 350
+        },
+        {
+          "key": "epstopik:한국 생활과 기업 문화",
+          "exam": "epstopik",
+          "name": "한국 생활과 기업 문화",
+          "short": "생활·문화",
+          "no": 8,
+          "q": 250
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/epstopikpass_pack.json.gz",
+      "bytes": 238294,
+      "sha256": "166a5ee389632a385d1cb28394234b9cf3e6e70a7e5ec6657bf2604109c19e04",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:07:11+09:00",
+      "source": {
+        "folder": "local:downloads/incoming30_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "epstopikpass_pack.json",
+        "sha256": "166a5ee389632a385d1cb28394234b9cf3e6e70a7e5ec6657bf2604109c19e04",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3263693,
+      "sha256Gz": "de0b813d4aa5d04917089476049460bf2a412f28649a877e29758f13527789c3"
     },
     {
       "appSlug": "korean-hanja-3",
@@ -4377,7 +6098,7 @@
         "4": 1022
       },
       "file": "packs/korean-hanja-3_pack.json.gz",
-      "bytes": 199092,
+      "bytes": 194924,
       "sha256": "2dd737ab584f6b5655daed2e21fcb0fb821f57c0b0fa651191fca176490060ec",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -4387,7 +6108,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2405301,
-      "sha256Gz": "40406378343cdddd9e71f8b14b761028f88f713a5d199b84327aa27414bb20af"
+      "sha256Gz": "575ee84ec1929e63a54caa9757478cab3f6b5b131afc805bae1cc33643c47364"
     },
     {
       "appSlug": "글로벌-주요-어학시험-마스터",
@@ -4595,7 +6316,7 @@
         "4": 128
       },
       "file": "packs/글로벌-주요-어학시험-마스터_pack.json.gz",
-      "bytes": 75271,
+      "bytes": 74745,
       "sha256": "afadcc02815d1e4b347a4ff7f8b9f5c9d4d60897c476bf90aabf9fd831d1674c",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -4605,7 +6326,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 267579,
-      "sha256Gz": "a7b36fee1f77877ee04c1174abac05ca85e0e313be37d7e604ca10dec7df1d37"
+      "sha256Gz": "04e4c1696bcf3afc5b3ba975cee803e432b4e7b87daea00e8be81929f8362cfe"
     },
     {
       "appSlug": "07-미국-변호사-ube-lsat",
@@ -4717,7 +6438,7 @@
         "4": 438
       },
       "file": "packs/07-미국-변호사-ube-lsat_pack.json.gz",
-      "bytes": 277328,
+      "bytes": 272972,
       "sha256": "dc841f0a9e5bd3bb4f492d47992e80911852eb2f741363a4a51bfb99076c2e10",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -4727,7 +6448,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2189548,
-      "sha256Gz": "f62d54ee9ae706ad36aac114fa1a9f95a0875e7b9f8ed10dbf412967f997791d"
+      "sha256Gz": "a94e86a0e7949956c5d211d4704785eaf218e4466590fafc2f98c140bf13f3f7"
     },
     {
       "appSlug": "saudisteppass",
@@ -4793,7 +6514,7 @@
         "4": 825
       },
       "file": "packs/saudisteppass_pack.json.gz",
-      "bytes": 214706,
+      "bytes": 206741,
       "sha256": "39d4adaa6d53c023d68210ff416a203efc0cccb35893e416c8c82851c4810ed4",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:38+09:00",
@@ -4810,7 +6531,233 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4133907,
-      "sha256Gz": "ab23d43e19d670266548ee262e58d9b8acb8ebd1874ec24776e01b517e45656c"
+      "sha256Gz": "7dfe285131dcbb571f79e2d37371d59d878e04b5a799a6ea6e8035a0564658cf"
+    },
+    {
+      "appSlug": "eikenpass",
+      "appId": "eikenpass",
+      "packageId": "kr.workinvision.eikenpass",
+      "title": "일본 실용영어검정 마스터 — 実用英語技能検定",
+      "subtitle": "1級 · 準1級 · 2級 · 準2級プラス · 準2級 · 3級 · 4級 · 5級 — 8개 급 · 4지선다",
+      "tagline": "2025학년도 英検ファミリー 지원자 4,543,122명(英検Jr.·英検IBA 포함)의 일본 최대 영어 자격 — 8급 3,300문항",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "eiken",
+          "name": "実用英語技能検定",
+          "short": "英検",
+          "org": "公益財団法人 日本英語検定協会（文部科学省後援）",
+          "subjectCount": 8,
+          "minutes": 0,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "実用英語技能検定"
+      ],
+      "subjects": [
+        {
+          "key": "eiken:1級",
+          "exam": "eiken",
+          "name": "1級",
+          "short": "1급",
+          "no": 1,
+          "q": 380
+        },
+        {
+          "key": "eiken:準1級",
+          "exam": "eiken",
+          "name": "準1級",
+          "short": "준1급",
+          "no": 2,
+          "q": 420
+        },
+        {
+          "key": "eiken:2級",
+          "exam": "eiken",
+          "name": "2級",
+          "short": "2급",
+          "no": 3,
+          "q": 470
+        },
+        {
+          "key": "eiken:準2級プラス",
+          "exam": "eiken",
+          "name": "準2級プラス",
+          "short": "준2급+",
+          "no": 4,
+          "q": 300
+        },
+        {
+          "key": "eiken:準2級",
+          "exam": "eiken",
+          "name": "準2級",
+          "short": "준2급",
+          "no": 5,
+          "q": 450
+        },
+        {
+          "key": "eiken:3級",
+          "exam": "eiken",
+          "name": "3級",
+          "short": "3급",
+          "no": 6,
+          "q": 450
+        },
+        {
+          "key": "eiken:4級",
+          "exam": "eiken",
+          "name": "4級",
+          "short": "4급",
+          "no": 7,
+          "q": 420
+        },
+        {
+          "key": "eiken:5級",
+          "exam": "eiken",
+          "name": "5級",
+          "short": "5급",
+          "no": 8,
+          "q": 410
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/eikenpass_pack.json.gz",
+      "bytes": 267790,
+      "sha256": "be7dc57b4bc4de4e61f482a1beb07259cae3d13d0aab1fc25d1ce5edd79b7be1",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:26:44+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "eikenpass_pack.json",
+        "sha256": "be7dc57b4bc4de4e61f482a1beb07259cae3d13d0aab1fc25d1ce5edd79b7be1",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2430167,
+      "sha256Gz": "8c85bf64aed5c5fe22ffc8b2d37eca6b95d66e419c18f7088ea4e7d29a894dac"
+    },
+    {
+      "appSlug": "pteacademicpass",
+      "appId": "pteacademicpass",
+      "packageId": "kr.workinvision.pteacademicpass",
+      "title": "피어슨 PTE 아카데믹 마스터 — Pearson Test of English Academic (Reading · Listening · Speaking · Writing)",
+      "subtitle": "Reading · Listening · Speaking · Writing — 4개 기능 영역 · 4지선다 3,300문항 · 영역 단독 모의고사",
+      "tagline": "PTE Academic — 2시간 단일 CBT, 22개 문항 유형, 10~90점, 4개 영역 3,300문항",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "pte-academic",
+          "name": "Pearson Test of English Academic (PTE Academic)",
+          "short": "PTE Academic",
+          "org": "Pearson (Pearson PLC)",
+          "subjectCount": 4,
+          "minutes": 120,
+          "pass": {
+            "scoreMin": 10,
+            "scoreMax": 90
+          }
+        }
+      ],
+      "examNames": [
+        "Pearson Test of English Academic (PTE Academic)"
+      ],
+      "subjects": [
+        {
+          "key": "pte-academic:Reading",
+          "exam": "pte-academic",
+          "name": "Reading",
+          "short": "읽기",
+          "no": 1,
+          "q": 1000
+        },
+        {
+          "key": "pte-academic:Listening",
+          "exam": "pte-academic",
+          "name": "Listening",
+          "short": "듣기",
+          "no": 2,
+          "q": 1000
+        },
+        {
+          "key": "pte-academic:Speaking",
+          "exam": "pte-academic",
+          "name": "Speaking",
+          "short": "말하기",
+          "no": 3,
+          "q": 650
+        },
+        {
+          "key": "pte-academic:Writing",
+          "exam": "pte-academic",
+          "name": "Writing",
+          "short": "쓰기",
+          "no": 4,
+          "q": 650
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/pteacademicpass_pack.json.gz",
+      "bytes": 492190,
+      "sha256": "9496cad44daa62c6dd12338e4255d470d4bc186ec4f6ebe3047f2159bb1198d3",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:24:56+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage5",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "pteacademicpass_pack.json",
+        "sha256": "9496cad44daa62c6dd12338e4255d470d4bc186ec4f6ebe3047f2159bb1198d3",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3190357,
+      "sha256Gz": "d9104cbea1d3ed5189f2ee4c8f8b5005fcd2b8d214834fc11bbdfa75031f1952"
     },
     {
       "appSlug": "hanjamaster",
@@ -4925,7 +6872,7 @@
         "4": 527
       },
       "file": "packs/hanjamaster_pack.json.gz",
-      "bytes": 341236,
+      "bytes": 333562,
       "sha256": "51a8cb146c3e00a6cfbb7e8dcd2d3edbfeb54bd90ffa200c26c1de13886abab5",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:02+09:00",
@@ -4973,14 +6920,14 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3904172,
-      "sha256Gz": "e29e1f3733cb4594eabe7e524d1387a56a6668c59245ae25d2595fd8665bbb40"
+      "sha256Gz": "0f199f094f62f89be9dab62160bebe535bb79d94bb5289d634667a87dc9b0824"
     }
   ],
-  "updatedAt": "2026-12-12T12:05:46+09:00",
+  "updatedAt": "2026-12-12T23:21:22+09:00",
   "categoryNo": 9,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 319,
-  "bundleVersion": "2.7.0",
+  "roundCount": 400,
+  "bundleVersion": "3.4.0",
   "cdnProfile": "gzip"
 }
