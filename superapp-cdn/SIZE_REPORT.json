@@ -1,68 +1,45 @@
 {
-  "generatedAt": "2026-12-12T23:39:35+09:00",
-  "bundleVersion": "3.4.0",
+  "generatedAt": "2026-12-13T05:52:33+09:00",
+  "bundleVersion": "3.6.0",
   "packsRoot": "products/superapp-packs",
   "stage": "products/superapp-cdn-stage",
-  "packCount": 1242,
-  "questionCount": 3809334,
-  "plainStagedQuestionCount": 61410,
-  "jsonTotalBytes": 6280426490,
-  "jsonTotalMB": 6280.4,
-  "gzipTotalBytes": 589150414,
-  "gzipTotalMB": 589.2,
-  "gzipRatio": 0.0938,
-  "plainStagedBytes": 64389769,
-  "plainStagedMB": 64.4,
-  "plainStagedPacks": [
-    "02-oa실무인기3종-cbt",
-    "02-ttalki-jp-itpassport-fe",
-    "05-인기생활창업3종-cbt",
-    "24-딸기-드론조종자-경비지도사",
-    "aws-pro-specialty-master",
-    "complitpass",
-    "comptia-adv-cyber-pro",
-    "databricks-ai-eng-pro",
-    "enterprise-saas-pro",
-    "fr-de-cert-master",
-    "global-cybersec-pro",
-    "gongin-2026",
-    "jutaek-2026",
-    "kr-driving-2026",
-    "krmulryu-dis-2026",
-    "nomusa-2026",
-    "otr-slp-2026",
-    "psych-app-2026",
-    "railsafetymgrpass",
-    "semusa-2026",
-    "us-lactation-ibclc-pro",
-    "welfare1pass"
-  ],
-  "deployTotalBytes": 653540183,
-  "deployTotalMB": 653.5,
+  "packCount": 1170,
+  "questionCount": 3638632,
+  "plainStagedQuestionCount": 0,
+  "jsonTotalBytes": 5961482739,
+  "jsonTotalMB": 5961.5,
+  "gzipTotalBytes": 562846703,
+  "gzipTotalMB": 562.8,
+  "gzipRatio": 0.0944,
+  "plainStagedBytes": 0,
+  "plainStagedMB": 0.0,
+  "plainStagedPacks": [],
+  "deployTotalBytes": 562846703,
+  "deployTotalMB": 562.8,
   "githubPagesLimitBytes": 1000000000,
   "fitsJson": false,
   "fitsGzip": true,
-  "headroomBytesGB": 346.5,
+  "headroomBytesGB": 437.2,
   "perCategory": {
     "01_자격의정석": {
-      "packs": 825,
-      "jsonMB": 4293.0,
-      "gzipMB": 407.0
+      "packs": 741,
+      "jsonMB": 3906.1,
+      "gzipMB": 375.4
     },
     "02_공시의정석": {
-      "packs": 33,
-      "jsonMB": 64.4,
-      "gzipMB": 5.5
+      "packs": 35,
+      "jsonMB": 70.1,
+      "gzipMB": 5.9
     },
     "03_수능논술의정석": {
-      "packs": 31,
-      "jsonMB": 77.6,
-      "gzipMB": 6.5
+      "packs": 32,
+      "jsonMB": 81.5,
+      "gzipMB": 6.8
     },
     "04_CertAtlas_US": {
-      "packs": 116,
-      "jsonMB": 880.6,
-      "gzipMB": 79.9
+      "packs": 120,
+      "jsonMB": 914.6,
+      "gzipMB": 82.5
     },
     "05_ExamPass_Asia": {
       "packs": 46,
@@ -70,24 +47,24 @@
       "gzipMB": 16.6
     },
     "06_EuroCert_Master": {
-      "packs": 52,
-      "jsonMB": 172.4,
-      "gzipMB": 16.5
+      "packs": 53,
+      "jsonMB": 175.5,
+      "gzipMB": 16.8
     },
     "07_GlobalPass": {
-      "packs": 38,
-      "jsonMB": 135.8,
-      "gzipMB": 14.6
+      "packs": 39,
+      "jsonMB": 139.2,
+      "gzipMB": 14.8
     },
     "08_TechCert_Pro": {
-      "packs": 58,
-      "jsonMB": 350.3,
-      "gzipMB": 30.7
+      "packs": 60,
+      "jsonMB": 365.3,
+      "gzipMB": 31.9
     },
     "09_LinguaPass_Global": {
-      "packs": 43,
-      "jsonMB": 119.5,
-      "gzipMB": 11.9
+      "packs": 44,
+      "jsonMB": 122.4,
+      "gzipMB": 12.2
     }
   },
   "uncompressedLimitIEC": 1073741824

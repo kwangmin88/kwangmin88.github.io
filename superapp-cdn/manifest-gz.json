@@ -10,11 +10,11 @@
     "onAccent": "#FFFFFF"
   },
   "generatedBy": "tools/superapp-ingest",
-  "bundleVersion": "3.4.0",
+  "bundleVersion": "3.6.0",
   "categoryCount": 9,
-  "packCount": 1242,
-  "questionCount": 3809334,
-  "updatedAt": "2026-12-12T23:21:22+09:00",
+  "packCount": 1170,
+  "questionCount": 3638632,
+  "updatedAt": "2026-12-13T05:33:08+09:00",
   "categories": [
     {
       "category": "01_자격의정석",
@@ -22,11 +22,11 @@
       "displayName": "자격의 정석",
       "manifest": "01_자격의정석/manifest-gz.json",
       "basePath": "01_자격의정석/",
-      "bundleVersion": "3.4.0",
-      "packCount": 825,
-      "questionCount": 2704405,
-      "subjectCount": 4277,
-      "updatedAt": "2026-12-12T23:21:22+09:00"
+      "bundleVersion": "3.6.0",
+      "packCount": 741,
+      "questionCount": 2503980,
+      "subjectCount": 3952,
+      "updatedAt": "2026-12-13T05:33:08+09:00"
     },
     {
       "category": "02_공시의정석",
@@ -34,11 +34,11 @@
       "displayName": "공시의 정석",
       "manifest": "02_공시의정석/manifest-gz.json",
       "basePath": "02_공시의정석/",
-      "bundleVersion": "3.4.0",
-      "packCount": 33,
-      "questionCount": 63867,
-      "subjectCount": 223,
-      "updatedAt": "2026-12-12T23:21:22+09:00"
+      "bundleVersion": "3.6.0",
+      "packCount": 35,
+      "questionCount": 68279,
+      "subjectCount": 236,
+      "updatedAt": "2026-12-13T05:33:08+09:00"
     },
     {
       "category": "03_수능논술의정석",
@@ -46,11 +46,11 @@
       "displayName": "수능논술의 정석",
       "manifest": "03_수능논술의정석/manifest-gz.json",
       "basePath": "03_수능논술의정석/",
-      "bundleVersion": "3.4.0",
-      "packCount": 31,
-      "questionCount": 63769,
-      "subjectCount": 182,
-      "updatedAt": "2026-12-12T23:21:22+09:00"
+      "bundleVersion": "3.6.0",
+      "packCount": 32,
+      "questionCount": 65869,
+      "subjectCount": 188,
+      "updatedAt": "2026-12-13T05:33:08+09:00"
     },
     {
       "category": "04_CertAtlas_US",
@@ -58,11 +58,11 @@
       "displayName": "CertAtlas US",
       "manifest": "04_CertAtlas_US/manifest-gz.json",
       "basePath": "04_CertAtlas_US/",
-      "bundleVersion": "3.4.0",
-      "packCount": 116,
-      "questionCount": 338590,
-      "subjectCount": 1197,
-      "updatedAt": "2026-12-12T23:21:22+09:00"
+      "bundleVersion": "3.6.0",
+      "packCount": 120,
+      "questionCount": 349774,
+      "subjectCount": 1222,
+      "updatedAt": "2026-12-13T05:33:08+09:00"
     },
     {
       "category": "05_ExamPass_Asia",
@@ -70,11 +70,11 @@
       "displayName": "ExamPass Asia",
       "manifest": "05_ExamPass_Asia/manifest-gz.json",
       "basePath": "05_ExamPass_Asia/",
-      "bundleVersion": "3.4.0",
+      "bundleVersion": "3.6.0",
       "packCount": 46,
       "questionCount": 158145,
       "subjectCount": 429,
-      "updatedAt": "2026-12-12T23:21:22+09:00"
+      "updatedAt": "2026-12-13T05:33:08+09:00"
     },
     {
       "category": "06_EuroCert_Master",
@@ -82,11 +82,11 @@
       "displayName": "EuroCert Master",
       "manifest": "06_EuroCert_Master/manifest-gz.json",
       "basePath": "06_EuroCert_Master/",
-      "bundleVersion": "3.4.0",
-      "packCount": 52,
-      "questionCount": 122189,
-      "subjectCount": 429,
-      "updatedAt": "2026-12-12T23:21:22+09:00"
+      "bundleVersion": "3.6.0",
+      "packCount": 53,
+      "questionCount": 124349,
+      "subjectCount": 435,
+      "updatedAt": "2026-12-13T05:33:08+09:00"
     },
     {
       "category": "07_GlobalPass",
@@ -94,11 +94,11 @@
       "displayName": "GlobalPass",
       "manifest": "07_GlobalPass/manifest-gz.json",
       "basePath": "07_GlobalPass/",
-      "bundleVersion": "3.4.0",
-      "packCount": 38,
-      "questionCount": 96752,
-      "subjectCount": 409,
-      "updatedAt": "2026-12-12T23:21:22+09:00"
+      "bundleVersion": "3.6.0",
+      "packCount": 39,
+      "questionCount": 98852,
+      "subjectCount": 415,
+      "updatedAt": "2026-12-13T05:33:08+09:00"
     },
     {
       "category": "08_TechCert_Pro",
@@ -106,11 +106,11 @@
       "displayName": "TechCert Pro",
       "manifest": "08_TechCert_Pro/manifest-gz.json",
       "basePath": "08_TechCert_Pro/",
-      "bundleVersion": "3.4.0",
-      "packCount": 58,
-      "questionCount": 153758,
-      "subjectCount": 562,
-      "updatedAt": "2026-12-12T23:21:22+09:00"
+      "bundleVersion": "3.6.0",
+      "packCount": 60,
+      "questionCount": 159268,
+      "subjectCount": 580,
+      "updatedAt": "2026-12-13T05:33:08+09:00"
     },
     {
       "category": "09_LinguaPass_Global",
@@ -118,13 +118,13 @@
       "displayName": "LinguaPass Global",
       "manifest": "09_LinguaPass_Global/manifest-gz.json",
       "basePath": "09_LinguaPass_Global/",
-      "bundleVersion": "3.4.0",
-      "packCount": 43,
-      "questionCount": 107859,
-      "subjectCount": 440,
-      "updatedAt": "2026-12-12T23:21:22+09:00"
+      "bundleVersion": "3.6.0",
+      "packCount": 44,
+      "questionCount": 110116,
+      "subjectCount": 447,
+      "updatedAt": "2026-12-13T05:33:08+09:00"
     }
   ],
-  "note": "v3.4.0 통합 마감 — 36차 마감 + 실제 5지선다 36팩 교체: _incoming 전수(1,171항목·5,982.1MB)에서 신규 22팩 편입(65,508문항), 내용 갱신 51팩. 실제 5지선다 시험인데 4지로 수록돼 있던 36팩(보세사·개인정보관리사·유통관리사1·2·3급·가맹거래사·공인중개사·세무사·관세사·공인회계사·한국사·행정사·물류관리사·신용분석사·나무의사·청소년상담사·산업안전지도사·자산관리사·경영/기술지도사·매경테스트·테셋·고객만족리더스·공시 2팩·수능 5팩·법무사·관세사·가맹거래사)을 choiceCount=5 로 교체. 36차 완료분(global-intl-law-icc-geneva-2026·lingua-nordic-celtic-c1-2026·gongsi-audit-election-immig-2026·tech-observability-otel-sre-2026·suneung-english-grammar-syntax-2026) 포함, 신규 국가유산수리기술자 5종·기능장/기능사 12종·CIPM·LET·YDS·MiCA/FCA·대만/홍콩/싱가포르 노동세무 등. 삭제 0팩. 기존 제외 목록 30건 유지",
+  "note": "v3.6.0 통합 마감 — 38차 5종(TOEFL Junior·국제철도 안전신호·수능 직업탐구·EU 화학제품 규제·화재감식평가기사)과 39차 2종(NCEES PE 전기·기계, 공시 농림) 포함. _incoming 동결 목록 1,235항목(고유 1,231·6,410.6MB)에서 신규 30팩·내용 갱신 2팩 편입(+90,506문항), 동일본 1건 스킵. @choigwangmin5 비서 확정 기준(문항 수 1순위, 2% 이내는 모의고사→2차 서술형→최신성)으로 남은 중복 백로그 64그룹과 이번 회차 유입분을 합쳐 77팩 제외(234,380문항) — 통합 팩·대상 시험 상이 팩은 오탐으로 제외하지 않음. 제외 파일은 _superseded/v360 보관, 제외 목록 82건 + 74건 추가(총 156건). 비가역 삭제 0팩. (아래는 37차 이력) — v3.5.0 통합 마감: 37차 5종 + 국제 전문자격·기술 팩, 신규 29팩·갱신 44팩(+238,070문항), 중복 정리 53팩 제외.",
   "cdnProfile": "gzip"
 }
