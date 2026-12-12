@@ -10,11 +10,11 @@
     "onAccent": "#FFFFFF"
   },
   "generatedBy": "tools/superapp-ingest",
-  "bundleVersion": "2.3.0",
+  "bundleVersion": "2.7.0",
   "categoryCount": 9,
-  "packCount": 739,
-  "questionCount": 2155643,
-  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "packCount": 885,
+  "questionCount": 2639469,
+  "updatedAt": "2026-12-12T12:05:46+09:00",
   "categories": [
     {
       "category": "01_자격의정석",
@@ -22,11 +22,11 @@
       "displayName": "자격의 정석",
       "manifest": "01_자격의정석/manifest-gz.json",
       "basePath": "01_자격의정석/",
-      "bundleVersion": "2.3.0",
-      "packCount": 484,
-      "questionCount": 1511969,
-      "subjectCount": 2187,
-      "updatedAt": "2026-12-12T04:49:40+09:00"
+      "bundleVersion": "2.7.0",
+      "packCount": 579,
+      "questionCount": 1844860,
+      "subjectCount": 2614,
+      "updatedAt": "2026-12-12T12:05:46+09:00"
     },
     {
       "category": "02_공시의정석",
@@ -34,11 +34,11 @@
       "displayName": "공시의 정석",
       "manifest": "02_공시의정석/manifest-gz.json",
       "basePath": "02_공시의정석/",
-      "bundleVersion": "2.3.0",
-      "packCount": 23,
-      "questionCount": 41622,
-      "subjectCount": 158,
-      "updatedAt": "2026-12-12T04:49:40+09:00"
+      "bundleVersion": "2.7.0",
+      "packCount": 26,
+      "questionCount": 48242,
+      "subjectCount": 180,
+      "updatedAt": "2026-12-12T12:05:46+09:00"
     },
     {
       "category": "03_수능논술의정석",
@@ -46,11 +46,11 @@
       "displayName": "수능논술의 정석",
       "manifest": "03_수능논술의정석/manifest-gz.json",
       "basePath": "03_수능논술의정석/",
-      "bundleVersion": "2.3.0",
-      "packCount": 21,
-      "questionCount": 42039,
-      "subjectCount": 114,
-      "updatedAt": "2026-12-12T04:49:40+09:00"
+      "bundleVersion": "2.7.0",
+      "packCount": 24,
+      "questionCount": 48648,
+      "subjectCount": 140,
+      "updatedAt": "2026-12-12T12:05:46+09:00"
     },
     {
       "category": "04_CertAtlas_US",
@@ -58,11 +58,11 @@
       "displayName": "CertAtlas US",
       "manifest": "04_CertAtlas_US/manifest-gz.json",
       "basePath": "04_CertAtlas_US/",
-      "bundleVersion": "2.3.0",
-      "packCount": 77,
-      "questionCount": 210904,
-      "subjectCount": 1070,
-      "updatedAt": "2026-12-12T04:49:40+09:00"
+      "bundleVersion": "2.7.0",
+      "packCount": 93,
+      "questionCount": 263361,
+      "subjectCount": 1140,
+      "updatedAt": "2026-12-12T12:05:46+09:00"
     },
     {
       "category": "05_ExamPass_Asia",
@@ -70,11 +70,11 @@
       "displayName": "ExamPass Asia",
       "manifest": "05_ExamPass_Asia/manifest-gz.json",
       "basePath": "05_ExamPass_Asia/",
-      "bundleVersion": "2.3.0",
-      "packCount": 29,
-      "questionCount": 110192,
-      "subjectCount": 285,
-      "updatedAt": "2026-12-12T04:49:40+09:00"
+      "bundleVersion": "2.7.0",
+      "packCount": 33,
+      "questionCount": 123392,
+      "subjectCount": 328,
+      "updatedAt": "2026-12-12T12:05:46+09:00"
     },
     {
       "category": "06_EuroCert_Master",
@@ -82,11 +82,11 @@
       "displayName": "EuroCert Master",
       "manifest": "06_EuroCert_Master/manifest-gz.json",
       "basePath": "06_EuroCert_Master/",
-      "bundleVersion": "2.3.0",
-      "packCount": 36,
-      "questionCount": 78337,
-      "subjectCount": 282,
-      "updatedAt": "2026-12-12T04:49:40+09:00"
+      "bundleVersion": "2.7.0",
+      "packCount": 39,
+      "questionCount": 87329,
+      "subjectCount": 338,
+      "updatedAt": "2026-12-12T12:05:46+09:00"
     },
     {
       "category": "07_GlobalPass",
@@ -94,11 +94,11 @@
       "displayName": "GlobalPass",
       "manifest": "07_GlobalPass/manifest-gz.json",
       "basePath": "07_GlobalPass/",
-      "bundleVersion": "2.3.0",
-      "packCount": 20,
-      "questionCount": 49187,
-      "subjectCount": 241,
-      "updatedAt": "2026-12-12T04:49:40+09:00"
+      "bundleVersion": "2.7.0",
+      "packCount": 26,
+      "questionCount": 65492,
+      "subjectCount": 307,
+      "updatedAt": "2026-12-12T12:05:46+09:00"
     },
     {
       "category": "08_TechCert_Pro",
@@ -106,11 +106,11 @@
       "displayName": "TechCert Pro",
       "manifest": "08_TechCert_Pro/manifest-gz.json",
       "basePath": "08_TechCert_Pro/",
-      "bundleVersion": "2.3.0",
-      "packCount": 28,
-      "questionCount": 64024,
-      "subjectCount": 365,
-      "updatedAt": "2026-12-12T04:49:40+09:00"
+      "bundleVersion": "2.7.0",
+      "packCount": 36,
+      "questionCount": 88357,
+      "subjectCount": 452,
+      "updatedAt": "2026-12-12T12:05:46+09:00"
     },
     {
       "category": "09_LinguaPass_Global",
@@ -118,13 +118,13 @@
       "displayName": "LinguaPass Global",
       "manifest": "09_LinguaPass_Global/manifest-gz.json",
       "basePath": "09_LinguaPass_Global/",
-      "bundleVersion": "2.3.0",
-      "packCount": 21,
-      "questionCount": 47369,
-      "subjectCount": 243,
-      "updatedAt": "2026-12-12T04:49:40+09:00"
+      "bundleVersion": "2.7.0",
+      "packCount": 29,
+      "questionCount": 69788,
+      "subjectCount": 344,
+      "updatedAt": "2026-12-12T12:05:46+09:00"
     }
   ],
-  "note": "v2.3.0 통합 마감 — 22차 마감: _incoming 신규 69팩(231,111문항) + 내용 변경 126팩 편입, 검사 규칙 v1.3.0(미완성·test dummy 오탐 정밀화), craneheavyopspass·us-lactation·archcad·pufferculinary·구세대 2팩 제외",
+  "note": "v2.7.0 통합 마감 — 26차 마감: _incoming 전수(789파일)에서 신규 64팩 + 내용 교체 5팩 편입(편입 232,430문항, 교체 구본 11,589문항 제외 순증 +220,841문항), 문항이 줄어드는 재생성본 9팩(agrimachopcraftpass·appliedgeologyengpass·aviationengpass·broadcastcommengpass·furniturepass·infocommengpass·infocommindpass·jewelrycraftpass·radioeleccraftpass)은 4대 기준 충족 기존본 유지(_superseded/v2.7 보존), elevatorcraft(slug 불일치·-200문항)·us-pmhnp-bc-pro(동일 3,311문항 재유입)미편입, 기존 제외 19건 유지(총 29건)",
   "cdnProfile": "gzip"
 }

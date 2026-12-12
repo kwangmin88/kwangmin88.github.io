@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 77,
-  "questionCount": 210904,
-  "subjectCount": 1070,
+  "packCount": 93,
+  "questionCount": 263361,
+  "subjectCount": 1140,
   "packs": [
     {
       "appSlug": "aicpa-2026",
@@ -1976,6 +1976,96 @@
       "encoding": "gzip",
       "bytesRaw": 2010971,
       "sha256Gz": "6e6beb38cc2b09fcc06b20d32748161880103ba14cb4579ab99a53f670bbc752"
+    },
+    {
+      "appSlug": "gedpass",
+      "appId": "gedpass",
+      "packageId": "kr.workinvision.gedpass",
+      "title": "GED 마스터 — 미국 고등학교 졸업학력 검정시험",
+      "subtitle": "Mathematical Reasoning · Reasoning Through Language Arts · Science · Social Studies · 4지선다 3,300문항",
+      "tagline": "2025년 GED 과목시험 100만 회 이상 응시·154,839명 졸업 — 4과목 3,300문항",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ged",
+          "name": "General Educational Development (GED) — 미국 고등학교 졸업학력 검정시험",
+          "short": "GED",
+          "org": "GED Testing Service (Pearson VUE)",
+          "subjectCount": 4,
+          "minutes": 380,
+          "pass": 145
+        }
+      ],
+      "examNames": [
+        "General Educational Development (GED) — 미국 고등학교 졸업학력 검정시험"
+      ],
+      "subjects": [
+        {
+          "key": "ged:Mathematical Reasoning",
+          "exam": "ged",
+          "name": "Mathematical Reasoning",
+          "short": "수학",
+          "no": 1,
+          "q": 950
+        },
+        {
+          "key": "ged:Reasoning Through Language Arts",
+          "exam": "ged",
+          "name": "Reasoning Through Language Arts",
+          "short": "독해·작문",
+          "no": 2,
+          "q": 850
+        },
+        {
+          "key": "ged:Science",
+          "exam": "ged",
+          "name": "Science",
+          "short": "과학",
+          "no": 3,
+          "q": 750
+        },
+        {
+          "key": "ged:Social Studies",
+          "exam": "ged",
+          "name": "Social Studies",
+          "short": "사회",
+          "no": 4,
+          "q": 750
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 18,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/gedpass_pack.json.gz",
+      "bytes": 347875,
+      "sha256": "6f7efc14f935ccbbb2c6d7ec00fb283f7504f6462c38e957af8c8a3db7fabb08",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T06:07:47+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming24_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gedpass_pack.json",
+        "sha256": "6f7efc14f935ccbbb2c6d7ec00fb283f7504f6462c38e957af8c8a3db7fabb08",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3786856,
+      "sha256Gz": "9d9e31d4817d63307444eb70baa3e23ac06fe871aa1d86f1c25dabea4d67be1b"
     },
     {
       "appSlug": "02-미국-inbde-치과",
@@ -7683,6 +7773,399 @@
       "sha256Gz": "da203a26d00f6edb92614c47f076fb39a8f8c9462bcec417d7172a6ff0e1c6c2"
     },
     {
+      "appSlug": "us-oncology-ocn-pro",
+      "appId": "us-oncology-ocn-pro",
+      "packageId": "com.workinvision.usoncologyocnpro",
+      "title": "US Certified Oncology Nurse & Chemotherapy Care (ONCC OCN / AOCNP) Pro — 종양 간호·항암 안전 3트랙 통합 문제은행",
+      "subtitle": "US Certified Oncology Nurse & Chemotherapy Care (ONCC OCN / AOCNP) Pro",
+      "tagline": "US Certified Oncology Nurse & Chemotherapy Care (ONCC OCN / AOCNP) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "FOUNDATIONS",
+          "name": "Oncology Nursing Foundations and Care Continuum",
+          "short": "FOUNDATIONS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ADVANCED",
+          "name": "Advanced Oncology Clinical Practice",
+          "short": "ADVANCED",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "SYSTEMS",
+          "name": "Oncology Safety, Education and Care Systems",
+          "short": "SYSTEMS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Oncology Nursing Foundations and Care Continuum",
+        "Advanced Oncology Clinical Practice",
+        "Oncology Safety, Education and Care Systems"
+      ],
+      "subjects": [
+        {
+          "key": "ADVANCED:종양 전문 임상 실무: 암 생물학·유전·진단, 방사선·수술 종양, 통증·오피오이드 안전·완화 돌봄, 임상시험·정밀 종양·세포 치료",
+          "exam": "ADVANCED",
+          "name": "종양 전문 임상 실무: 암 생물학·유전·진단, 방사선·수술 종양, 통증·오피오이드 안전·완화 돌봄, 임상시험·정밀 종양·세포 치료",
+          "short": "종양 전문 임상 실무: 암 생물학·유전·진단, 방사선·수술 종양, 통증·오피오이드 안전·완화 돌봄, 임상시험·정밀 종양·세포 치료",
+          "no": 1,
+          "q": 1093
+        },
+        {
+          "key": "FOUNDATIONS:종양 간호 기초·돌봄 연속선: 암 예방·선별, 전신 항암 치료·안전 투여, 증상 관리·심리사회 종양, 종양 응급·생존자 돌봄",
+          "exam": "FOUNDATIONS",
+          "name": "종양 간호 기초·돌봄 연속선: 암 예방·선별, 전신 항암 치료·안전 투여, 증상 관리·심리사회 종양, 종양 응급·생존자 돌봄",
+          "short": "종양 간호 기초·돌봄 연속선: 암 예방·선별, 전신 항암 치료·안전 투여, 증상 관리·심리사회 종양, 종양 응급·생존자 돌봄",
+          "no": 2,
+          "q": 1097
+        },
+        {
+          "key": "SYSTEMS:종양 안전·교육·돌봄 체계: 항암 안전·유해 약물·품질, 영양·재활·기능 회복, 환자 교육·의사 결정·돌봄 조정, 감염 예방·면역 저하·수혈",
+          "exam": "SYSTEMS",
+          "name": "종양 안전·교육·돌봄 체계: 항암 안전·유해 약물·품질, 영양·재활·기능 회복, 환자 교육·의사 결정·돌봄 조정, 감염 예방·면역 저하·수혈",
+          "short": "종양 안전·교육·돌봄 체계: 항암 안전·유해 약물·품질, 영양·재활·기능 회복, 환자 교육·의사 결정·돌봄 조정, 감염 예방·면역 저하·수혈",
+          "no": 3,
+          "q": 1080
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3270,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 819,
+        "2": 817,
+        "3": 817,
+        "4": 817
+      },
+      "file": "packs/us-oncology-ocn-pro_pack.json.gz",
+      "bytes": 817018,
+      "sha256": "28e653cf2fc3023d57538351e34729cf4f67dff62aa3aebad6b7903956f75e6e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:42:14+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-oncology-ocn-pro-pack.json",
+        "sha256": "28e653cf2fc3023d57538351e34729cf4f67dff62aa3aebad6b7903956f75e6e",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 9876546,
+      "sha256Gz": "9de9dd133af34ae4013439dd6a3bf54ad3f87bfb6a223da473a52ee8cbac855b"
+    },
+    {
+      "appSlug": "us-perioperative-cnor-pro",
+      "appId": "us-perioperative-cnor-pro",
+      "packageId": "com.workinvision.usperioperativecnorpro",
+      "title": "US Certified Perioperative & Operating Room Nurse Pro — 미국 수술실·수술 전후 간호 3트랙 통합 문제은행",
+      "subtitle": "US Certified Perioperative & Operating Room Nurse (CCI CNOR / CSSM) Pro",
+      "tagline": "US Certified Perioperative & Operating Room Nurse (CCI CNOR / CSSM) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "PERIOPERATIVE FOUNDATIONS",
+          "name": "Perioperative Foundations and Patient Preparation",
+          "short": "PERIOPERATIVE FOUNDATIONS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "INTRAOPERATIVE PRACTICE",
+          "name": "Intraoperative Nursing Practice and Surgical Environment",
+          "short": "INTRAOPERATIVE PRACTICE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "PERIOPERATIVE LEADERSHIP",
+          "name": "Professional Practice, Safety and Perioperative Leadership",
+          "short": "PERIOPERATIVE LEADERSHIP",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Perioperative Foundations and Patient Preparation",
+        "Intraoperative Nursing Practice and Surgical Environment",
+        "Professional Practice, Safety and Perioperative Leadership"
+      ],
+      "subjects": [
+        {
+          "key": "INTRAOPERATIVE PRACTICE:수술 중 간호 실무와 수술 환경",
+          "exam": "INTRAOPERATIVE PRACTICE",
+          "name": "수술 중 간호 실무와 수술 환경",
+          "short": "수술 중 간호 실무와 수술 환경",
+          "no": 1,
+          "q": 1144
+        },
+        {
+          "key": "PERIOPERATIVE FOUNDATIONS:수술 전 준비와 기반 과학",
+          "exam": "PERIOPERATIVE FOUNDATIONS",
+          "name": "수술 전 준비와 기반 과학",
+          "short": "수술 전 준비와 기반 과학",
+          "no": 2,
+          "q": 1120
+        },
+        {
+          "key": "PERIOPERATIVE LEADERSHIP:전문 실무, 안전, 수술실 리더십",
+          "exam": "PERIOPERATIVE LEADERSHIP",
+          "name": "전문 실무, 안전, 수술실 리더십",
+          "short": "전문 실무, 안전, 수술실 리더십",
+          "no": 3,
+          "q": 1112
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3376,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 844,
+        "2": 844,
+        "3": 844,
+        "4": 844
+      },
+      "file": "packs/us-perioperative-cnor-pro_pack.json.gz",
+      "bytes": 854369,
+      "sha256": "0cd512ee467cfc4218a3d21d1037dd24e2fbb4c91a850d69caa1551b4e2ad8ed",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:42:15+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-perioperative-cnor-pro-pack.json",
+        "sha256": "0cd512ee467cfc4218a3d21d1037dd24e2fbb4c91a850d69caa1551b4e2ad8ed",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 9663488,
+      "sha256Gz": "83bd57c6e248681c6fd94fed6838fedf6983d6032fc14c16f7187699ec377e84"
+    },
+    {
+      "appSlug": "us-crna-nbcrna-pro",
+      "appId": "us-crna-nbcrna-pro",
+      "packageId": "com.workinvision.uscrnanbcrnapro",
+      "title": "US Certified Registered Nurse Anesthetist Pro — 미국 마취간호 3트랙 통합 문제은행",
+      "subtitle": "US Certified Registered Nurse Anesthetist (NBCRNA NCE / CPC) Pro",
+      "tagline": "US Certified Registered Nurse Anesthetist (NBCRNA NCE / CPC) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "ANESTHESIA SCIENCE",
+          "name": "Anesthesia Science and Patient Foundations",
+          "short": "ANESTHESIA SCIENCE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "CLINICAL ANESTHESIA PRACTICE",
+          "name": "Clinical Anesthesia Delivery and Perioperative Management",
+          "short": "CLINICAL ANESTHESIA PRACTICE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "PROFESSIONAL PRACTICE",
+          "name": "Anesthesia Safety, Recovery and Professional Practice",
+          "short": "PROFESSIONAL PRACTICE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Anesthesia Science and Patient Foundations",
+        "Clinical Anesthesia Delivery and Perioperative Management",
+        "Anesthesia Safety, Recovery and Professional Practice"
+      ],
+      "subjects": [
+        {
+          "key": "ANESTHESIA SCIENCE:마취 기초 과학과 환자 기반",
+          "exam": "ANESTHESIA SCIENCE",
+          "name": "마취 기초 과학과 환자 기반",
+          "short": "마취 기초 과학과 환자 기반",
+          "no": 1,
+          "q": 1068
+        },
+        {
+          "key": "CLINICAL ANESTHESIA PRACTICE:임상 마취 전달과 수술 주기 관리",
+          "exam": "CLINICAL ANESTHESIA PRACTICE",
+          "name": "임상 마취 전달과 수술 주기 관리",
+          "short": "임상 마취 전달과 수술 주기 관리",
+          "no": 2,
+          "q": 1096
+        },
+        {
+          "key": "PROFESSIONAL PRACTICE:마취 안전, 회복, 전문 실무",
+          "exam": "PROFESSIONAL PRACTICE",
+          "name": "마취 안전, 회복, 전문 실무",
+          "short": "마취 안전, 회복, 전문 실무",
+          "no": 3,
+          "q": 1060
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3224,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 806,
+        "2": 806,
+        "3": 806,
+        "4": 806
+      },
+      "file": "packs/us-crna-nbcrna-pro_pack.json.gz",
+      "bytes": 723165,
+      "sha256": "53b521bbbb9c0ce433d8152655159535ffec5666994f3cb0e07476d51220e3a8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:42:12+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-crna-nbcrna-pro-pack.json",
+        "sha256": "53b521bbbb9c0ce433d8152655159535ffec5666994f3cb0e07476d51220e3a8",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 8476237,
+      "sha256Gz": "d5b988cf261b629c22589be03d312917a948e1a9b7c53571c94664b7d60c09b0"
+    },
+    {
       "appSlug": "uschiropracticpro",
       "appId": "uschiropracticpro",
       "packageId": "com.workinvision.uschiropracticpro",
@@ -7863,6 +8346,137 @@
       "encoding": "gzip",
       "bytesRaw": 11808210,
       "sha256Gz": "c9c4eafce17e9d5298521dc5c407af4e364bb945d9664add15f85f2412c18a2a"
+    },
+    {
+      "appSlug": "us-clinical-nutrition-cdm-pro",
+      "appId": "us-clinical-nutrition-cdm-pro",
+      "packageId": "com.workinvision.usnutritioncdmpro",
+      "title": "US Clinical Nutrition & Dietary Management Pro — 미국 임상 영양·급식 관리 3트랙 통합 문제은행",
+      "subtitle": "US Clinical Nutrition & Dietary Management (ANFP CDM / CNSC) Pro",
+      "tagline": "US Clinical Nutrition & Dietary Management (ANFP CDM / CNSC) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "CLINICAL NUTRITION",
+          "name": "Clinical Nutrition Foundations and Medical Nutrition Therapy",
+          "short": "CLINICAL NUTRITION",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "FOODSERVICE SYSTEMS",
+          "name": "Foodservice Systems, Safety and Operations Management",
+          "short": "FOODSERVICE SYSTEMS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "NUTRITION SUPPORT",
+          "name": "Nutrition Support and Advanced Clinical Practice",
+          "short": "NUTRITION SUPPORT",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Clinical Nutrition Foundations and Medical Nutrition Therapy",
+        "Foodservice Systems, Safety and Operations Management",
+        "Nutrition Support and Advanced Clinical Practice"
+      ],
+      "subjects": [
+        {
+          "key": "CLINICAL NUTRITION:임상 영양 기초와 의학적 영양 치료",
+          "exam": "CLINICAL NUTRITION",
+          "name": "임상 영양 기초와 의학적 영양 치료",
+          "short": "임상 영양 기초와 의학적 영양 치료",
+          "no": 1,
+          "q": 1072
+        },
+        {
+          "key": "FOODSERVICE SYSTEMS:급식 체계, 식품 안전, 운영 관리",
+          "exam": "FOODSERVICE SYSTEMS",
+          "name": "급식 체계, 식품 안전, 운영 관리",
+          "short": "급식 체계, 식품 안전, 운영 관리",
+          "no": 2,
+          "q": 1072
+        },
+        {
+          "key": "NUTRITION SUPPORT:영양 지원과 심화 임상 실무",
+          "exam": "NUTRITION SUPPORT",
+          "name": "영양 지원과 심화 임상 실무",
+          "short": "영양 지원과 심화 임상 실무",
+          "no": 3,
+          "q": 1072
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3216,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 804,
+        "2": 804,
+        "3": 804,
+        "4": 804
+      },
+      "file": "packs/us-clinical-nutrition-cdm-pro_pack.json.gz",
+      "bytes": 753114,
+      "sha256": "4ab075b5371d41f94c69afc68587b4f1b1aa6d4a5bcb0c31b7db7ebbe383b0de",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:44+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-clinical-nutrition-cdm-pro-pack.json",
+        "sha256": "4ab075b5371d41f94c69afc68587b4f1b1aa6d4a5bcb0c31b7db7ebbe383b0de",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 8768174,
+      "sha256Gz": "99c72c670014db3ace5d8e5d693cd1e022c2945e296f7afe15177f2447bfece4"
     },
     {
       "appSlug": "usclinicalresearchpro",
@@ -11455,6 +12069,137 @@
       "sha256Gz": "c06dbfdb6e57e2b8641a8aa5efc516c483653f5497a2ab904d1d6b51622574db"
     },
     {
+      "appSlug": "us-aapc-coding-pro",
+      "appId": "us-aapc-coding-pro",
+      "packageId": "com.workinvision.usaapccodingpro",
+      "title": "US Medical Coding, Billing & Health Information Pro — 미국 의료 코딩·청구·보건정보 3트랙 통합 문제은행",
+      "subtitle": "US Medical Coding, Billing & Health Information (AAPC CPC / AHIMA CCS) Pro",
+      "tagline": "US Medical Coding, Billing & Health Information (AAPC CPC / AHIMA CCS) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "PHYSICIAN SERVICES CODING",
+          "name": "Medical Coding Fundamentals and Physician Services",
+          "short": "PHYSICIAN SERVICES CODING",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "FACILITY CODING AND PAYMENT",
+          "name": "Facility Coding and Payment Systems",
+          "short": "FACILITY CODING AND PAYMENT",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "BILLING AND COMPLIANCE",
+          "name": "Billing, Reimbursement and Compliance",
+          "short": "BILLING AND COMPLIANCE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Medical Coding Fundamentals and Physician Services",
+        "Facility Coding and Payment Systems",
+        "Billing, Reimbursement and Compliance"
+      ],
+      "subjects": [
+        {
+          "key": "BILLING AND COMPLIANCE:청구·지급·준법 (2단계 코드·지급 방식·수익 주기·준법)",
+          "exam": "BILLING AND COMPLIANCE",
+          "name": "청구·지급·준법 (2단계 코드·지급 방식·수익 주기·준법)",
+          "short": "청구·지급·준법 (2단계 코드·지급 방식·수익 주기·준법)",
+          "no": 1,
+          "q": 1069
+        },
+        {
+          "key": "FACILITY CODING AND PAYMENT:시설 코딩과 지급 체계 (입원 진단·시술·외래·보건정보)",
+          "exam": "FACILITY CODING AND PAYMENT",
+          "name": "시설 코딩과 지급 체계 (입원 진단·시술·외래·보건정보)",
+          "short": "시설 코딩과 지급 체계 (입원 진단·시술·외래·보건정보)",
+          "no": 2,
+          "q": 1065
+        },
+        {
+          "key": "PHYSICIAN SERVICES CODING:의사 진료 코딩 (의학용어·해부·진단·시술·평가관리)",
+          "exam": "PHYSICIAN SERVICES CODING",
+          "name": "의사 진료 코딩 (의학용어·해부·진단·시술·평가관리)",
+          "short": "의사 진료 코딩 (의학용어·해부·진단·시술·평가관리)",
+          "no": 3,
+          "q": 1148
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3282,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 822,
+        "2": 820,
+        "3": 820,
+        "4": 820
+      },
+      "file": "packs/us-aapc-coding-pro_pack.json.gz",
+      "bytes": 493386,
+      "sha256": "9b1b110ccc42f48c7c4d00cb0cfef513226a4d843826e03b5627ebb4321b0ff2",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:42+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-aapc-coding-pro-pack.json",
+        "sha256": "9b1b110ccc42f48c7c4d00cb0cfef513226a4d843826e03b5627ebb4321b0ff2",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7151768,
+      "sha256Gz": "1d222f44020922956ac931b29a089086a7f13f2d60c72977dad7ef5442495d7c"
+    },
+    {
       "appSlug": "us-dosimetry-mdcb-pro",
       "appId": "us-dosimetry-mdcb-pro",
       "packageId": "com.workinvision.usdosimetrymdcbpro",
@@ -13064,6 +13809,268 @@
       "sha256Gz": "0c2aadbbd7802277062ff212b492862e4a14b7205a0f254694a498acf4938fa5"
     },
     {
+      "appSlug": "us-pmhnp-bc-pro",
+      "appId": "us-pmhnp-bc-pro",
+      "packageId": "com.workinvision.uspmhnppro",
+      "title": "US Psychiatric-Mental Health Nurse Practitioner (ANCC PMHNP-BC) Pro — 정신건강 전문간호 3트랙 통합 문제은행",
+      "subtitle": "US Psychiatric-Mental Health Nurse Practitioner (ANCC PMHNP-BC) Pro",
+      "tagline": "US Psychiatric-Mental Health Nurse Practitioner (ANCC PMHNP-BC) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "FOUNDATIONS",
+          "name": "Advanced Practice Psychiatric-Mental Health Nursing Foundations",
+          "short": "FOUNDATIONS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "TREATMENT",
+          "name": "Psychiatric-Mental Health Treatment and Prescribing",
+          "short": "TREATMENT",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "LIFESPAN",
+          "name": "Psychiatric-Mental Health Care Across the Lifespan",
+          "short": "LIFESPAN",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Advanced Practice Psychiatric-Mental Health Nursing Foundations",
+        "Psychiatric-Mental Health Treatment and Prescribing",
+        "Psychiatric-Mental Health Care Across the Lifespan"
+      ],
+      "subjects": [
+        {
+          "key": "FOUNDATIONS:전문 정신간호 기초: 신경생물학·정신병리·발달, 평가·진단·측정 기반 치료, 치료적 관계·의사소통·문화 정신의학, 전문직 역할·윤리·법·보건정책",
+          "exam": "FOUNDATIONS",
+          "name": "전문 정신간호 기초: 신경생물학·정신병리·발달, 평가·진단·측정 기반 치료, 치료적 관계·의사소통·문화 정신의학, 전문직 역할·윤리·법·보건정책",
+          "short": "전문 정신간호 기초: 신경생물학·정신병리·발달, 평가·진단·측정 기반 치료, 치료적 관계·의사소통·문화 정신의학, 전문직 역할·윤리·법·보건정책",
+          "no": 1,
+          "q": 1069
+        },
+        {
+          "key": "LIFESPAN:생애주기 정신건강 돌봄: 아동·청소년 정신건강, 성인 정신건강, 노인·신경정신·완화 돌봄, 위기 개입·급성 입원·복합 동반질환",
+          "exam": "LIFESPAN",
+          "name": "생애주기 정신건강 돌봄: 아동·청소년 정신건강, 성인 정신건강, 노인·신경정신·완화 돌봄, 위기 개입·급성 입원·복합 동반질환",
+          "short": "생애주기 정신건강 돌봄: 아동·청소년 정신건강, 성인 정신건강, 노인·신경정신·완화 돌봄, 위기 개입·급성 입원·복합 동반질환",
+          "no": 2,
+          "q": 1119
+        },
+        {
+          "key": "TREATMENT:정신건강 치료와 처방: 항우울제·항불안제 약물 치료, 항정신병 약물·기분조절제·신경조절, 심리 치료·행동 개입·통합 돌봄, 물질 사용 장애 치료·금단·피해 감소",
+          "exam": "TREATMENT",
+          "name": "정신건강 치료와 처방: 항우울제·항불안제 약물 치료, 항정신병 약물·기분조절제·신경조절, 심리 치료·행동 개입·통합 돌봄, 물질 사용 장애 치료·금단·피해 감소",
+          "short": "정신건강 치료와 처방: 항우울제·항불안제 약물 치료, 항정신병 약물·기분조절제·신경조절, 심리 치료·행동 개입·통합 돌봄, 물질 사용 장애 치료·금단·피해 감소",
+          "no": 3,
+          "q": 1123
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3311,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 829,
+        "2": 828,
+        "3": 828,
+        "4": 826
+      },
+      "file": "packs/us-pmhnp-bc-pro_pack.json.gz",
+      "bytes": 817902,
+      "sha256": "f64c4dba6b83543a7ea70988078af988c18f84442a306e41b27f1cae969c64bc",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:42:16+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-pmhnp-bc-pro-pack.json",
+        "sha256": "f64c4dba6b83543a7ea70988078af988c18f84442a306e41b27f1cae969c64bc",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 10404232,
+      "sha256Gz": "b810bf12bac6474d36b5dd1fe824ae8abc0b5f47606c3eed83abce57e9b8677f"
+    },
+    {
+      "appSlug": "us-public-procurement-pro",
+      "appId": "us-public-procurement-pro",
+      "packageId": "com.workinvision.uspublicprocurementpro",
+      "title": "US Public Procurement, Municipal Finance & Budgeting Pro — 미국 공공 조달·지방 재정·채무 3트랙 통합 문제은행",
+      "subtitle": "US Public Procurement, Municipal Finance & Budgeting (NIGP-CPP / CPFO / GFOA) Pro",
+      "tagline": "US Public Procurement, Municipal Finance & Budgeting (NIGP-CPP / CPFO / GFOA) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "PUBLIC PROCUREMENT",
+          "name": "Public Procurement and Sourcing Practice",
+          "short": "PUBLIC PROCUREMENT",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "MUNICIPAL FINANCE",
+          "name": "Municipal Finance, Accounting and Budgeting",
+          "short": "MUNICIPAL FINANCE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "PUBLIC DEBT AND TREASURY",
+          "name": "Public Debt, Capital Planning and Treasury Management",
+          "short": "PUBLIC DEBT AND TREASURY",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Public Procurement and Sourcing Practice",
+        "Municipal Finance, Accounting and Budgeting",
+        "Public Debt, Capital Planning and Treasury Management"
+      ],
+      "subjects": [
+        {
+          "key": "MUNICIPAL FINANCE:지방 재정 회계와 예산",
+          "exam": "MUNICIPAL FINANCE",
+          "name": "지방 재정 회계와 예산",
+          "short": "지방 재정 회계와 예산",
+          "no": 1,
+          "q": 1128
+        },
+        {
+          "key": "PUBLIC DEBT AND TREASURY:지방채와 자금 관리",
+          "exam": "PUBLIC DEBT AND TREASURY",
+          "name": "지방채와 자금 관리",
+          "short": "지방채와 자금 관리",
+          "no": 2,
+          "q": 1150
+        },
+        {
+          "key": "PUBLIC PROCUREMENT:공공 조달 전략과 계약 실무",
+          "exam": "PUBLIC PROCUREMENT",
+          "name": "공공 조달 전략과 계약 실무",
+          "short": "공공 조달 전략과 계약 실무",
+          "no": 3,
+          "q": 1148
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3426,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 857,
+        "2": 857,
+        "3": 856,
+        "4": 856
+      },
+      "file": "packs/us-public-procurement-pro_pack.json.gz",
+      "bytes": 916527,
+      "sha256": "57428a62326f17604975b5c5641dd599e4efe43cb721dc6cb96940d3348bc8b0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:50+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-public-procurement-pro-pack.json",
+        "sha256": "57428a62326f17604975b5c5641dd599e4efe43cb721dc6cb96940d3348bc8b0",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 10523601,
+      "sha256Gz": "8ebb504da4d99fcafffeb7d2a20f77ab642e7a61299a9e891e69edf3dc14c574"
+    },
+    {
       "appSlug": "usrecordsarchivalpro",
       "appId": "usrecordsarchivalpro",
       "packageId": "com.workinvision.usrecordsarchivalpro",
@@ -13383,6 +14390,137 @@
       "encoding": "gzip",
       "bytesRaw": 9569069,
       "sha256Gz": "caf0de4e38c9ec10abf9d451032032c7010751dcc1503401a04e5cfd2ca1d215"
+    },
+    {
+      "appSlug": "us-crrn-scrn-pro",
+      "appId": "us-crrn-scrn-pro",
+      "packageId": "com.workinvision.uscrrnstrokepro",
+      "title": "US Rehabilitation Nursing & Stroke Care Pro — 미국 근력·컨디셔닝·임상 운동 생리 3트랙 통합 문제은행",
+      "subtitle": "US Rehabilitation Nursing & Stroke Care (ARN CRRN / SCRN) Pro",
+      "tagline": "US Rehabilitation Nursing & Stroke Care (ARN CRRN / SCRN) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "REHABILITATION NURSING CORE",
+          "name": "Rehabilitation Nursing Foundations and Functional Recovery",
+          "short": "REHABILITATION NURSING CORE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "STROKE CARE ACROSS THE CONTINUUM",
+          "name": "Stroke Care and Neurorehabilitation Across the Continuum",
+          "short": "STROKE CARE ACROSS THE CONTINUUM",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "CLINICAL PRACTICE AND REHABILITATION CARE",
+          "name": "Clinical Practice, Self-Care and Rehabilitation Care Management",
+          "short": "CLINICAL PRACTICE AND REHABILITATION CARE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Rehabilitation Nursing Foundations and Functional Recovery",
+        "Stroke Care and Neurorehabilitation Across the Continuum",
+        "Clinical Practice, Self-Care and Rehabilitation Care Management"
+      ],
+      "subjects": [
+        {
+          "key": "CLINICAL PRACTICE AND REHABILITATION CARE:임상 실무와 자조·재활 돌봄 관리",
+          "exam": "CLINICAL PRACTICE AND REHABILITATION CARE",
+          "name": "임상 실무와 자조·재활 돌봄 관리",
+          "short": "임상 실무와 자조·재활 돌봄 관리",
+          "no": 1,
+          "q": 1086
+        },
+        {
+          "key": "REHABILITATION NURSING CORE:재활간호 기초와 기능 회복",
+          "exam": "REHABILITATION NURSING CORE",
+          "name": "재활간호 기초와 기능 회복",
+          "short": "재활간호 기초와 기능 회복",
+          "no": 2,
+          "q": 1114
+        },
+        {
+          "key": "STROKE CARE ACROSS THE CONTINUUM:전 단계 뇌졸중 돌봄과 신경재활",
+          "exam": "STROKE CARE ACROSS THE CONTINUUM",
+          "name": "전 단계 뇌졸중 돌봄과 신경재활",
+          "short": "전 단계 뇌졸중 돌봄과 신경재활",
+          "no": 3,
+          "q": 1098
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3298,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 826,
+        "2": 826,
+        "3": 823,
+        "4": 823
+      },
+      "file": "packs/us-crrn-scrn-pro_pack.json.gz",
+      "bytes": 739478,
+      "sha256": "66dea5479ef71dba8161952e20b51488f20e88beaffb96dd7bb473a8ac44ac29",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:45+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-crrn-scrn-pro-pack.json",
+        "sha256": "66dea5479ef71dba8161952e20b51488f20e88beaffb96dd7bb473a8ac44ac29",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 9083140,
+      "sha256Gz": "a4cda7b96a8014aff9506a938f9d8ab2137cda3adfa80767c88d2dc8f945c6d4"
     },
     {
       "appSlug": "ussafetycranepro",
@@ -13802,6 +14940,137 @@
       "encoding": "gzip",
       "bytesRaw": 5496179,
       "sha256Gz": "08acd3fdbcfda20ee6ac26ab83348670350c8cf25a0e00ecc73245d7fb9a418e"
+    },
+    {
+      "appSlug": "us-nsca-acsm-pro",
+      "appId": "us-nsca-acsm-pro",
+      "packageId": "com.workinvision.usnscaacsmpro",
+      "title": "US Strength, Conditioning & Exercise Physiology Pro — 미국 근력·컨디셔닝·임상 운동 생리 3트랙 통합 문제은행",
+      "subtitle": "US Strength, Conditioning & Exercise Physiology (NSCA CSCS / ACSM CEP) Pro",
+      "tagline": "US Strength, Conditioning & Exercise Physiology (NSCA CSCS / ACSM CEP) Pro",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "EXERCISE SCIENCE FOUNDATIONS",
+          "name": "Exercise Science and Physiological Foundations",
+          "short": "EXERCISE SCIENCE FOUNDATIONS",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "TRAINING AND PERFORMANCE",
+          "name": "Exercise Technique, Program Design and Athletic Performance",
+          "short": "TRAINING AND PERFORMANCE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "CLINICAL EXERCISE PHYSIOLOGY",
+          "name": "Clinical Exercise Physiology and Exercise Medicine",
+          "short": "CLINICAL EXERCISE PHYSIOLOGY",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Exercise Science and Physiological Foundations",
+        "Exercise Technique, Program Design and Athletic Performance",
+        "Clinical Exercise Physiology and Exercise Medicine"
+      ],
+      "subjects": [
+        {
+          "key": "CLINICAL EXERCISE PHYSIOLOGY:임상 운동 생리와 운동 의학",
+          "exam": "CLINICAL EXERCISE PHYSIOLOGY",
+          "name": "임상 운동 생리와 운동 의학",
+          "short": "임상 운동 생리와 운동 의학",
+          "no": 1,
+          "q": 1140
+        },
+        {
+          "key": "EXERCISE SCIENCE FOUNDATIONS:운동 과학과 생리적 기반",
+          "exam": "EXERCISE SCIENCE FOUNDATIONS",
+          "name": "운동 과학과 생리적 기반",
+          "short": "운동 과학과 생리적 기반",
+          "no": 2,
+          "q": 1200
+        },
+        {
+          "key": "TRAINING AND PERFORMANCE:운동 기술, 프로그램 설계, 퍼포먼스",
+          "exam": "TRAINING AND PERFORMANCE",
+          "name": "운동 기술, 프로그램 설계, 퍼포먼스",
+          "short": "운동 기술, 프로그램 설계, 퍼포먼스",
+          "no": 3,
+          "q": 1224
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3564,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 891,
+        "2": 891,
+        "3": 891,
+        "4": 891
+      },
+      "file": "packs/us-nsca-acsm-pro_pack.json.gz",
+      "bytes": 855978,
+      "sha256": "58aebfe89a0da30a9c57ba0deab2b72f80217ddc8d67cd7615f194e9a131d947",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:47+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-nsca-acsm-pro-pack.json",
+        "sha256": "58aebfe89a0da30a9c57ba0deab2b72f80217ddc8d67cd7615f194e9a131d947",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 10101146,
+      "sha256Gz": "bec316eb3e4179ceead44338fadd21c353137d7718e58e3b93463403ef1dce9b"
     },
     {
       "appSlug": "us-surgical-respiratory-pro",
@@ -14565,6 +15834,686 @@
       "sha256Gz": "9113ba3768fbdd74ec015ae875788d7387ad878660d077338575657731b17075"
     },
     {
+      "appSlug": "globalcfa",
+      "appId": "globalcfa",
+      "packageId": "com.workinvision.globalcfa",
+      "title": "국제 CFA Level I~III 2026",
+      "subtitle": "5과목 3,264문항 + 모의고사 52세트",
+      "tagline": "윤리·계량, 경제·기업, 재무분석, 자산평가, 포트폴리오를 한 앱에",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "globalcfa",
+          "name": "국제 CFA Level I~III 5과목",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 135,
+          "pass": 70
+        }
+      ],
+      "examNames": [
+        "국제 CFA Level I~III 5과목"
+      ],
+      "subjects": [
+        {
+          "key": "globalcfa:윤리 및 직업기준과 계량분석",
+          "exam": "globalcfa",
+          "name": "윤리 및 직업기준과 계량분석",
+          "short": "윤리·계량",
+          "no": 1,
+          "q": 660
+        },
+        {
+          "key": "globalcfa:경제학 및 기업발행자 분석",
+          "exam": "globalcfa",
+          "name": "경제학 및 기업발행자 분석",
+          "short": "경제·기업",
+          "no": 2,
+          "q": 651
+        },
+        {
+          "key": "globalcfa:재무제표 분석",
+          "exam": "globalcfa",
+          "name": "재무제표 분석",
+          "short": "재무분석",
+          "no": 3,
+          "q": 651
+        },
+        {
+          "key": "globalcfa:주식·채권 및 파생·대체투자",
+          "exam": "globalcfa",
+          "name": "주식·채권 및 파생·대체투자",
+          "short": "자산평가",
+          "no": 4,
+          "q": 652
+        },
+        {
+          "key": "globalcfa:포트폴리오 관리 및 자산배분",
+          "exam": "globalcfa",
+          "name": "포트폴리오 관리 및 자산배분",
+          "short": "포트폴리오",
+          "no": 5,
+          "q": 650
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3264,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 817,
+        "2": 817,
+        "3": 816,
+        "4": 814
+      },
+      "file": "packs/globalcfa_pack.json.gz",
+      "bytes": 328828,
+      "sha256": "b7e5b13c5b3cc50c89ec496f6a81614add9dbf36770410735443fbc6f819de33",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:46:58+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-cfa-2026-pack.json",
+        "sha256": "b7e5b13c5b3cc50c89ec496f6a81614add9dbf36770410735443fbc6f819de33",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7582897,
+      "sha256Gz": "0480ec2274b973e295fc807f7b879b3ca36d1522a881b47c00169b770e20857c"
+    },
+    {
+      "appSlug": "usaicpa",
+      "appId": "usaicpa",
+      "packageId": "com.workinvision.usaicpa",
+      "title": "미국 AICPA 공인회계사 2026",
+      "subtitle": "4과목 3,101문항 + 모의고사 43세트",
+      "tagline": "재무회계·회계감사·미국 세법·비즈니스 분석을 한 앱에",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "usaicpa",
+          "name": "미국 AICPA USCPA 4과목",
+          "short": null,
+          "org": null,
+          "subjectCount": 4,
+          "minutes": 240,
+          "pass": 75
+        }
+      ],
+      "examNames": [
+        "미국 AICPA USCPA 4과목"
+      ],
+      "subjects": [
+        {
+          "key": "usaicpa:재무회계 및 보고",
+          "exam": "usaicpa",
+          "name": "재무회계 및 보고",
+          "short": "재무회계",
+          "no": 1,
+          "q": 773
+        },
+        {
+          "key": "usaicpa:회계감사 및 인증",
+          "exam": "usaicpa",
+          "name": "회계감사 및 인증",
+          "short": "회계감사",
+          "no": 2,
+          "q": 773
+        },
+        {
+          "key": "usaicpa:미국 세법 및 상법·규제",
+          "exam": "usaicpa",
+          "name": "미국 세법 및 상법·규제",
+          "short": "미국 세법",
+          "no": 3,
+          "q": 778
+        },
+        {
+          "key": "usaicpa:비즈니스 분석 및 재무보고",
+          "exam": "usaicpa",
+          "name": "비즈니스 분석 및 재무보고",
+          "short": "비즈니스 분석",
+          "no": 4,
+          "q": 777
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 3101,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 778,
+        "2": 775,
+        "3": 774,
+        "4": 774
+      },
+      "file": "packs/usaicpa_pack.json.gz",
+      "bytes": 312484,
+      "sha256": "c717f12003a6e96fff16d4a71d13c55955270637b57d588f72a350d32a9650d2",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:43+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-aicpa-2026-pack.json",
+        "sha256": "c717f12003a6e96fff16d4a71d13c55955270637b57d588f72a350d32a9650d2",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7049939,
+      "sha256Gz": "8db7010110521c3a67f289a182f3c9956edd13ed8aa077dc73de37a3bd9dacd0"
+    },
+    {
+      "appSlug": "usapstem",
+      "appId": "usapstem",
+      "packageId": "com.workinvision.usapstem",
+      "title": "미국 AP STEM 마스터 2026",
+      "subtitle": "5과목 3,120문항 + 모의고사 53세트",
+      "tagline": "미적분·통계·물리·화학·생물을 한 앱에",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "usapstem",
+          "name": "미국 AP STEM 5과목",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 90,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "미국 AP STEM 5과목"
+      ],
+      "subjects": [
+        {
+          "key": "usapstem:미적분학 심화",
+          "exam": "usapstem",
+          "name": "미적분학 심화",
+          "short": "미적분학",
+          "no": 1,
+          "q": 624
+        },
+        {
+          "key": "usapstem:통계학과 확률 추론",
+          "exam": "usapstem",
+          "name": "통계학과 확률 추론",
+          "short": "통계학",
+          "no": 2,
+          "q": 624
+        },
+        {
+          "key": "usapstem:물리학 역학·전자기",
+          "exam": "usapstem",
+          "name": "물리학 역학·전자기",
+          "short": "물리학",
+          "no": 3,
+          "q": 624
+        },
+        {
+          "key": "usapstem:일반화학 반응·평형",
+          "exam": "usapstem",
+          "name": "일반화학 반응·평형",
+          "short": "일반화학",
+          "no": 4,
+          "q": 624
+        },
+        {
+          "key": "usapstem:생물학 세포·유전·진화",
+          "exam": "usapstem",
+          "name": "생물학 세포·유전·진화",
+          "short": "생물학",
+          "no": 5,
+          "q": 624
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3120,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 780,
+        "2": 780,
+        "3": 780,
+        "4": 780
+      },
+      "file": "packs/usapstem_pack.json.gz",
+      "bytes": 322088,
+      "sha256": "c3016dee81d2a63b02080e4f7d5aeee127cfd4675e4e9ab53c83550a7bfa9022",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:42:11+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ap-stem-2026-pack.json",
+        "sha256": "c3016dee81d2a63b02080e4f7d5aeee127cfd4675e4e9ab53c83550a7bfa9022",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7198977,
+      "sha256Gz": "ed521cd2a4626900ab006b530b7b49bb7fd0013574e4dbd9339abe8e62519d26"
+    },
+    {
+      "appSlug": "uspecivil",
+      "appId": "uspecivil",
+      "packageId": "com.workinvision.uspecivil",
+      "title": "미국 NCEES PE Civil 토목기술사 2026",
+      "subtitle": "5과목 3,105문항 + 모의고사 52세트",
+      "tagline": "구조·지반·수자원·교통·시공을 한 앱에",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "uspecivil",
+          "name": "NCEES PE Civil 토목기술사",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 480,
+          "pass": 60
+        }
+      ],
+      "examNames": [
+        "NCEES PE Civil 토목기술사"
+      ],
+      "subjects": [
+        {
+          "key": "uspecivil:구조공학 및 콘크리트·강구조 설계",
+          "exam": "uspecivil",
+          "name": "구조공학 및 콘크리트·강구조 설계",
+          "short": "구조설계",
+          "no": 1,
+          "q": 625
+        },
+        {
+          "key": "uspecivil:지반공학 및 기초·사면안정",
+          "exam": "uspecivil",
+          "name": "지반공학 및 기초·사면안정",
+          "short": "지반기초",
+          "no": 2,
+          "q": 611
+        },
+        {
+          "key": "uspecivil:수자원 및 환경공학",
+          "exam": "uspecivil",
+          "name": "수자원 및 환경공학",
+          "short": "수자원환경",
+          "no": 3,
+          "q": 620
+        },
+        {
+          "key": "uspecivil:교통공학 및 도로·신호 설계",
+          "exam": "uspecivil",
+          "name": "교통공학 및 도로·신호 설계",
+          "short": "교통도로",
+          "no": 4,
+          "q": 620
+        },
+        {
+          "key": "uspecivil:건설시공·공정 및 안전관리",
+          "exam": "uspecivil",
+          "name": "건설시공·공정 및 안전관리",
+          "short": "시공안전",
+          "no": 5,
+          "q": 629
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3105,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 778,
+        "2": 776,
+        "3": 776,
+        "4": 775
+      },
+      "file": "packs/uspecivil_pack.json.gz",
+      "bytes": 352343,
+      "sha256": "bce42549332a13f20fdaf450f5c7dcd4c5375791caf7b4591ef510c1ee5db6fb",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:42:13+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-ncees-pe-civil-2026-pack.json",
+        "sha256": "bce42549332a13f20fdaf450f5c7dcd4c5375791caf7b4591ef510c1ee5db6fb",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7790114,
+      "sha256Gz": "9ec3b53c358cc465d7e63ba5389bdf26e45827dfaf6415859379bffd6594fff6"
+    },
+    {
+      "appSlug": "nursingadmitpass",
+      "appId": "nursingadmitpass",
+      "packageId": "kr.workinvision.nursingadmitpass",
+      "title": "미국 간호 입학시험 마스터 — ATI TEAS · HESI A2",
+      "subtitle": "Reading · Mathematics · Science · English and Language Usage · Anatomy and Physiology · 4지선다 3,300문항",
+      "tagline": "미국 간호·보건계열 입학시험 두 가지를 한 앱에 — 11개 영역 3,300문항",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "teas",
+          "name": "ATI TEAS Version 7 — Test of Essential Academic Skills",
+          "short": "ATI TEAS",
+          "org": "Assessment Technologies Institute (ATI)",
+          "subjectCount": 4,
+          "minutes": 209,
+          "pass": 0
+        },
+        {
+          "key": "hesi-a2",
+          "name": "HESI A2 — Health Education Systems Admission Assessment",
+          "short": "HESI A2",
+          "org": "Elsevier",
+          "subjectCount": 7,
+          "minutes": 260,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "ATI TEAS Version 7 — Test of Essential Academic Skills",
+        "HESI A2 — Health Education Systems Admission Assessment"
+      ],
+      "subjects": [
+        {
+          "key": "teas:Reading",
+          "exam": "teas",
+          "name": "Reading",
+          "short": "TEAS 독해",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "teas:Mathematics",
+          "exam": "teas",
+          "name": "Mathematics",
+          "short": "TEAS 수학",
+          "no": 2,
+          "q": 330
+        },
+        {
+          "key": "teas:Science",
+          "exam": "teas",
+          "name": "Science",
+          "short": "TEAS 과학",
+          "no": 3,
+          "q": 450
+        },
+        {
+          "key": "teas:English and Language Usage",
+          "exam": "teas",
+          "name": "English and Language Usage",
+          "short": "TEAS 영어·어법",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "hesi-a2:Reading Comprehension",
+          "exam": "hesi-a2",
+          "name": "Reading Comprehension",
+          "short": "HESI 독해",
+          "no": 5,
+          "q": 280
+        },
+        {
+          "key": "hesi-a2:Vocabulary and General Knowledge",
+          "exam": "hesi-a2",
+          "name": "Vocabulary and General Knowledge",
+          "short": "HESI 어휘·상식",
+          "no": 6,
+          "q": 280
+        },
+        {
+          "key": "hesi-a2:Grammar",
+          "exam": "hesi-a2",
+          "name": "Grammar",
+          "short": "HESI 문법",
+          "no": 7,
+          "q": 260
+        },
+        {
+          "key": "hesi-a2:Basic Math Skills",
+          "exam": "hesi-a2",
+          "name": "Basic Math Skills",
+          "short": "HESI 기초수학",
+          "no": 8,
+          "q": 260
+        },
+        {
+          "key": "hesi-a2:Anatomy and Physiology",
+          "exam": "hesi-a2",
+          "name": "Anatomy and Physiology",
+          "short": "HESI 해부생리",
+          "no": 9,
+          "q": 300
+        },
+        {
+          "key": "hesi-a2:Biology",
+          "exam": "hesi-a2",
+          "name": "Biology",
+          "short": "HESI 생물",
+          "no": 10,
+          "q": 220
+        },
+        {
+          "key": "hesi-a2:Chemistry",
+          "exam": "hesi-a2",
+          "name": "Chemistry",
+          "short": "HESI 화학",
+          "no": 11,
+          "q": 200
+        }
+      ],
+      "subjectCount": 11,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/nursingadmitpass_pack.json.gz",
+      "bytes": 874316,
+      "sha256": "3bb13bae3e17d98cd9dea0adddff46af8ca85dc5ffaad09c80c97fe4a28922cd",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:42:05+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "nursingadmitpass_pack.json",
+        "sha256": "3bb13bae3e17d98cd9dea0adddff46af8ca85dc5ffaad09c80c97fe4a28922cd",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3891815,
+      "sha256Gz": "d0729899c97ff8ae1660f49f57703c4146602d2262d7d6d29b0594ef15cefb2a"
+    },
+    {
+      "appSlug": "cnapass",
+      "appId": "cnapass",
+      "packageId": "kr.workinvision.cnapass",
+      "title": "미국 간호조무사 자격 마스터 — CNA·Nurse Aide 역량시험",
+      "subtitle": "Activities of Daily Living · Basic Nursing Skills · Client Rights … 2024 NNAAP 9개 공식 출제영역 · 4지선다",
+      "tagline": "미국 간호조무사 1,505,900명 규모 직업의 주별 국가 역량시험 — 2024 NNAAP 출제영역 9과목 3,300문항",
+      "category": "4. CertAtlas US",
+      "exams": [
+        {
+          "key": "cna",
+          "name": "Certified Nursing Assistant (Nurse Aide) Competency Examination",
+          "short": "Nurse Aide",
+          "org": "각 주 보건당국·Board of Nursing이 위탁한 시험기관 — Credentia(NNAAP)·Prometric·D&S Diversified Technologies 등",
+          "subjectCount": 9,
+          "minutes": 120,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "Certified Nursing Assistant (Nurse Aide) Competency Examination"
+      ],
+      "subjects": [
+        {
+          "key": "cna:Activities of Daily Living",
+          "exam": "cna",
+          "name": "Activities of Daily Living",
+          "short": "Daily Living",
+          "no": 1,
+          "q": 726
+        },
+        {
+          "key": "cna:Basic Nursing Skills",
+          "exam": "cna",
+          "name": "Basic Nursing Skills",
+          "short": "Basic Nursing",
+          "no": 2,
+          "q": 1155
+        },
+        {
+          "key": "cna:Self-Care and Independence",
+          "exam": "cna",
+          "name": "Self-Care and Independence",
+          "short": "Self-Care",
+          "no": 3,
+          "q": 231
+        },
+        {
+          "key": "cna:Emotional and Mental Health Needs",
+          "exam": "cna",
+          "name": "Emotional and Mental Health Needs",
+          "short": "Emotional Needs",
+          "no": 4,
+          "q": 264
+        },
+        {
+          "key": "cna:Spiritual and Cultural Needs",
+          "exam": "cna",
+          "name": "Spiritual and Cultural Needs",
+          "short": "Spiritual Needs",
+          "no": 5,
+          "q": 66
+        },
+        {
+          "key": "cna:Communication",
+          "exam": "cna",
+          "name": "Communication",
+          "short": "Communication",
+          "no": 6,
+          "q": 231
+        },
+        {
+          "key": "cna:Client Rights",
+          "exam": "cna",
+          "name": "Client Rights",
+          "short": "Client Rights",
+          "no": 7,
+          "q": 264
+        },
+        {
+          "key": "cna:Legal and Ethical Behavior",
+          "exam": "cna",
+          "name": "Legal and Ethical Behavior",
+          "short": "Legal & Ethics",
+          "no": 8,
+          "q": 165
+        },
+        {
+          "key": "cna:Member of the Health Care Team",
+          "exam": "cna",
+          "name": "Member of the Health Care Team",
+          "short": "Care Team",
+          "no": 9,
+          "q": 198
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/cnapass_pack.json.gz",
+      "bytes": 949406,
+      "sha256": "c7c217d5a04057941b58f80860b817b904de5053a4c09050445f422e7aae3f0c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:46:46+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cnapass_pack.json",
+        "sha256": "c7c217d5a04057941b58f80860b817b904de5053a4c09050445f422e7aae3f0c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4873389,
+      "sha256Gz": "2e6092f17abf40d4a2f51c7c54dd212f47301892f9eb165a602817b13afae912"
+    },
+    {
       "appSlug": "us-realestate-2026",
       "appId": "us-realestate-2026",
       "packageId": "kr.workinvision.us-realestate-2026",
@@ -14969,11 +16918,11 @@
       "sha256Gz": "e782035e65d8d5aabd2c5c65ea455b419b37e7480162066a66720f7c2cd0b39a"
     }
   ],
-  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "updatedAt": "2026-12-12T12:05:46+09:00",
   "categoryNo": 4,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 505,
-  "bundleVersion": "2.3.0",
+  "roundCount": 732,
+  "bundleVersion": "2.7.0",
   "cdnProfile": "gzip"
 }

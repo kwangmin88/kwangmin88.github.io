@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 28,
-  "questionCount": 64024,
-  "subjectCount": 365,
+  "packCount": 36,
+  "questionCount": 88357,
+  "subjectCount": 452,
   "packs": [
     {
       "appSlug": "aws-pro-specialty-master",
@@ -1260,6 +1260,303 @@
       "sha256Gz": "aa2b976453d6b58ec4d3100377f051f2904f41838946fc71aeed560c4b7b0167"
     },
     {
+      "appSlug": "tech-llmops-aigov-2026",
+      "appId": "tech-llmops-aigov-2026",
+      "packageId": "kr.workinvision.tech-llmops-aigov-2026",
+      "title": "LLMOps·엔터프라이즈 RAG·AI 거버넌스 마스터",
+      "subtitle": "4개 영역 통합 2,100문항",
+      "tagline": "TechCert Pro · LLMOps·RAG·ISO/IEC 42001·NIST AI RMF·EU AI Act 2,100문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "LLMOps 엔지니어 (추론 서빙·파인튜닝·관측성·비용 운영)",
+          "short": "LLMOps",
+          "org": "CNCF·오픈소스 LLM 서빙 생태계",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "엔터프라이즈 RAG 아키텍트 (검색·재순위·근거성·보안)",
+          "short": "RAG 아키텍트",
+          "org": "RAG·벡터검색 실무 표준",
+          "subjectCount": 6,
+          "minutes": 75,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "AI 거버넌스·컴플라이언스 (ISO/IEC 42001·NIST AI RMF·EU AI Act)",
+          "short": "AI 거버넌스",
+          "org": "ISO/IEC · NIST · European Commission",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "AI 계측·계산 (토큰·지연·메모리·검색·평가 메트릭)",
+          "short": "AI 평가·계측",
+          "org": "AI 평가·측정 실무 표준",
+          "subjectCount": 7,
+          "minutes": 60,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "LLMOps 엔지니어 (추론 서빙·파인튜닝·관측성·비용 운영)",
+        "엔터프라이즈 RAG 아키텍트 (검색·재순위·근거성·보안)",
+        "AI 거버넌스·컴플라이언스 (ISO/IEC 42001·NIST AI RMF·EU AI Act)",
+        "AI 계측·계산 (토큰·지연·메모리·검색·평가 메트릭)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:서빙 아키텍처·추론 최적화",
+          "exam": "ex1",
+          "name": "서빙 아키텍처·추론 최적화",
+          "short": "서빙 아키텍처·추론 최적화",
+          "no": 1,
+          "q": 109
+        },
+        {
+          "key": "ex1:모델 수명주기·파인튜닝",
+          "exam": "ex1",
+          "name": "모델 수명주기·파인튜닝",
+          "short": "모델 수명주기·파인튜닝",
+          "no": 2,
+          "q": 102
+        },
+        {
+          "key": "ex1:관측성·실험 추적·배포",
+          "exam": "ex1",
+          "name": "관측성·실험 추적·배포",
+          "short": "관측성·실험 추적·배포",
+          "no": 3,
+          "q": 94
+        },
+        {
+          "key": "ex1:LLM 보안·가드레일",
+          "exam": "ex1",
+          "name": "LLM 보안·가드레일",
+          "short": "LLM 보안·가드레일",
+          "no": 4,
+          "q": 92
+        },
+        {
+          "key": "ex1:프롬프트·컨텍스트·토큰 관리",
+          "exam": "ex1",
+          "name": "프롬프트·컨텍스트·토큰 관리",
+          "short": "프롬프트·컨텍스트·토큰 관리",
+          "no": 5,
+          "q": 83
+        },
+        {
+          "key": "ex1:비용·용량·SLO 운영",
+          "exam": "ex1",
+          "name": "비용·용량·SLO 운영",
+          "short": "비용·용량·SLO 운영",
+          "no": 6,
+          "q": 80
+        },
+        {
+          "key": "ex2:인덱싱·청킹·임베딩",
+          "exam": "ex2",
+          "name": "인덱싱·청킹·임베딩",
+          "short": "인덱싱·청킹·임베딩",
+          "no": 1,
+          "q": 114
+        },
+        {
+          "key": "ex2:검색·하이브리드·재순위",
+          "exam": "ex2",
+          "name": "검색·하이브리드·재순위",
+          "short": "검색·하이브리드·재순위",
+          "no": 2,
+          "q": 90
+        },
+        {
+          "key": "ex2:RAG 아키텍처·패턴",
+          "exam": "ex2",
+          "name": "RAG 아키텍처·패턴",
+          "short": "RAG 아키텍처·패턴",
+          "no": 3,
+          "q": 87
+        },
+        {
+          "key": "ex2:생성·근거성·환각 억제",
+          "exam": "ex2",
+          "name": "생성·근거성·환각 억제",
+          "short": "생성·근거성·환각 억제",
+          "no": 4,
+          "q": 84
+        },
+        {
+          "key": "ex2:RAG 평가·운영",
+          "exam": "ex2",
+          "name": "RAG 평가·운영",
+          "short": "RAG 평가·운영",
+          "no": 5,
+          "q": 79
+        },
+        {
+          "key": "ex2:RAG 보안·접근제어",
+          "exam": "ex2",
+          "name": "RAG 보안·접근제어",
+          "short": "RAG 보안·접근제어",
+          "no": 6,
+          "q": 66
+        },
+        {
+          "key": "ex3:ISO/IEC 42001 AIMS",
+          "exam": "ex3",
+          "name": "ISO/IEC 42001 AIMS",
+          "short": "ISO/IEC 42001 AIMS",
+          "no": 1,
+          "q": 133
+        },
+        {
+          "key": "ex3:EU AI Act·GPAI",
+          "exam": "ex3",
+          "name": "EU AI Act·GPAI",
+          "short": "EU AI Act·GPAI",
+          "no": 2,
+          "q": 128
+        },
+        {
+          "key": "ex3:NIST AI RMF·생성AI 프로파일",
+          "exam": "ex3",
+          "name": "NIST AI RMF·생성AI 프로파일",
+          "short": "NIST AI RMF·생성AI 프로파일",
+          "no": 3,
+          "q": 100
+        },
+        {
+          "key": "ex3:리스크·임팩트 평가·감사",
+          "exam": "ex3",
+          "name": "리스크·임팩트 평가·감사",
+          "short": "리스크·임팩트 평가·감사",
+          "no": 4,
+          "q": 83
+        },
+        {
+          "key": "ex3:프라이버시·데이터 거버넌스·국내법",
+          "exam": "ex3",
+          "name": "프라이버시·데이터 거버넌스·국내법",
+          "short": "프라이버시·데이터 거버넌스·국내법",
+          "no": 5,
+          "q": 83
+        },
+        {
+          "key": "ex3:AI 에이전트·제3자 거버넌스",
+          "exam": "ex3",
+          "name": "AI 에이전트·제3자 거버넌스",
+          "short": "AI 에이전트·제3자 거버넌스",
+          "no": 6,
+          "q": 73
+        },
+        {
+          "key": "ex4:토큰·비용 계산",
+          "exam": "ex4",
+          "name": "토큰·비용 계산",
+          "short": "토큰·비용 계산",
+          "no": 1,
+          "q": 90
+        },
+        {
+          "key": "ex4:지연시간·처리량 계산",
+          "exam": "ex4",
+          "name": "지연시간·처리량 계산",
+          "short": "지연시간·처리량 계산",
+          "no": 2,
+          "q": 90
+        },
+        {
+          "key": "ex4:검색 품질 메트릭 계산",
+          "exam": "ex4",
+          "name": "검색 품질 메트릭 계산",
+          "short": "검색 품질 메트릭 계산",
+          "no": 3,
+          "q": 80
+        },
+        {
+          "key": "ex4:양자화·메모리·용량 계산",
+          "exam": "ex4",
+          "name": "양자화·메모리·용량 계산",
+          "short": "양자화·메모리·용량 계산",
+          "no": 4,
+          "q": 70
+        },
+        {
+          "key": "ex4:분류·생성 평가 메트릭 계산",
+          "exam": "ex4",
+          "name": "분류·생성 평가 메트릭 계산",
+          "short": "분류·생성 평가 메트릭 계산",
+          "no": 5,
+          "q": 50
+        },
+        {
+          "key": "ex4:규제·거버넌스 수치 계산",
+          "exam": "ex4",
+          "name": "규제·거버넌스 수치 계산",
+          "short": "규제·거버넌스 수치 계산",
+          "no": 6,
+          "q": 20
+        },
+        {
+          "key": "ex4:통계·실험 설계 계산",
+          "exam": "ex4",
+          "name": "통계·실험 설계 계산",
+          "short": "통계·실험 설계 계산",
+          "no": 7,
+          "q": 20
+        }
+      ],
+      "subjectCount": 25,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/tech-llmops-aigov-2026_pack.json.gz",
+      "bytes": 303353,
+      "sha256": "564f1180b62b38ed20581e04394480c4f536b1d81f7250c67862fddf5d4b903f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T06:08:14+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming24_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-llmops-aigov-2026-pack.json",
+        "sha256": "564f1180b62b38ed20581e04394480c4f536b1d81f7250c67862fddf5d4b903f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2016887,
+      "sha256Gz": "e9233c79dedef255ce631c9e2c1466ddd3aa8b0a39705c7b05473f5c3ce7db7a"
+    },
+    {
       "appSlug": "linux-infra-master-pro",
       "appId": "linux-infra-master-pro",
       "packageId": "kr.workinvision.superapp.linuxinframasterpro",
@@ -1508,6 +1805,103 @@
       "encoding": "gzip",
       "bytesRaw": 2039949,
       "sha256Gz": "75f510ba962d08d97a20be38956514df8748705fb1d4ef26d36088d5b299a3c7"
+    },
+    {
+      "appSlug": "globalazure",
+      "appId": "globalazure",
+      "packageId": "com.workinvision.globalazure",
+      "title": "Microsoft Azure 자격증 2026",
+      "subtitle": "5과목 3,150문항 + 모의고사 53세트",
+      "tagline": "클라우드 기초부터 엔터프라이즈 설계까지 한 앱에",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "globalazure",
+          "name": "Microsoft Azure 자격증(AZ-900·AZ-104·AZ-305)",
+          "short": null,
+          "org": null,
+          "subjectCount": 5,
+          "minutes": 90,
+          "pass": 42
+        }
+      ],
+      "examNames": [
+        "Microsoft Azure 자격증(AZ-900·AZ-104·AZ-305)"
+      ],
+      "subjects": [
+        {
+          "key": "globalazure:클라우드 기초와 Azure 핵심 서비스",
+          "exam": "globalazure",
+          "name": "클라우드 기초와 Azure 핵심 서비스",
+          "short": "클라우드 기초",
+          "no": 1,
+          "q": 640
+        },
+        {
+          "key": "globalazure:ID·거버넌스 및 구독 관리",
+          "exam": "globalazure",
+          "name": "ID·거버넌스 및 구독 관리",
+          "short": "ID·거버넌스",
+          "no": 2,
+          "q": 625
+        },
+        {
+          "key": "globalazure:스토리지·컴퓨팅 및 컨테이너 구현",
+          "exam": "globalazure",
+          "name": "스토리지·컴퓨팅 및 컨테이너 구현",
+          "short": "스토리지·컴퓨팅",
+          "no": 3,
+          "q": 630
+        },
+        {
+          "key": "globalazure:가상 네트워킹 및 모니터링 운영",
+          "exam": "globalazure",
+          "name": "가상 네트워킹 및 모니터링 운영",
+          "short": "네트워킹·모니터링",
+          "no": 4,
+          "q": 620
+        },
+        {
+          "key": "globalazure:엔터프라이즈 아키텍처 및 데이터 설계",
+          "exam": "globalazure",
+          "name": "엔터프라이즈 아키텍처 및 데이터 설계",
+          "short": "엔터프라이즈 설계",
+          "no": 5,
+          "q": 635
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3150,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 789,
+        "2": 788,
+        "3": 787,
+        "4": 786
+      },
+      "file": "packs/globalazure_pack.json.gz",
+      "bytes": 360479,
+      "sha256": "d7f441a090d9b1fe66d35870addc8d66b8c905de7b2f9a4ebad4c58ce46e362a",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T06:07:48+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming24_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-azure-2026-pack.json",
+        "sha256": "d7f441a090d9b1fe66d35870addc8d66b8c905de7b2f9a4ebad4c58ce46e362a",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7882668,
+      "sha256Gz": "e5114e217080697b976eef86452c9dfd9ad5cd685781da55cd4173b14bc8bb1e"
     },
     {
       "appSlug": "oraclejavasql",
@@ -2045,6 +2439,152 @@
       "sha256Gz": "40d68d954990429dc0f533041d619ce75567c354cd15f46435842941ed66c917"
     },
     {
+      "appSlug": "powerbipass",
+      "appId": "powerbipass",
+      "packageId": "kr.workinvision.powerbipass",
+      "title": "Power BI 데이터 분석가 마스터 — Microsoft PL-300",
+      "subtitle": "Prepare · Model · Visualize and analyze · Manage and secure · 11개 기술영역 4지선다 3,300문항",
+      "tagline": "월 3,000만 명이 쓰는 Power BI — PL-300 공식 기술영역 11개 3,300문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "pl-300",
+          "name": "Microsoft Certified: Power BI Data Analyst Associate — PL-300",
+          "short": "PL-300",
+          "org": "Microsoft",
+          "subjectCount": 11,
+          "minutes": 100,
+          "pass": 70
+        }
+      ],
+      "examNames": [
+        "Microsoft Certified: Power BI Data Analyst Associate — PL-300"
+      ],
+      "subjects": [
+        {
+          "key": "pl-300:Get or connect to data",
+          "exam": "pl-300",
+          "name": "Get or connect to data",
+          "short": "데이터 연결",
+          "no": 1,
+          "q": 300
+        },
+        {
+          "key": "pl-300:Profile and clean the data",
+          "exam": "pl-300",
+          "name": "Profile and clean the data",
+          "short": "프로파일·정제",
+          "no": 2,
+          "q": 300
+        },
+        {
+          "key": "pl-300:Transform and load the data",
+          "exam": "pl-300",
+          "name": "Transform and load the data",
+          "short": "변환·적재",
+          "no": 3,
+          "q": 300
+        },
+        {
+          "key": "pl-300:Design and implement a data model",
+          "exam": "pl-300",
+          "name": "Design and implement a data model",
+          "short": "데이터 모델 설계",
+          "no": 4,
+          "q": 300
+        },
+        {
+          "key": "pl-300:Create model calculations by using Data Analysis Expressions (DAX)",
+          "exam": "pl-300",
+          "name": "Create model calculations by using Data Analysis Expressions (DAX)",
+          "short": "DAX 계산",
+          "no": 5,
+          "q": 300
+        },
+        {
+          "key": "pl-300:Optimize model performance",
+          "exam": "pl-300",
+          "name": "Optimize model performance",
+          "short": "모델 성능 최적화",
+          "no": 6,
+          "q": 300
+        },
+        {
+          "key": "pl-300:Create reports",
+          "exam": "pl-300",
+          "name": "Create reports",
+          "short": "보고서 작성",
+          "no": 7,
+          "q": 300
+        },
+        {
+          "key": "pl-300:Enhance reports for usability and storytelling",
+          "exam": "pl-300",
+          "name": "Enhance reports for usability and storytelling",
+          "short": "사용성·스토리텔링",
+          "no": 8,
+          "q": 300
+        },
+        {
+          "key": "pl-300:Identify patterns and trends",
+          "exam": "pl-300",
+          "name": "Identify patterns and trends",
+          "short": "패턴·추세 분석",
+          "no": 9,
+          "q": 300
+        },
+        {
+          "key": "pl-300:Create and manage workspaces and assets",
+          "exam": "pl-300",
+          "name": "Create and manage workspaces and assets",
+          "short": "작업 영역·자산",
+          "no": 10,
+          "q": 300
+        },
+        {
+          "key": "pl-300:Secure and govern Power BI items",
+          "exam": "pl-300",
+          "name": "Secure and govern Power BI items",
+          "short": "보안·거버넌스",
+          "no": 11,
+          "q": 300
+        }
+      ],
+      "subjectCount": 11,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/powerbipass_pack.json.gz",
+      "bytes": 475802,
+      "sha256": "c94e7cf04bd88631d9f528c4e1638d2f540615d2bcc9d5248db79e890caeb980",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:42:07+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "powerbipass_pack.json",
+        "sha256": "c94e7cf04bd88631d9f528c4e1638d2f540615d2bcc9d5248db79e890caeb980",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4681099,
+      "sha256Gz": "e5e257830b4cf5440c05c11fb10bb66d45be7a10fc0065a52c2e2e35d00c07c8"
+    },
+    {
       "appSlug": "enterprise-saas-pro",
       "appId": "enterprise-saas-pro",
       "packageId": "kr.workinvision.superapp.enterprisesaaspro",
@@ -2117,6 +2657,128 @@
       "encoding": "gzip",
       "bytesRaw": 1890274,
       "sha256Gz": "3848c20c072546317c05b48441c5986c1154c143f3cc40d31286b53d13d36592"
+    },
+    {
+      "appSlug": "salesforcepass",
+      "appId": "salesforcepass",
+      "packageId": "kr.workinvision.salesforcepass",
+      "title": "Salesforce 마스터 — 공인 관리자 자격",
+      "subtitle": "Configuration and Setup · Object Manager and Lightning App Builder · Data and Analytics Management · Workflow and Process Automation · Sales Applications · Service and Support Applications · Productivity and Collaboration · Agentforce and AI · 4지선다 3,300문항",
+      "tagline": "2025년 인증 686,545건 — Platform Administrator 8개 영역 3,300문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "salesforce",
+          "name": "Salesforce Certified Platform Administrator — Salesforce 공인 관리자 자격",
+          "short": "Salesforce",
+          "org": "Salesforce (Trailhead Academy / Pearson VUE)",
+          "subjectCount": 8,
+          "minutes": 105,
+          "pass": 68
+        }
+      ],
+      "examNames": [
+        "Salesforce Certified Platform Administrator — Salesforce 공인 관리자 자격"
+      ],
+      "subjects": [
+        {
+          "key": "salesforce:Configuration and Setup",
+          "exam": "salesforce",
+          "name": "Configuration and Setup",
+          "short": "설정",
+          "no": 1,
+          "q": 495
+        },
+        {
+          "key": "salesforce:Object Manager and Lightning App Builder",
+          "exam": "salesforce",
+          "name": "Object Manager and Lightning App Builder",
+          "short": "개체·앱빌더",
+          "no": 2,
+          "q": 495
+        },
+        {
+          "key": "salesforce:Data and Analytics Management",
+          "exam": "salesforce",
+          "name": "Data and Analytics Management",
+          "short": "데이터·분석",
+          "no": 3,
+          "q": 561
+        },
+        {
+          "key": "salesforce:Workflow and Process Automation",
+          "exam": "salesforce",
+          "name": "Workflow and Process Automation",
+          "short": "자동화",
+          "no": 4,
+          "q": 495
+        },
+        {
+          "key": "salesforce:Sales Applications",
+          "exam": "salesforce",
+          "name": "Sales Applications",
+          "short": "영업",
+          "no": 5,
+          "q": 330
+        },
+        {
+          "key": "salesforce:Service and Support Applications",
+          "exam": "salesforce",
+          "name": "Service and Support Applications",
+          "short": "서비스",
+          "no": 6,
+          "q": 330
+        },
+        {
+          "key": "salesforce:Productivity and Collaboration",
+          "exam": "salesforce",
+          "name": "Productivity and Collaboration",
+          "short": "생산성",
+          "no": 7,
+          "q": 330
+        },
+        {
+          "key": "salesforce:Agentforce and AI",
+          "exam": "salesforce",
+          "name": "Agentforce and AI",
+          "short": "Agentforce",
+          "no": 8,
+          "q": 264
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/salesforcepass_pack.json.gz",
+      "bytes": 507095,
+      "sha256": "fc654df678787b51767e9ae98e8b76a3d6124dddac0c5abd7c53979b9ca882db",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T06:08:11+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming24_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "salesforcepass_pack.json",
+        "sha256": "fc654df678787b51767e9ae98e8b76a3d6124dddac0c5abd7c53979b9ca882db",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4494872,
+      "sha256Gz": "41e19c444d6af85178b1f5f480ae11310b2238a77bdd19761a2b392a7f90d0da"
     },
     {
       "appSlug": "tfvaultpro",
@@ -2854,6 +3516,137 @@
       "sha256Gz": "0dd1a8105292b9fd2dd109ba8ee21efed5950114dac93dabf7f74701cf4b83e8"
     },
     {
+      "appSlug": "us-healthcphims-pro",
+      "appId": "us-healthcphims-pro",
+      "packageId": "com.workinvision.ushealthcphimspro",
+      "title": "US Healthcare Information Systems & Clinical Informatics Pro — 보건정보시스템·임상정보학 3트랙 통합 문제은행",
+      "subtitle": "US Healthcare Information Systems & Clinical Informatics Pro",
+      "tagline": "US Healthcare Information Systems & Clinical Informatics Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ENVIRONMENT",
+          "name": "Healthcare Delivery and Clinical Foundations",
+          "short": "ENVIRONMENT",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "TECHNOLOGY",
+          "name": "Health Information Technology and Interoperability",
+          "short": "TECHNOLOGY",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "LIFECYCLE",
+          "name": "Systems Lifecycle, Project Leadership and Governance",
+          "short": "LIFECYCLE",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Healthcare Delivery and Clinical Foundations",
+        "Health Information Technology and Interoperability",
+        "Systems Lifecycle, Project Leadership and Governance"
+      ],
+      "subjects": [
+        {
+          "key": "ENVIRONMENT:의료 전달·임상 기초: 지불제도·워크플로·데이터 표준·프라이버시",
+          "exam": "ENVIRONMENT",
+          "name": "의료 전달·임상 기초: 지불제도·워크플로·데이터 표준·프라이버시",
+          "short": "의료 전달·임상 기초: 지불제도·워크플로·데이터 표준·프라이버시",
+          "no": 1,
+          "q": 1100
+        },
+        {
+          "key": "LIFECYCLE:시스템 생애주기·프로젝트·거버넌스",
+          "exam": "LIFECYCLE",
+          "name": "시스템 생애주기·프로젝트·거버넌스",
+          "short": "시스템 생애주기·프로젝트·거버넌스",
+          "no": 2,
+          "q": 1154
+        },
+        {
+          "key": "TECHNOLOGY:보건정보기술: 상호운용성·임상 응용·인프라·분석",
+          "exam": "TECHNOLOGY",
+          "name": "보건정보기술: 상호운용성·임상 응용·인프라·분석",
+          "short": "보건정보기술: 상호운용성·임상 응용·인프라·분석",
+          "no": 3,
+          "q": 1206
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3460,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 866,
+        "2": 866,
+        "3": 864,
+        "4": 864
+      },
+      "file": "packs/us-healthcphims-pro_pack.json.gz",
+      "bytes": 682105,
+      "sha256": "5d3cb92161ea2abb5e2e9c5576cb32828577ba410b58c3ac88dc596d9ca3ed98",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:46+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-healthcphims-pro-pack.json",
+        "sha256": "5d3cb92161ea2abb5e2e9c5576cb32828577ba410b58c3ac88dc596d9ca3ed98",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 8726163,
+      "sha256Gz": "740cb8390ec585bdefa1b52b74e18d8a6d5a2c8ff0989cb726f967defdb143ff"
+    },
+    {
       "appSlug": "usihergoradpro",
       "appId": "usihergoradpro",
       "packageId": "com.workinvision.usihergoradpro",
@@ -3422,6 +4215,137 @@
       "encoding": "gzip",
       "bytesRaw": 5349564,
       "sha256Gz": "c6efecb10e5ae8b1647c1817874a3a4643ca878151d27b2ee9e5e7cf7a7fb508"
+    },
+    {
+      "appSlug": "us-privacy-ai-gov-pro",
+      "appId": "us-privacy-ai-gov-pro",
+      "packageId": "com.workinvision.usiappprivacyaipro",
+      "title": "US Privacy & AI Governance (IAPP CIPP/US, CIPM & AIGP) Pro — 미국 개인정보법·프로그램 관리·인공지능 거버넌스 3트랙 통합 문제은행",
+      "subtitle": "US Privacy & AI Governance (IAPP CIPP/US, CIPM & AIGP) Pro",
+      "tagline": "US Privacy & AI Governance (IAPP CIPP/US, CIPM & AIGP) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "CIPP/US",
+          "name": "United States Privacy Law and Compliance",
+          "short": "CIPP/US",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "CIPM",
+          "name": "Privacy Programme Management and Operations",
+          "short": "CIPM",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "AIGP",
+          "name": "Artificial Intelligence Governance and Assurance",
+          "short": "AIGP",
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "United States Privacy Law and Compliance",
+        "Privacy Programme Management and Operations",
+        "Artificial Intelligence Governance and Assurance"
+      ],
+      "subjects": [
+        {
+          "key": "AIGP:인공지능 거버넌스: 거버넌스 기반·윤리 체계, 규제·표준·법적 의무, 수명주기·데이터·모델 거버넌스, 보증·감사·사고 대응",
+          "exam": "AIGP",
+          "name": "인공지능 거버넌스: 거버넌스 기반·윤리 체계, 규제·표준·법적 의무, 수명주기·데이터·모델 거버넌스, 보증·감사·사고 대응",
+          "short": "인공지능 거버넌스: 거버넌스 기반·윤리 체계, 규제·표준·법적 의무, 수명주기·데이터·모델 거버넌스, 보증·감사·사고 대응",
+          "no": 1,
+          "q": 1152
+        },
+        {
+          "key": "CIPM:개인정보 프로그램 관리: 거버넌스·책임 구조, 프로그램 개발·설계에 의한 보호, 측정·모니터링·감사, 운영·사고 대응·공급업체 감독",
+          "exam": "CIPM",
+          "name": "개인정보 프로그램 관리: 거버넌스·책임 구조, 프로그램 개발·설계에 의한 보호, 측정·모니터링·감사, 운영·사고 대응·공급업체 감독",
+          "short": "개인정보 프로그램 관리: 거버넌스·책임 구조, 프로그램 개발·설계에 의한 보호, 측정·모니터링·감사, 운영·사고 대응·공급업체 감독",
+          "no": 2,
+          "q": 1088
+        },
+        {
+          "key": "CIPP/US:미국 개인정보법: 개인정보 기반·연방 당국·집행, 주 포괄법·소비자 권리, 부문별 법(보건·금융·신용·교육·아동·비디오·통신), 유출 대응·국경 간 이전",
+          "exam": "CIPP/US",
+          "name": "미국 개인정보법: 개인정보 기반·연방 당국·집행, 주 포괄법·소비자 권리, 부문별 법(보건·금융·신용·교육·아동·비디오·통신), 유출 대응·국경 간 이전",
+          "short": "미국 개인정보법: 개인정보 기반·연방 당국·집행, 주 포괄법·소비자 권리, 부문별 법(보건·금융·신용·교육·아동·비디오·통신), 유출 대응·국경 간 이전",
+          "no": 3,
+          "q": 1119
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3359,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 840,
+        "2": 840,
+        "3": 840,
+        "4": 839
+      },
+      "file": "packs/us-privacy-ai-gov-pro_pack.json.gz",
+      "bytes": 762804,
+      "sha256": "91359061f1fe769aca0a920992251cf7d2f6020ed454c2ad39b38ce352ae9c28",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:48+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-privacy-ai-gov-pro-pack.json",
+        "sha256": "91359061f1fe769aca0a920992251cf7d2f6020ed454c2ad39b38ce352ae9c28",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_SUBJECTS",
+          "N_QUESTION_EXAM",
+          "N_SUBJECT_SHORT",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 10007106,
+      "sha256Gz": "eab712ed5a7c7349567c9c65f97a07d1fc217fb900868bbb08571d6ed5878c78"
     },
     {
       "appSlug": "ussolarenergypro",
@@ -4985,13 +5909,438 @@
       "encoding": "gzip",
       "bytesRaw": 1761880,
       "sha256Gz": "2b6a1abb07aaa4ebc8bbd032331017efc55024974361d650145841576463d0a7"
+    },
+    {
+      "appSlug": "tech-embedded-autosar-ros-2026",
+      "appId": "tech-embedded-autosar-ros-2026",
+      "packageId": "kr.workinvision.tech-embedded-autosar-ros-2026",
+      "title": "임베디드·AUTOSAR·ISO 26262·ROS 2 실무 마스터",
+      "subtitle": "5개 영역 통합 2,364문항",
+      "tagline": "TechCert Pro · AUTOSAR·ISO 26262·ISO/SAE 21434·FreeRTOS·ROS 2 실무 2,364문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "AUTOSAR 클래식·어댑티브 플랫폼 엔지니어",
+          "short": "AUTOSAR CP·AP",
+          "org": "AUTOSAR·ISO·FreeRTOS·ROS 2 공개 표준",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "ISO 26262 자동차 기능안전 엔지니어",
+          "short": "ISO 26262",
+          "org": "AUTOSAR·ISO·FreeRTOS·ROS 2 공개 표준",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "ISO/SAE 21434 자동차 사이버보안 엔지니어",
+          "short": "ISO/SAE 21434",
+          "org": "AUTOSAR·ISO·FreeRTOS·ROS 2 공개 표준",
+          "subjectCount": 5,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "RTOS·FreeRTOS 실시간 소프트웨어 엔지니어",
+          "short": "RTOS·FreeRTOS",
+          "org": "AUTOSAR·ISO·FreeRTOS·ROS 2 공개 표준",
+          "subjectCount": 5,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "ROS 2 로보틱스 소프트웨어 엔지니어",
+          "short": "ROS 2",
+          "org": "AUTOSAR·ISO·FreeRTOS·ROS 2 공개 표준",
+          "subjectCount": 5,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "AUTOSAR 클래식·어댑티브 플랫폼 엔지니어",
+        "ISO 26262 자동차 기능안전 엔지니어",
+        "ISO/SAE 21434 자동차 사이버보안 엔지니어",
+        "RTOS·FreeRTOS 실시간 소프트웨어 엔지니어",
+        "ROS 2 로보틱스 소프트웨어 엔지니어"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:AUTOSAR 아키텍처·BSW·RTE",
+          "exam": "ex1",
+          "name": "AUTOSAR 아키텍처·BSW·RTE",
+          "short": "AUTOSAR 아키텍처·BSW·RTE",
+          "no": 1,
+          "q": 70
+        },
+        {
+          "key": "ex1:통신 스택(COM·PDU·CAN·LIN·이더넷)",
+          "exam": "ex1",
+          "name": "통신 스택(COM·PDU·CAN·LIN·이더넷)",
+          "short": "통신 스택(COM·PDU·CAN·LIN·이더넷)",
+          "no": 2,
+          "q": 192
+        },
+        {
+          "key": "ex1:진단(DCM·DEM·UDS·DoIP)",
+          "exam": "ex1",
+          "name": "진단(DCM·DEM·UDS·DoIP)",
+          "short": "진단(DCM·DEM·UDS·DoIP)",
+          "no": 3,
+          "q": 83
+        },
+        {
+          "key": "ex1:AUTOSAR OS·실행 관리",
+          "exam": "ex1",
+          "name": "AUTOSAR OS·실행 관리",
+          "short": "AUTOSAR OS·실행 관리",
+          "no": 4,
+          "q": 93
+        },
+        {
+          "key": "ex1:NvM·메모리·부트로더",
+          "exam": "ex1",
+          "name": "NvM·메모리·부트로더",
+          "short": "NvM·메모리·부트로더",
+          "no": 5,
+          "q": 83
+        },
+        {
+          "key": "ex1:어댑티브 플랫폼(ara::·서비스 지향)",
+          "exam": "ex1",
+          "name": "어댑티브 플랫폼(ara::·서비스 지향)",
+          "short": "어댑티브 플랫폼(ara::·서비스 지향)",
+          "no": 6,
+          "q": 71
+        },
+        {
+          "key": "ex2:ASIL 결정·HARA",
+          "exam": "ex2",
+          "name": "ASIL 결정·HARA",
+          "short": "ASIL 결정·HARA",
+          "no": 1,
+          "q": 86
+        },
+        {
+          "key": "ex2:안전 개념·아키텍처·분해",
+          "exam": "ex2",
+          "name": "안전 개념·아키텍처·분해",
+          "short": "안전 개념·아키텍처·분해",
+          "no": 2,
+          "q": 76
+        },
+        {
+          "key": "ex2:하드웨어 안전 분석·지표",
+          "exam": "ex2",
+          "name": "하드웨어 안전 분석·지표",
+          "short": "하드웨어 안전 분석·지표",
+          "no": 3,
+          "q": 145
+        },
+        {
+          "key": "ex2:소프트웨어 안전 요구·검증",
+          "exam": "ex2",
+          "name": "소프트웨어 안전 요구·검증",
+          "short": "소프트웨어 안전 요구·검증",
+          "no": 4,
+          "q": 72
+        },
+        {
+          "key": "ex2:안전 사례·확인 조치·툴",
+          "exam": "ex2",
+          "name": "안전 사례·확인 조치·툴",
+          "short": "안전 사례·확인 조치·툴",
+          "no": 5,
+          "q": 71
+        },
+        {
+          "key": "ex2:생산·운영·SEooC·공급망",
+          "exam": "ex2",
+          "name": "생산·운영·SEooC·공급망",
+          "short": "생산·운영·SEooC·공급망",
+          "no": 6,
+          "q": 72
+        },
+        {
+          "key": "ex3:사이버보안 거버넌스·CSMS·UN R155/R156",
+          "exam": "ex3",
+          "name": "사이버보안 거버넌스·CSMS·UN R155/R156",
+          "short": "사이버보안 거버넌스·CSMS·UN R155/R156",
+          "no": 1,
+          "q": 70
+        },
+        {
+          "key": "ex3:TARA·위험 평가·CAL",
+          "exam": "ex3",
+          "name": "TARA·위험 평가·CAL",
+          "short": "TARA·위험 평가·CAL",
+          "no": 2,
+          "q": 72
+        },
+        {
+          "key": "ex3:보안 아키텍처·SecOC·HSM·보안 부팅",
+          "exam": "ex3",
+          "name": "보안 아키텍처·SecOC·HSM·보안 부팅",
+          "short": "보안 아키텍처·SecOC·HSM·보안 부팅",
+          "no": 3,
+          "q": 75
+        },
+        {
+          "key": "ex3:키 관리·인증·소프트웨어 갱신",
+          "exam": "ex3",
+          "name": "키 관리·인증·소프트웨어 갱신",
+          "short": "키 관리·인증·소프트웨어 갱신",
+          "no": 4,
+          "q": 93
+        },
+        {
+          "key": "ex3:취약점 관리·사고 대응·모니터링",
+          "exam": "ex3",
+          "name": "취약점 관리·사고 대응·모니터링",
+          "short": "취약점 관리·사고 대응·모니터링",
+          "no": 5,
+          "q": 88
+        },
+        {
+          "key": "ex4:태스크·스케줄링·우선순위",
+          "exam": "ex4",
+          "name": "태스크·스케줄링·우선순위",
+          "short": "태스크·스케줄링·우선순위",
+          "no": 1,
+          "q": 82
+        },
+        {
+          "key": "ex4:동기화·세마포어·우선순위 상속",
+          "exam": "ex4",
+          "name": "동기화·세마포어·우선순위 상속",
+          "short": "동기화·세마포어·우선순위 상속",
+          "no": 2,
+          "q": 85
+        },
+        {
+          "key": "ex4:타이밍 분석·WCET·RMA",
+          "exam": "ex4",
+          "name": "타이밍 분석·WCET·RMA",
+          "short": "타이밍 분석·WCET·RMA",
+          "no": 3,
+          "q": 117
+        },
+        {
+          "key": "ex4:커널·메모리·스택 관리",
+          "exam": "ex4",
+          "name": "커널·메모리·스택 관리",
+          "short": "커널·메모리·스택 관리",
+          "no": 4,
+          "q": 86
+        },
+        {
+          "key": "ex4:인터럽트·드라이버·저전력",
+          "exam": "ex4",
+          "name": "인터럽트·드라이버·저전력",
+          "short": "인터럽트·드라이버·저전력",
+          "no": 5,
+          "q": 88
+        },
+        {
+          "key": "ex5:ROS 2 아키텍처·노드·실행자",
+          "exam": "ex5",
+          "name": "ROS 2 아키텍처·노드·실행자",
+          "short": "ROS 2 아키텍처·노드·실행자",
+          "no": 1,
+          "q": 70
+        },
+        {
+          "key": "ex5:DDS·QoS·통신",
+          "exam": "ex5",
+          "name": "DDS·QoS·통신",
+          "short": "DDS·QoS·통신",
+          "no": 2,
+          "q": 83
+        },
+        {
+          "key": "ex5:인터페이스·패키지·빌드",
+          "exam": "ex5",
+          "name": "인터페이스·패키지·빌드",
+          "short": "인터페이스·패키지·빌드",
+          "no": 3,
+          "q": 72
+        },
+        {
+          "key": "ex5:내비게이션·인지·제어",
+          "exam": "ex5",
+          "name": "내비게이션·인지·제어",
+          "short": "내비게이션·인지·제어",
+          "no": 4,
+          "q": 70
+        },
+        {
+          "key": "ex5:실시간·배포·SROS2 보안",
+          "exam": "ex5",
+          "name": "실시간·배포·SROS2 보안",
+          "short": "실시간·배포·SROS2 보안",
+          "no": 5,
+          "q": 99
+        }
+      ],
+      "subjectCount": 27,
+      "questionCount": 2364,
+      "choiceCount": 4,
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 591,
+        "2": 591,
+        "3": 591,
+        "4": 591
+      },
+      "file": "packs/tech-embedded-autosar-ros-2026_pack.json.gz",
+      "bytes": 167133,
+      "sha256": "64dc755095460efd1c19bd9865964a2894b6317a240238dc97c4ba24e7897861",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:42:10+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-embedded-autosar-ros-2026_pack.json",
+        "sha256": "64dc755095460efd1c19bd9865964a2894b6317a240238dc97c4ba24e7897861",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2615994,
+      "sha256Gz": "9eff505de14facaf70d378591d101bd86e0542080b5503d0c0ed5c95743e3e90"
+    },
+    {
+      "appSlug": "nse4pass",
+      "appId": "nse4pass",
+      "packageId": "kr.workinvision.nse4pass",
+      "title": "포티넷 네트워크 보안 전문가 4급 마스터 — Fortinet NSE 4 FortiOS Administrator",
+      "subtitle": "Deployment and System Configuration · Firewall Policies and Authentication · Content Inspection · Routing · VPNs — 5개 공식 출제영역 · 4지선다",
+      "tagline": "FortiOS 8.0 Administrator 시험의 5개 공식 출제영역을 담은 3,300문항 — 7.6 시험은 2027-02-28까지 운영",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "nse4",
+          "name": "Fortinet NSE 4 — FortiOS Administrator",
+          "short": "NSE 4",
+          "org": "Fortinet Training Institute (Pearson VUE 주관)",
+          "subjectCount": 5,
+          "minutes": 100,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "Fortinet NSE 4 — FortiOS Administrator"
+      ],
+      "subjects": [
+        {
+          "key": "nse4:Deployment and System Configuration",
+          "exam": "nse4",
+          "name": "Deployment and System Configuration",
+          "short": "Deployment",
+          "no": 1,
+          "q": 943
+        },
+        {
+          "key": "nse4:Firewall Policies and Authentication",
+          "exam": "nse4",
+          "name": "Firewall Policies and Authentication",
+          "short": "Policies & Auth",
+          "no": 2,
+          "q": 707
+        },
+        {
+          "key": "nse4:Content Inspection",
+          "exam": "nse4",
+          "name": "Content Inspection",
+          "short": "Inspection",
+          "no": 3,
+          "q": 864
+        },
+        {
+          "key": "nse4:Routing",
+          "exam": "nse4",
+          "name": "Routing",
+          "short": "Routing",
+          "no": 4,
+          "q": 393
+        },
+        {
+          "key": "nse4:VPNs",
+          "exam": "nse4",
+          "name": "VPNs",
+          "short": "VPNs",
+          "no": 5,
+          "q": 393
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/nse4pass_pack.json.gz",
+      "bytes": 883629,
+      "sha256": "377008f16248add6262322a0abbf29718fea86dac2c2c07706b97e974e858c78",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:31+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "nse4pass_pack.json",
+        "sha256": "377008f16248add6262322a0abbf29718fea86dac2c2c07706b97e974e858c78",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5609735,
+      "sha256Gz": "1f0a1bbcb80dce7101745ed9c343c795be5007c721a1bc203565307262af482c"
     }
   ],
-  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "updatedAt": "2026-12-12T12:05:46+09:00",
   "categoryNo": 8,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 61,
-  "bundleVersion": "2.3.0",
+  "roundCount": 114,
+  "bundleVersion": "2.7.0",
   "cdnProfile": "gzip"
 }

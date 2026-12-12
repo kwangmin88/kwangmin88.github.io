@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 36,
-  "questionCount": 78337,
-  "subjectCount": 282,
+  "packCount": 39,
+  "questionCount": 87329,
+  "subjectCount": 338,
   "packs": [
     {
       "appSlug": "skmvsr",
@@ -732,6 +732,168 @@
       "sha256Gz": "8c69c2ffe1c8078b2185d6742b414ad4968a1b847bbc4ad892d0f321fc4a610f"
     },
     {
+      "appSlug": "easaatplpass",
+      "appId": "easaatplpass",
+      "packageId": "kr.workinvision.easaatplpass",
+      "title": "EASA ATPL 마스터 — 유럽 항공운송조종사 이론시험",
+      "subtitle": "Air Law · Aircraft General Knowledge · Mass and Balance · Performance · Flight Planning · Human Performance · Meteorology · General and Radio Navigation · Operational Procedures · Principles of Flight · Communications · 4지선다 3,300문항",
+      "tagline": "13페이퍼 671문항·20시간 45분 구성 그대로 — 3,300문항, 과목별 실제 문항 수·시간 모의고사, 과목별 75% 합격선",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "easa-atpl",
+          "name": "EASA ATPL(A) Theoretical Knowledge — 유럽 항공운송조종사 자격 이론시험",
+          "short": "EASA ATPL",
+          "org": "EASA(유럽항공안전청) 및 회원국 항공당국",
+          "subjectCount": 13,
+          "minutes": 1245,
+          "pass": 75
+        }
+      ],
+      "examNames": [
+        "EASA ATPL(A) Theoretical Knowledge — 유럽 항공운송조종사 자격 이론시험"
+      ],
+      "subjects": [
+        {
+          "key": "easa-atpl:Air Law",
+          "exam": "easa-atpl",
+          "name": "Air Law",
+          "short": "항공법규",
+          "no": 1,
+          "q": 220
+        },
+        {
+          "key": "easa-atpl:Aircraft General Knowledge — Airframe, Systems, Powerplant and Emergency Equipment",
+          "exam": "easa-atpl",
+          "name": "Aircraft General Knowledge — Airframe, Systems, Powerplant and Emergency Equipment",
+          "short": "기체·계통",
+          "no": 2,
+          "q": 340
+        },
+        {
+          "key": "easa-atpl:Aircraft General Knowledge — Instrumentation",
+          "exam": "easa-atpl",
+          "name": "Aircraft General Knowledge — Instrumentation",
+          "short": "계기",
+          "no": 3,
+          "q": 260
+        },
+        {
+          "key": "easa-atpl:Mass and Balance",
+          "exam": "easa-atpl",
+          "name": "Mass and Balance",
+          "short": "중량·평형",
+          "no": 4,
+          "q": 220
+        },
+        {
+          "key": "easa-atpl:Performance (Aeroplanes)",
+          "exam": "easa-atpl",
+          "name": "Performance (Aeroplanes)",
+          "short": "성능",
+          "no": 5,
+          "q": 240
+        },
+        {
+          "key": "easa-atpl:Flight Planning and Monitoring",
+          "exam": "easa-atpl",
+          "name": "Flight Planning and Monitoring",
+          "short": "비행계획",
+          "no": 6,
+          "q": 230
+        },
+        {
+          "key": "easa-atpl:Human Performance and Limitations",
+          "exam": "easa-atpl",
+          "name": "Human Performance and Limitations",
+          "short": "인적요소",
+          "no": 7,
+          "q": 240
+        },
+        {
+          "key": "easa-atpl:Meteorology",
+          "exam": "easa-atpl",
+          "name": "Meteorology",
+          "short": "기상",
+          "no": 8,
+          "q": 320
+        },
+        {
+          "key": "easa-atpl:General Navigation",
+          "exam": "easa-atpl",
+          "name": "General Navigation",
+          "short": "일반항법",
+          "no": 9,
+          "q": 250
+        },
+        {
+          "key": "easa-atpl:Radio Navigation",
+          "exam": "easa-atpl",
+          "name": "Radio Navigation",
+          "short": "전파항법",
+          "no": 10,
+          "q": 280
+        },
+        {
+          "key": "easa-atpl:Operational Procedures",
+          "exam": "easa-atpl",
+          "name": "Operational Procedures",
+          "short": "운항절차",
+          "no": 11,
+          "q": 230
+        },
+        {
+          "key": "easa-atpl:Principles of Flight",
+          "exam": "easa-atpl",
+          "name": "Principles of Flight",
+          "short": "비행원리",
+          "no": 12,
+          "q": 240
+        },
+        {
+          "key": "easa-atpl:Communications",
+          "exam": "easa-atpl",
+          "name": "Communications",
+          "short": "통신",
+          "no": 13,
+          "q": 230
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/easaatplpass_pack.json.gz",
+      "bytes": 473259,
+      "sha256": "83a7e51de9587e4e64741daf4ac5d0dc5011d79a0b6dbca56d3f7d75f8afe432",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:41:55+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "easaatplpass_pack.json",
+        "sha256": "83a7e51de9587e4e64741daf4ac5d0dc5011d79a0b6dbca56d3f7d75f8afe432",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4554628,
+      "sha256Gz": "0122f7fda62a10ee0775ff8a383a521528a93deeb5986e91f0a8af9f9c816ff9"
+    },
+    {
       "appSlug": "noforerkort",
       "appId": "noforerkort",
       "packageId": "com.workinvision.noforerkort",
@@ -1302,24 +1464,24 @@
         "4": 825
       },
       "file": "packs/prince2pass_pack.json.gz",
-      "bytes": 353407,
-      "sha256": "24e7161c695b4fb18c943528d2d5e9e2032918932a2a8b4512a051c9e6a28ef2",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T18:45:20+09:00",
+      "bytes": 354134,
+      "sha256": "230562aaa8fec20bcfcb49a23175f8bd6c67250fdf7621fa5eefb0c476c54590",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T06:08:08+09:00",
       "source": {
-        "folder": "local:downloads/incoming_v22",
+        "folder": "local:../../downloads/incoming24_stage",
         "fileId": null,
         "modifiedTime": null,
         "fileName": "prince2pass_pack.json",
-        "sha256": "24e7161c695b4fb18c943528d2d5e9e2032918932a2a8b4512a051c9e6a28ef2",
+        "sha256": "230562aaa8fec20bcfcb49a23175f8bd6c67250fdf7621fa5eefb0c476c54590",
         "normalized": false,
         "normalizationVersion": "1.1.0",
         "normalizationFixes": [],
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 3945066,
-      "sha256Gz": "df6d76955afcdfdeaf2d458d93fc981ced7015856be5e09e10a5f34d7e6c12ee"
+      "bytesRaw": 3946926,
+      "sha256Gz": "1092cf1e6c057ef9cb1e7116e06eb2938d1b744063405714b99f23e4d31abd98"
     },
     {
       "appSlug": "it-patente-b-2026",
@@ -4192,6 +4354,136 @@
       "sha256Gz": "8f465d874d6036094b897c5fe7caff5a63ef86b817875428b4aef4be1bbda316"
     },
     {
+      "appSlug": "nmtpass",
+      "appId": "nmtpass",
+      "packageId": "kr.workinvision.nmtpass",
+      "title": "우크라이나 국가 멀티과목 시험 마스터 — Національний мультипредметний тест",
+      "subtitle": "Українська мова · Математика · Історія України + вибірковий предмет — 2026년 공표 9과목 · 4지선다 3,300문항",
+      "tagline": "2026년 등록 359,981명 — 본시험 응시 324,288명 · 4블록 114문항·240분 구조 그대로 9과목 3,300문항",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "nmt",
+          "name": "Національний мультипредметний тест (НМТ)",
+          "short": "НМТ",
+          "org": "Український центр оцінювання якості освіти (УЦОЯО)",
+          "subjectCount": 9,
+          "minutes": 240,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "Національний мультипредметний тест (НМТ)"
+      ],
+      "subjects": [
+        {
+          "key": "nmt:Українська мова",
+          "exam": "nmt",
+          "name": "Українська мова",
+          "short": "Укр. мова",
+          "no": 1,
+          "q": 600
+        },
+        {
+          "key": "nmt:Математика",
+          "exam": "nmt",
+          "name": "Математика",
+          "short": "Матем.",
+          "no": 2,
+          "q": 600
+        },
+        {
+          "key": "nmt:Історія України",
+          "exam": "nmt",
+          "name": "Історія України",
+          "short": "Історія",
+          "no": 3,
+          "q": 540
+        },
+        {
+          "key": "nmt:Англійська мова",
+          "exam": "nmt",
+          "name": "Англійська мова",
+          "short": "Англ.",
+          "no": 4,
+          "q": 420
+        },
+        {
+          "key": "nmt:Географія",
+          "exam": "nmt",
+          "name": "Географія",
+          "short": "Геогр.",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "nmt:Біологія",
+          "exam": "nmt",
+          "name": "Біологія",
+          "short": "Біол.",
+          "no": 6,
+          "q": 300
+        },
+        {
+          "key": "nmt:Українська література",
+          "exam": "nmt",
+          "name": "Українська література",
+          "short": "Укр. літ.",
+          "no": 7,
+          "q": 240
+        },
+        {
+          "key": "nmt:Фізика",
+          "exam": "nmt",
+          "name": "Фізика",
+          "short": "Фізика",
+          "no": 8,
+          "q": 150
+        },
+        {
+          "key": "nmt:Хімія",
+          "exam": "nmt",
+          "name": "Хімія",
+          "short": "Хімія",
+          "no": 9,
+          "q": 90
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 6,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/nmtpass_pack.json.gz",
+      "bytes": 474706,
+      "sha256": "c427d4c12cf62271c6d6b7b1ab93db769df484738c12bdf696010176c381dcf2",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:29+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "nmtpass_pack.json",
+        "sha256": "c427d4c12cf62271c6d6b7b1ab93db769df484738c12bdf696010176c381dcf2",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4183263,
+      "sha256Gz": "6bced666f5ac7a491c7e56a42c955720b921b85b785c7054b894790c580b1955"
+    },
+    {
       "appSlug": "euro-drone-adr-gdpr-2026",
       "appId": "euro-drone-adr-gdpr-2026",
       "packageId": "com.workinvision.eurodroneadrgdpr2026",
@@ -4309,6 +4601,399 @@
       "encoding": "gzip",
       "bytesRaw": 1209590,
       "sha256Gz": "6d32906ee0068591a5fb98577501513bc574d9185d6a8e976d5569adc045e8d5"
+    },
+    {
+      "appSlug": "euro-dora-nis2-cyber-2026",
+      "appId": "euro-dora-nis2-cyber-2026",
+      "packageId": "kr.workinvision.euro-dora-nis2-cyber-2026",
+      "title": "유럽 디지털·금융·사이버보안 규제 마스터 (DORA·NIS2·CRA·eIDAS 2.0·ISO/IEC 27001)",
+      "subtitle": "EU DORA · NIS2 지침 · Cyber Resilience Act · eIDAS 2.0 · ISO/IEC 27001:2022/27701 6개 영역 2,392문항",
+      "tagline": "DORA 4시간·24시간·72시간·1개월 보고 기한과 10만 유로 물질성 임계값, NIS2 24·72시간·1개월 보고와 10M/2%·7M/1.4% 과징금, CRA 24·72시간 보고와 15M/2.5% 제재, EUDI 지갑·QEAA, ISO 27001 93통제·27701 PIMS까지 4지선다 2,392제",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex-dora",
+          "name": "EU DORA 실무 (ICT 리스크·사고보고·제3자·TLPT)",
+          "short": "EU DORA",
+          "org": "EBA·ESMA·EIOPA (European Supervisory Authorities)",
+          "subjectCount": 6,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex-nis2",
+          "name": "NIS2 지침 실무 (필수·중요 기관 거버넌스·사고보고)",
+          "short": "NIS2 지침",
+          "org": "European Commission · ENISA · 국가 CSIRT",
+          "subjectCount": 6,
+          "minutes": 80,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex-cra",
+          "name": "EU Cyber Resilience Act 실무 (제품 보안·적합성·보고)",
+          "short": "EU CRA",
+          "org": "European Commission · 시장감시당국 · ENISA",
+          "subjectCount": 6,
+          "minutes": 80,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex-eidas",
+          "name": "eIDAS 2.0·EU 신뢰서비스 실무 (EUDI 지갑·QES·속성증명)",
+          "short": "eIDAS 2.0",
+          "org": "European Commission · 국가 신뢰서비스 감독당국",
+          "subjectCount": 5,
+          "minutes": 70,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex-iso",
+          "name": "ISO/IEC 27001:2022·27701 실무 (ISMS·Annex A·PIMS)",
+          "short": "ISO 27001",
+          "org": "ISO/IEC JTC 1/SC 27",
+          "subjectCount": 5,
+          "minutes": 70,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex-calc",
+          "name": "유럽 규제 수치·계산 (기한·과징금·가용성·리스크)",
+          "short": "규제 계산",
+          "org": "DORA·NIS2·CRA·ISO 실무 계산",
+          "subjectCount": 6,
+          "minutes": 60,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "EU DORA 실무 (ICT 리스크·사고보고·제3자·TLPT)",
+        "NIS2 지침 실무 (필수·중요 기관 거버넌스·사고보고)",
+        "EU Cyber Resilience Act 실무 (제품 보안·적합성·보고)",
+        "eIDAS 2.0·EU 신뢰서비스 실무 (EUDI 지갑·QES·속성증명)",
+        "ISO/IEC 27001:2022·27701 실무 (ISMS·Annex A·PIMS)",
+        "유럽 규제 수치·계산 (기한·과징금·가용성·리스크)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-dora:ICT 사고 분류·보고",
+          "exam": "ex-dora",
+          "name": "ICT 사고 분류·보고",
+          "short": "ICT 사고 분류·보고",
+          "no": 1,
+          "q": 102
+        },
+        {
+          "key": "ex-dora:DORA 규제 체계·적용범위",
+          "exam": "ex-dora",
+          "name": "DORA 규제 체계·적용범위",
+          "short": "DORA 규제 체계·적용범위",
+          "no": 2,
+          "q": 96
+        },
+        {
+          "key": "ex-dora:ICT 리스크 관리체계",
+          "exam": "ex-dora",
+          "name": "ICT 리스크 관리체계",
+          "short": "ICT 리스크 관리체계",
+          "no": 3,
+          "q": 96
+        },
+        {
+          "key": "ex-dora:ICT 제3자 리스크·계약",
+          "exam": "ex-dora",
+          "name": "ICT 제3자 리스크·계약",
+          "short": "ICT 제3자 리스크·계약",
+          "no": 4,
+          "q": 96
+        },
+        {
+          "key": "ex-dora:디지털 운영 복원력 테스트·TLPT",
+          "exam": "ex-dora",
+          "name": "디지털 운영 복원력 테스트·TLPT",
+          "short": "디지털 운영 복원력 테스트·TLPT",
+          "no": 5,
+          "q": 90
+        },
+        {
+          "key": "ex-dora:CTPP 감독·정보공유",
+          "exam": "ex-dora",
+          "name": "CTPP 감독·정보공유",
+          "short": "CTPP 감독·정보공유",
+          "no": 6,
+          "q": 90
+        },
+        {
+          "key": "ex-nis2:NIS2 적용범위·기관 분류",
+          "exam": "ex-nis2",
+          "name": "NIS2 적용범위·기관 분류",
+          "short": "NIS2 적용범위·기관 분류",
+          "no": 1,
+          "q": 84
+        },
+        {
+          "key": "ex-nis2:사이버보안 리스크 관리조치",
+          "exam": "ex-nis2",
+          "name": "사이버보안 리스크 관리조치",
+          "short": "사이버보안 리스크 관리조치",
+          "no": 2,
+          "q": 84
+        },
+        {
+          "key": "ex-nis2:NIS2 사고 보고·CSIRT",
+          "exam": "ex-nis2",
+          "name": "NIS2 사고 보고·CSIRT",
+          "short": "NIS2 사고 보고·CSIRT",
+          "no": 3,
+          "q": 84
+        },
+        {
+          "key": "ex-nis2:공급망·취약점·암호화",
+          "exam": "ex-nis2",
+          "name": "공급망·취약점·암호화",
+          "short": "공급망·취약점·암호화",
+          "no": 4,
+          "q": 78
+        },
+        {
+          "key": "ex-nis2:감독·제재·국가 체계",
+          "exam": "ex-nis2",
+          "name": "감독·제재·국가 체계",
+          "short": "감독·제재·국가 체계",
+          "no": 5,
+          "q": 78
+        },
+        {
+          "key": "ex-nis2:경영진 책임·거버넌스",
+          "exam": "ex-nis2",
+          "name": "경영진 책임·거버넌스",
+          "short": "경영진 책임·거버넌스",
+          "no": 6,
+          "q": 72
+        },
+        {
+          "key": "ex-cra:CRA 적용범위·제품 분류",
+          "exam": "ex-cra",
+          "name": "CRA 적용범위·제품 분류",
+          "short": "CRA 적용범위·제품 분류",
+          "no": 1,
+          "q": 78
+        },
+        {
+          "key": "ex-cra:CRA 필수 사이버보안 요구사항",
+          "exam": "ex-cra",
+          "name": "CRA 필수 사이버보안 요구사항",
+          "short": "CRA 필수 사이버보안 요구사항",
+          "no": 2,
+          "q": 72
+        },
+        {
+          "key": "ex-cra:취약점 처리·SBOM·지원기간",
+          "exam": "ex-cra",
+          "name": "취약점 처리·SBOM·지원기간",
+          "short": "취약점 처리·SBOM·지원기간",
+          "no": 3,
+          "q": 72
+        },
+        {
+          "key": "ex-cra:CRA 사고·취약점 보고",
+          "exam": "ex-cra",
+          "name": "CRA 사고·취약점 보고",
+          "short": "CRA 사고·취약점 보고",
+          "no": 4,
+          "q": 72
+        },
+        {
+          "key": "ex-cra:적합성 평가·CE·기술문서",
+          "exam": "ex-cra",
+          "name": "적합성 평가·CE·기술문서",
+          "short": "적합성 평가·CE·기술문서",
+          "no": 5,
+          "q": 66
+        },
+        {
+          "key": "ex-cra:시장감시·제재·오픈소스",
+          "exam": "ex-cra",
+          "name": "시장감시·제재·오픈소스",
+          "short": "시장감시·제재·오픈소스",
+          "no": 6,
+          "q": 60
+        },
+        {
+          "key": "ex-eidas:eIDAS 2.0 체계·EUDI 지갑",
+          "exam": "ex-eidas",
+          "name": "eIDAS 2.0 체계·EUDI 지갑",
+          "short": "eIDAS 2.0 체계·EUDI 지갑",
+          "no": 1,
+          "q": 72
+        },
+        {
+          "key": "ex-eidas:전자서명·전자봉인",
+          "exam": "ex-eidas",
+          "name": "전자서명·전자봉인",
+          "short": "전자서명·전자봉인",
+          "no": 2,
+          "q": 66
+        },
+        {
+          "key": "ex-eidas:신뢰서비스 유형",
+          "exam": "ex-eidas",
+          "name": "신뢰서비스 유형",
+          "short": "신뢰서비스 유형",
+          "no": 3,
+          "q": 66
+        },
+        {
+          "key": "ex-eidas:속성증명·QEAA",
+          "exam": "ex-eidas",
+          "name": "속성증명·QEAA",
+          "short": "속성증명·QEAA",
+          "no": 4,
+          "q": 66
+        },
+        {
+          "key": "ex-eidas:신뢰목록·감독·책임",
+          "exam": "ex-eidas",
+          "name": "신뢰목록·감독·책임",
+          "short": "신뢰목록·감독·책임",
+          "no": 5,
+          "q": 60
+        },
+        {
+          "key": "ex-iso:ISMS 체계·리스크",
+          "exam": "ex-iso",
+          "name": "ISMS 체계·리스크",
+          "short": "ISMS 체계·리스크",
+          "no": 1,
+          "q": 78
+        },
+        {
+          "key": "ex-iso:Annex A 조직·인적 통제",
+          "exam": "ex-iso",
+          "name": "Annex A 조직·인적 통제",
+          "short": "Annex A 조직·인적 통제",
+          "no": 2,
+          "q": 66
+        },
+        {
+          "key": "ex-iso:Annex A 물리·기술 통제",
+          "exam": "ex-iso",
+          "name": "Annex A 물리·기술 통제",
+          "short": "Annex A 물리·기술 통제",
+          "no": 3,
+          "q": 66
+        },
+        {
+          "key": "ex-iso:ISO/IEC 27701 PIMS",
+          "exam": "ex-iso",
+          "name": "ISO/IEC 27701 PIMS",
+          "short": "ISO/IEC 27701 PIMS",
+          "no": 4,
+          "q": 54
+        },
+        {
+          "key": "ex-iso:인증·심사·개선",
+          "exam": "ex-iso",
+          "name": "인증·심사·개선",
+          "short": "인증·심사·개선",
+          "no": 5,
+          "q": 48
+        },
+        {
+          "key": "ex-calc:DORA 사고 보고 기한 계산",
+          "exam": "ex-calc",
+          "name": "DORA 사고 보고 기한 계산",
+          "short": "DORA 사고 보고 기한 계산",
+          "no": 1,
+          "q": 56
+        },
+        {
+          "key": "ex-calc:DORA 물질성·과태료 계산",
+          "exam": "ex-calc",
+          "name": "DORA 물질성·과태료 계산",
+          "short": "DORA 물질성·과태료 계산",
+          "no": 2,
+          "q": 50
+        },
+        {
+          "key": "ex-calc:NIS2·CRA 과징금 계산",
+          "exam": "ex-calc",
+          "name": "NIS2·CRA 과징금 계산",
+          "short": "NIS2·CRA 과징금 계산",
+          "no": 3,
+          "q": 48
+        },
+        {
+          "key": "ex-calc:가용성·RTO·RPO 계산",
+          "exam": "ex-calc",
+          "name": "가용성·RTO·RPO 계산",
+          "short": "가용성·RTO·RPO 계산",
+          "no": 4,
+          "q": 48
+        },
+        {
+          "key": "ex-calc:리스크 정량화·통제 계산",
+          "exam": "ex-calc",
+          "name": "리스크 정량화·통제 계산",
+          "short": "리스크 정량화·통제 계산",
+          "no": 5,
+          "q": 44
+        },
+        {
+          "key": "ex-calc:기한·주기·비율 계산",
+          "exam": "ex-calc",
+          "name": "기한·주기·비율 계산",
+          "short": "기한·주기·비율 계산",
+          "no": 6,
+          "q": 34
+        }
+      ],
+      "subjectCount": 34,
+      "questionCount": 2392,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 598,
+        "2": 598,
+        "3": 598,
+        "4": 598
+      },
+      "file": "packs/euro-dora-nis2-cyber-2026_pack.json.gz",
+      "bytes": 164391,
+      "sha256": "aa9aac95a64e7fe502b88b94d6dd7a2eaf2c3f2395d7e1855bc715de7ae322fb",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T07:17:30+09:00",
+      "source": {
+        "folder": "local:downloads/incoming25_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-dora-nis2-cyber-2026-pack.json",
+        "sha256": "aa9aac95a64e7fe502b88b94d6dd7a2eaf2c3f2395d7e1855bc715de7ae322fb",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2305275,
+      "sha256Gz": "a634ca9563e4b784722393650a04d8face89903412453adf8a9dcbadc122083f"
     },
     {
       "appSlug": "euro-central-east-driving-2026",
@@ -4604,11 +5289,11 @@
       "sha256Gz": "a8ea8f2244a26e4ccc7c4f8c6fd8aad9dc5cc15a267870955d0fbaa24877b22b"
     }
   ],
-  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "updatedAt": "2026-12-12T12:05:46+09:00",
   "categoryNo": 6,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 147,
-  "bundleVersion": "2.3.0",
+  "roundCount": 156,
+  "bundleVersion": "2.7.0",
   "cdnProfile": "gzip"
 }

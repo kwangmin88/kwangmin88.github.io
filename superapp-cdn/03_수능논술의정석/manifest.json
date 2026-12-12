@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 21,
-  "questionCount": 42039,
-  "subjectCount": 114,
+  "packCount": 24,
+  "questionCount": 48648,
+  "subjectCount": 140,
   "packs": [
     {
       "appSlug": "suneung-2028-integrated-2026",
@@ -1129,6 +1129,142 @@
       "sha256Gz": "74e654ea7666f2f24842600d1ce33380d12409c684b6f4a654e5c9c4a885a864"
     },
     {
+      "appSlug": "suneung-sci2-soc2-2026",
+      "appId": "suneung-sci2-soc2-2026",
+      "packageId": "kr.workinvision.suneung-sci2-soc2-2026",
+      "title": "수능 과탐Ⅱ·사탐 심화 마스터",
+      "subtitle": "수능 과탐Ⅱ 4과목·사탐 심화 4과목 2,100제",
+      "tagline": "물리학Ⅱ·화학Ⅱ·생명과학Ⅱ·지구과학Ⅱ와 윤리와 사상·정치와 법·경제·세계사 2,100제 · 5지선다",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "sci2",
+          "name": "수능 과학탐구Ⅱ 영역",
+          "short": "과학탐구Ⅱ",
+          "org": "한국교육과정평가원 출제 기준(2015 개정 교육과정)",
+          "subjectCount": 4,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "soc2",
+          "name": "수능 사회탐구 심화 영역",
+          "short": "사회탐구 심화",
+          "org": "한국교육과정평가원 출제 기준(2015 개정 교육과정)",
+          "subjectCount": 4,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "수능 과학탐구Ⅱ 영역",
+        "수능 사회탐구 심화 영역"
+      ],
+      "subjects": [
+        {
+          "key": "sci2:물리학Ⅱ",
+          "exam": "sci2",
+          "name": "물리학Ⅱ",
+          "short": "물리Ⅱ",
+          "no": 1,
+          "q": 275
+        },
+        {
+          "key": "sci2:화학Ⅱ",
+          "exam": "sci2",
+          "name": "화학Ⅱ",
+          "short": "화학Ⅱ",
+          "no": 2,
+          "q": 275
+        },
+        {
+          "key": "sci2:생명과학Ⅱ",
+          "exam": "sci2",
+          "name": "생명과학Ⅱ",
+          "short": "생명Ⅱ",
+          "no": 3,
+          "q": 275
+        },
+        {
+          "key": "sci2:지구과학Ⅱ",
+          "exam": "sci2",
+          "name": "지구과학Ⅱ",
+          "short": "지구Ⅱ",
+          "no": 4,
+          "q": 275
+        },
+        {
+          "key": "soc2:윤리와 사상",
+          "exam": "soc2",
+          "name": "윤리와 사상",
+          "short": "윤사",
+          "no": 5,
+          "q": 250
+        },
+        {
+          "key": "soc2:정치와 법",
+          "exam": "soc2",
+          "name": "정치와 법",
+          "short": "정법",
+          "no": 6,
+          "q": 250
+        },
+        {
+          "key": "soc2:경제",
+          "exam": "soc2",
+          "name": "경제",
+          "short": "경제",
+          "no": 7,
+          "q": 250
+        },
+        {
+          "key": "soc2:세계사",
+          "exam": "soc2",
+          "name": "세계사",
+          "short": "세계사",
+          "no": 8,
+          "q": 250
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-sci2-soc2-2026_pack.json.gz",
+      "bytes": 156106,
+      "sha256": "3bb646171f8ecdf26a50f5136c61f08a0e4e1a7096bd545ae70571e7d154b060",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T06:08:13+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming24_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-sci2-soc2-2026-pack.json",
+        "sha256": "3bb646171f8ecdf26a50f5136c61f08a0e4e1a7096bd545ae70571e7d154b060",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2122601,
+      "sha256Gz": "47298b6779ee6b9007b17d939d675185129a2d18d2c111fa1287b48e7d6c053c"
+    },
+    {
       "appSlug": "suneung-science-inquiry-2026",
       "appId": "suneung-science-inquiry-2026",
       "packageId": "kr.workinvision.suneungscience2026",
@@ -1584,6 +1720,182 @@
       "encoding": "gzip",
       "bytesRaw": 19137,
       "sha256Gz": "e2a735488e58661d44ae07b5aca1d6d1307f7f4993a9de308fc9372c75b824be"
+    },
+    {
+      "appSlug": "suneung-soc-lang-2026",
+      "appId": "suneung-soc-lang-2026",
+      "packageId": "kr.workinvision.suneung-soc-lang-2026",
+      "title": "수능 사탐 실전 · 제2외국어·한문 기초 마스터",
+      "subtitle": "생활과 윤리·사회·문화·한국지리·세계지리·동아시아사 + 제2외국어·한문 8과목 2,359제",
+      "tagline": "수능 사회탐구 5과목과 제2외국어·한문 기초 8과목을 5지선다 2,359문항으로 정리한 실전 마스터 팩 · 표·통계 자료 해석 계산형 포함",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "soc",
+          "name": "대학수학능력시험 사회탐구 영역(생활과 윤리·사회·문화·한국지리·세계지리·동아시아사)",
+          "short": "수능 사탐",
+          "org": "한국교육과정평가원 출제 기준(2015·2022 개정 교육과정)",
+          "subjectCount": 5,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "lang2",
+          "name": "대학수학능력시험 제2외국어/한문 영역(기초)",
+          "short": "수능 제2외국어/한문",
+          "org": "한국교육과정평가원 출제 기준",
+          "subjectCount": 8,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "대학수학능력시험 사회탐구 영역(생활과 윤리·사회·문화·한국지리·세계지리·동아시아사)",
+        "대학수학능력시험 제2외국어/한문 영역(기초)"
+      ],
+      "subjects": [
+        {
+          "key": "soc:생활과 윤리",
+          "exam": "soc",
+          "name": "생활과 윤리",
+          "short": "생윤",
+          "no": 1,
+          "q": 400
+        },
+        {
+          "key": "soc:사회·문화",
+          "exam": "soc",
+          "name": "사회·문화",
+          "short": "사문",
+          "no": 2,
+          "q": 420
+        },
+        {
+          "key": "soc:한국지리",
+          "exam": "soc",
+          "name": "한국지리",
+          "short": "한지",
+          "no": 3,
+          "q": 420
+        },
+        {
+          "key": "soc:세계지리",
+          "exam": "soc",
+          "name": "세계지리",
+          "short": "세지",
+          "no": 4,
+          "q": 384
+        },
+        {
+          "key": "soc:동아시아사",
+          "exam": "soc",
+          "name": "동아시아사",
+          "short": "동아사",
+          "no": 5,
+          "q": 380
+        },
+        {
+          "key": "lang2:일본어Ⅰ",
+          "exam": "lang2",
+          "name": "일본어Ⅰ",
+          "short": "일본어",
+          "no": 6,
+          "q": 92
+        },
+        {
+          "key": "lang2:중국어Ⅰ",
+          "exam": "lang2",
+          "name": "중국어Ⅰ",
+          "short": "중국어",
+          "no": 7,
+          "q": 80
+        },
+        {
+          "key": "lang2:한문Ⅰ",
+          "exam": "lang2",
+          "name": "한문Ⅰ",
+          "short": "한문",
+          "no": 8,
+          "q": 80
+        },
+        {
+          "key": "lang2:프랑스어Ⅰ",
+          "exam": "lang2",
+          "name": "프랑스어Ⅰ",
+          "short": "프랑스어",
+          "no": 9,
+          "q": 31
+        },
+        {
+          "key": "lang2:스페인어Ⅰ",
+          "exam": "lang2",
+          "name": "스페인어Ⅰ",
+          "short": "스페인어",
+          "no": 10,
+          "q": 32
+        },
+        {
+          "key": "lang2:독일어Ⅰ",
+          "exam": "lang2",
+          "name": "독일어Ⅰ",
+          "short": "독일어",
+          "no": 11,
+          "q": 20
+        },
+        {
+          "key": "lang2:러시아어Ⅰ",
+          "exam": "lang2",
+          "name": "러시아어Ⅰ",
+          "short": "러시아어",
+          "no": 12,
+          "q": 10
+        },
+        {
+          "key": "lang2:베트남어Ⅰ",
+          "exam": "lang2",
+          "name": "베트남어Ⅰ",
+          "short": "베트남어",
+          "no": 13,
+          "q": 10
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 2359,
+      "choiceCount": 5,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 471,
+        "2": 472,
+        "3": 472,
+        "4": 472,
+        "5": 472
+      },
+      "file": "packs/suneung-soc-lang-2026_pack.json.gz",
+      "bytes": 244685,
+      "sha256": "ed7c40f41d9663ac0ae1a9c76d87a66b1e9183bb822602a4fa21e41fd3fb0a5e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T07:18:10+09:00",
+      "source": {
+        "folder": "local:downloads/incoming25_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-soc-lang-2026-pack.json",
+        "sha256": "ed7c40f41d9663ac0ae1a9c76d87a66b1e9183bb822602a4fa21e41fd3fb0a5e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2589570,
+      "sha256Gz": "4bbf3d9bfc7199087ec99020d0c6027c5a3870f8965b15666ac3e175c2d0d48c"
     },
     {
       "appSlug": "suneung-soc2-essay-2026",
@@ -2244,6 +2556,106 @@
       "sha256Gz": "36f4d55856a05cf64d6254c6a5045a86e9ae4d40a3aef954b65c12ae8007c2ac"
     },
     {
+      "appSlug": "suneung-nonsul-deep-2026",
+      "appId": "suneung-nonsul-deep-2026",
+      "packageId": "kr.workinvision.suneung-nonsul-deep-2026",
+      "title": "수리논술·의약학 구술·통계 논술 심화 마스터",
+      "subtitle": "수리논술(미적분·확률과통계·기하) · 의약학/자연계 심층 구술 · 인문사회 통계 제시문 논술 5개 과목 2,150제",
+      "tagline": "미적분·확률통계·기하 계산·증명 + 의약학 심층구술 + 인문사회 통계 제시문 논술 2,150제 · 5지선다 · 전 문항 상세 해설",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "ns1",
+          "name": "2027학년도 대입 논술·구술 실전(수리논술·의약학 심층구술·통계 제시문 논술)",
+          "short": "논술·구술 실전",
+          "org": "대학별 논술·구술 전형 출제 경향 기준(자체 제작)",
+          "subjectCount": 5,
+          "minutes": 120,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "2027학년도 대입 논술·구술 실전(수리논술·의약학 심층구술·통계 제시문 논술)"
+      ],
+      "subjects": [
+        {
+          "key": "ns1:수리논술 미적분·수열",
+          "exam": "ns1",
+          "name": "수리논술 미적분·수열",
+          "short": "미적분·수열",
+          "no": 1,
+          "q": 560
+        },
+        {
+          "key": "ns1:수리논술 확률과 통계",
+          "exam": "ns1",
+          "name": "수리논술 확률과 통계",
+          "short": "확률과 통계",
+          "no": 2,
+          "q": 440
+        },
+        {
+          "key": "ns1:수리논술 기하·벡터",
+          "exam": "ns1",
+          "name": "수리논술 기하·벡터",
+          "short": "기하·벡터",
+          "no": 3,
+          "q": 400
+        },
+        {
+          "key": "ns1:의약학·자연계 심층 구술",
+          "exam": "ns1",
+          "name": "의약학·자연계 심층 구술",
+          "short": "의약학 심층구술",
+          "no": 4,
+          "q": 400
+        },
+        {
+          "key": "ns1:인문·사회 통계 제시문 논술",
+          "exam": "ns1",
+          "name": "인문·사회 통계 제시문 논술",
+          "short": "통계 제시문 논술",
+          "no": 5,
+          "q": 350
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2150,
+      "choiceCount": 5,
+      "years": [
+        2027
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 430,
+        "2": 430,
+        "3": 430,
+        "4": 430,
+        "5": 430
+      },
+      "file": "packs/suneung-nonsul-deep-2026_pack.json.gz",
+      "bytes": 145092,
+      "sha256": "0aaf1de853ae4ceeb141d7bd78deaf913b1050ca59956313389cdd1256824a9e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:42:09+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-nonsul-deep-2026-pack.json",
+        "sha256": "0aaf1de853ae4ceeb141d7bd78deaf913b1050ca59956313389cdd1256824a9e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1518600,
+      "sha256Gz": "ab3c05c233a7ba80e980137da224ecb65d310e84892a3824811f19717073d9b5"
+    },
+    {
       "appSlug": "suneung-med-mmi-interview-2026",
       "appId": "suneung-med-mmi-interview-2026",
       "packageId": "com.workinvision.suneungmedmmiinterview2026",
@@ -2335,11 +2747,11 @@
       "sha256Gz": "0f0066970333cad702527f2eae7660299719fc8894302938f28da642c0dec2d2"
     }
   ],
-  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "updatedAt": "2026-12-12T12:05:46+09:00",
   "categoryNo": 3,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 60,
-  "bundleVersion": "2.3.0",
+  "roundCount": 62,
+  "bundleVersion": "2.7.0",
   "cdnProfile": "gzip"
 }

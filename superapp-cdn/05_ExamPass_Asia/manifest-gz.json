@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 29,
-  "questionCount": 110192,
-  "subjectCount": 285,
+  "packCount": 33,
+  "questionCount": 123392,
+  "subjectCount": 328,
   "packs": [
     {
       "appSlug": "ctetpass",
@@ -495,6 +495,128 @@
       "encoding": "gzip",
       "bytesRaw": 3307088,
       "sha256Gz": "f10f418137a421e60efabc5c65e86631ce298bfa24c2f1cde55c8476f96d97b4"
+    },
+    {
+      "appSlug": "nepalseepass",
+      "appId": "nepalseepass",
+      "packageId": "kr.workinvision.nepalseepass",
+      "title": "Nepal SEE 마스터 — 중등교육 수료시험",
+      "subtitle": "Compulsory Nepali · Compulsory English · Compulsory Mathematics · Science and Technology · Social Studies · Optional Mathematics · Computer Science · Office Management and Accountancy · 4지선다 3,300문항",
+      "tagline": "2081(2025) SEE 응시 514,017명·시험장 2,079곳 — 8과목 3,300문항, 전 과목 단독 모의고사와 5과목 종합 50문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "nepal-see",
+          "name": "Secondary Education Examination (SEE) — 네팔 중등교육 수료시험",
+          "short": "Nepal SEE",
+          "org": "National Examinations Board (NEB), Sanothimi, Bhaktapur",
+          "subjectCount": 8,
+          "minutes": 20,
+          "pass": 35
+        }
+      ],
+      "examNames": [
+        "Secondary Education Examination (SEE) — 네팔 중등교육 수료시험"
+      ],
+      "subjects": [
+        {
+          "key": "nepal-see:Compulsory Nepali",
+          "exam": "nepal-see",
+          "name": "Compulsory Nepali",
+          "short": "필수 네팔어",
+          "no": 1,
+          "q": 380
+        },
+        {
+          "key": "nepal-see:Compulsory English",
+          "exam": "nepal-see",
+          "name": "Compulsory English",
+          "short": "필수 영어",
+          "no": 2,
+          "q": 450
+        },
+        {
+          "key": "nepal-see:Compulsory Mathematics",
+          "exam": "nepal-see",
+          "name": "Compulsory Mathematics",
+          "short": "필수 수학",
+          "no": 3,
+          "q": 500
+        },
+        {
+          "key": "nepal-see:Science and Technology",
+          "exam": "nepal-see",
+          "name": "Science and Technology",
+          "short": "과학과 기술",
+          "no": 4,
+          "q": 500
+        },
+        {
+          "key": "nepal-see:Social Studies",
+          "exam": "nepal-see",
+          "name": "Social Studies",
+          "short": "사회",
+          "no": 5,
+          "q": 450
+        },
+        {
+          "key": "nepal-see:Optional Mathematics",
+          "exam": "nepal-see",
+          "name": "Optional Mathematics",
+          "short": "선택 수학",
+          "no": 6,
+          "q": 380
+        },
+        {
+          "key": "nepal-see:Computer Science",
+          "exam": "nepal-see",
+          "name": "Computer Science",
+          "short": "컴퓨터과학",
+          "no": 7,
+          "q": 320
+        },
+        {
+          "key": "nepal-see:Office Management and Accountancy",
+          "exam": "nepal-see",
+          "name": "Office Management and Accountancy",
+          "short": "사무·회계",
+          "no": 8,
+          "q": 320
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/nepalseepass_pack.json.gz",
+      "bytes": 383606,
+      "sha256": "952c0540bffd04d8cc60056e2b033e8e4e279ac1d3fe957426539a16bf00dffe",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T07:17:56+09:00",
+      "source": {
+        "folder": "local:downloads/incoming25_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "nepalseepass_pack.json",
+        "sha256": "952c0540bffd04d8cc60056e2b033e8e4e279ac1d3fe957426539a16bf00dffe",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3298434,
+      "sha256Gz": "59c3af9b1da8b464bf21cd46c5e3f827a469c2bee279a2746632e3fd1720ddd9"
     },
     {
       "appSlug": "jpkikenbutsu4",
@@ -2522,6 +2644,129 @@
       "sha256Gz": "15b6243a78f3599993c53cac3ebaf8efe082b8bef19ae87ce2dd18f169a4cc52"
     },
     {
+      "appSlug": "quduratpass",
+      "appId": "quduratpass",
+      "packageId": "kr.workinvision.quduratpass",
+      "title": "사우디 대학입학 적성시험 마스터 — اختبار القدرات العامة",
+      "subtitle": "التناظر اللفظي · إكمال الجمل · الخطأ السياقي · استيعاب المقروء · الحساب · الهندسة · الجبر · تفسير البيانات — 공식 8개 영역 · 4지선다 3,300문항",
+      "tagline": "2025년 대학입학 시험 251만 건 규모, 사우디 전국 대학이 요구하는 적성시험 — 공식 8영역 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "qudurat",
+          "name": "اختبار القدرات العامة (General Aptitude Test)",
+          "short": "القدرات العامة",
+          "org": "هيئة تقويم التعليم والتدريب — المركز الوطني للقياس (قياس)",
+          "subjectCount": 8,
+          "minutes": 125,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "اختبار القدرات العامة (General Aptitude Test)"
+      ],
+      "subjects": [
+        {
+          "key": "qudurat:التناظر اللفظي",
+          "exam": "qudurat",
+          "name": "التناظر اللفظي",
+          "short": "تناظر",
+          "no": 1,
+          "q": 561
+        },
+        {
+          "key": "qudurat:إكمال الجمل",
+          "exam": "qudurat",
+          "name": "إكمال الجمل",
+          "short": "إكمال",
+          "no": 2,
+          "q": 231
+        },
+        {
+          "key": "qudurat:الخطأ السياقي",
+          "exam": "qudurat",
+          "name": "الخطأ السياقي",
+          "short": "خطأ سياقي",
+          "no": 3,
+          "q": 330
+        },
+        {
+          "key": "qudurat:استيعاب المقروء",
+          "exam": "qudurat",
+          "name": "استيعاب المقروء",
+          "short": "استيعاب",
+          "no": 4,
+          "q": 693
+        },
+        {
+          "key": "qudurat:الحساب",
+          "exam": "qudurat",
+          "name": "الحساب",
+          "short": "حساب",
+          "no": 5,
+          "q": 759
+        },
+        {
+          "key": "qudurat:الهندسة",
+          "exam": "qudurat",
+          "name": "الهندسة",
+          "short": "هندسة",
+          "no": 6,
+          "q": 330
+        },
+        {
+          "key": "qudurat:الجبر",
+          "exam": "qudurat",
+          "name": "الجبر",
+          "short": "جبر",
+          "no": 7,
+          "q": 132
+        },
+        {
+          "key": "qudurat:تفسير البيانات",
+          "exam": "qudurat",
+          "name": "تفسير البيانات",
+          "short": "بيانات",
+          "no": 8,
+          "q": 264
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/quduratpass_pack.json.gz",
+      "bytes": 402903,
+      "sha256": "6cbc17f3422334dae10b666036413ad67b246564af498cf2c70dd5358e393e25",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:36+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "quduratpass_pack.json",
+        "sha256": "6cbc17f3422334dae10b666036413ad67b246564af498cf2c70dd5358e393e25",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4154975,
+      "sha256Gz": "52f86046ef6c27d2218d8c1dc4a11bf0e07aba69b2d86da407da98ef7e60643f"
+    },
+    {
       "appSlug": "ch-autotheorie-2026",
       "appId": "ch-autotheorie-2026",
       "packageId": "kr.workinvision.ch-autotheorie-2026",
@@ -2846,6 +3091,177 @@
       "encoding": "gzip",
       "bytesRaw": 1998799,
       "sha256Gz": "59a5a6c21eda0dda2aacb2a8227bc83143671443ed485d91c3364f39af9650e9"
+    },
+    {
+      "appSlug": "gatepass",
+      "appId": "gatepass",
+      "packageId": "kr.workinvision.gatepass",
+      "title": "인도 GATE 마스터 — Graduate Aptitude Test in Engineering",
+      "subtitle": "General Aptitude · Computer Science and Information Technology · Electronics and Communication Engineering · Civil Engineering · 13개 논문 + 공통 4지선다",
+      "tagline": "2026년 논문 단위 등록 1,011,719건 · 응시 797,434건 · 합격 156,318명 — 인도 공학 대학원·공기업 관문 14과목 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "gate",
+          "name": "Graduate Aptitude Test in Engineering (GATE)",
+          "short": "GATE",
+          "org": "IISc 및 23개 IIT — 인도 교육부 국가조정위원회(NCB-GATE). 2026년 주관 IIT Guwahati",
+          "subjectCount": 14,
+          "minutes": 180,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "Graduate Aptitude Test in Engineering (GATE)"
+      ],
+      "subjects": [
+        {
+          "key": "gate:General Aptitude",
+          "exam": "gate",
+          "name": "General Aptitude",
+          "short": "General Aptitude",
+          "no": 1,
+          "q": 330
+        },
+        {
+          "key": "gate:Computer Science and Information Technology",
+          "exam": "gate",
+          "name": "Computer Science and Information Technology",
+          "short": "Computer Science",
+          "no": 2,
+          "q": 450
+        },
+        {
+          "key": "gate:Electronics and Communication Engineering",
+          "exam": "gate",
+          "name": "Electronics and Communication Engineering",
+          "short": "Electronics",
+          "no": 3,
+          "q": 300
+        },
+        {
+          "key": "gate:Civil Engineering",
+          "exam": "gate",
+          "name": "Civil Engineering",
+          "short": "Civil",
+          "no": 4,
+          "q": 270
+        },
+        {
+          "key": "gate:Data Science and Artificial Intelligence",
+          "exam": "gate",
+          "name": "Data Science and Artificial Intelligence",
+          "short": "Data Science",
+          "no": 5,
+          "q": 270
+        },
+        {
+          "key": "gate:Electrical Engineering",
+          "exam": "gate",
+          "name": "Electrical Engineering",
+          "short": "Electrical",
+          "no": 6,
+          "q": 240
+        },
+        {
+          "key": "gate:Mechanical Engineering",
+          "exam": "gate",
+          "name": "Mechanical Engineering",
+          "short": "Mechanical",
+          "no": 7,
+          "q": 240
+        },
+        {
+          "key": "gate:Life Sciences",
+          "exam": "gate",
+          "name": "Life Sciences",
+          "short": "Life Sciences",
+          "no": 8,
+          "q": 210
+        },
+        {
+          "key": "gate:Chemistry",
+          "exam": "gate",
+          "name": "Chemistry",
+          "short": "Chemistry",
+          "no": 9,
+          "q": 180
+        },
+        {
+          "key": "gate:Biotechnology",
+          "exam": "gate",
+          "name": "Biotechnology",
+          "short": "Biotechnology",
+          "no": 10,
+          "q": 180
+        },
+        {
+          "key": "gate:Physics",
+          "exam": "gate",
+          "name": "Physics",
+          "short": "Physics",
+          "no": 11,
+          "q": 180
+        },
+        {
+          "key": "gate:Chemical Engineering",
+          "exam": "gate",
+          "name": "Chemical Engineering",
+          "short": "Chemical",
+          "no": 12,
+          "q": 150
+        },
+        {
+          "key": "gate:Mathematics",
+          "exam": "gate",
+          "name": "Mathematics",
+          "short": "Mathematics",
+          "no": 13,
+          "q": 150
+        },
+        {
+          "key": "gate:Instrumentation Engineering",
+          "exam": "gate",
+          "name": "Instrumentation Engineering",
+          "short": "Instrumentation",
+          "no": 14,
+          "q": 150
+        }
+      ],
+      "subjectCount": 14,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/gatepass_pack.json.gz",
+      "bytes": 428876,
+      "sha256": "97a7e96c1c1bbd25fabf62f22b0e41e94e1cb03e9afcc0a45e5760fc5cc3de69",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:46:56+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gatepass_pack.json",
+        "sha256": "97a7e96c1c1bbd25fabf62f22b0e41e94e1cb03e9afcc0a45e5760fc5cc3de69",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4395997,
+      "sha256Gz": "661d11aad321c0824ce24a1c12a7704020795fd0852e7f1f3ca36cd65307b14b"
     },
     {
       "appSlug": "kenchikushi1pass",
@@ -3329,6 +3745,169 @@
       "encoding": "gzip",
       "bytesRaw": 3205175,
       "sha256Gz": "2ee8122190f9ca4cfee3cdeae3460dd49ee203ec630d4916351fc08fc7b9680e"
+    },
+    {
+      "appSlug": "japancommonpass",
+      "appId": "japancommonpass",
+      "packageId": "kr.workinvision.japancommonpass",
+      "title": "일본 대학입학 공통테스트 마스터 — 大学入学共通テスト",
+      "subtitle": "国語 · 数学Ⅰ，数学Ａ · 英語（リーディング） · 情報Ⅰ · 13과목 4지선다",
+      "tagline": "2026년도 46만 4,090명이 응시한 일본 최대 규모 대학입학시험 — 13과목 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "kyotsu",
+          "name": "大学入学共通テスト",
+          "short": "共通テスト",
+          "org": "独立行政法人 大学入試センター",
+          "subjectCount": 13,
+          "minutes": 640,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "大学入学共通テスト"
+      ],
+      "subjects": [
+        {
+          "key": "kyotsu:国語",
+          "exam": "kyotsu",
+          "name": "国語",
+          "short": "国語",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "kyotsu:地理総合，地理探究",
+          "exam": "kyotsu",
+          "name": "地理総合，地理探究",
+          "short": "地理探究",
+          "no": 2,
+          "q": 240
+        },
+        {
+          "key": "kyotsu:歴史総合，日本史探究",
+          "exam": "kyotsu",
+          "name": "歴史総合，日本史探究",
+          "short": "日本史探究",
+          "no": 3,
+          "q": 240
+        },
+        {
+          "key": "kyotsu:歴史総合，世界史探究",
+          "exam": "kyotsu",
+          "name": "歴史総合，世界史探究",
+          "short": "世界史探究",
+          "no": 4,
+          "q": 240
+        },
+        {
+          "key": "kyotsu:公共，政治・経済",
+          "exam": "kyotsu",
+          "name": "公共，政治・経済",
+          "short": "政治・経済",
+          "no": 5,
+          "q": 240
+        },
+        {
+          "key": "kyotsu:数学Ⅰ，数学Ａ",
+          "exam": "kyotsu",
+          "name": "数学Ⅰ，数学Ａ",
+          "short": "数学Ⅰ・Ａ",
+          "no": 6,
+          "q": 300
+        },
+        {
+          "key": "kyotsu:数学Ⅱ，数学Ｂ，数学Ｃ",
+          "exam": "kyotsu",
+          "name": "数学Ⅱ，数学Ｂ，数学Ｃ",
+          "short": "数学Ⅱ・Ｂ・Ｃ",
+          "no": 7,
+          "q": 300
+        },
+        {
+          "key": "kyotsu:物理",
+          "exam": "kyotsu",
+          "name": "物理",
+          "short": "物理",
+          "no": 8,
+          "q": 210
+        },
+        {
+          "key": "kyotsu:化学",
+          "exam": "kyotsu",
+          "name": "化学",
+          "short": "化学",
+          "no": 9,
+          "q": 210
+        },
+        {
+          "key": "kyotsu:生物",
+          "exam": "kyotsu",
+          "name": "生物",
+          "short": "生物",
+          "no": 10,
+          "q": 210
+        },
+        {
+          "key": "kyotsu:情報Ⅰ",
+          "exam": "kyotsu",
+          "name": "情報Ⅰ",
+          "short": "情報Ⅰ",
+          "no": 11,
+          "q": 240
+        },
+        {
+          "key": "kyotsu:英語（リーディング）",
+          "exam": "kyotsu",
+          "name": "英語（リーディング）",
+          "short": "英語読解",
+          "no": 12,
+          "q": 330
+        },
+        {
+          "key": "kyotsu:英語（リスニング）",
+          "exam": "kyotsu",
+          "name": "英語（リスニング）",
+          "short": "英語聴解",
+          "no": 13,
+          "q": 180
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/japancommonpass_pack.json.gz",
+      "bytes": 393842,
+      "sha256": "eb33f676bec6c9e3a6c7b2a71ac5a8eff34d876cf79ced338584dd022230848f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:02+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "japancommonpass_pack.json",
+        "sha256": "eb33f676bec6c9e3a6c7b2a71ac5a8eff34d876cf79ced338584dd022230848f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5053124,
+      "sha256Gz": "c0ebb457f424e4a5fa3b77114367c961ac436f63f41dc7ccf58a26425daad4e1"
     },
     {
       "appSlug": "shafukupass",
@@ -4208,11 +4787,11 @@
       "sha256Gz": "970e443ced7b1b32cfe80b6512eb4a943eea776499a4bdcb92819169e72926b1"
     }
   ],
-  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "updatedAt": "2026-12-12T12:05:46+09:00",
   "categoryNo": 5,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 488,
-  "bundleVersion": "2.3.0",
+  "roundCount": 500,
+  "bundleVersion": "2.7.0",
   "cdnProfile": "gzip"
 }

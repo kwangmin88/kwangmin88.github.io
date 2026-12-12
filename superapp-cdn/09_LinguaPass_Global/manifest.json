@@ -11,10 +11,108 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 21,
-  "questionCount": 47369,
-  "subjectCount": 243,
+  "packCount": 29,
+  "questionCount": 69788,
+  "subjectCount": 344,
   "packs": [
+    {
+      "appSlug": "b2firstpass",
+      "appId": "b2firstpass",
+      "packageId": "kr.workinvision.b2firstpass",
+      "title": "Cambridge B2 First 마스터 — B2 First(FCE)",
+      "subtitle": "Reading · Use of English · Listening · Writing · Speaking · 4지선다",
+      "tagline": "Cambridge English 연 550만 응시·130개국 — 4개 컴포넌트 3,300문항",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "b2-first",
+          "name": "B2 First (First Certificate in English, FCE) — Cambridge English Qualification",
+          "short": "B2 First",
+          "org": "Cambridge University Press & Assessment (Cambridge English)",
+          "subjectCount": 5,
+          "minutes": 209,
+          "pass": 160
+        }
+      ],
+      "examNames": [
+        "B2 First (First Certificate in English, FCE) — Cambridge English Qualification"
+      ],
+      "subjects": [
+        {
+          "key": "b2-first:Reading",
+          "exam": "b2-first",
+          "name": "Reading",
+          "short": "독해",
+          "no": 1,
+          "q": 800
+        },
+        {
+          "key": "b2-first:Use of English",
+          "exam": "b2-first",
+          "name": "Use of English",
+          "short": "어법·어휘",
+          "no": 2,
+          "q": 850
+        },
+        {
+          "key": "b2-first:Listening",
+          "exam": "b2-first",
+          "name": "Listening",
+          "short": "듣기",
+          "no": 3,
+          "q": 800
+        },
+        {
+          "key": "b2-first:Writing",
+          "exam": "b2-first",
+          "name": "Writing",
+          "short": "작문",
+          "no": 4,
+          "q": 450
+        },
+        {
+          "key": "b2-first:Speaking",
+          "exam": "b2-first",
+          "name": "Speaking",
+          "short": "말하기",
+          "no": 5,
+          "q": 400
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 18,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/b2firstpass_pack.json.gz",
+      "bytes": 278253,
+      "sha256": "26a353f1869fba4eda572a1901f41e431f6288e2f59b6c00362447ab13e6caec",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T07:17:17+09:00",
+      "source": {
+        "folder": "local:downloads/incoming25_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "b2firstpass_pack.json",
+        "sha256": "26a353f1869fba4eda572a1901f41e431f6288e2f59b6c00362447ab13e6caec",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3683914,
+      "sha256Gz": "2f7300bbf46c082386d68a0ac2dbec905bbef06b68a5ae2c4028044658d75aea"
+    },
     {
       "appSlug": "ejupass",
       "appId": "ejupass",
@@ -128,6 +226,143 @@
       "encoding": "gzip",
       "bytesRaw": 2732386,
       "sha256Gz": "915692740f6001f20c3796d7e2cd7f94b4902ee2e67bcec887e49ed385718789"
+    },
+    {
+      "appSlug": "globalgmat",
+      "appId": "globalgmat",
+      "packageId": "com.workinvision.globalgmat",
+      "title": "GMAT Focus 2026",
+      "subtitle": "3,040 questions · 5 subjects · 53 papers · 12 labs",
+      "tagline": "GMAT Focus Edition practice across quantitative reasoning, verbal reasoning, critical reasoning and data insights, with the 205–805 score scale, the Data Sufficiency grid and the 64-question mock",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "quant",
+          "name": "수리 추론과 문제 해결",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": 12
+        },
+        {
+          "key": "algebra",
+          "name": "대수·비율 및 응용 수리",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": 12
+        },
+        {
+          "key": "verbal",
+          "name": "언어 독해와 지문 분석",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": 12
+        },
+        {
+          "key": "critical",
+          "name": "비판적 추론과 논증 평가",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": 12
+        },
+        {
+          "key": "insights",
+          "name": "데이터 통찰과 자료 충분성",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": 12
+        }
+      ],
+      "examNames": [
+        "수리 추론과 문제 해결",
+        "대수·비율 및 응용 수리",
+        "언어 독해와 지문 분석",
+        "비판적 추론과 논증 평가",
+        "데이터 통찰과 자료 충분성"
+      ],
+      "subjects": [
+        {
+          "key": "quant:수리 추론과 문제 해결",
+          "exam": "quant",
+          "name": "수리 추론과 문제 해결",
+          "short": "수리 추론",
+          "no": 1,
+          "q": 605
+        },
+        {
+          "key": "algebra:대수·비율 및 응용 수리",
+          "exam": "algebra",
+          "name": "대수·비율 및 응용 수리",
+          "short": "대수·비율",
+          "no": 2,
+          "q": 605
+        },
+        {
+          "key": "verbal:언어 독해와 지문 분석",
+          "exam": "verbal",
+          "name": "언어 독해와 지문 분석",
+          "short": "언어 독해",
+          "no": 3,
+          "q": 615
+        },
+        {
+          "key": "critical:비판적 추론과 논증 평가",
+          "exam": "critical",
+          "name": "비판적 추론과 논증 평가",
+          "short": "비판 추론",
+          "no": 4,
+          "q": 615
+        },
+        {
+          "key": "insights:데이터 통찰과 자료 충분성",
+          "exam": "insights",
+          "name": "데이터 통찰과 자료 충분성",
+          "short": "데이터 통찰",
+          "no": 5,
+          "q": 600
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3040,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 762,
+        "2": 760,
+        "3": 760,
+        "4": 758
+      },
+      "file": "packs/globalgmat_pack.json.gz",
+      "bytes": 342180,
+      "sha256": "b7d3f277686062de6a609f1335b5fd4973d800af5450e2aa5f1bdc203e43e647",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:41:58+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-gmat-2026-pack.json",
+        "sha256": "b7d3f277686062de6a609f1335b5fd4973d800af5450e2aa5f1bdc203e43e647",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6774409,
+      "sha256Gz": "e94b52b63db2644864bc53a0bfe63508446a5dde1763ab865dac6c0be1a2ea4a"
     },
     {
       "appSlug": "goethe-prep",
@@ -426,6 +661,143 @@
       "encoding": "gzip",
       "bytesRaw": 941251,
       "sha256Gz": "4a3b5c2140b7ca45b5e8742ef459e33d6afc325dc177e7962d4241d7a1f29cbe"
+    },
+    {
+      "appSlug": "globalielts",
+      "appId": "globalielts",
+      "packageId": "com.workinvision.globalielts",
+      "title": "IELTS Academic & General 2026",
+      "subtitle": "3,045 questions · 5 areas · 53 papers · 12 interactive labs",
+      "tagline": "IELTS Academic and General Training practice: Listening, Reading, Writing and Speaking plus academic vocabulary, with band descriptors, 50 area papers and 3 complete mocks",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "listening",
+          "name": "리스닝 실전 독해·스크립트",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": 12
+        },
+        {
+          "key": "reading",
+          "name": "리딩 학술 지문 분석",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": 12
+        },
+        {
+          "key": "writing",
+          "name": "라이팅 태스크 1·2 작문",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": 12
+        },
+        {
+          "key": "speaking",
+          "name": "스피킹 파트 1~3 구술",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": 12
+        },
+        {
+          "key": "vocab",
+          "name": "아카데믹 핵심 어휘·문법",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": 12
+        }
+      ],
+      "examNames": [
+        "리스닝 실전 독해·스크립트",
+        "리딩 학술 지문 분석",
+        "라이팅 태스크 1·2 작문",
+        "스피킹 파트 1~3 구술",
+        "아카데믹 핵심 어휘·문법"
+      ],
+      "subjects": [
+        {
+          "key": "listening:리스닝 실전 독해·스크립트",
+          "exam": "listening",
+          "name": "리스닝 실전 독해·스크립트",
+          "short": "리스닝",
+          "no": 1,
+          "q": 620
+        },
+        {
+          "key": "reading:리딩 학술 지문 분석",
+          "exam": "reading",
+          "name": "리딩 학술 지문 분석",
+          "short": "리딩",
+          "no": 2,
+          "q": 600
+        },
+        {
+          "key": "writing:라이팅 태스크 1·2 작문",
+          "exam": "writing",
+          "name": "라이팅 태스크 1·2 작문",
+          "short": "라이팅",
+          "no": 3,
+          "q": 620
+        },
+        {
+          "key": "speaking:스피킹 파트 1~3 구술",
+          "exam": "speaking",
+          "name": "스피킹 파트 1~3 구술",
+          "short": "스피킹",
+          "no": 4,
+          "q": 605
+        },
+        {
+          "key": "vocab:아카데믹 핵심 어휘·문법",
+          "exam": "vocab",
+          "name": "아카데믹 핵심 어휘·문법",
+          "short": "어휘·문법",
+          "no": 5,
+          "q": 600
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3045,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 762,
+        "2": 761,
+        "3": 761,
+        "4": 761
+      },
+      "file": "packs/globalielts_pack.json.gz",
+      "bytes": 337689,
+      "sha256": "55ccf2d0893b805053bd660137642374bfd6fa25850a791268f4f724e89bd977",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T06:07:49+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming24_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-ielts-2026-pack.json",
+        "sha256": "55ccf2d0893b805053bd660137642374bfd6fa25850a791268f4f724e89bd977",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5842726,
+      "sha256Gz": "9802898f1463df3e727821111cc7f72058c5cdfb84c0469a9c3e7c9ba06c06d9"
     },
     {
       "appSlug": "jlptmaster",
@@ -847,6 +1219,632 @@
       "sha256Gz": "eeda85a2456c9fd4ddf7b60353beecc665100fc84eee4c8b80a9edb4eaea49c2"
     },
     {
+      "appSlug": "lingua-global-strategic-lang-2026",
+      "appId": "lingua-global-strategic-lang-2026",
+      "packageId": "kr.workinvision.lingua-global-strategic-lang-2026",
+      "title": "LinguaPass · 글로벌 전략어(힌디어·페르시아어·우르두어·스와힐리어·벵골어) 실무·인증 마스터",
+      "subtitle": "힌디어·페르시아어·우르두어·스와힐리어·벵골어 5개 언어 2,215문항 · 4지선다 · 원어 지문·선택지 + 한국어 상세 해설",
+      "tagline": "문자·발음·어휘·문법·회화·독해·비즈니스 통상까지 5개 전략 언어 2,215제 · 원어 표기와 로마자 전사 병기",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex-hi",
+          "name": "힌디어 의사소통 능력 (भारतीय हिन्दी) — 기초~중급 실무",
+          "short": "힌디어",
+          "org": "인도 교육부 힌디어 교육 과정 · CBSE/NCERT 힌디어 교과 기준",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": null
+        },
+        {
+          "key": "ex-fa",
+          "name": "페르시아어 능력 (فارسی) — 기초~중급 실무",
+          "short": "페르시아어",
+          "org": "이란 사디재단(Saadi Foundation) 표준 페르시아어 능력 평가 기준",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": null
+        },
+        {
+          "key": "ex-ur",
+          "name": "우르두어 능력 (اردو) — 기초~중급 실무",
+          "short": "우르두어",
+          "org": "파키스탄 국립언어원(National Language Authority) · AIOU 우르두어 과정",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": null
+        },
+        {
+          "key": "ex-sw",
+          "name": "스와힐리어 능력 (Kiswahili) — 기초~중급 실무",
+          "short": "스와힐리어",
+          "org": "탄자니아 교육원(TIE) Kiswahili 교과 · 케냐 KCSE Kiswahili 기준",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": null
+        },
+        {
+          "key": "ex-bn",
+          "name": "벵골어 능력 (বাংলা) — 기초~중급 실무",
+          "short": "벵골어",
+          "org": "방글라데시 교육부 · 방글라 아카데미(Bangla Academy) 표준 과정",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "힌디어 의사소통 능력 (भारतीय हिन्दी) — 기초~중급 실무",
+        "페르시아어 능력 (فارسی) — 기초~중급 실무",
+        "우르두어 능력 (اردو) — 기초~중급 실무",
+        "스와힐리어 능력 (Kiswahili) — 기초~중급 실무",
+        "벵골어 능력 (বাংলা) — 기초~중급 실무"
+      ],
+      "subjects": [
+        {
+          "key": "ex-hi:문자·발음",
+          "exam": "ex-hi",
+          "name": "문자·발음",
+          "short": "문자",
+          "no": 1,
+          "q": 39
+        },
+        {
+          "key": "ex-hi:어휘",
+          "exam": "ex-hi",
+          "name": "어휘",
+          "short": "어휘",
+          "no": 2,
+          "q": 210
+        },
+        {
+          "key": "ex-hi:문법",
+          "exam": "ex-hi",
+          "name": "문법",
+          "short": "문법",
+          "no": 3,
+          "q": 80
+        },
+        {
+          "key": "ex-hi:회화·실무",
+          "exam": "ex-hi",
+          "name": "회화·실무",
+          "short": "회화",
+          "no": 4,
+          "q": 60
+        },
+        {
+          "key": "ex-hi:독해·문화",
+          "exam": "ex-hi",
+          "name": "독해·문화",
+          "short": "독해",
+          "no": 5,
+          "q": 30
+        },
+        {
+          "key": "ex-hi:비즈니스·통상",
+          "exam": "ex-hi",
+          "name": "비즈니스·통상",
+          "short": "비즈",
+          "no": 6,
+          "q": 21
+        },
+        {
+          "key": "ex-fa:문자·발음",
+          "exam": "ex-fa",
+          "name": "문자·발음",
+          "short": "문자",
+          "no": 1,
+          "q": 40
+        },
+        {
+          "key": "ex-fa:어휘",
+          "exam": "ex-fa",
+          "name": "어휘",
+          "short": "어휘",
+          "no": 2,
+          "q": 210
+        },
+        {
+          "key": "ex-fa:문법",
+          "exam": "ex-fa",
+          "name": "문법",
+          "short": "문법",
+          "no": 3,
+          "q": 74
+        },
+        {
+          "key": "ex-fa:회화·실무",
+          "exam": "ex-fa",
+          "name": "회화·실무",
+          "short": "회화",
+          "no": 4,
+          "q": 60
+        },
+        {
+          "key": "ex-fa:독해·문화",
+          "exam": "ex-fa",
+          "name": "독해·문화",
+          "short": "독해",
+          "no": 5,
+          "q": 30
+        },
+        {
+          "key": "ex-fa:비즈니스·통상",
+          "exam": "ex-fa",
+          "name": "비즈니스·통상",
+          "short": "비즈",
+          "no": 6,
+          "q": 22
+        },
+        {
+          "key": "ex-ur:문자·발음",
+          "exam": "ex-ur",
+          "name": "문자·발음",
+          "short": "문자",
+          "no": 1,
+          "q": 43
+        },
+        {
+          "key": "ex-ur:어휘",
+          "exam": "ex-ur",
+          "name": "어휘",
+          "short": "어휘",
+          "no": 2,
+          "q": 212
+        },
+        {
+          "key": "ex-ur:문법",
+          "exam": "ex-ur",
+          "name": "문법",
+          "short": "문법",
+          "no": 3,
+          "q": 82
+        },
+        {
+          "key": "ex-ur:회화·실무",
+          "exam": "ex-ur",
+          "name": "회화·실무",
+          "short": "회화",
+          "no": 4,
+          "q": 60
+        },
+        {
+          "key": "ex-ur:독해·문화",
+          "exam": "ex-ur",
+          "name": "독해·문화",
+          "short": "독해",
+          "no": 5,
+          "q": 33
+        },
+        {
+          "key": "ex-ur:비즈니스·통상",
+          "exam": "ex-ur",
+          "name": "비즈니스·통상",
+          "short": "비즈",
+          "no": 6,
+          "q": 21
+        },
+        {
+          "key": "ex-sw:문자·발음",
+          "exam": "ex-sw",
+          "name": "문자·발음",
+          "short": "문자",
+          "no": 1,
+          "q": 41
+        },
+        {
+          "key": "ex-sw:어휘",
+          "exam": "ex-sw",
+          "name": "어휘",
+          "short": "어휘",
+          "no": 2,
+          "q": 200
+        },
+        {
+          "key": "ex-sw:문법",
+          "exam": "ex-sw",
+          "name": "문법",
+          "short": "문법",
+          "no": 3,
+          "q": 82
+        },
+        {
+          "key": "ex-sw:회화·실무",
+          "exam": "ex-sw",
+          "name": "회화·실무",
+          "short": "회화",
+          "no": 4,
+          "q": 60
+        },
+        {
+          "key": "ex-sw:독해·문화",
+          "exam": "ex-sw",
+          "name": "독해·문화",
+          "short": "독해",
+          "no": 5,
+          "q": 30
+        },
+        {
+          "key": "ex-sw:비즈니스·통상",
+          "exam": "ex-sw",
+          "name": "비즈니스·통상",
+          "short": "비즈",
+          "no": 6,
+          "q": 21
+        },
+        {
+          "key": "ex-bn:문자·발음",
+          "exam": "ex-bn",
+          "name": "문자·발음",
+          "short": "문자",
+          "no": 1,
+          "q": 43
+        },
+        {
+          "key": "ex-bn:어휘",
+          "exam": "ex-bn",
+          "name": "어휘",
+          "short": "어휘",
+          "no": 2,
+          "q": 222
+        },
+        {
+          "key": "ex-bn:문법",
+          "exam": "ex-bn",
+          "name": "문법",
+          "short": "문법",
+          "no": 3,
+          "q": 78
+        },
+        {
+          "key": "ex-bn:회화·실무",
+          "exam": "ex-bn",
+          "name": "회화·실무",
+          "short": "회화",
+          "no": 4,
+          "q": 60
+        },
+        {
+          "key": "ex-bn:독해·문화",
+          "exam": "ex-bn",
+          "name": "독해·문화",
+          "short": "독해",
+          "no": 5,
+          "q": 30
+        },
+        {
+          "key": "ex-bn:비즈니스·통상",
+          "exam": "ex-bn",
+          "name": "비즈니스·통상",
+          "short": "비즈",
+          "no": 6,
+          "q": 21
+        }
+      ],
+      "subjectCount": 30,
+      "questionCount": 2215,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 555,
+        "2": 555,
+        "3": 553,
+        "4": 552
+      },
+      "file": "packs/lingua-global-strategic-lang-2026_pack.json.gz",
+      "bytes": 186135,
+      "sha256": "1dd00c65db428677b7778f424f8d2267d34f89f8ce756da8baf6d7d8e4b4accc",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:42:04+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-global-strategic-lang-2026-pack.json",
+        "sha256": "1dd00c65db428677b7778f424f8d2267d34f89f8ce756da8baf6d7d8e4b4accc",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1653896,
+      "sha256Gz": "6ee394258b53212a36b69411fa1081055dcc5901daa61f60481dbeef43375aa1"
+    },
+    {
+      "appSlug": "lingua-de-jp-eu-c1-biz-2026",
+      "appId": "lingua-de-jp-eu-c1-biz-2026",
+      "packageId": "kr.workinvision.lingua-de-jp-eu-c1-biz-2026",
+      "title": "LinguaPass · 독일어·일본어·북유럽 고급 비즈니스 인증 마스터(Goethe C1·C2 / TestDaF / WiDaF · JLPT N1 / BJT J1+ · CNaVT C1 · Swedex B2·C1 · Bergenstesten)",
+      "subtitle": "독일어·일본어·네덜란드어·스웨덴어·노르웨이어 2,100여 문항 · 고급 인증 5종 대비 · 4지선다 · 원어 지문·선택지 + 한국어 상세 해설",
+      "tagline": "고급 어휘·문법·독해·관용·경어·비즈니스 실무를 5개 언어로 · 원어 지문과 선택지, 한국어 상세 해설",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex-de",
+          "name": "독일어 Goethe-Zertifikat C1·C2 · TestDaF · WiDaF",
+          "short": "Goethe·TestDaF",
+          "org": "Goethe-Institut · TestDaF-Institut · Deutsch-Französische Industrie- und Handelskammer (WiDaF)",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": null
+        },
+        {
+          "key": "ex-ja",
+          "name": "일본어 JLPT N1 심화 · BJT 비즈니스 J1+",
+          "short": "JLPT N1·BJT",
+          "org": "国際交流基金 · 日本国際教育支援協会 (JLPT) · 日本漢字能力検定協会 (BJT)",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": null
+        },
+        {
+          "key": "ex-nl",
+          "name": "네덜란드어 CNaVT Educatief Professioneel(EDUP) C1",
+          "short": "CNaVT C1",
+          "org": "CNaVT · Katholieke Universiteit Leuven (Nederlandse Taalunie 위탁)",
+          "subjectCount": 4,
+          "minutes": 0,
+          "pass": null
+        },
+        {
+          "key": "ex-sv",
+          "name": "스웨덴어 Swedex B2·C1 수준",
+          "short": "Swedex B2·C1",
+          "org": "Folkuniversitetet (Swedex)",
+          "subjectCount": 4,
+          "minutes": 0,
+          "pass": null
+        },
+        {
+          "key": "ex-no",
+          "name": "노르웨이어 Bergenstesten(Test i norsk – høyere nivå) B2·C1",
+          "short": "Bergenstesten",
+          "org": "Folkeuniversitetet (Test i norsk – høyere nivå)",
+          "subjectCount": 4,
+          "minutes": 0,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "독일어 Goethe-Zertifikat C1·C2 · TestDaF · WiDaF",
+        "일본어 JLPT N1 심화 · BJT 비즈니스 J1+",
+        "네덜란드어 CNaVT Educatief Professioneel(EDUP) C1",
+        "스웨덴어 Swedex B2·C1 수준",
+        "노르웨이어 Bergenstesten(Test i norsk – høyere nivå) B2·C1"
+      ],
+      "subjects": [
+        {
+          "key": "ex-de:어휘·표현",
+          "exam": "ex-de",
+          "name": "어휘·표현",
+          "short": "어휘",
+          "no": 1,
+          "q": 148
+        },
+        {
+          "key": "ex-de:문법·통사",
+          "exam": "ex-de",
+          "name": "문법·통사",
+          "short": "문법",
+          "no": 2,
+          "q": 120
+        },
+        {
+          "key": "ex-de:독해",
+          "exam": "ex-de",
+          "name": "독해",
+          "short": "독해",
+          "no": 3,
+          "q": 112
+        },
+        {
+          "key": "ex-de:관용·문화",
+          "exam": "ex-de",
+          "name": "관용·문화",
+          "short": "관용",
+          "no": 4,
+          "q": 108
+        },
+        {
+          "key": "ex-de:작문·담화",
+          "exam": "ex-de",
+          "name": "작문·담화",
+          "short": "작문",
+          "no": 5,
+          "q": 69
+        },
+        {
+          "key": "ex-de:비즈니스 실무",
+          "exam": "ex-de",
+          "name": "비즈니스 실무",
+          "short": "비즈니스",
+          "no": 6,
+          "q": 100
+        },
+        {
+          "key": "ex-ja:어휘·한자",
+          "exam": "ex-ja",
+          "name": "어휘·한자",
+          "short": "어휘",
+          "no": 1,
+          "q": 192
+        },
+        {
+          "key": "ex-ja:문법·문형",
+          "exam": "ex-ja",
+          "name": "문법·문형",
+          "short": "문법",
+          "no": 2,
+          "q": 120
+        },
+        {
+          "key": "ex-ja:독해·논설",
+          "exam": "ex-ja",
+          "name": "독해·논설",
+          "short": "독해",
+          "no": 3,
+          "q": 112
+        },
+        {
+          "key": "ex-ja:경어·비즈니스",
+          "exam": "ex-ja",
+          "name": "경어·비즈니스",
+          "short": "경어",
+          "no": 4,
+          "q": 110
+        },
+        {
+          "key": "ex-ja:관용·사자성어",
+          "exam": "ex-ja",
+          "name": "관용·사자성어",
+          "short": "관용",
+          "no": 5,
+          "q": 58
+        },
+        {
+          "key": "ex-ja:실무·문서",
+          "exam": "ex-ja",
+          "name": "실무·문서",
+          "short": "문서",
+          "no": 6,
+          "q": 110
+        },
+        {
+          "key": "ex-nl:어휘·표현",
+          "exam": "ex-nl",
+          "name": "어휘·표현",
+          "short": "어휘",
+          "no": 1,
+          "q": 88
+        },
+        {
+          "key": "ex-nl:문법·구조",
+          "exam": "ex-nl",
+          "name": "문법·구조",
+          "short": "문법",
+          "no": 2,
+          "q": 54
+        },
+        {
+          "key": "ex-nl:독해",
+          "exam": "ex-nl",
+          "name": "독해",
+          "short": "독해",
+          "no": 3,
+          "q": 60
+        },
+        {
+          "key": "ex-nl:관용·문화",
+          "exam": "ex-nl",
+          "name": "관용·문화",
+          "short": "관용",
+          "no": 4,
+          "q": 60
+        },
+        {
+          "key": "ex-sv:어휘·표현",
+          "exam": "ex-sv",
+          "name": "어휘·표현",
+          "short": "어휘",
+          "no": 1,
+          "q": 92
+        },
+        {
+          "key": "ex-sv:문법·구조",
+          "exam": "ex-sv",
+          "name": "문법·구조",
+          "short": "문법",
+          "no": 2,
+          "q": 58
+        },
+        {
+          "key": "ex-sv:독해",
+          "exam": "ex-sv",
+          "name": "독해",
+          "short": "독해",
+          "no": 3,
+          "q": 40
+        },
+        {
+          "key": "ex-sv:관용·문화",
+          "exam": "ex-sv",
+          "name": "관용·문화",
+          "short": "관용",
+          "no": 4,
+          "q": 56
+        },
+        {
+          "key": "ex-no:어휘·표현",
+          "exam": "ex-no",
+          "name": "어휘·표현",
+          "short": "어휘",
+          "no": 1,
+          "q": 94
+        },
+        {
+          "key": "ex-no:문법·구조",
+          "exam": "ex-no",
+          "name": "문법·구조",
+          "short": "문법",
+          "no": 2,
+          "q": 58
+        },
+        {
+          "key": "ex-no:독해",
+          "exam": "ex-no",
+          "name": "독해",
+          "short": "독해",
+          "no": 3,
+          "q": 40
+        },
+        {
+          "key": "ex-no:관용·문화",
+          "exam": "ex-no",
+          "name": "관용·문화",
+          "short": "관용",
+          "no": 4,
+          "q": 56
+        }
+      ],
+      "subjectCount": 24,
+      "questionCount": 2115,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 529,
+        "2": 529,
+        "3": 529,
+        "4": 528
+      },
+      "file": "packs/lingua-de-jp-eu-c1-biz-2026_pack.json.gz",
+      "bytes": 221201,
+      "sha256": "6fe3c2ea08d33e6943ff6e27be9b6802fda20d21b6d71daa32e418da1b14ae95",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T07:17:49+09:00",
+      "source": {
+        "folder": "local:downloads/incoming25_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-de-jp-eu-c1-biz-2026-pack.json",
+        "sha256": "6fe3c2ea08d33e6943ff6e27be9b6802fda20d21b6d71daa32e418da1b14ae95",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1512381,
+      "sha256Gz": "79612601a020586d50dc4164e9b12818fb69f1cdfe7d8979c02344d9b3567de3"
+    },
+    {
       "appSlug": "lingua-sea-asean-2026",
       "appId": "lingua-sea-asean-2026",
       "packageId": "kr.workinvision.linguaseaasean2026",
@@ -1243,6 +2241,285 @@
       "encoding": "gzip",
       "bytesRaw": 1517260,
       "sha256Gz": "6c74cc20b5d2a7bdbd17395c61c3f925134aeef429b658a7332e14ed556a11af"
+    },
+    {
+      "appSlug": "lingua-romance-c1c2-biz-2026",
+      "appId": "lingua-romance-c1c2-biz-2026",
+      "packageId": "kr.workinvision.lingua-romance-c1c2-biz-2026",
+      "title": "LinguaPass · 로망스어 C1·C2·비즈니스 인증 마스터(DALF C1·C2 / DELE C1·C2·SIELE / CILS·CELI / CAPLE)",
+      "subtitle": "프랑스어·스페인어·이탈리아어·포르투갈어 C1·C2 2,200여 문항 · DALF·DFP·DELE·SIELE·CILS·CELI·CAPLE 대비 · 4지선다 · 한국어 해설",
+      "tagline": "고급 어휘·문법·독해·관용·작문·비즈니스 실무를 4개 언어로 · 원어 지문과 선택지, 한국어 상세 해설",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex-fr",
+          "name": "프랑스어 DALF C1·C2 · DFP Affaires",
+          "short": "DALF·DFP",
+          "org": "France Éducation international (DALF) · CCI Paris Île-de-France (DFP Affaires)",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": null
+        },
+        {
+          "key": "ex-es",
+          "name": "스페인어 DELE C1·C2 · SIELE",
+          "short": "DELE·SIELE",
+          "org": "Instituto Cervantes (DELE) · SIELE Global",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": null
+        },
+        {
+          "key": "ex-it",
+          "name": "이탈리아어 CILS·CELI C1·C2",
+          "short": "CILS·CELI",
+          "org": "Università per Stranieri di Siena (CILS) · Università per Stranieri di Perugia (CELI)",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": null
+        },
+        {
+          "key": "ex-pt",
+          "name": "포르투갈어 CAPLE DAPLE(C1)·DUPLE(C2)",
+          "short": "CAPLE",
+          "org": "Universidade de Lisboa — CAPLE (DAPLE·DUPLE)",
+          "subjectCount": 6,
+          "minutes": 0,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "프랑스어 DALF C1·C2 · DFP Affaires",
+        "스페인어 DELE C1·C2 · SIELE",
+        "이탈리아어 CILS·CELI C1·C2",
+        "포르투갈어 CAPLE DAPLE(C1)·DUPLE(C2)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-fr:어휘·표현",
+          "exam": "ex-fr",
+          "name": "어휘·표현",
+          "short": "어휘",
+          "no": 1,
+          "q": 176
+        },
+        {
+          "key": "ex-fr:문법·통사",
+          "exam": "ex-fr",
+          "name": "문법·통사",
+          "short": "문법",
+          "no": 2,
+          "q": 120
+        },
+        {
+          "key": "ex-fr:독해",
+          "exam": "ex-fr",
+          "name": "독해",
+          "short": "독해",
+          "no": 3,
+          "q": 100
+        },
+        {
+          "key": "ex-fr:관용·문화",
+          "exam": "ex-fr",
+          "name": "관용·문화",
+          "short": "관용",
+          "no": 4,
+          "q": 60
+        },
+        {
+          "key": "ex-fr:작문·담화",
+          "exam": "ex-fr",
+          "name": "작문·담화",
+          "short": "작문",
+          "no": 5,
+          "q": 60
+        },
+        {
+          "key": "ex-fr:비즈니스 실무",
+          "exam": "ex-fr",
+          "name": "비즈니스 실무",
+          "short": "비즈니스",
+          "no": 6,
+          "q": 60
+        },
+        {
+          "key": "ex-es:어휘·표현",
+          "exam": "ex-es",
+          "name": "어휘·표현",
+          "short": "어휘",
+          "no": 1,
+          "q": 178
+        },
+        {
+          "key": "ex-es:문법·통사",
+          "exam": "ex-es",
+          "name": "문법·통사",
+          "short": "문법",
+          "no": 2,
+          "q": 110
+        },
+        {
+          "key": "ex-es:독해",
+          "exam": "ex-es",
+          "name": "독해",
+          "short": "독해",
+          "no": 3,
+          "q": 90
+        },
+        {
+          "key": "ex-es:관용·문화",
+          "exam": "ex-es",
+          "name": "관용·문화",
+          "short": "관용",
+          "no": 4,
+          "q": 60
+        },
+        {
+          "key": "ex-es:작문·담화",
+          "exam": "ex-es",
+          "name": "작문·담화",
+          "short": "작문",
+          "no": 5,
+          "q": 50
+        },
+        {
+          "key": "ex-es:비즈니스 실무",
+          "exam": "ex-es",
+          "name": "비즈니스 실무",
+          "short": "비즈니스",
+          "no": 6,
+          "q": 50
+        },
+        {
+          "key": "ex-it:어휘·표현",
+          "exam": "ex-it",
+          "name": "어휘·표현",
+          "short": "어휘",
+          "no": 1,
+          "q": 180
+        },
+        {
+          "key": "ex-it:문법·통사",
+          "exam": "ex-it",
+          "name": "문법·통사",
+          "short": "문법",
+          "no": 2,
+          "q": 110
+        },
+        {
+          "key": "ex-it:독해",
+          "exam": "ex-it",
+          "name": "독해",
+          "short": "독해",
+          "no": 3,
+          "q": 90
+        },
+        {
+          "key": "ex-it:관용·문화",
+          "exam": "ex-it",
+          "name": "관용·문화",
+          "short": "관용",
+          "no": 4,
+          "q": 60
+        },
+        {
+          "key": "ex-it:작문·담화",
+          "exam": "ex-it",
+          "name": "작문·담화",
+          "short": "작문",
+          "no": 5,
+          "q": 50
+        },
+        {
+          "key": "ex-it:비즈니스 실무",
+          "exam": "ex-it",
+          "name": "비즈니스 실무",
+          "short": "비즈니스",
+          "no": 6,
+          "q": 50
+        },
+        {
+          "key": "ex-pt:어휘·표현",
+          "exam": "ex-pt",
+          "name": "어휘·표현",
+          "short": "어휘",
+          "no": 1,
+          "q": 180
+        },
+        {
+          "key": "ex-pt:문법·통사",
+          "exam": "ex-pt",
+          "name": "문법·통사",
+          "short": "문법",
+          "no": 2,
+          "q": 110
+        },
+        {
+          "key": "ex-pt:독해",
+          "exam": "ex-pt",
+          "name": "독해",
+          "short": "독해",
+          "no": 3,
+          "q": 90
+        },
+        {
+          "key": "ex-pt:관용·문화",
+          "exam": "ex-pt",
+          "name": "관용·문화",
+          "short": "관용",
+          "no": 4,
+          "q": 60
+        },
+        {
+          "key": "ex-pt:작문·담화",
+          "exam": "ex-pt",
+          "name": "작문·담화",
+          "short": "작문",
+          "no": 5,
+          "q": 50
+        },
+        {
+          "key": "ex-pt:비즈니스 실무",
+          "exam": "ex-pt",
+          "name": "비즈니스 실무",
+          "short": "비즈니스",
+          "no": 6,
+          "q": 50
+        }
+      ],
+      "subjectCount": 24,
+      "questionCount": 2194,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 549,
+        "2": 548,
+        "3": 549,
+        "4": 548
+      },
+      "file": "packs/lingua-romance-c1c2-biz-2026_pack.json.gz",
+      "bytes": 227731,
+      "sha256": "781de86aabab2715faa376dafadd63ede63ccaaa9114eb7dd2f18eeed1e66815",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T06:08:00+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming24_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-romance-c1c2-biz-2026-pack.json",
+        "sha256": "781de86aabab2715faa376dafadd63ede63ccaaa9114eb7dd2f18eeed1e66815",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1587199,
+      "sha256Gz": "91df6a4e4b7c2a629bce8244e11c8f521c8d7b89468b0995fe8d5c1316abe279"
     },
     {
       "appSlug": "lingua-nordic-celtic-2026",
@@ -2718,6 +3995,143 @@
       "sha256Gz": "1ca8988985f2b31c4173511b97d7d1f521b6849f854d4f3c9ef516dc5ddb1f84"
     },
     {
+      "appSlug": "globaltoefl",
+      "appId": "globaltoefl",
+      "packageId": "com.workinvision.globaltoefl",
+      "title": "TOEFL iBT 2026",
+      "subtitle": "3,210 questions · 5 areas · 53 papers · 14 labs",
+      "tagline": "TOEFL iBT Reading, Listening, Speaking and Writing practice on the 2026 enhanced format, with the score scales, the ten reading question types and the writing and speaking structures",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "reading",
+          "name": "리딩 학술 지문·추론",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": 12
+        },
+        {
+          "key": "listening",
+          "name": "리스닝 강의·대화 분석",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": 12
+        },
+        {
+          "key": "speaking",
+          "name": "스피킹 통합·독립형 구술",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": 12
+        },
+        {
+          "key": "writing",
+          "name": "라이팅 학술 토론·통합 작문",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": 12
+        },
+        {
+          "key": "vocab",
+          "name": "아카데믹 필수 어휘·구문",
+          "short": null,
+          "org": null,
+          "subjectCount": 1,
+          "minutes": 20,
+          "pass": 12
+        }
+      ],
+      "examNames": [
+        "리딩 학술 지문·추론",
+        "리스닝 강의·대화 분석",
+        "스피킹 통합·독립형 구술",
+        "라이팅 학술 토론·통합 작문",
+        "아카데믹 필수 어휘·구문"
+      ],
+      "subjects": [
+        {
+          "key": "reading:리딩 학술 지문·추론",
+          "exam": "reading",
+          "name": "리딩 학술 지문·추론",
+          "short": "리딩",
+          "no": 1,
+          "q": 625
+        },
+        {
+          "key": "listening:리스닝 강의·대화 분석",
+          "exam": "listening",
+          "name": "리스닝 강의·대화 분석",
+          "short": "리스닝",
+          "no": 2,
+          "q": 680
+        },
+        {
+          "key": "speaking:스피킹 통합·독립형 구술",
+          "exam": "speaking",
+          "name": "스피킹 통합·독립형 구술",
+          "short": "스피킹",
+          "no": 3,
+          "q": 625
+        },
+        {
+          "key": "writing:라이팅 학술 토론·통합 작문",
+          "exam": "writing",
+          "name": "라이팅 학술 토론·통합 작문",
+          "short": "라이팅",
+          "no": 4,
+          "q": 655
+        },
+        {
+          "key": "vocab:아카데믹 필수 어휘·구문",
+          "exam": "vocab",
+          "name": "아카데믹 필수 어휘·구문",
+          "short": "어휘·구문",
+          "no": 5,
+          "q": 625
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3210,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 805,
+        "2": 802,
+        "3": 802,
+        "4": 801
+      },
+      "file": "packs/globaltoefl_pack.json.gz",
+      "bytes": 378053,
+      "sha256": "d0eeac719bf1eabbf0fd8b93bdcf865c9fccaf0b5286fe882a63a178e64e5e00",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T07:17:35+09:00",
+      "source": {
+        "folder": "local:downloads/incoming25_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-toefl-2026-pack.json",
+        "sha256": "d0eeac719bf1eabbf0fd8b93bdcf865c9fccaf0b5286fe882a63a178e64e5e00",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7688561,
+      "sha256Gz": "b2410d04ee4401a78b280954b30a8412dd8f22e8e61fbc584a0647f648f108e7"
+    },
+    {
       "appSlug": "topik-db",
       "appId": "topik-db",
       "packageId": "kr.workinvision.superapp.topikdb",
@@ -3316,6 +4730,89 @@
       "sha256Gz": "f62d54ee9ae706ad36aac114fa1a9f95a0875e7b9f8ed10dbf412967f997791d"
     },
     {
+      "appSlug": "saudisteppass",
+      "appId": "saudisteppass",
+      "packageId": "kr.workinvision.saudisteppass",
+      "title": "사우디 STEP 마스터 — 영어 능력 표준시험",
+      "subtitle": "Reading Comprehension · Structure · Listening Comprehension · 3개 영역 4지선다 3,300문항",
+      "tagline": "2024년 37만 6천 명이 응시한 사우디 국가 영어시험 — 100문항 구조 그대로 3,300문항",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "step",
+          "name": "Standardized Test of English Proficiency — اختبار كفايات اللغة الإنجليزية",
+          "short": "STEP",
+          "org": "Education and Training Evaluation Commission · National Center for Assessment (Qiyas)",
+          "subjectCount": 3,
+          "minutes": 125,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "Standardized Test of English Proficiency — اختبار كفايات اللغة الإنجليزية"
+      ],
+      "subjects": [
+        {
+          "key": "step:Reading Comprehension",
+          "exam": "step",
+          "name": "Reading Comprehension",
+          "short": "독해",
+          "no": 1,
+          "q": 1320
+        },
+        {
+          "key": "step:Structure",
+          "exam": "step",
+          "name": "Structure",
+          "short": "문법·구조",
+          "no": 2,
+          "q": 1320
+        },
+        {
+          "key": "step:Listening Comprehension",
+          "exam": "step",
+          "name": "Listening Comprehension",
+          "short": "청해",
+          "no": 3,
+          "q": 660
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/saudisteppass_pack.json.gz",
+      "bytes": 214706,
+      "sha256": "39d4adaa6d53c023d68210ff416a203efc0cccb35893e416c8c82851c4810ed4",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:38+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "saudisteppass_pack.json",
+        "sha256": "39d4adaa6d53c023d68210ff416a203efc0cccb35893e416c8c82851c4810ed4",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4133907,
+      "sha256Gz": "ab23d43e19d670266548ee262e58d9b8acb8ebd1874ec24776e01b517e45656c"
+    },
+    {
       "appSlug": "hanjamaster",
       "appId": "hanjamaster",
       "packageId": "com.nari.hanjamaster.seed",
@@ -3479,11 +4976,11 @@
       "sha256Gz": "e29e1f3733cb4594eabe7e524d1387a56a6668c59245ae25d2595fd8665bbb40"
     }
   ],
-  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "updatedAt": "2026-12-12T12:05:46+09:00",
   "categoryNo": 9,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 294,
-  "bundleVersion": "2.3.0",
+  "roundCount": 319,
+  "bundleVersion": "2.7.0",
   "cdnProfile": "gzip"
 }

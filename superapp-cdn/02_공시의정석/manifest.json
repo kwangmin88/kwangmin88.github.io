@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 23,
-  "questionCount": 41622,
-  "subjectCount": 158,
+  "packCount": 26,
+  "questionCount": 48242,
+  "subjectCount": 180,
   "packs": [
     {
       "appSlug": "psatpass",
@@ -1633,6 +1633,348 @@
       "sha256Gz": "73d941b4df56b0cc8259d70edc32a92906db2cba81b169e94f4ed2e5c0cf882a"
     },
     {
+      "appSlug": "gongsi-tech-79-2026",
+      "appId": "gongsi-tech-79-2026",
+      "packageId": "kr.workinvision.gongsi-tech-79-2026",
+      "title": "공시의 정석 · 국가·지방직 기술직 7·9급 마스터",
+      "subtitle": "자료구조·알고리즘·데이터베이스·방송통신·기계설계·열유체·전력설비·토질수리·건축시공 2,200제",
+      "tagline": "기술직 6직렬 8과목 2,200문항 · 계산·수치 문제 Python 독립 검산",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "국가직·지방직 전산직 7·9급",
+          "short": "전산직",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "국가직·지방직 방송통신직 7·9급",
+          "short": "방송통신직",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "국가직·지방직 기계직 7·9급",
+          "short": "기계직",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "국가직·지방직 전기직 7·9급",
+          "short": "전기직",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex5",
+          "name": "국가직·지방직 토목직 7·9급",
+          "short": "토목직",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex6",
+          "name": "국가직·지방직 건축직 7·9급",
+          "short": "건축직",
+          "org": "인사혁신처·지방자치단체",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "국가직·지방직 전산직 7·9급",
+        "국가직·지방직 방송통신직 7·9급",
+        "국가직·지방직 기계직 7·9급",
+        "국가직·지방직 전기직 7·9급",
+        "국가직·지방직 토목직 7·9급",
+        "국가직·지방직 건축직 7·9급"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:자료구조·알고리즘",
+          "exam": "ex1",
+          "name": "자료구조·알고리즘",
+          "short": "자료구조·알고리즘",
+          "no": 1,
+          "q": 275
+        },
+        {
+          "key": "ex1:데이터베이스론",
+          "exam": "ex1",
+          "name": "데이터베이스론",
+          "short": "데이터베이스론",
+          "no": 2,
+          "q": 275
+        },
+        {
+          "key": "ex2:방송통신공학",
+          "exam": "ex2",
+          "name": "방송통신공학",
+          "short": "방송통신공학",
+          "no": 3,
+          "q": 275
+        },
+        {
+          "key": "ex3:기계설계·재료역학",
+          "exam": "ex3",
+          "name": "기계설계·재료역학",
+          "short": "기계설계·재료역학",
+          "no": 4,
+          "q": 275
+        },
+        {
+          "key": "ex3:열·유체역학",
+          "exam": "ex3",
+          "name": "열·유체역학",
+          "short": "열·유체역학",
+          "no": 5,
+          "q": 275
+        },
+        {
+          "key": "ex4:전력공학·전기설비",
+          "exam": "ex4",
+          "name": "전력공학·전기설비",
+          "short": "전력공학·전기설비",
+          "no": 6,
+          "q": 275
+        },
+        {
+          "key": "ex5:토질역학·수리수문학",
+          "exam": "ex5",
+          "name": "토질역학·수리수문학",
+          "short": "토질역학·수리수문학",
+          "no": 7,
+          "q": 275
+        },
+        {
+          "key": "ex6:건축시공·건축법규",
+          "exam": "ex6",
+          "name": "건축시공·건축법규",
+          "short": "건축시공·건축법규",
+          "no": 8,
+          "q": 275
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-tech-79-2026_pack.json.gz",
+      "bytes": 147857,
+      "sha256": "fdd342ece36eb5fe9919a18683eccee78223e984aee8d94a39d13654ddc8eee4",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T07:17:36+09:00",
+      "source": {
+        "folder": "local:downloads/incoming25_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-tech-79-2026-pack.json",
+        "sha256": "fdd342ece36eb5fe9919a18683eccee78223e984aee8d94a39d13654ddc8eee4",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1545649,
+      "sha256Gz": "76dfefe2c3705f7484bce2769569370e62f7f4f02e20b269e1c7f64049ed8878"
+    },
+    {
+      "appSlug": "gongsi-gunmuwon-2026",
+      "appId": "gongsi-gunmuwon-2026",
+      "packageId": "kr.workinvision.gongsi-gunmuwon-2026",
+      "title": "공시의 정석 · 군무원 7·9급 전공 마스터",
+      "subtitle": "행정·군수·사이버·정보·전자·기계 6직렬 8과목 2,200제",
+      "tagline": "군무원 7·9급 직렬별 전공 8과목 2,200문항 · 계산형 문항 Python 독립 검산",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "군무원 7·9급 행정직 공개경쟁채용",
+          "short": "행정직",
+          "org": "국방부·인사혁신처",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "군무원 7·9급 군수직 공개경쟁채용",
+          "short": "군수직",
+          "org": "국방부·인사혁신처",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "군무원 7·9급 사이버직 공개경쟁채용",
+          "short": "사이버직",
+          "org": "국방부·사이버작전사령부",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "군무원 7·9급 정보직 공개경쟁채용",
+          "short": "정보직",
+          "org": "국방부·정보사령부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex5",
+          "name": "군무원 7·9급 전자직 공개경쟁채용",
+          "short": "전자직",
+          "org": "국방부·인사혁신처",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex6",
+          "name": "군무원 7·9급 기계직 공개경쟁채용",
+          "short": "기계직",
+          "org": "국방부·인사혁신처",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "군무원 7·9급 행정직 공개경쟁채용",
+        "군무원 7·9급 군수직 공개경쟁채용",
+        "군무원 7·9급 사이버직 공개경쟁채용",
+        "군무원 7·9급 정보직 공개경쟁채용",
+        "군무원 7·9급 전자직 공개경쟁채용",
+        "군무원 7·9급 기계직 공개경쟁채용"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:행정학·인사행정·재무행정",
+          "exam": "ex1",
+          "name": "행정학·인사행정·재무행정",
+          "short": "행정학",
+          "no": 1,
+          "q": 275
+        },
+        {
+          "key": "ex2:군수관리·국방조달·보급물류",
+          "exam": "ex2",
+          "name": "군수관리·국방조달·보급물류",
+          "short": "군수관리",
+          "no": 2,
+          "q": 275
+        },
+        {
+          "key": "ex3:정보보호·암호·보안관제",
+          "exam": "ex3",
+          "name": "정보보호·암호·보안관제",
+          "short": "정보보호",
+          "no": 3,
+          "q": 275
+        },
+        {
+          "key": "ex3:컴퓨터네트워크·시스템",
+          "exam": "ex3",
+          "name": "컴퓨터네트워크·시스템",
+          "short": "컴퓨터네트워크",
+          "no": 4,
+          "q": 275
+        },
+        {
+          "key": "ex4:정보통신개론·신호시스템",
+          "exam": "ex4",
+          "name": "정보통신개론·신호시스템",
+          "short": "정보통신개론",
+          "no": 5,
+          "q": 275
+        },
+        {
+          "key": "ex5:전자회로·전자기학",
+          "exam": "ex5",
+          "name": "전자회로·전자기학",
+          "short": "전자회로",
+          "no": 6,
+          "q": 275
+        },
+        {
+          "key": "ex6:기계설계·재료역학",
+          "exam": "ex6",
+          "name": "기계설계·재료역학",
+          "short": "기계설계",
+          "no": 7,
+          "q": 275
+        },
+        {
+          "key": "ex6:기계공작법·유체기계",
+          "exam": "ex6",
+          "name": "기계공작법·유체기계",
+          "short": "기계공작법",
+          "no": 8,
+          "q": 275
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2200,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 550,
+        "4": 550
+      },
+      "file": "packs/gongsi-gunmuwon-2026_pack.json.gz",
+      "bytes": 145313,
+      "sha256": "8adfd8a8ac64993dca7604846b30dc2719a90ebfe2313aaecfdaf6f00795a9a0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:41:58+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-gunmuwon-2026-pack.json",
+        "sha256": "8adfd8a8ac64993dca7604846b30dc2719a90ebfe2313aaecfdaf6f00795a9a0",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1626996,
+      "sha256Gz": "e62ebc79abd490f461135c93eb4dbfd3d1931605d4dc124b394e9865f039460b"
+    },
+    {
       "appSlug": "gongsi-military-officer-2026",
       "appId": "gongsi-military-officer-2026",
       "packageId": "com.workinvision.gongsimilitaryofficer2026",
@@ -1881,6 +2223,141 @@
       "encoding": "gzip",
       "bytesRaw": 1437583,
       "sha256Gz": "508bb2003c982f5f3358ea06fcce229283152da90cd8eda6e67397b71f7d52a7"
+    },
+    {
+      "appSlug": "gongsi-court-prosecution-2026",
+      "appId": "gongsi-court-prosecution-2026",
+      "packageId": "kr.workinvision.gongsi-court-prosecution-2026",
+      "title": "공시의 정석 · 법원·검찰·보호·철도경찰 마스터",
+      "subtitle": "민법·민사소송법·형법·형사소송법·교정보호학·마약류·출입국·철도안전 2,220제",
+      "tagline": "법원직·검찰직·보호직·철도경찰·마약수사·출입국 6과목 2,220문항 · 2026 개정 반영",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "법원직 9급(법원사무·등기사무) 공개경쟁채용",
+          "short": "법원직 9급",
+          "org": "법원행정처",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "검찰사무직 9급(공소청) 공개경쟁채용",
+          "short": "검찰직 9급",
+          "org": "법무부·공소청",
+          "subjectCount": 2,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "보호직·교정직 9급 공개경쟁채용",
+          "short": "보호·교정직",
+          "org": "법무부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "철도경찰직·마약수사직·출입국관리직 9급",
+          "short": "철도경찰·마약수사·출입국",
+          "org": "국토교통부·식약처·법무부",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "법원직 9급(법원사무·등기사무) 공개경쟁채용",
+        "검찰사무직 9급(공소청) 공개경쟁채용",
+        "보호직·교정직 9급 공개경쟁채용",
+        "철도경찰직·마약수사직·출입국관리직 9급"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:민법",
+          "exam": "ex1",
+          "name": "민법",
+          "short": "민법",
+          "no": 1,
+          "q": 370
+        },
+        {
+          "key": "ex1:민사소송법",
+          "exam": "ex1",
+          "name": "민사소송법",
+          "short": "민사소송법",
+          "no": 2,
+          "q": 370
+        },
+        {
+          "key": "ex2:형법",
+          "exam": "ex2",
+          "name": "형법",
+          "short": "형법",
+          "no": 3,
+          "q": 370
+        },
+        {
+          "key": "ex2:형사소송법",
+          "exam": "ex2",
+          "name": "형사소송법",
+          "short": "형사소송법",
+          "no": 4,
+          "q": 370
+        },
+        {
+          "key": "ex3:교정·보호학",
+          "exam": "ex3",
+          "name": "교정·보호학",
+          "short": "교정·보호학",
+          "no": 5,
+          "q": 370
+        },
+        {
+          "key": "ex4:특별법(마약류·출입국·철도안전)",
+          "exam": "ex4",
+          "name": "특별법(마약류·출입국·철도안전)",
+          "short": "특별법(마약류·출입국·철도안전)",
+          "no": 6,
+          "q": 370
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2220,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 555,
+        "2": 555,
+        "3": 555,
+        "4": 555
+      },
+      "file": "packs/gongsi-court-prosecution-2026_pack.json.gz",
+      "bytes": 184587,
+      "sha256": "94ff5bfe3f0006c2c7afee64f91fd59051e3028313331c600b64bbe0c06dfc15",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T06:07:51+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming24_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-court-prosecution-2026-pack.json",
+        "sha256": "94ff5bfe3f0006c2c7afee64f91fd59051e3028313331c600b64bbe0c06dfc15",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1532598,
+      "sha256Gz": "f863b396c491a038a1078f6c7db09ccd19ef6c1b6f7db77e401cc3ba0a851ddb"
     },
     {
       "appSlug": "gongsi-tax-customs-acct-2026",
@@ -3027,11 +3504,11 @@
       "sha256Gz": "35d93bf85aba6596d744917c291ac6d476fef1b98da16557d10f53c66a944212"
     }
   ],
-  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "updatedAt": "2026-12-12T12:05:46+09:00",
   "categoryNo": 2,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 149,
-  "bundleVersion": "2.3.0",
+  "roundCount": 158,
+  "bundleVersion": "2.7.0",
   "cdnProfile": "gzip"
 }

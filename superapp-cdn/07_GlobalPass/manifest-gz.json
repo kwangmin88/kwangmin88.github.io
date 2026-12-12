@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 20,
-  "questionCount": 49187,
-  "subjectCount": 241,
+  "packCount": 26,
+  "questionCount": 65492,
+  "subjectCount": 307,
   "packs": [
     {
       "appSlug": "audkt",
@@ -122,6 +122,158 @@
       "encoding": "gzip",
       "bytesRaw": 3739812,
       "sha256Gz": "494c1430cb66fde1e0ddfa8729b299c7080eb9a9d2fcd91287a6ab29e7038d55"
+    },
+    {
+      "appSlug": "global-aml-audit-treasury-2026",
+      "appId": "global-aml-audit-treasury-2026",
+      "packageId": "kr.workinvision.global-aml-audit-treasury-2026",
+      "title": "CAMS·CIA·CFE·CGMA·CGSS 글로벌 금융범죄·내부감사·부정조사·관리회계·제재 마스터",
+      "subtitle": "CAMS 자금세탁방지 · CIA 내부감사 · CFE 부정조사 · CGMA 전략관리회계 · CGSS 제재·수출통제 5과목 2,100문항",
+      "tagline": "FATF 40개 권고·CDD·STR, IIA 글로벌 내부감사기준 15개 원칙, 부정삼각형·CFE 조사기법, BSC·EVA·통합보고, OFAC 50% 규칙·제재 스크리닝까지 4지선다 2,100제",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex-cams",
+          "name": "CAMS 자금세탁방지·금융범죄 (AML·CFT·CDD·의심거래보고)",
+          "short": null,
+          "org": "ACAMS",
+          "subjectCount": 1,
+          "minutes": 210,
+          "pass": {
+            "score": 75,
+            "of": null
+          }
+        },
+        {
+          "key": "ex-cia",
+          "name": "CIA 내부감사 (IIA 기준·감사계획·증거·보고)",
+          "short": null,
+          "org": "The IIA",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 600,
+            "of": 750
+          }
+        },
+        {
+          "key": "ex-cfe",
+          "name": "CFE 부정조사 (부정수법·조사·법률·예방)",
+          "short": null,
+          "org": "ACFE",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 75,
+            "of": 100
+          }
+        },
+        {
+          "key": "ex-cgma",
+          "name": "CGMA 전략·관리회계 (전략·성과·가치창출·윤리)",
+          "short": null,
+          "org": "AICPA & CIMA",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 100,
+            "of": 150
+          }
+        },
+        {
+          "key": "ex-cgss",
+          "name": "CGSS 제재·수출통제 컴플라이언스 (스크리닝·자산동결·회피조사)",
+          "short": null,
+          "org": "ACAMS",
+          "subjectCount": 1,
+          "minutes": 175,
+          "pass": {
+            "score": 75,
+            "of": null
+          }
+        }
+      ],
+      "examNames": [
+        "CAMS 자금세탁방지·금융범죄 (AML·CFT·CDD·의심거래보고)",
+        "CIA 내부감사 (IIA 기준·감사계획·증거·보고)",
+        "CFE 부정조사 (부정수법·조사·법률·예방)",
+        "CGMA 전략·관리회계 (전략·성과·가치창출·윤리)",
+        "CGSS 제재·수출통제 컴플라이언스 (스크리닝·자산동결·회피조사)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-cams:CAMS 자금세탁방지·금융범죄 (AML·CFT·CDD·의심거래보고)",
+          "exam": "ex-cams",
+          "name": "CAMS 자금세탁방지·금융범죄 (AML·CFT·CDD·의심거래보고)",
+          "short": "CAMS AML",
+          "no": 1,
+          "q": 420
+        },
+        {
+          "key": "ex-cia:CIA 내부감사 (IIA 기준·감사계획·증거·보고)",
+          "exam": "ex-cia",
+          "name": "CIA 내부감사 (IIA 기준·감사계획·증거·보고)",
+          "short": "CIA 감사",
+          "no": 2,
+          "q": 420
+        },
+        {
+          "key": "ex-cfe:CFE 부정조사 (부정수법·조사·법률·예방)",
+          "exam": "ex-cfe",
+          "name": "CFE 부정조사 (부정수법·조사·법률·예방)",
+          "short": "CFE 부정조사",
+          "no": 3,
+          "q": 420
+        },
+        {
+          "key": "ex-cgma:CGMA 전략·관리회계 (전략·성과·가치창출·윤리)",
+          "exam": "ex-cgma",
+          "name": "CGMA 전략·관리회계 (전략·성과·가치창출·윤리)",
+          "short": "CGMA 관리회계",
+          "no": 4,
+          "q": 420
+        },
+        {
+          "key": "ex-cgss:CGSS 제재·수출통제 컴플라이언스 (스크리닝·자산동결·회피조사)",
+          "exam": "ex-cgss",
+          "name": "CGSS 제재·수출통제 컴플라이언스 (스크리닝·자산동결·회피조사)",
+          "short": "CGSS 제재",
+          "no": 5,
+          "q": 420
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/global-aml-audit-treasury-2026_pack.json.gz",
+      "bytes": 236068,
+      "sha256": "437244a5210d837c0def024f3303b39daed687dc019adf8c680ff415e9b561cd",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T08:41:57+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming26_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-aml-audit-treasury-2026-pack.json",
+        "sha256": "437244a5210d837c0def024f3303b39daed687dc019adf8c680ff415e9b561cd",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1965913,
+      "sha256Gz": "1a5cd85216d878b7fe43d8fa2dfbd72a012685c62982fe29e8d0a5c9d01ebd88"
     },
     {
       "appSlug": "global-cfa-frm-acca-2026",
@@ -898,6 +1050,136 @@
       "encoding": "gzip",
       "bytesRaw": 3231105,
       "sha256Gz": "777281f412edb5c5a8997f7b5505dff80aeac83b31e4881b0f6cb5d040414e61"
+    },
+    {
+      "appSlug": "nectapass",
+      "appId": "nectapass",
+      "packageId": "kr.workinvision.nectapass",
+      "title": "NECTA CSEE 마스터 — 탄자니아 중등교육 수료시험",
+      "subtitle": "Civics · History · Geography · Kiswahili · English Language · Biology · Basic Mathematics · Physics · Chemistry · 4지선다 3,300문항",
+      "tagline": "2024년 CSEE 등록 516,695명·등급 취득 92.37% — 9과목 3,300문항, Section A 객관식 10문항 세트부터 연도별 모의까지",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "csee",
+          "name": "Certificate of Secondary Education Examination (CSEE) — 탄자니아 중등교육 수료시험",
+          "short": "NECTA CSEE",
+          "org": "National Examinations Council of Tanzania (NECTA)",
+          "subjectCount": 9,
+          "minutes": 180,
+          "pass": 30
+        }
+      ],
+      "examNames": [
+        "Certificate of Secondary Education Examination (CSEE) — 탄자니아 중등교육 수료시험"
+      ],
+      "subjects": [
+        {
+          "key": "csee:Civics",
+          "exam": "csee",
+          "name": "Civics",
+          "short": "시민",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "csee:History",
+          "exam": "csee",
+          "name": "History",
+          "short": "역사",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "csee:Geography",
+          "exam": "csee",
+          "name": "Geography",
+          "short": "지리",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "csee:Kiswahili",
+          "exam": "csee",
+          "name": "Kiswahili",
+          "short": "스와힐리어",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "csee:English Language",
+          "exam": "csee",
+          "name": "English Language",
+          "short": "영어",
+          "no": 5,
+          "q": 400
+        },
+        {
+          "key": "csee:Biology",
+          "exam": "csee",
+          "name": "Biology",
+          "short": "생물",
+          "no": 6,
+          "q": 400
+        },
+        {
+          "key": "csee:Basic Mathematics",
+          "exam": "csee",
+          "name": "Basic Mathematics",
+          "short": "기초수학",
+          "no": 7,
+          "q": 400
+        },
+        {
+          "key": "csee:Physics",
+          "exam": "csee",
+          "name": "Physics",
+          "short": "물리",
+          "no": 8,
+          "q": 350
+        },
+        {
+          "key": "csee:Chemistry",
+          "exam": "csee",
+          "name": "Chemistry",
+          "short": "화학",
+          "no": 9,
+          "q": 350
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/nectapass_pack.json.gz",
+      "bytes": 329704,
+      "sha256": "f66e9f96687ea837bdd082ab1f24793dc2061669d277dce7725910cb5737347e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T07:17:56+09:00",
+      "source": {
+        "folder": "local:downloads/incoming25_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "nectapass_pack.json",
+        "sha256": "f66e9f96687ea837bdd082ab1f24793dc2061669d277dce7725910cb5737347e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4058124,
+      "sha256Gz": "09461e5dff09846646c026be548f9d393829643161d839da01501e575512f824"
     },
     {
       "appSlug": "nzroadcode",
@@ -2118,6 +2400,152 @@
       "sha256Gz": "eb31cc3ddc54cf60a6b309f86455cfab789256a69dde681e6e1677f37bcedf46"
     },
     {
+      "appSlug": "uzbdtmpass",
+      "appId": "uzbdtmpass",
+      "packageId": "kr.workinvision.uzbdtmpass",
+      "title": "우즈베키스탄 대학입학시험 마스터 — DTM",
+      "subtitle": "Ona tili va adabiyot · Matematika · Oʻzbekiston tarixi · Fizika · Kimyo · Biologiya · Geografiya · Tarix · Ingliz tili · Rus tili · Huquqshunoslik — 11과목 4지선다 3,300문항",
+      "tagline": "2026년 등록 677,907명 — 5과목 90문항·189점·180분 구조 그대로 11과목 3,300문항",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "dtm",
+          "name": "Oliy ta'lim muassasalariga qabul test sinovi (DTM)",
+          "short": "DTM",
+          "org": "Oliy ta'lim, fan va innovatsiyalar vazirligi huzuridagi Bilim va malakalarni baholash agentligi",
+          "subjectCount": 11,
+          "minutes": 180,
+          "pass": 0
+        }
+      ],
+      "examNames": [
+        "Oliy ta'lim muassasalariga qabul test sinovi (DTM)"
+      ],
+      "subjects": [
+        {
+          "key": "dtm:Ona tili va adabiyot",
+          "exam": "dtm",
+          "name": "Ona tili va adabiyot",
+          "short": "Ona tili",
+          "no": 1,
+          "q": 330
+        },
+        {
+          "key": "dtm:Matematika",
+          "exam": "dtm",
+          "name": "Matematika",
+          "short": "Matematika",
+          "no": 2,
+          "q": 480
+        },
+        {
+          "key": "dtm:Oʻzbekiston tarixi",
+          "exam": "dtm",
+          "name": "Oʻzbekiston tarixi",
+          "short": "Oʻzbekiston tarixi",
+          "no": 3,
+          "q": 330
+        },
+        {
+          "key": "dtm:Fizika",
+          "exam": "dtm",
+          "name": "Fizika",
+          "short": "Fizika",
+          "no": 4,
+          "q": 300
+        },
+        {
+          "key": "dtm:Kimyo",
+          "exam": "dtm",
+          "name": "Kimyo",
+          "short": "Kimyo",
+          "no": 5,
+          "q": 270
+        },
+        {
+          "key": "dtm:Biologiya",
+          "exam": "dtm",
+          "name": "Biologiya",
+          "short": "Biologiya",
+          "no": 6,
+          "q": 300
+        },
+        {
+          "key": "dtm:Geografiya",
+          "exam": "dtm",
+          "name": "Geografiya",
+          "short": "Geografiya",
+          "no": 7,
+          "q": 240
+        },
+        {
+          "key": "dtm:Tarix",
+          "exam": "dtm",
+          "name": "Tarix",
+          "short": "Tarix",
+          "no": 8,
+          "q": 270
+        },
+        {
+          "key": "dtm:Ingliz tili",
+          "exam": "dtm",
+          "name": "Ingliz tili",
+          "short": "Ingliz tili",
+          "no": 9,
+          "q": 330
+        },
+        {
+          "key": "dtm:Rus tili",
+          "exam": "dtm",
+          "name": "Rus tili",
+          "short": "Rus tili",
+          "no": 10,
+          "q": 240
+        },
+        {
+          "key": "dtm:Huquqshunoslik",
+          "exam": "dtm",
+          "name": "Huquqshunoslik",
+          "short": "Huquqshunoslik",
+          "no": 11,
+          "q": 210
+        }
+      ],
+      "subjectCount": 11,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/uzbdtmpass_pack.json.gz",
+      "bytes": 254445,
+      "sha256": "cad77bfaa1ccf7da8bf0afdcf47c94fabe4aa603be2cba2eaf7cabfd0d04b07e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:50+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "uzbdtmpass_pack.json",
+        "sha256": "cad77bfaa1ccf7da8bf0afdcf47c94fabe4aa603be2cba2eaf7cabfd0d04b07e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2925965,
+      "sha256Gz": "f09c2b62608963efe0d135e856bfe231aed6aaa9cb24449edd8b3814beefea50"
+    },
+    {
       "appSlug": "global-latam-za-driving-2026",
       "appId": "global-latam-za-driving-2026",
       "packageId": "com.workinvision.globallatamzadriving2026",
@@ -2223,6 +2651,408 @@
       "encoding": "gzip",
       "bytesRaw": 1994984,
       "sha256Gz": "9976fb55d27fc87a310be04d3cb57e285c59bf867c74cd67963dbc61c2c23f3c"
+    },
+    {
+      "appSlug": "global-latam-cis-citizenship-2026",
+      "appId": "global-latam-cis-citizenship-2026",
+      "packageId": "kr.workinvision.global-latam-cis-citizenship-2026",
+      "title": "중남미·중앙아·스위스 시민권·실무 마스터 2026 — 브라질·아르헨티나·칠레·콜롬비아·페루·카자흐스탄·우즈베키스탄·이스라엘·스위스",
+      "subtitle": "3개 시험 · 12과목 · 2,160문항 · 원어·한국어 해설",
+      "tagline": "브라질 4년·아르헨티나 2년·칠레 5년·콜롬비아 5년·페루 5년(2025 신법), 카자흐스탄 5년·우즈베키스탄 5년·이스라엘 5년 중 3년·스위스 10년까지 국적·귀화 요건과 운전면허 이론을 한 팩에",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "중남미 5국 국적·이민·행정 실무 (브라질·아르헨티나·칠레·콜롬비아·페루)",
+          "short": "중남미 국적·이민",
+          "org": "브라질 법무부·연방경찰 / 아르헨티나 DNM·RENAPER / 칠레 SERMIG / 콜롬비아 외교부·Registraduría / 페루 Migraciones·RENIEC",
+          "subjectCount": 5,
+          "minutes": 60,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "중앙아·이스라엘·스위스 시민권·귀화 실무 (카자흐스탄·우즈베키스탄·이스라엘·스위스)",
+          "short": "중앙아·이스라엘·스위스 시민권",
+          "org": "카자흐스탄 대통령실·내무부 이민국 / 우즈베키스탄 내무부 / 이스라엘 내무부·PIBA / 스위스 SEM·주·시",
+          "subjectCount": 4,
+          "minutes": 60,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "중남미·유라시아 운전면허 이론 (칠레·콜롬비아·페루 / 카자흐스탄·우즈베키스탄·이스라엘 / 스위스·국제면허)",
+          "short": "운전면허 이론",
+          "org": "칠레 MTT·CONASET / 콜롬비아 MinTransporte·RUNT / 페루 MTC / 카자흐스탄 내무부 / 우즈베키스탄 YIM / 이스라엘 교통부 / 스위스 asa·ASTRA",
+          "subjectCount": 3,
+          "minutes": 45,
+          "pass": {
+            "score": 80
+          }
+        }
+      ],
+      "examNames": [
+        "중남미 5국 국적·이민·행정 실무 (브라질·아르헨티나·칠레·콜롬비아·페루)",
+        "중앙아·이스라엘·스위스 시민권·귀화 실무 (카자흐스탄·우즈베키스탄·이스라엘·스위스)",
+        "중남미·유라시아 운전면허 이론 (칠레·콜롬비아·페루 / 카자흐스탄·우즈베키스탄·이스라엘 / 스위스·국제면허)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:브라질 국적·이민·행정 실무",
+          "exam": "ex1",
+          "name": "브라질 국적·이민·행정 실무",
+          "short": "브라질 국적",
+          "no": 1,
+          "q": 190
+        },
+        {
+          "key": "ex1:아르헨티나 시민권·이민·행정 실무",
+          "exam": "ex1",
+          "name": "아르헨티나 시민권·이민·행정 실무",
+          "short": "아르헨티나 시민권",
+          "no": 2,
+          "q": 190
+        },
+        {
+          "key": "ex1:칠레 국적·이민·행정 실무",
+          "exam": "ex1",
+          "name": "칠레 국적·이민·행정 실무",
+          "short": "칠레 국적",
+          "no": 3,
+          "q": 190
+        },
+        {
+          "key": "ex1:콜롬비아 국적·이민·행정 실무",
+          "exam": "ex1",
+          "name": "콜롬비아 국적·이민·행정 실무",
+          "short": "콜롬비아 국적",
+          "no": 4,
+          "q": 190
+        },
+        {
+          "key": "ex1:페루 국적·이민·행정 실무",
+          "exam": "ex1",
+          "name": "페루 국적·이민·행정 실무",
+          "short": "페루 국적",
+          "no": 5,
+          "q": 190
+        },
+        {
+          "key": "ex2:카자흐스탄 시민권·이민·행정 실무",
+          "exam": "ex2",
+          "name": "카자흐스탄 시민권·이민·행정 실무",
+          "short": "카자흐스탄 시민권",
+          "no": 1,
+          "q": 190
+        },
+        {
+          "key": "ex2:우즈베키스탄 시민권·이민·행정 실무",
+          "exam": "ex2",
+          "name": "우즈베키스탄 시민권·이민·행정 실무",
+          "short": "우즈베키스탄 시민권",
+          "no": 2,
+          "q": 190
+        },
+        {
+          "key": "ex2:이스라엘 시민권·귀화·행정 실무",
+          "exam": "ex2",
+          "name": "이스라엘 시민권·귀화·행정 실무",
+          "short": "이스라엘 시민권",
+          "no": 3,
+          "q": 190
+        },
+        {
+          "key": "ex2:스위스 시민권·귀화·행정 실무",
+          "exam": "ex2",
+          "name": "스위스 시민권·귀화·행정 실무",
+          "short": "스위스 시민권",
+          "no": 4,
+          "q": 190
+        },
+        {
+          "key": "ex3:중남미 3국 운전면허 이론 (칠레·콜롬비아·페루)",
+          "exam": "ex3",
+          "name": "중남미 3국 운전면허 이론 (칠레·콜롬비아·페루)",
+          "short": "중남미 운전면허",
+          "no": 1,
+          "q": 170
+        },
+        {
+          "key": "ex3:카자흐스탄·우즈베키스탄 운전면허 이론",
+          "exam": "ex3",
+          "name": "카자흐스탄·우즈베키스탄 운전면허 이론",
+          "short": "중앙아 운전면허",
+          "no": 2,
+          "q": 140
+        },
+        {
+          "key": "ex3:이스라엘·스위스 운전면허·국제면허 실무",
+          "exam": "ex3",
+          "name": "이스라엘·스위스 운전면허·국제면허 실무",
+          "short": "이스라엘·스위스 면허",
+          "no": 3,
+          "q": 140
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/global-latam-cis-citizenship-2026_pack.json.gz",
+      "bytes": 245019,
+      "sha256": "50028b96ccbfc1b65ff349a9ecbdcae98f02a5fb431b04ecdf6168a890a0bbd6",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T07:17:33+09:00",
+      "source": {
+        "folder": "local:downloads/incoming25_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-latam-cis-citizenship-2026-pack.json",
+        "sha256": "50028b96ccbfc1b65ff349a9ecbdcae98f02a5fb431b04ecdf6168a890a0bbd6",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3410709,
+      "sha256Gz": "a5160fc583138b365d7f01c9f8f5563ebe6232e8f58400935881232d6163a214"
+    },
+    {
+      "appSlug": "global-mena-africa-citizenship-2026",
+      "appId": "global-mena-africa-citizenship-2026",
+      "packageId": "kr.workinvision.global-mena-africa-citizenship-2026",
+      "title": "중동·아프리카 시민권·거주·운전 마스터 2026 — GCC·이집트·나이지리아·케냐·영연방",
+      "subtitle": "4개 시험 · 16과목 · 2,145문항 · 영문·한국어 해설",
+      "tagline": "걸프 GCC 거주·노동, 이집트 국적·교통법, 나이지리아·가나·케냐 시민권과 면허, 호주·뉴질랜드·남아공 시민권까지 한 팩에",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "걸프 GCC 거주·시민권·노동 실무 (UAE·사우디·카타르·쿠웨이트·바레인·오만)",
+          "short": "GCC 거주·노동",
+          "org": "UAE ICP·GDRFA·MOHRE / 사우디 HRSD / 카타르·쿠웨이트·바레인·오만 노동 당국",
+          "subjectCount": 4,
+          "minutes": 60,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "이집트·북아프리카 시민권·행정·도로교통 (이집트 국적법·교통법 66/1973)",
+          "short": "이집트·북아프리카",
+          "org": "이집트 내무부 교통국·민사신분국 / 모로코·튀니지·알제리 면허 당국",
+          "subjectCount": 4,
+          "minutes": 50,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "나이지리아·가나·케냐 시민권·행정·운전면허 (NIN·Ghana Card·NTSA·FRSC)",
+          "short": "서·동아프리카 3국",
+          "org": "나이지리아 FRSC·NIMC / 가나 DVLA·NIA / 케냐 NTSA",
+          "subjectCount": 4,
+          "minutes": 50,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "영연방 시민권·영주권 (호주 Citizenship Test·뉴질랜드·남아프리카공화국)",
+          "short": "영연방 시민권",
+          "org": "호주 Home Affairs / 뉴질랜드 내무부 / 남아공 DHA",
+          "subjectCount": 4,
+          "minutes": 45,
+          "pass": {
+            "score": 75
+          }
+        }
+      ],
+      "examNames": [
+        "걸프 GCC 거주·시민권·노동 실무 (UAE·사우디·카타르·쿠웨이트·바레인·오만)",
+        "이집트·북아프리카 시민권·행정·도로교통 (이집트 국적법·교통법 66/1973)",
+        "나이지리아·가나·케냐 시민권·행정·운전면허 (NIN·Ghana Card·NTSA·FRSC)",
+        "영연방 시민권·영주권 (호주 Citizenship Test·뉴질랜드·남아프리카공화국)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:UAE 거주·비자·에미리트 ID",
+          "exam": "ex1",
+          "name": "UAE 거주·비자·에미리트 ID",
+          "short": "UAE 거주·비자",
+          "no": 1,
+          "q": 165
+        },
+        {
+          "key": "ex1:UAE 노동법·임금·퇴직금",
+          "exam": "ex1",
+          "name": "UAE 노동법·임금·퇴직금",
+          "short": "UAE 노동법",
+          "no": 2,
+          "q": 165
+        },
+        {
+          "key": "ex1:사우디 이카마·사우디화·노동법",
+          "exam": "ex1",
+          "name": "사우디 이카마·사우디화·노동법",
+          "short": "사우디 이카마·노동",
+          "no": 3,
+          "q": 105
+        },
+        {
+          "key": "ex1:카타르·쿠웨이트·바레인·오만 거주·노동·시민권",
+          "exam": "ex1",
+          "name": "카타르·쿠웨이트·바레인·오만 거주·노동·시민권",
+          "short": "GCC 4개국 거주·노동",
+          "no": 4,
+          "q": 95
+        },
+        {
+          "key": "ex2:이집트 국적·거주·행정 서류",
+          "exam": "ex2",
+          "name": "이집트 국적·거주·행정 서류",
+          "short": "이집트 국적·행정",
+          "no": 1,
+          "q": 180
+        },
+        {
+          "key": "ex2:이집트 도로교통법·면허 (Law 66/1973)",
+          "exam": "ex2",
+          "name": "이집트 도로교통법·면허 (Law 66/1973)",
+          "short": "이집트 면허·교통법",
+          "no": 2,
+          "q": 185
+        },
+        {
+          "key": "ex2:이집트 운전 실무·표지·안전",
+          "exam": "ex2",
+          "name": "이집트 운전 실무·표지·안전",
+          "short": "이집트 주행·안전",
+          "no": 3,
+          "q": 85
+        },
+        {
+          "key": "ex2:모로코·튀니지·알제리 거주·면허 실무",
+          "exam": "ex2",
+          "name": "모로코·튀니지·알제리 거주·면허 실무",
+          "short": "북아프리카 3국 실무",
+          "no": 4,
+          "q": 85
+        },
+        {
+          "key": "ex3:나이지리아 시민권·NIN·행정",
+          "exam": "ex3",
+          "name": "나이지리아 시민권·NIN·행정",
+          "short": "나이지리아 시민·행정",
+          "no": 1,
+          "q": 135
+        },
+        {
+          "key": "ex3:나이지리아 FRSC 도로교통·면허",
+          "exam": "ex3",
+          "name": "나이지리아 FRSC 도로교통·면허",
+          "short": "나이지리아 FRSC·면허",
+          "no": 2,
+          "q": 140
+        },
+        {
+          "key": "ex3:가나 시민권·Ghana Card·DVLA 면허",
+          "exam": "ex3",
+          "name": "가나 시민권·Ghana Card·DVLA 면허",
+          "short": "가나 시민·면허",
+          "no": 3,
+          "q": 135
+        },
+        {
+          "key": "ex3:케냐 시민권·Huduma·NTSA 면허",
+          "exam": "ex3",
+          "name": "케냐 시민권·Huduma·NTSA 면허",
+          "short": "케냐 시민·면허",
+          "no": 4,
+          "q": 135
+        },
+        {
+          "key": "ex4:호주 시민권 시험 — 시민·정부·법",
+          "exam": "ex4",
+          "name": "호주 시민권 시험 — 시민·정부·법",
+          "short": "호주 시민·정부",
+          "no": 1,
+          "q": 140
+        },
+        {
+          "key": "ex4:호주 시민권 시험 — 역사·문화·지리",
+          "exam": "ex4",
+          "name": "호주 시민권 시험 — 역사·문화·지리",
+          "short": "호주 역사·지리",
+          "no": 2,
+          "q": 140
+        },
+        {
+          "key": "ex4:뉴질랜드 시민권·영주권",
+          "exam": "ex4",
+          "name": "뉴질랜드 시민권·영주권",
+          "short": "뉴질랜드 시민권",
+          "no": 3,
+          "q": 130
+        },
+        {
+          "key": "ex4:남아프리카공화국 시민권·영주권",
+          "exam": "ex4",
+          "name": "남아프리카공화국 시민권·영주권",
+          "short": "남아공 시민권",
+          "no": 4,
+          "q": 125
+        }
+      ],
+      "subjectCount": 16,
+      "questionCount": 2145,
+      "choiceCount": 4,
+      "years": [
+        2026
+      ],
+      "roundCount": 0,
+      "answerDistribution": {
+        "1": 537,
+        "2": 536,
+        "3": 536,
+        "4": 536
+      },
+      "file": "packs/global-mena-africa-citizenship-2026_pack.json.gz",
+      "bytes": 243379,
+      "sha256": "e0a00c12987cae024b63eef3489818eb07bf62a5845ad29d26ad64463254d9df",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T06:07:50+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming24_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-mena-africa-citizenship-2026-pack.json",
+        "sha256": "e0a00c12987cae024b63eef3489818eb07bf62a5845ad29d26ad64463254d9df",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3344199,
+      "sha256Gz": "7589c3e67dee925f718b40ea03a33a80b825b9886e515b55bb533ad311624c19"
     },
     {
       "appSlug": "칠레-paes-psu",
@@ -2331,6 +3161,168 @@
       "encoding": "gzip",
       "bytesRaw": 1075155,
       "sha256Gz": "545ac7f4475c959795a09159e8f9c6be3f04a8315663e3c8e67e634fa50f14f3"
+    },
+    {
+      "appSlug": "kazakhuntpass",
+      "appId": "kazakhuntpass",
+      "packageId": "kr.workinvision.kazakhuntpass",
+      "title": "카자흐스탄 통합국가시험 마스터 — Ұлттық бірыңғай тестілеу",
+      "subtitle": "История Казахстана · Грамотность чтения · Математическая грамотность · Математика · Физика · Химия · Биология · География · Информатика · 13과목 4지선다 3,300문항",
+      "tagline": "2026년 23만 3천 명이 응시한 카자흐스탄 대학입학시험 — 120문항·140점·240분 구조 그대로 13과목 3,300문항",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "unt",
+          "name": "Ұлттық бірыңғай тестілеу — 카자흐스탄 통합국가시험(ҰБТ)",
+          "short": "ҰБТ",
+          "org": "Ұлттық тестілеу орталығы — Қазақстан Республикасының Ғылым және жоғары білім министрлігі",
+          "subjectCount": 13,
+          "minutes": 240,
+          "pass": 50
+        }
+      ],
+      "examNames": [
+        "Ұлттық бірыңғай тестілеу — 카자흐스탄 통합국가시험(ҰБТ)"
+      ],
+      "subjects": [
+        {
+          "key": "unt:История Казахстана",
+          "exam": "unt",
+          "name": "История Казахстана",
+          "short": "История КЗ",
+          "no": 1,
+          "q": 420
+        },
+        {
+          "key": "unt:Грамотность чтения",
+          "exam": "unt",
+          "name": "Грамотность чтения",
+          "short": "Чтение",
+          "no": 2,
+          "q": 240
+        },
+        {
+          "key": "unt:Математическая грамотность",
+          "exam": "unt",
+          "name": "Математическая грамотность",
+          "short": "Мат. грамотность",
+          "no": 3,
+          "q": 240
+        },
+        {
+          "key": "unt:Математика",
+          "exam": "unt",
+          "name": "Математика",
+          "short": "Математика",
+          "no": 4,
+          "q": 330
+        },
+        {
+          "key": "unt:Физика",
+          "exam": "unt",
+          "name": "Физика",
+          "short": "Физика",
+          "no": 5,
+          "q": 300
+        },
+        {
+          "key": "unt:Химия",
+          "exam": "unt",
+          "name": "Химия",
+          "short": "Химия",
+          "no": 6,
+          "q": 270
+        },
+        {
+          "key": "unt:Биология",
+          "exam": "unt",
+          "name": "Биология",
+          "short": "Биология",
+          "no": 7,
+          "q": 270
+        },
+        {
+          "key": "unt:География",
+          "exam": "unt",
+          "name": "География",
+          "short": "География",
+          "no": 8,
+          "q": 240
+        },
+        {
+          "key": "unt:Информатика",
+          "exam": "unt",
+          "name": "Информатика",
+          "short": "Информатика",
+          "no": 9,
+          "q": 210
+        },
+        {
+          "key": "unt:Всемирная история",
+          "exam": "unt",
+          "name": "Всемирная история",
+          "short": "Всемирная история",
+          "no": 10,
+          "q": 210
+        },
+        {
+          "key": "unt:Основы права",
+          "exam": "unt",
+          "name": "Основы права",
+          "short": "Основы права",
+          "no": 11,
+          "q": 180
+        },
+        {
+          "key": "unt:Иностранный язык (английский язык)",
+          "exam": "unt",
+          "name": "Иностранный язык (английский язык)",
+          "short": "Английский",
+          "no": 12,
+          "q": 210
+        },
+        {
+          "key": "unt:Русский язык",
+          "exam": "unt",
+          "name": "Русский язык",
+          "short": "Русский язык",
+          "no": 13,
+          "q": 180
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 5,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/kazakhuntpass_pack.json.gz",
+      "bytes": 300249,
+      "sha256": "429f024af0c767d25410d005cebc2a25917bfd74affe4d2aa2ae36afd231ee05",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T11:47:03+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming27_ingest",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "kazakhuntpass_pack.json",
+        "sha256": "429f024af0c767d25410d005cebc2a25917bfd74affe4d2aa2ae36afd231ee05",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3742808,
+      "sha256Gz": "870ad0865793813589e5ed8027c2b65adc57b407604143e2d59a16b752f79cbf"
     },
     {
       "appSlug": "ca-g1-citizenship-2026",
@@ -3277,11 +4269,11 @@
       "sha256Gz": "ed38b512f0a985ad40b72edd3925a53fa9e49166f2523bedf58bac5b15825dac"
     }
   ],
-  "updatedAt": "2026-12-12T04:49:40+09:00",
+  "updatedAt": "2026-12-12T12:05:46+09:00",
   "categoryNo": 7,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 53,
-  "bundleVersion": "2.3.0",
+  "roundCount": 64,
+  "bundleVersion": "2.7.0",
   "cdnProfile": "gzip"
 }
