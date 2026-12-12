@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 24,
-  "questionCount": 48648,
-  "subjectCount": 140,
+  "packCount": 31,
+  "questionCount": 63769,
+  "subjectCount": 182,
   "packs": [
     {
       "appSlug": "suneung-2028-integrated-2026",
@@ -88,7 +88,7 @@
         "5": 420
       },
       "file": "packs/suneung-2028-integrated-2026_pack.json.gz",
-      "bytes": 128281,
+      "bytes": 123851,
       "sha256": "7ca1ba767352eac7e17a6bab689fd674d50250fa9c2fc711d65b37eb6a94758d",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T06:30:56+09:00",
@@ -105,7 +105,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1771940,
-      "sha256Gz": "7620681f0eebfc784f88e08923d2e29dbbd069c49bf036f51aa005017183e88d"
+      "sha256Gz": "ef4eca174e04defd8916f67d41d51c923f16ca02a81c287a851feda0577cec1f"
     },
     {
       "appSlug": "leetpass",
@@ -163,7 +163,7 @@
         "5": 420
       },
       "file": "packs/leetpass_pack.json.gz",
-      "bytes": 388200,
+      "bytes": 382077,
       "sha256": "f9eff555dba4432935da16915912355581c1963e767a95254110a35c57d39593",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T05:27:12+09:00",
@@ -180,7 +180,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3761478,
-      "sha256Gz": "3905332214728b4d7697847cb6f04e77aa18930552c7944e4f30b91a81c7ad7d"
+      "sha256Gz": "ad71320e70a5ce64724a09607a1c211d0ac9060c7559fccbb496432d4d28ed44"
     },
     {
       "appSlug": "kgedpass",
@@ -433,7 +433,7 @@
         "4": 525
       },
       "file": "packs/kgedpass_pack.json.gz",
-      "bytes": 249924,
+      "bytes": 245861,
       "sha256": "1509a4b624de602d35b9e6c24f5e6fb8a7fef41bc0de20d0ac57e666b80806e2",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T05:27:10+09:00",
@@ -450,7 +450,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2799925,
-      "sha256Gz": "ea21b8ade4438a16b3620508b58e268268f30667db7829f1409c7f40f78472c4"
+      "sha256Gz": "56ba3d596ee85427004cd63cb9ee8c0c67aa80982ad97761bbdc046a7af87a6d"
     },
     {
       "appSlug": "goippass",
@@ -539,7 +539,7 @@
         "4": 525
       },
       "file": "packs/goippass_pack.json.gz",
-      "bytes": 196228,
+      "bytes": 193191,
       "sha256": "60f23a73205edb0313a807a1aac77e6b7d7fee2bd53af87913f34d0fefaa8404",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T15:11:59+09:00",
@@ -556,7 +556,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1998015,
-      "sha256Gz": "c08fc80e8323c3fdab3f8c22f5952e274c64412ee839db8034ffafd1fcb92e0a"
+      "sha256Gz": "db66dc99c3a1e312e57e5e26aa80f6ac2ba9ddc251cf7c35401b3ff11e7c3eee"
     },
     {
       "appSlug": "suneung-humanities-science-essay-2026",
@@ -622,7 +622,7 @@
         "4": 525
       },
       "file": "packs/suneung-humanities-science-essay-2026_pack.json.gz",
-      "bytes": 174112,
+      "bytes": 167110,
       "sha256": "7f4cab496af72eb85703fe69c8c36847257105fe52d8b454379a046ad2689a17",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:40+09:00",
@@ -639,7 +639,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1928092,
-      "sha256Gz": "9a8fc56ec42cb57c426632570e45ca38a3a0084d3e7721916d5f78feb6672700"
+      "sha256Gz": "67597b87f95e08a5ff281ca123d0897463c6dea6f4c891b3d9bb758397bbccf5"
     },
     {
       "appSlug": "suneung-interview-aptitude-2026",
@@ -713,7 +713,7 @@
         "4": 525
       },
       "file": "packs/suneung-interview-aptitude-2026_pack.json.gz",
-      "bytes": 242335,
+      "bytes": 237032,
       "sha256": "18c065a8f47f5507b4f0fec529523af3847675f3d23381d49f7e494a0a7f7c37",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T13:21:12+09:00",
@@ -730,7 +730,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3467378,
-      "sha256Gz": "25e1bea8e8387edc69e783f75c15d93c26a335a931eeb15fc3a455fdb9d6c99a"
+      "sha256Gz": "4022a63ec6b15f74c22b0d6b396d1d270cccf8da375b3f74aefd22c817111fe4"
     },
     {
       "appSlug": "cadetpass",
@@ -830,7 +830,7 @@
         "5": 420
       },
       "file": "packs/cadetpass_pack.json.gz",
-      "bytes": 397279,
+      "bytes": 389349,
       "sha256": "7ba6998a81cac2be3e1e89698c3e80af546442cfd48a4322e9253cfca1610078",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T06:30:37+09:00",
@@ -847,7 +847,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3553221,
-      "sha256Gz": "5f8000cf75e4b102ba3ef7fd3fc0cb0d6ec1bc50792c4d9a5ceaf7f97af47a04"
+      "sha256Gz": "fa5aaf49f8c3adcc16aab28ac42ddbf06c7f84f1a4020c4504f06b474ac850d0"
     },
     {
       "appSlug": "suneung-sci1-soc1-2026",
@@ -855,7 +855,7 @@
       "packageId": "kr.workinvision.suneungsci1soc12026",
       "title": "수능 과탐Ⅰ·사탐Ⅰ 마스터",
       "subtitle": "수능 과탐Ⅰ 4과목·사탐Ⅰ 4과목 2,100제",
-      "tagline": "물리학Ⅰ·화학Ⅰ·생명과학Ⅰ·지구과학Ⅰ과 생활과 윤리·사회·문화·한국지리·세계사 2,100제 · 4지선다",
+      "tagline": "물리학Ⅰ·화학Ⅰ·생명과학Ⅰ·지구과학Ⅰ과 생활과 윤리·사회·문화·한국지리·세계사 2,100제 · 5지선다",
       "category": "3. 수능·논술의 정석",
       "exams": [
         {
@@ -953,36 +953,37 @@
       ],
       "subjectCount": 8,
       "questionCount": 2100,
-      "choiceCount": 4,
+      "choiceCount": 5,
       "years": [
         2026
       ],
       "roundCount": 1,
       "answerDistribution": {
-        "1": 525,
-        "2": 525,
-        "3": 525,
-        "4": 525
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
       },
       "file": "packs/suneung-sci1-soc1-2026_pack.json.gz",
-      "bytes": 136010,
-      "sha256": "669300f57efe6553741a8d614405947257ed48de394fcf17b50b5400a478bc0e",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T15:12:14+09:00",
+      "bytes": 137734,
+      "sha256": "f30ea93ad24f95b8111bf0edaaeed0789f11fc64d0d6a5fde3f16db17cd4db97",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T23:11:18+09:00",
       "source": {
-        "folder": "local:downloads/incoming21_full",
+        "folder": "local:downloads/incoming34_passA",
         "fileId": null,
         "modifiedTime": null,
-        "fileName": "suneung-sci1-soc1-2026-pack.json",
-        "sha256": "669300f57efe6553741a8d614405947257ed48de394fcf17b50b5400a478bc0e",
+        "fileName": "suneung-sci1-soc1-2026_pack.json",
+        "sha256": "f30ea93ad24f95b8111bf0edaaeed0789f11fc64d0d6a5fde3f16db17cd4db97",
         "normalized": false,
         "normalizationVersion": "1.1.0",
         "normalizationFixes": [],
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 1773469,
-      "sha256Gz": "9b8c3c22d9911662b166e1879420e8ac3f280d99b69955ab1c19c1ec22d5a23f"
+      "bytesRaw": 1877659,
+      "sha256Gz": "e5a6814543abd7fadf098648abdd6a9b0830b25b9694413f8b60c1de755ad794"
     },
     {
       "appSlug": "suneung-sci2-lang-2026",
@@ -1109,7 +1110,7 @@
         "5": 420
       },
       "file": "packs/suneung-sci2-lang-2026_pack.json.gz",
-      "bytes": 133006,
+      "bytes": 128592,
       "sha256": "4d76bf5a58cf0834162253ee52a652e2d9c672add6b823699113588b2577056b",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T05:27:30+09:00",
@@ -1126,7 +1127,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1430431,
-      "sha256Gz": "74e654ea7666f2f24842600d1ce33380d12409c684b6f4a654e5c9c4a885a864"
+      "sha256Gz": "6a55932cee6e6f69c1b104f320d7b92a7a5ed4411b3a6125c822d83f2e20b83f"
     },
     {
       "appSlug": "suneung-sci2-soc2-2026",
@@ -1245,7 +1246,7 @@
         "5": 420
       },
       "file": "packs/suneung-sci2-soc2-2026_pack.json.gz",
-      "bytes": 156106,
+      "bytes": 149372,
       "sha256": "3bb646171f8ecdf26a50f5136c61f08a0e4e1a7096bd545ae70571e7d154b060",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T06:08:13+09:00",
@@ -1262,7 +1263,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2122601,
-      "sha256Gz": "47298b6779ee6b9007b17d939d675185129a2d18d2c111fa1287b48e7d6c053c"
+      "sha256Gz": "86d4075551c5106e1aabf10958999e5f962f3f7a8d940640af3a55f65867c4d1"
     },
     {
       "appSlug": "suneung-science-inquiry-2026",
@@ -1337,7 +1338,7 @@
         "5": 420
       },
       "file": "packs/suneung-science-inquiry-2026_pack.json.gz",
-      "bytes": 110532,
+      "bytes": 106175,
       "sha256": "56bf6d6504b12164f109093f7206c6658235c341cf4766830402e73810244dc1",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T17:05:00+09:00",
@@ -1354,7 +1355,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1409666,
-      "sha256Gz": "a20ab250fbb62ada76961cfd71d2b6f13a0d1da94978a1a476295198f27da81b"
+      "sha256Gz": "6b51f6fcecf363b54520dcce27c6e33841f04be013b4c7b2adaee70bdd83bdc5"
     },
     {
       "appSlug": "suneung-final-mock-2026",
@@ -1429,7 +1430,7 @@
         "5": 423
       },
       "file": "packs/suneung-final-mock-2026_pack.json.gz",
-      "bytes": 218161,
+      "bytes": 211541,
       "sha256": "d6b35163e5c089fdc11ce71a6f5f52080821a22050734df6b36932236d34d939",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T04:47:51+09:00",
@@ -1446,7 +1447,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2938455,
-      "sha256Gz": "ad85fbe95889afd71efc69b312018e850212905bb12604e7289ee0487757c0a3"
+      "sha256Gz": "831975749ed48071d55d1b50e5d31b79a46e3ce569e382005619a9cd9e5321d6"
     },
     {
       "appSlug": "suneung-korean-2026",
@@ -1548,7 +1549,7 @@
         "5": 420
       },
       "file": "packs/suneung-korean-2026_pack.json.gz",
-      "bytes": 274526,
+      "bytes": 269930,
       "sha256": "f311d17d024747bbada5a2e991a6ceaafd5285eed875607756a2c96193374490",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:11+09:00",
@@ -1565,7 +1566,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3334744,
-      "sha256Gz": "741d08b31656a1f0837519c45d6b6dfb091ae2561788be4928e28ef8959ac8ee"
+      "sha256Gz": "9174c977a86ab6271b760e03950c4b2caeb5e0eef7b7dcb9e784094d8874eb9f"
     },
     {
       "appSlug": "suneung-killer-reading-2026",
@@ -1624,7 +1625,7 @@
         "5": 420
       },
       "file": "packs/suneung-killer-reading-2026_pack.json.gz",
-      "bytes": 346970,
+      "bytes": 342478,
       "sha256": "19660fb214e0b7c4866e641d9c615798cf52008663ca53f11cf073c8eaac92e8",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:53+09:00",
@@ -1641,7 +1642,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4083315,
-      "sha256Gz": "57a54775e0d26d9d538c4598fd87df992ae74dd3b51e5b655c84166a345be5b1"
+      "sha256Gz": "69274f08b373ba579ed6c2b9bc6a1b0c0d298af261bffdbf70083d4182d45ae1"
     },
     {
       "appSlug": "suneung-seed",
@@ -1709,7 +1710,7 @@
         "5": 4
       },
       "file": "packs/suneung-seed_pack.json.gz",
-      "bytes": 6655,
+      "bytes": 6625,
       "sha256": "b4163e1a4b4981a9270cd783d6b2a811e1e283ec7a4c4d90f9ae2ab0a17d7f88",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:17+09:00",
@@ -1719,7 +1720,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 19137,
-      "sha256Gz": "e2a735488e58661d44ae07b5aca1d6d1307f7f4993a9de308fc9372c75b824be"
+      "sha256Gz": "daed8bbcc2027ed286a292d100b1749c79341c6d460d8e3ddab8b512a9f7c91a"
     },
     {
       "appSlug": "suneung-soc-lang-2026",
@@ -1878,7 +1879,7 @@
         "5": 472
       },
       "file": "packs/suneung-soc-lang-2026_pack.json.gz",
-      "bytes": 244685,
+      "bytes": 239742,
       "sha256": "ed7c40f41d9663ac0ae1a9c76d87a66b1e9183bb822602a4fa21e41fd3fb0a5e",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T07:18:10+09:00",
@@ -1895,7 +1896,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2589570,
-      "sha256Gz": "4bbf3d9bfc7199087ec99020d0c6027c5a3870f8965b15666ac3e175c2d0d48c"
+      "sha256Gz": "cf48fc4b147757eb0706de3aee11e83f2bbbad45f0e6655ddbbfc3e902d51ee3"
     },
     {
       "appSlug": "suneung-soc2-essay-2026",
@@ -1978,7 +1979,7 @@
         "5": 420
       },
       "file": "packs/suneung-soc2-essay-2026_pack.json.gz",
-      "bytes": 159433,
+      "bytes": 152889,
       "sha256": "533c26862f776030923f8d1a9a2d5928842f422c9651a042f0b93c13955e529f",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T05:27:30+09:00",
@@ -1995,7 +1996,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2436892,
-      "sha256Gz": "9ee4437143e275592b51139c7df61a3dc36b9bd8b5203d4ec4505438bff57b43"
+      "sha256Gz": "d489d9c3485f4a94bf6694ecbf70adcaabaa0ad20231bafca8891098e06cbb6a"
     },
     {
       "appSlug": "suneung-social-inquiry-2026",
@@ -2078,7 +2079,7 @@
         "5": 420
       },
       "file": "packs/suneung-social-inquiry-2026_pack.json.gz",
-      "bytes": 196743,
+      "bytes": 190973,
       "sha256": "eccea23abbf5a130e72ff5238fa5d362f5fd14c99a6eef7b0a4dd28c017cc804",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T17:05:01+09:00",
@@ -2095,7 +2096,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2633785,
-      "sha256Gz": "67c5a074365dba362f4a4def62c1baf530c17a34b82cfaaa59611cd7b8409913"
+      "sha256Gz": "76e96b024978ac3b6d4127fd678a96885bbce61203aa1134c10bd57183ffbbd0"
     },
     {
       "appSlug": "suneung-math-2026",
@@ -2214,7 +2215,7 @@
         "5": 420
       },
       "file": "packs/suneung-math-2026_pack.json.gz",
-      "bytes": 87950,
+      "bytes": 81562,
       "sha256": "2e7b8c143aa8bbec829f8afb4eb83b0cf8568bc6d7c573b70a0d992b5b400b5e",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:11+09:00",
@@ -2231,7 +2232,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 964739,
-      "sha256Gz": "f86c1e36ab5e341e4f9c542d6190f9aa1faa65eac5ff8593c320042c7f092eaf"
+      "sha256Gz": "3be85a089e59ed0386e4597e698bcede880ece26cd5a5601b85c24143a99f87a"
     },
     {
       "appSlug": "suneung-english-essay-2026",
@@ -2331,7 +2332,7 @@
         "5": 420
       },
       "file": "packs/suneung-english-essay-2026_pack.json.gz",
-      "bytes": 234929,
+      "bytes": 231433,
       "sha256": "7f020f6cb87497b044750702299d21b6d839385f3977b8fce4e803b01dcad5b6",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:10+09:00",
@@ -2348,7 +2349,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2012083,
-      "sha256Gz": "e11398e1dad8fdc4ba0deee180f0569b07181cc3127b953305f391e9b8af696a"
+      "sha256Gz": "7ad047d77985b2eb0741663d6bbac753482ac44db34f67cf95e7382aec18751d"
     },
     {
       "appSlug": "suneung-high-difficulty-2026",
@@ -2356,7 +2357,7 @@
       "packageId": "com.workinvision.suneunghighdifficulty2026",
       "title": "수능 준킬러·킬러 종합 마스터",
       "subtitle": "영어 빈칸·순서·삽입·어법 600 · 국어 언어와매체·화작 500 · 수학Ⅰ·Ⅱ·미적분 500 · 확률과통계·기하·실전전략 500",
-      "tagline": "수능 고난도 4과목 2,100문항 · 4지선다 · 수학 전 문항 sympy 검산 · 자체 제작",
+      "tagline": "수능 고난도 4과목 2,100문항 · 5지선다 · 수학 전 문항 sympy 검산 · 자체 제작",
       "category": "3. 수능·논술의 정석",
       "exams": [
         {
@@ -2408,36 +2409,37 @@
       ],
       "subjectCount": 4,
       "questionCount": 2100,
-      "choiceCount": 4,
+      "choiceCount": 5,
       "years": [
         2026
       ],
       "roundCount": 3,
       "answerDistribution": {
-        "1": 525,
-        "2": 525,
-        "3": 525,
-        "4": 525
+        "1": 424,
+        "2": 423,
+        "3": 423,
+        "4": 423,
+        "5": 407
       },
       "file": "packs/suneung-high-difficulty-2026_pack.json.gz",
-      "bytes": 152646,
-      "sha256": "23bded5099c79724fc740f7423332b6ff1603c8250136da8cec09e11054f857c",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T14:29:13+09:00",
+      "bytes": 154598,
+      "sha256": "389851f5ccd4b1d78003d175f070537864743298790e20bea0be4f882e8b324a",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T23:11:16+09:00",
       "source": {
-        "folder": "local:downloads/incoming20_full",
+        "folder": "local:downloads/incoming34_passA",
         "fileId": null,
         "modifiedTime": null,
-        "fileName": "suneung-high-difficulty-2026-pack.json",
-        "sha256": "23bded5099c79724fc740f7423332b6ff1603c8250136da8cec09e11054f857c",
+        "fileName": "suneung-high-difficulty-2026_pack.json",
+        "sha256": "389851f5ccd4b1d78003d175f070537864743298790e20bea0be4f882e8b324a",
         "normalized": false,
         "normalizationVersion": "1.1.0",
         "normalizationFixes": [],
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 1716286,
-      "sha256Gz": "242d7102cfdf769300383623a0d853a3829dc2182fa36ecce3f9687a5f866845"
+      "bytesRaw": 1751320,
+      "sha256Gz": "268f88a4b006ddd4e7708c7441c1de581ffbcf5b81ed092ee8a99da4e1c022ab"
     },
     {
       "appSlug": "suneung-history-essay-2026",
@@ -2536,7 +2538,7 @@
         "5": 420
       },
       "file": "packs/suneung-history-essay-2026_pack.json.gz",
-      "bytes": 216319,
+      "bytes": 211261,
       "sha256": "351babb0ace7930350bf89b1f803d4118ae8b9debd3f259400d3545261796f60",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T17:05:00+09:00",
@@ -2553,7 +2555,868 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3059762,
-      "sha256Gz": "36f4d55856a05cf64d6254c6a5045a86e9ae4d40a3aef954b65c12ae8007c2ac"
+      "sha256Gz": "efaa70d488d4b83018181aa6ff13a772958f2eaf25a1fa8da2d544db9f58a77f"
+    },
+    {
+      "appSlug": "suneung-sci2-stem-deep-2026",
+      "appId": "suneung-sci2-stem-deep-2026",
+      "packageId": "kr.workinvision.suneung-sci2-stem-deep-2026",
+      "title": "수능·논술의 정석 · 과학탐구Ⅱ·이공계 심화·올림피아드 마스터",
+      "subtitle": "과탐Ⅱ 4과목 심화·이공계 심층면접·올림피아드 실험기초 6과목 2,160문항",
+      "tagline": "물리학Ⅱ·화학Ⅱ·생명과학Ⅱ·지구과학Ⅱ 심화 + 이공계 심층면접 + 과학고·올림피아드 실험기초 2,160문항 · 5지선다 · 과목별 3회 모의고사",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "phys",
+          "name": "물리학Ⅱ 심화 · 역학·포물선·전자기장·파동/빛의 간섭",
+          "short": "물리학Ⅱ 심화",
+          "org": "한국교육과정평가원 과탐Ⅱ 출제 범위 · 과학고·영재교육 심화 기준",
+          "subjectCount": 1,
+          "minutes": 45,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "chem",
+          "name": "화학Ⅱ 심화 · 기체·용액·반응엔탈피·화학평형·전기화학",
+          "short": "화학Ⅱ 심화",
+          "org": "한국교육과정평가원 과탐Ⅱ 출제 범위 · 화학올림피아드 기초",
+          "subjectCount": 1,
+          "minutes": 45,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "bio",
+          "name": "생명과학Ⅱ 심화 · 세포호흡·광합성·유전자 발현·진화",
+          "short": "생명과학Ⅱ 심화",
+          "org": "한국교육과정평가원 과탐Ⅱ 출제 범위 · 생물올림피아드 기초",
+          "subjectCount": 1,
+          "minutes": 45,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "earth",
+          "name": "지구과학Ⅱ 심화 · 광물·해류·지형류·대기안정도·천체좌표/케플러",
+          "short": "지구과학Ⅱ 심화",
+          "org": "한국교육과정평가원 과탐Ⅱ 출제 범위 · 지구과학올림피아드 기초",
+          "subjectCount": 1,
+          "minutes": 45,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "interview",
+          "name": "이공계 심층면접 · 미적분·물리·화학 융합 추론",
+          "short": "이공계 심층면접",
+          "org": "이공계 대학 심층면접·논술 출제 경향",
+          "subjectCount": 1,
+          "minutes": 45,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "olympiad",
+          "name": "과학고·올림피아드 기초 · 실험설계·오차분석·단위차원",
+          "short": "올림피아드 실험기초",
+          "org": "한국과학창의재단·과학고 영재교육 실험 기준",
+          "subjectCount": 1,
+          "minutes": 45,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "물리학Ⅱ 심화 · 역학·포물선·전자기장·파동/빛의 간섭",
+        "화학Ⅱ 심화 · 기체·용액·반응엔탈피·화학평형·전기화학",
+        "생명과학Ⅱ 심화 · 세포호흡·광합성·유전자 발현·진화",
+        "지구과학Ⅱ 심화 · 광물·해류·지형류·대기안정도·천체좌표/케플러",
+        "이공계 심층면접 · 미적분·물리·화학 융합 추론",
+        "과학고·올림피아드 기초 · 실험설계·오차분석·단위차원"
+      ],
+      "subjects": [
+        {
+          "key": "phys:물리학Ⅱ 심화 · 역학·포물선·전자기장·파동/빛의 간섭",
+          "exam": "phys",
+          "name": "물리학Ⅱ 심화 · 역학·포물선·전자기장·파동/빛의 간섭",
+          "short": "물리학Ⅱ 심화",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "chem:화학Ⅱ 심화 · 기체·용액·반응엔탈피·화학평형·전기화학",
+          "exam": "chem",
+          "name": "화학Ⅱ 심화 · 기체·용액·반응엔탈피·화학평형·전기화학",
+          "short": "화학Ⅱ 심화",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "bio:생명과학Ⅱ 심화 · 세포호흡·광합성·유전자 발현·진화",
+          "exam": "bio",
+          "name": "생명과학Ⅱ 심화 · 세포호흡·광합성·유전자 발현·진화",
+          "short": "생명과학Ⅱ 심화",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "earth:지구과학Ⅱ 심화 · 광물·해류·지형류·대기안정도·천체좌표/케플러",
+          "exam": "earth",
+          "name": "지구과학Ⅱ 심화 · 광물·해류·지형류·대기안정도·천체좌표/케플러",
+          "short": "지구과학Ⅱ 심화",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "interview:이공계 심층면접 · 미적분·물리·화학 융합 추론",
+          "exam": "interview",
+          "name": "이공계 심층면접 · 미적분·물리·화학 융합 추론",
+          "short": "이공계 심층면접",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "olympiad:과학고·올림피아드 기초 · 실험설계·오차분석·단위차원",
+          "exam": "olympiad",
+          "name": "과학고·올림피아드 기초 · 실험설계·오차분석·단위차원",
+          "short": "올림피아드 실험기초",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 5,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 432,
+        "2": 432,
+        "3": 432,
+        "4": 432,
+        "5": 432
+      },
+      "file": "packs/suneung-sci2-stem-deep-2026_pack.json.gz",
+      "bytes": 266691,
+      "sha256": "3ef419701960d9f61a8943dde974bb74f88b9bee50b01be22aef5915418c976a",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T23:11:19+09:00",
+      "source": {
+        "folder": "local:downloads/incoming34_passA",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-sci2-stem-deep-2026_pack.json",
+        "sha256": "3ef419701960d9f61a8943dde974bb74f88b9bee50b01be22aef5915418c976a",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2501296,
+      "sha256Gz": "1af3f2346a4942fdc27a22c6188574677972436e92c5a422f8c0cbcb76dc97f9"
+    },
+    {
+      "appSlug": "suneung-korean-1grade-killer-2026",
+      "appId": "suneung-korean-1grade-killer-2026",
+      "packageId": "kr.workinvision.suneung-korean-1grade-killer-2026",
+      "title": "수능·논술의 정석 · 국어 1등급 고난도 독서·문학·언매 집중 마스터",
+      "subtitle": "고난도 독서·문학 심화·언어와 매체 6과목 2126문항 + 과목별 실전 모의고사·통합 모의고사 9세트",
+      "tagline": "5지선다 2126문항 · 자체 제작 독서 지문 108편·시와 시가 60편·소설 30편 + 언어와 매체 326문항 · <보기> 적용·빈칸·문맥적 의미·요약·전개 방식 전수 검증 · 2018~2026 연도·회차 태깅",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "skg",
+          "name": "대학수학능력시험 국어 영역 1등급 고난도 대비(자체 제작)",
+          "short": "수능 국어 1등급",
+          "org": "한국교육과정평가원 출제 기준 참고",
+          "subjectCount": 6,
+          "minutes": 80,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "대학수학능력시험 국어 영역 1등급 고난도 대비(자체 제작)"
+      ],
+      "subjects": [
+        {
+          "key": "skg:고난도 독서 · 법·경제·정책 융합지문 추론",
+          "exam": "skg",
+          "name": "고난도 독서 · 법·경제·정책 융합지문 추론",
+          "short": "독서(법·경제·정책)",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "skg:고난도 독서 · 과학·기술·알고리즘 원리 추론",
+          "exam": "skg",
+          "name": "고난도 독서 · 과학·기술·알고리즘 원리 추론",
+          "short": "독서(과학·기술)",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "skg:고난도 독서 · 인문·철학·논리학 <보기> 적용",
+          "exam": "skg",
+          "name": "고난도 독서 · 인문·철학·논리학 <보기> 적용",
+          "short": "독서(인문·철학)",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "skg:문학 심화 · 현대시·고전시가 표현법·정서 추론",
+          "exam": "skg",
+          "name": "문학 심화 · 현대시·고전시가 표현법·정서 추론",
+          "short": "문학(시가)",
+          "no": 4,
+          "q": 480
+        },
+        {
+          "key": "skg:문학 심화 · 현대소설·고전소설 서술시점·인물갈등",
+          "exam": "skg",
+          "name": "문학 심화 · 현대소설·고전소설 서술시점·인물갈등",
+          "short": "문학(소설)",
+          "no": 5,
+          "q": 240
+        },
+        {
+          "key": "skg:언어와 매체 · 중세국어·음운변동·문장짜임 집중",
+          "exam": "skg",
+          "name": "언어와 매체 · 중세국어·음운변동·문장짜임 집중",
+          "short": "언어와 매체",
+          "no": 6,
+          "q": 326
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2126,
+      "choiceCount": 5,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 33,
+      "answerDistribution": {
+        "1": 426,
+        "2": 425,
+        "3": 425,
+        "4": 425,
+        "5": 425
+      },
+      "file": "packs/suneung-korean-1grade-killer-2026_pack.json.gz",
+      "bytes": 350715,
+      "sha256": "858f9e9c435b19961d7a0ae3d01d672c3b211febd794f75e62c76aceae5e2631",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T23:11:17+09:00",
+      "source": {
+        "folder": "local:downloads/incoming34_passA",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-korean-1grade-killer-2026_pack.json",
+        "sha256": "858f9e9c435b19961d7a0ae3d01d672c3b211febd794f75e62c76aceae5e2631",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3849052,
+      "sha256Gz": "017b87305fd28cfa53e45c5a7fbc73318fa9a5e6e09abe429364cec4205fa182"
+    },
+    {
+      "appSlug": "suneung-univ-essay-mmi-2026",
+      "appId": "suneung-univ-essay-mmi-2026",
+      "packageId": "kr.workinvision.suneung-univ-essay-mmi-2026",
+      "title": "수능·논술의 정석 · 대학별 수리·의약학·인문사회 논술·MMI 면접 마스터",
+      "subtitle": "대학별 인문·사회·상경·자연 수리논술 + 의약학 과학논술 + 의대 MMI + 학종 구술면접 6과목 2,244문항(서술형 324문항)",
+      "tagline": "인문사회 논술·상경 수리논술·자연 수리논술·의약학 과학논술·의대 MMI·학종 구술면접 2,244문항 · 4지선다 1,920 + 서술형 324 · 과목별 3회 모의고사",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "hum",
+          "name": "인문·사회 논술 · 도표·통계 해석·비판적 비교·다각적 논증",
+          "short": "인문사회 논술",
+          "org": "대학별 인문·사회 논술 및 제시문 구술 출제 경향",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "eco",
+          "name": "상경계 수리·경제 논술 · 게임이론·최적화·기댓값·의사결정",
+          "short": "상경 수리논술",
+          "org": "상경계열 수리·경제 논술 출제 경향과 경제학 원론 교과 기준",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "mat",
+          "name": "자연계 수리 논술 · 미적분·기하·확률·귀납/논증",
+          "short": "자연 수리논술",
+          "org": "자연계열 수리논술 출제 경향과 고등학교 수학 교육과정",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "med",
+          "name": "의약학 과학논술 · 생화학·유전·생리·병태추론",
+          "short": "의약학 논술",
+          "org": "의·치·한·약·수 계열 과학논술 출제 경향",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "mmi",
+          "name": "의대 MMI · 의료윤리·갈등해결·정책 딜레마",
+          "short": "MMI 면접",
+          "org": "전국 의·치·한·수·약학과 수시 MMI 출제 경향",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "itv",
+          "name": "학생부종합·제시문 구술면접 · 전공적합성·논리 검증",
+          "short": "학종 구술면접",
+          "org": "학생부종합전형 제시문·구술면접 출제 경향",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "인문·사회 논술 · 도표·통계 해석·비판적 비교·다각적 논증",
+        "상경계 수리·경제 논술 · 게임이론·최적화·기댓값·의사결정",
+        "자연계 수리 논술 · 미적분·기하·확률·귀납/논증",
+        "의약학 과학논술 · 생화학·유전·생리·병태추론",
+        "의대 MMI · 의료윤리·갈등해결·정책 딜레마",
+        "학생부종합·제시문 구술면접 · 전공적합성·논리 검증"
+      ],
+      "subjects": [
+        {
+          "key": "hum:인문·사회 논술 · 도표·통계 해석·비판적 비교·다각적 논증",
+          "exam": "hum",
+          "name": "인문·사회 논술 · 도표·통계 해석·비판적 비교·다각적 논증",
+          "short": "인문사회 논술",
+          "no": 1,
+          "q": 374
+        },
+        {
+          "key": "eco:상경계 수리·경제 논술 · 게임이론·최적화·기댓값·의사결정",
+          "exam": "eco",
+          "name": "상경계 수리·경제 논술 · 게임이론·최적화·기댓값·의사결정",
+          "short": "상경 수리논술",
+          "no": 2,
+          "q": 374
+        },
+        {
+          "key": "mat:자연계 수리 논술 · 미적분·기하·확률·귀납/논증",
+          "exam": "mat",
+          "name": "자연계 수리 논술 · 미적분·기하·확률·귀납/논증",
+          "short": "자연 수리논술",
+          "no": 3,
+          "q": 374
+        },
+        {
+          "key": "med:의약학 과학논술 · 생화학·유전·생리·병태추론",
+          "exam": "med",
+          "name": "의약학 과학논술 · 생화학·유전·생리·병태추론",
+          "short": "의약학 논술",
+          "no": 4,
+          "q": 374
+        },
+        {
+          "key": "mmi:의대 MMI · 의료윤리·갈등해결·정책 딜레마",
+          "exam": "mmi",
+          "name": "의대 MMI · 의료윤리·갈등해결·정책 딜레마",
+          "short": "MMI 면접",
+          "no": 5,
+          "q": 374
+        },
+        {
+          "key": "itv:학생부종합·제시문 구술면접 · 전공적합성·논리 검증",
+          "exam": "itv",
+          "name": "학생부종합·제시문 구술면접 · 전공적합성·논리 검증",
+          "short": "학종 구술면접",
+          "no": 6,
+          "q": 374
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2244,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 18,
+      "answerDistribution": {
+        "1": 480,
+        "2": 480,
+        "3": 480,
+        "4": 480
+      },
+      "file": "packs/suneung-univ-essay-mmi-2026_pack.json.gz",
+      "bytes": 331379,
+      "sha256": "3ca764927d66ecd8e809d23e29c392834426611afdd3f2d1a4c8ebff1e96b4af",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T19:11:09+09:00",
+      "source": {
+        "folder": "local:downloads/incoming32_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-univ-essay-mmi-2026-pack.json",
+        "sha256": "3ca764927d66ecd8e809d23e29c392834426611afdd3f2d1a4c8ebff1e96b4af",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "essayCount": 324,
+      "stages": [
+        "1차",
+        "2차"
+      ],
+      "issueTypes": [
+        "가격 전략 · 탄력성과 매출",
+        "가계도 · 유전양식과 재발 위험",
+        "가치 갈등 · 다각 논증과 비례 판단",
+        "게임이론 · 우월전략과 협조 조건",
+        "격리 · 권리 제한과 비례",
+        "경매 · 승자자의 저주",
+        "관련변화율 · 부피와 겉넓이",
+        "기대효용 · 보험과 위험 프리미엄",
+        "기댓값·표준편차 · 투자 판단",
+        "기하 최적화 · 내접도형",
+        "나쁜 소식 · 단계와 공감",
+        "논증 진단 · 결함 분석과 재구성",
+        "논증 진단 · 결함과 재구성",
+        "당뇨 · HbA1c와 진단 범주",
+        "동의능력 · 판단 요소와 절차",
+        "미분 최적화 · 부피와 최대 판정",
+        "비밀유지 · 예외 판단과 대화",
+        "사료 비판 · 관점 분석과 종합",
+        "산염기 · 음이온차와 감별",
+        "수분 균형 · 삼투와 교정",
+        "신기능 · 청소율과 용량 조정",
+        "실패 성찰 · 행동 변화",
+        "약동학 · 반감기와 축적",
+        "연명의료 · 요건과 절차",
+        "오류 공개 · 설명과 재발 방지",
+        "위험 표현 · 상대·절대위험과 설득",
+        "융합 쟁점 · 찬반과 제도",
+        "이윤극대화 · 가격차별과 후생",
+        "이해상충 · 공개와 회피",
+        "임상역학 · 예측도와 선별검사",
+        "자료 해석 · 변화율과 함의",
+        "자료 해석 · 증가율과 정책 성과",
+        "자원배분 · 점수화와 정당화",
+        "재정정책 · 승수와 구축효과",
+        "전공적합성 · 활동과 심화",
+        "점화식 · 귀납법 증명",
+        "정보 비대칭 · 역선택과 제도",
+        "정적분 · 넓이와 평균값",
+        "정책 논증 · 효율과 형평의 조정",
+        "정책 제언 · 편익과 실행",
+        "제시문 분석 · 논지·근거·전제",
+        "제시문 비교 · 가치 충돌과 입장 선택",
+        "제시문 비교 · 기준과 판단",
+        "조건부확률 · 베이즈 갱신",
+        "지표 해석 · 분배와 기회의 구분",
+        "집계의 함정 · 부분과 전체의 역전",
+        "집단유전 · 하디-바인베르크와 상담",
+        "최적화 · 제약과 승수 해석",
+        "탐구 설계 · 변수와 표본",
+        "투자결정 · NPV와 민감도",
+        "팀 갈등 · 원인 분석과 조정",
+        "함수 개형 · 근의 개수",
+        "확률 게임 · 기대값과 정보",
+        "효소 동역학 · 저해 양상"
+      ],
+      "encoding": "gzip",
+      "bytesRaw": 3241009,
+      "sha256Gz": "ada5978cfe2048a4a6c20ed1ce8d8e6ece252643b573fdfdf016aba8f6205658"
+    },
+    {
+      "appSlug": "suneung-english-grammar-syntax-2026",
+      "appId": "suneung-english-grammar-syntax-2026",
+      "packageId": "kr.workinvision.suneung-english-grammar-syntax-2026",
+      "title": "수능·논술의 정석 · 수능 영어 어법·구문·고난도 문맥어휘 마스터",
+      "subtitle": "어법성 판단·고난도 구문·문맥 어휘·함축 의미·장문 독해·EBS 연계 변형 6과목 2,104문항 + 과목별 실전 모의고사 18세트",
+      "tagline": "5지선다 2,104문항 · 자체 제작 지문·문장 · 선택지별 한국어 오답 해설 · 2018~2026 연도·회차 태깅",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "sek",
+          "name": "대학수학능력시험 영어 영역 어법·구문·어휘 대비(자체 제작)",
+          "short": "수능 영어 어법·구문",
+          "org": "한국교육과정평가원 출제 기준 · 2022 개정 영어과 교육과정 참고",
+          "subjectCount": 6,
+          "minutes": 70,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "대학수학능력시험 영어 영역 어법·구문·어휘 대비(자체 제작)"
+      ],
+      "subjects": [
+        {
+          "key": "sek:수능 영어 어법성 판단 · 동사/준동사·관계사·분사구문·도치",
+          "exam": "sek",
+          "name": "수능 영어 어법성 판단 · 동사/준동사·관계사·분사구문·도치",
+          "short": "어법성 판단",
+          "no": 1,
+          "q": 372
+        },
+        {
+          "key": "sek:고난도 구문 독해 · 가주어·강조·생략·동격·비교구문 해석",
+          "exam": "sek",
+          "name": "고난도 구문 독해 · 가주어·강조·생략·동격·비교구문 해석",
+          "short": "고난도 구문",
+          "no": 2,
+          "q": 256
+        },
+        {
+          "key": "sek:문맥상 낱말의 쓰임(어휘 추론) · 반의어/파생어/다의어",
+          "exam": "sek",
+          "name": "문맥상 낱말의 쓰임(어휘 추론) · 반의어/파생어/다의어",
+          "short": "문맥상 낱말",
+          "no": 3,
+          "q": 400
+        },
+        {
+          "key": "sek:밑줄 친 어구의 함축 의미(21번 유형) · 비유/은유 추론",
+          "exam": "sek",
+          "name": "밑줄 친 어구의 함축 의미(21번 유형) · 비유/은유 추론",
+          "short": "함축 의미",
+          "no": 4,
+          "q": 400
+        },
+        {
+          "key": "sek:장문 독해(41~42번) 제목·어휘 및 복합 연결사 논리",
+          "exam": "sek",
+          "name": "장문 독해(41~42번) 제목·어휘 및 복합 연결사 논리",
+          "short": "장문 독해",
+          "no": 5,
+          "q": 356
+        },
+        {
+          "key": "sek:EBS 연계 심화 고난도 변형 어법·구문·어휘 실전 모의고사",
+          "exam": "sek",
+          "name": "EBS 연계 심화 고난도 변형 어법·구문·어휘 실전 모의고사",
+          "short": "EBS 연계 변형",
+          "no": 6,
+          "q": 320
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2104,
+      "choiceCount": 5,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 423,
+        "2": 421,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-english-grammar-syntax-2026_pack.json.gz",
+      "bytes": 225084,
+      "sha256": "a068fa610ac6458871e31caeb49f3a5fa6e994e8f48c07fea84971561d17c5e4",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T23:18:13+09:00",
+      "source": {
+        "folder": "local:downloads/incoming34_passD",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-english-grammar-syntax-2026-pack.json",
+        "sha256": "a068fa610ac6458871e31caeb49f3a5fa6e994e8f48c07fea84971561d17c5e4",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2884315,
+      "sha256Gz": "caf4eed3d1eda7343c05b3e0a7c3c67d44bc66c529c0f6d737221152a6999f7a"
+    },
+    {
+      "appSlug": "suneung-math-killer-2026",
+      "appId": "suneung-math-killer-2026",
+      "packageId": "kr.workinvision.suneung-math-killer-2026",
+      "title": "수능·논술의 정석 · 수학 4점 준킬러·킬러 집중 마스터 (수I·수II·미적·확통·기하)",
+      "subtitle": "수Ⅰ·수Ⅱ·미적분·확률과통계·기하 4점 준킬러·킬러 2,100문항 + 하프모의고사 22회",
+      "tagline": "5지선다 2,100문항 · 전 문항 Python(sympy) 전수 검산 · 2018~2026 연도·회차 태깅",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "smk",
+          "name": "대학수학능력시험 수학 영역 4점 준킬러·킬러 대비(자체 제작)",
+          "short": "수능 수학 4점",
+          "org": "한국교육과정평가원 출제 기준 참고",
+          "subjectCount": 6,
+          "minutes": 100,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "대학수학능력시험 수학 영역 4점 준킬러·킬러 대비(자체 제작)"
+      ],
+      "subjects": [
+        {
+          "key": "smk:수학Ⅰ · 지수로그·삼각함수·수열 4점 심화",
+          "exam": "smk",
+          "name": "수학Ⅰ · 지수로그·삼각함수·수열 4점 심화",
+          "short": "수학Ⅰ 4점",
+          "no": 1,
+          "q": 400
+        },
+        {
+          "key": "smk:수학Ⅱ · 함수의 극한·미분·적분 그래프 추론",
+          "exam": "smk",
+          "name": "수학Ⅱ · 함수의 극한·미분·적분 그래프 추론",
+          "short": "수학Ⅱ 4점",
+          "no": 2,
+          "q": 400
+        },
+        {
+          "key": "smk:미적분 · 초월함수 미적분·치환/부분적분 킬러",
+          "exam": "smk",
+          "name": "미적분 · 초월함수 미적분·치환/부분적분 킬러",
+          "short": "미적분 4점",
+          "no": 3,
+          "q": 380
+        },
+        {
+          "key": "smk:확률과 통계 · 조건부확률·중복조합·정규분포 심화",
+          "exam": "smk",
+          "name": "확률과 통계 · 조건부확률·중복조합·정규분포 심화",
+          "short": "확통 4점",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "smk:기하 · 이차곡선·평면벡터·공간도형 심화",
+          "exam": "smk",
+          "name": "기하 · 이차곡선·평면벡터·공간도형 심화",
+          "short": "기하 4점",
+          "no": 5,
+          "q": 340
+        },
+        {
+          "key": "smk:수능 수학 4점 실전 하프모의고사(공통+선택)",
+          "exam": "smk",
+          "name": "수능 수학 4점 실전 하프모의고사(공통+선택)",
+          "short": "하프모의고사",
+          "no": 6,
+          "q": 220
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 424,
+        "2": 424,
+        "3": 423,
+        "4": 424,
+        "5": 405
+      },
+      "file": "packs/suneung-math-killer-2026_pack.json.gz",
+      "bytes": 117931,
+      "sha256": "baf2fd8283e091255ea0911e319917841f01e3c9a4addc77bc4a465d77370f02",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T23:11:18+09:00",
+      "source": {
+        "folder": "local:downloads/incoming34_passA",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-math-killer-2026_pack.json",
+        "sha256": "baf2fd8283e091255ea0911e319917841f01e3c9a4addc77bc4a465d77370f02",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1481437,
+      "sha256Gz": "9357f397a560bb26ee655f3596c327d49f4cb92ec0e924bc7fe074259eb591a7"
+    },
+    {
+      "appSlug": "suneung-english-1grade-killer-2026",
+      "appId": "suneung-english-1grade-killer-2026",
+      "packageId": "kr.workinvision.suneung-english-1grade-killer-2026",
+      "title": "수능·논술의 정석 · 영어 1등급 킬러유형(빈칸·순서·삽입·어법) 집중 마스터",
+      "subtitle": "어법·어휘·빈칸·순서·삽입·함축·요약 6과목 2112문항 + 과목별 실전 모의고사·하프모의고사 18세트",
+      "tagline": "4지선다 2112문항 · 자체 제작 지문 165편 · 유형별 파생 문항 전수 구조 검증 · 2018~2026 연도·회차 태깅",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "sek",
+          "name": "대학수학능력시험 영어 영역 1등급 킬러유형 대비(자체 제작)",
+          "short": "수능 영어 킬러",
+          "org": "한국교육과정평가원 출제 기준 참고",
+          "subjectCount": 6,
+          "minutes": 70,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "대학수학능력시험 영어 영역 1등급 킬러유형 대비(자체 제작)"
+      ],
+      "subjects": [
+        {
+          "key": "sek:어법성 판단 · 동사·준동사·관계사·병렬구조",
+          "exam": "sek",
+          "name": "어법성 판단 · 동사·준동사·관계사·병렬구조",
+          "short": "어법성 판단",
+          "no": 1,
+          "q": 330
+        },
+        {
+          "key": "sek:문맥상 낱말·어휘 추론 · 반의어·다의어 함정",
+          "exam": "sek",
+          "name": "문맥상 낱말·어휘 추론 · 반의어·다의어 함정",
+          "short": "문맥상 낱말·어휘 추론",
+          "no": 2,
+          "q": 489
+        },
+        {
+          "key": "sek:빈칸 추론 · 핵심 개념·재진술(Paraphrasing)",
+          "exam": "sek",
+          "name": "빈칸 추론 · 핵심 개념·재진술(Paraphrasing)",
+          "short": "빈칸 추론",
+          "no": 3,
+          "q": 468
+        },
+        {
+          "key": "sek:글의 순서 배열 · 지시어·연결어·논리 흐름",
+          "exam": "sek",
+          "name": "글의 순서 배열 · 지시어·연결어·논리 흐름",
+          "short": "글의 순서 배열",
+          "no": 4,
+          "q": 165
+        },
+        {
+          "key": "sek:문장 삽입 · 단절 포착·역접/인과 전환",
+          "exam": "sek",
+          "name": "문장 삽입 · 단절 포착·역접/인과 전환",
+          "short": "문장 삽입",
+          "no": 5,
+          "q": 165
+        },
+        {
+          "key": "sek:함축 의미·요약문 완성·실전 하프모의고사",
+          "exam": "sek",
+          "name": "함축 의미·요약문 완성·실전 하프모의고사",
+          "short": "함축 의미·요약문 완성·실전 하프모의고사",
+          "no": 6,
+          "q": 495
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/suneung-english-1grade-killer-2026_pack.json.gz",
+      "bytes": 332376,
+      "sha256": "ccbdde7e69182f79b31ae0cc9356ec1184cf4fd46973268fe896057167204e1d",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:27:04+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-english-1grade-killer-2026-pack.json",
+        "sha256": "ccbdde7e69182f79b31ae0cc9356ec1184cf4fd46973268fe896057167204e1d",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4707570,
+      "sha256Gz": "0d8a275561d506f974c99614426a831e53e91610375478154fde6187b45ab2a8"
     },
     {
       "appSlug": "suneung-nonsul-deep-2026",
@@ -2636,7 +3499,7 @@
         "5": 430
       },
       "file": "packs/suneung-nonsul-deep-2026_pack.json.gz",
-      "bytes": 145092,
+      "bytes": 137295,
       "sha256": "0aaf1de853ae4ceeb141d7bd78deaf913b1050ca59956313389cdd1256824a9e",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:42:09+09:00",
@@ -2653,7 +3516,124 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1518600,
-      "sha256Gz": "ab3c05c233a7ba80e980137da224ecb65d310e84892a3824811f19717073d9b5"
+      "sha256Gz": "8591af5b27e4859be8d9cc1a605290a7392deeb72f2ecde18625157158fd5202"
+    },
+    {
+      "appSlug": "suneung-art-pe-music-2026",
+      "appId": "suneung-art-pe-music-2026",
+      "packageId": "kr.workinvision.suneung-art-pe-music-2026",
+      "title": "예체능 입시·실기이론 마스터 · 체대·미대·음대",
+      "subtitle": "체대·미대·음대 실기이론·구술 2,275제",
+      "tagline": "체육학·운동생리·서양미술·한국미술·서양음악·국악 6개 영역 2,275문항 · 4지선다 · 과목별 실전 모의고사 포함",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "ape",
+          "name": "예체능(체대·미대·음대) 입시 실기이론·구술",
+          "short": "예체능 실기이론",
+          "org": "체대·미대·음대 입시 실기이론·구술 출제 경향",
+          "subjectCount": 6,
+          "minutes": 60,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "예체능(체대·미대·음대) 입시 실기이론·구술"
+      ],
+      "subjects": [
+        {
+          "key": "ape:체육학개론·스포츠사회학",
+          "exam": "ape",
+          "name": "체육학개론·스포츠사회학",
+          "short": "체육학개론",
+          "no": 1,
+          "q": 380
+        },
+        {
+          "key": "ape:운동생리학·기능해부학",
+          "exam": "ape",
+          "name": "운동생리학·기능해부학",
+          "short": "운동생리학",
+          "no": 2,
+          "q": 375
+        },
+        {
+          "key": "ape:서양미술사·디자인이론",
+          "exam": "ape",
+          "name": "서양미술사·디자인이론",
+          "short": "서양미술사",
+          "no": 3,
+          "q": 380
+        },
+        {
+          "key": "ape:한국미술사·조형기초구술",
+          "exam": "ape",
+          "name": "한국미술사·조형기초구술",
+          "short": "한국미술사",
+          "no": 4,
+          "q": 380
+        },
+        {
+          "key": "ape:서양음악사·화성학",
+          "exam": "ape",
+          "name": "서양음악사·화성학",
+          "short": "서양음악사",
+          "no": 5,
+          "q": 380
+        },
+        {
+          "key": "ape:한국전통음악(국악)·시창청음",
+          "exam": "ape",
+          "name": "한국전통음악(국악)·시창청음",
+          "short": "국악",
+          "no": 6,
+          "q": 380
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2275,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 46,
+      "answerDistribution": {
+        "1": 569,
+        "2": 568,
+        "3": 569,
+        "4": 569
+      },
+      "file": "packs/suneung-art-pe-music-2026_pack.json.gz",
+      "bytes": 199415,
+      "sha256": "78fef8037bc671218e659dcd90dc88fa37f68b3e6f3eba66cc3f14e4c826ebe4",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:17+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-art-pe-music-2026-pack.json",
+        "sha256": "78fef8037bc671218e659dcd90dc88fa37f68b3e6f3eba66cc3f14e4c826ebe4",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2791087,
+      "sha256Gz": "6f9bdfae8d550d5cf4ba97d81dfa62a91cf3c16b30a0d529b9246444e5fdd99a"
     },
     {
       "appSlug": "suneung-med-mmi-interview-2026",
@@ -2727,7 +3707,7 @@
         "4": 525
       },
       "file": "packs/suneung-med-mmi-interview-2026_pack.json.gz",
-      "bytes": 160446,
+      "bytes": 154172,
       "sha256": "11c8c2469c43fd55734c372e6e249193a6f3701064318df0658c3845f66113db",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:50+09:00",
@@ -2744,14 +3724,14 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2721013,
-      "sha256Gz": "0f0066970333cad702527f2eae7660299719fc8894302938f28da642c0dec2d2"
+      "sha256Gz": "0d04d7f21743266d79e99dd290cb7d609ccfed430e2b8c0b0c0ed4f11536e9ed"
     }
   ],
-  "updatedAt": "2026-12-12T12:05:46+09:00",
+  "updatedAt": "2026-12-12T23:21:22+09:00",
   "categoryNo": 3,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 62,
-  "bundleVersion": "2.7.0",
+  "roundCount": 183,
+  "bundleVersion": "3.4.0",
   "cdnProfile": "gzip"
 }
