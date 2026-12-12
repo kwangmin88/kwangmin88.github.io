@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 39,
-  "questionCount": 87329,
-  "subjectCount": 338,
+  "packCount": 52,
+  "questionCount": 122189,
+  "subjectCount": 429,
   "packs": [
     {
       "appSlug": "skmvsr",
@@ -133,7 +133,7 @@
         "4": 554
       },
       "file": "packs/skmvsr_pack.json.gz",
-      "bytes": 416154,
+      "bytes": 411696,
       "sha256": "df6019763f828a90adf36ef11a621b5d18daae432e764db1442d7d6619a0338d",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T15:12:14+09:00",
@@ -150,7 +150,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5116809,
-      "sha256Gz": "7c076748fe11738d5a71040dfa05595fa1e497304114486de55a91747b733abc"
+      "sha256Gz": "609634d6f060a4db8e13e0769d2dd7648ccc1ba58bf195904aaa086391d979d4"
     },
     {
       "appSlug": "czetesty",
@@ -246,7 +246,7 @@
         "4": 572
       },
       "file": "packs/czetesty_pack.json.gz",
-      "bytes": 435924,
+      "bytes": 430823,
       "sha256": "ee0c705694030a2ca2059ac755df9daf84c88df6c5e0c85ffc179ab3f74a4eba",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T13:06:57+09:00",
@@ -263,7 +263,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5082827,
-      "sha256Gz": "9bac7bdc5f71d8653c85da2ef8658e728550a478960b944316dd6856598d2220"
+      "sha256Gz": "17bb432b935857b6132723c6f14f2f6c1f72bc97f90b920f712ddbe1f95c54c5"
     },
     {
       "appSlug": "hukresz",
@@ -375,7 +375,7 @@
         "4": 552
       },
       "file": "packs/hukresz_pack.json.gz",
-      "bytes": 436234,
+      "bytes": 432158,
       "sha256": "66ae6cabe0646a02055bb2e638a6ecd34c58d94f0a4ff9e2d620220f2a7fc88a",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:37+09:00",
@@ -392,7 +392,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5400220,
-      "sha256Gz": "ada75cf2233af19e6c5d087b926601e83961fe5518376569480f587e17fa5fc3"
+      "sha256Gz": "61fb4e6cbd1347b993fdc3afca21bdd0f0b1fd9b05087a93be255c509e62268c"
     },
     {
       "appSlug": "eetransport",
@@ -488,7 +488,7 @@
         "4": 542
       },
       "file": "packs/eetransport_pack.json.gz",
-      "bytes": 414132,
+      "bytes": 409348,
       "sha256": "b9be91bc3f760cf72679c6fa89ed7aa3da50f4bde9bf80e54df4eddb3b0bf7a8",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T15:11:55+09:00",
@@ -505,7 +505,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4796775,
-      "sha256Gz": "91fc05b1219a685162c16b05c51a9caef903beb999547a5290fbd5c64c917559"
+      "sha256Gz": "34daf18efafe4faca6e0fa3d9dc0f8e6534140b0b4bc700061de593888e3f815"
     },
     {
       "appSlug": "nlcbrtheorie",
@@ -609,7 +609,7 @@
         "4": 541
       },
       "file": "packs/nlcbrtheorie_pack.json.gz",
-      "bytes": 247777,
+      "bytes": 244753,
       "sha256": "6f5389e8566deed68ace0393c03953fb3ea5aa9908db171aab77fc35e92150e5",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T05:27:22+09:00",
@@ -629,7 +629,139 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4439527,
-      "sha256Gz": "b1f78638786d7915bbc55024a8d3189e5c510615da57189fd84b3dcc122daacb"
+      "sha256Gz": "ff87c75dd2ab6fc526408c38de05da52e9425e2fdfd87d41664e17bf62b36c0a"
+    },
+    {
+      "appSlug": "cisipass",
+      "appId": "cisipass",
+      "packageId": "kr.workinvision.cisipass",
+      "title": "CISI IOC 마스터 — 영국 투자운용·오퍼레이션 8단원",
+      "subtitle": "Introduction to Securities and Investment · United Kingdom Financial Regulation · Asset Servicing · Client Money and Assets · Collective Investment Schemes Administration · Global Securities Operations · Transfer Agency Administration and Oversight · Technology in Investment Management — 8개 단원 · 4지선다 3,300문항",
+      "tagline": "CISI Investment Operations Certificate — 단원별 50~100문항·70% 합격, 8단원 배분 3,300문항",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "cisi-ioc",
+          "name": "Investment Operations Certificate (IOC) — CISI Level 3 Certificate in Investment Operations",
+          "short": "CISI IOC",
+          "org": "CISI (Chartered Institute for Securities & Investment)",
+          "subjectCount": 8,
+          "minutes": 210,
+          "pass": {
+            "percent": 70,
+            "items": "단원별 50문항(United Kingdom Financial Regulation 75문항, Transfer Agency Administration and Oversight 100문항)",
+            "merit": 90
+          }
+        }
+      ],
+      "examNames": [
+        "Investment Operations Certificate (IOC) — CISI Level 3 Certificate in Investment Operations"
+      ],
+      "subjects": [
+        {
+          "key": "cisi-ioc:Introduction to Securities and Investment",
+          "exam": "cisi-ioc",
+          "name": "Introduction to Securities and Investment",
+          "short": "증권·투자 입문",
+          "no": 1,
+          "q": 348
+        },
+        {
+          "key": "cisi-ioc:United Kingdom Financial Regulation",
+          "exam": "cisi-ioc",
+          "name": "United Kingdom Financial Regulation",
+          "short": "영국 금융규제",
+          "no": 2,
+          "q": 521
+        },
+        {
+          "key": "cisi-ioc:Asset Servicing",
+          "exam": "cisi-ioc",
+          "name": "Asset Servicing",
+          "short": "자산서비싱",
+          "no": 3,
+          "q": 347
+        },
+        {
+          "key": "cisi-ioc:Client Money and Assets",
+          "exam": "cisi-ioc",
+          "name": "Client Money and Assets",
+          "short": "고객자금·자산",
+          "no": 4,
+          "q": 347
+        },
+        {
+          "key": "cisi-ioc:Collective Investment Schemes Administration",
+          "exam": "cisi-ioc",
+          "name": "Collective Investment Schemes Administration",
+          "short": "집합투자기구 실무",
+          "no": 5,
+          "q": 347
+        },
+        {
+          "key": "cisi-ioc:Global Securities Operations",
+          "exam": "cisi-ioc",
+          "name": "Global Securities Operations",
+          "short": "글로벌 증권결제",
+          "no": 6,
+          "q": 347
+        },
+        {
+          "key": "cisi-ioc:Transfer Agency Administration and Oversight",
+          "exam": "cisi-ioc",
+          "name": "Transfer Agency Administration and Oversight",
+          "short": "이전대리·감독",
+          "no": 7,
+          "q": 695
+        },
+        {
+          "key": "cisi-ioc:Technology in Investment Management",
+          "exam": "cisi-ioc",
+          "name": "Technology in Investment Management",
+          "short": "운용 기술",
+          "no": 8,
+          "q": 348
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/cisipass_pack.json.gz",
+      "bytes": 883402,
+      "sha256": "0e118ff768f77cc088a06c0872f918ded1d159dd106c2c758afe7ec73e99b05b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:00:52+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cisipass_pack.json",
+        "sha256": "0e118ff768f77cc088a06c0872f918ded1d159dd106c2c758afe7ec73e99b05b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6344836,
+      "sha256Gz": "2f53321d01203f694358fa8a31b0870a1d3b928f5d134c34402388c6e22f8fb9"
     },
     {
       "appSlug": "ptimtcodigo",
@@ -709,7 +841,7 @@
         "4": 539
       },
       "file": "packs/ptimtcodigo_pack.json.gz",
-      "bytes": 216732,
+      "bytes": 212679,
       "sha256": "a47a7b9b43f5c7bf1ec0e0c7fed2fdb8ed8a6753a5082ce1d2ca29735b4262ba",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:50+09:00",
@@ -729,7 +861,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4135644,
-      "sha256Gz": "8c69c2ffe1c8078b2185d6742b414ad4968a1b847bbc4ad892d0f321fc4a610f"
+      "sha256Gz": "8bcc8cd63bbe0aa4938b2b47e640b16c4709be37075b687f1e9444ba3f22224f"
     },
     {
       "appSlug": "easaatplpass",
@@ -874,7 +1006,7 @@
         "4": 825
       },
       "file": "packs/easaatplpass_pack.json.gz",
-      "bytes": 473259,
+      "bytes": 463349,
       "sha256": "83a7e51de9587e4e64741daf4ac5d0dc5011d79a0b6dbca56d3f7d75f8afe432",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:41:55+09:00",
@@ -891,7 +1023,1120 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4554628,
-      "sha256Gz": "0122f7fda62a10ee0775ff8a383a521528a93deeb5986e91f0a8af9f9c816ff9"
+      "sha256Gz": "c1b0f7a9ad5d0c7111e91dd0da00170ce180a5bca8eda1b46b282ebda71f6c2a"
+    },
+    {
+      "appSlug": "euro-food-fssc22000-brcgs-efsa-2026",
+      "appId": "euro-food-fssc22000-brcgs-efsa-2026",
+      "packageId": "kr.workinvision.euro-food-fssc22000-brcgs-efsa-2026",
+      "title": "EuroCert Master · FSSC 22000 v6·BRCGS·IFS·EU 식품안전(EFSA) 마스터",
+      "subtitle": "FSSC 22000 v6 추가요건·PRP/OPRP/CCP, BRCGS Issue 9 등급표, IFS Food v8 KO·채점, EU 일반식품법·RASFF·신규식품, EC 2073/2005 미생물·콜드체인·D/Z/F0, FIR 1169/2011 표시·FCM·TRACES 6개 과목 2,160문항 · 4지선다",
+      "tagline": "미생물 n/c/m/M 판정과 D값·Z값·F0 계산, IFS 점수율·KO 감점, BRCGS 부적합 건수별 등급 판정, RASFF 48·24시간, 영양표 NRV·에너지 계수·강조 기준, 알레르겐 교차접촉과 이물 검출까지 계산형·판정형 문항으로 훈련하는 유럽 식품안전 인증 마스터 팩",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "ISO 22000:2018·FSSC 22000 v6 · PRP/OPRP/CCP·식품방어(TACCP)·식품사기(VACCP)",
+          "short": "FSSC 22000",
+          "org": "ISO/TC 34 · FSSC Foundation · GFSI",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "BRCGS Food Safety Issue 9 · 심사등급(AA+~D)·근본원인분석·알레르겐",
+          "short": "BRCGS Issue 9",
+          "org": "BRCGS · GFSI · Certification Bodies",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "IFS Food v8 · KO 요구사항·점수산정(Scoring)·이물/유리관리",
+          "short": "IFS Food v8",
+          "org": "IFS Management GmbH · GFSI",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "EU 식품법·EFSA · 일반식품법(EC 178/2002)·RASFF 신속경보·신규식품(Novel Food)",
+          "short": "EU 식품법",
+          "org": "European Commission · EFSA · RASFF",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "EU 미생물 기준(EC 2073/2005)·콜드체인·열처리 F값/D값/Z값",
+          "short": "미생물·열처리",
+          "org": "European Commission · EURL · ISO/TC 34/SC 9",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "EU 식품표시·영양강조(FIR 1169/2011)·식품접촉물질(FCM)·수출입 검역(TRACES)",
+          "short": "표시·FCM",
+          "org": "European Commission · EFSA · TRACES",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "ISO 22000:2018·FSSC 22000 v6 · PRP/OPRP/CCP·식품방어(TACCP)·식품사기(VACCP)",
+        "BRCGS Food Safety Issue 9 · 심사등급(AA+~D)·근본원인분석·알레르겐",
+        "IFS Food v8 · KO 요구사항·점수산정(Scoring)·이물/유리관리",
+        "EU 식품법·EFSA · 일반식품법(EC 178/2002)·RASFF 신속경보·신규식품(Novel Food)",
+        "EU 미생물 기준(EC 2073/2005)·콜드체인·열처리 F값/D값/Z값",
+        "EU 식품표시·영양강조(FIR 1169/2011)·식품접촉물질(FCM)·수출입 검역(TRACES)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:ISO 22000:2018·FSSC 22000 v6 · PRP/OPRP/CCP·식품방어(TACCP)·식품사기(VACCP)",
+          "exam": "ex1",
+          "name": "ISO 22000:2018·FSSC 22000 v6 · PRP/OPRP/CCP·식품방어(TACCP)·식품사기(VACCP)",
+          "short": "FSSC 22000",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex2:BRCGS Food Safety Issue 9 · 심사등급(AA+~D)·근본원인분석·알레르겐",
+          "exam": "ex2",
+          "name": "BRCGS Food Safety Issue 9 · 심사등급(AA+~D)·근본원인분석·알레르겐",
+          "short": "BRCGS Issue 9",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex3:IFS Food v8 · KO 요구사항·점수산정(Scoring)·이물/유리관리",
+          "exam": "ex3",
+          "name": "IFS Food v8 · KO 요구사항·점수산정(Scoring)·이물/유리관리",
+          "short": "IFS Food v8",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex4:EU 식품법·EFSA · 일반식품법(EC 178/2002)·RASFF 신속경보·신규식품(Novel Food)",
+          "exam": "ex4",
+          "name": "EU 식품법·EFSA · 일반식품법(EC 178/2002)·RASFF 신속경보·신규식품(Novel Food)",
+          "short": "EU 식품법",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex5:EU 미생물 기준(EC 2073/2005)·콜드체인·열처리 F값/D값/Z값",
+          "exam": "ex5",
+          "name": "EU 미생물 기준(EC 2073/2005)·콜드체인·열처리 F값/D값/Z값",
+          "short": "미생물·열처리",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex6:EU 식품표시·영양강조(FIR 1169/2011)·식품접촉물질(FCM)·수출입 검역(TRACES)",
+          "exam": "ex6",
+          "name": "EU 식품표시·영양강조(FIR 1169/2011)·식품접촉물질(FCM)·수출입 검역(TRACES)",
+          "short": "표시·FCM",
+          "no": 1,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 36,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/euro-food-fssc22000-brcgs-efsa-2026_pack.json.gz",
+      "bytes": 293150,
+      "sha256": "b5cf62ed7252e836e98447c6c15454b25dbd896937f24af8bfd66a402c0b999c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:01:12+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-food-fssc22000-brcgs-efsa-2026-pack.json",
+        "sha256": "b5cf62ed7252e836e98447c6c15454b25dbd896937f24af8bfd66a402c0b999c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2843416,
+      "sha256Gz": "d50ffcee83414e519846a40af14d00e9ec9d139eddd7929d9f98db1349604d6b"
+    },
+    {
+      "appSlug": "euro-maritime-imo-stcw-law-2026",
+      "appId": "euro-maritime-imo-stcw-law-2026",
+      "packageId": "kr.workinvision.euro-maritime-imo-stcw-law-2026",
+      "title": "EuroCert Master · 국제 해사·IMO 협약·STCW·해상보험·해운물류 마스터",
+      "subtitle": "IMO 4대 협약(SOLAS·MARPOL·STCW·MLC) / COLREG / EU ETS 해운·FuelEU·CII·EEXI / 해상보험·공동해손·P&I / 용선계약·체선료 / PSC·ISM·ISPS·IMDG 6과목 2,160문항",
+      "tagline": "국제 해사 6과목 2,160문항 · EUA 의무량·FuelEU 벌칙·공동해손 분담·체선료·적하 SDR 한도 계산문항 전수 검산 · 2018~2026 연도·회차 태깅",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex-imo",
+          "name": "IMO 4대 협약 · SOLAS·MARPOL·STCW·MLC 2006",
+          "short": "IMO 협약",
+          "org": "International Maritime Organization (IMO) · ILO",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex-colreg",
+          "name": "COLREG 1972 · 국제해상충돌예방규칙",
+          "short": "COLREG",
+          "org": "International Maritime Organization (IMO)",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex-ets",
+          "name": "EU ETS 해운·FuelEU Maritime·CII/EEXI",
+          "short": "EU ETS",
+          "org": "유럽연합 집행위원회 · 유럽해사안전청(EMSA) · IMO",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex-ins",
+          "name": "영미 해상보험·공동해손·P&I·선하증권",
+          "short": "해상보험",
+          "org": "Lloyd's · International Group of P&I Clubs · CMI",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex-charter",
+          "name": "용선계약·정박기간·체선료 실무",
+          "short": "용선",
+          "org": "BIMCO · 영국 해사중재인협회(LMAA)",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex-psc",
+          "name": "항만국통제(PSC)·ISM/ISPS·IMDG 위험물",
+          "short": "PSC·IMDG",
+          "org": "Paris MoU · Tokyo MoU · USCG · IMO",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "IMO 4대 협약 · SOLAS·MARPOL·STCW·MLC 2006",
+        "COLREG 1972 · 국제해상충돌예방규칙",
+        "EU ETS 해운·FuelEU Maritime·CII/EEXI",
+        "영미 해상보험·공동해손·P&I·선하증권",
+        "용선계약·정박기간·체선료 실무",
+        "항만국통제(PSC)·ISM/ISPS·IMDG 위험물"
+      ],
+      "subjects": [
+        {
+          "key": "ex-imo:IMO 4대 협약 · SOLAS·MARPOL(Annex I~VI)·STCW·MLC 2006",
+          "exam": "ex-imo",
+          "name": "IMO 4대 협약 · SOLAS·MARPOL(Annex I~VI)·STCW·MLC 2006",
+          "short": "IMO 협약",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex-colreg:COLREG 국제해상충돌예방규칙 · 항법·등화·형상물·음향신호",
+          "exam": "ex-colreg",
+          "name": "COLREG 국제해상충돌예방규칙 · 항법·등화·형상물·음향신호",
+          "short": "COLREG",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ex-ets:EU ETS 해운 탄소배출권·FuelEU Maritime·CII/EEXI 등급 산정",
+          "exam": "ex-ets",
+          "name": "EU ETS 해운 탄소배출권·FuelEU Maritime·CII/EEXI 등급 산정",
+          "short": "EU ETS",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "ex-ins:영미 해상보험·York-Antwerp 공동해손·P&I 클럽·선하증권",
+          "exam": "ex-ins",
+          "name": "영미 해상보험·York-Antwerp 공동해손·P&I 클럽·선하증권",
+          "short": "해상보험",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "ex-charter:용선계약(정기·항해·나용선)·체선료/조출료(Laytime/Demurrage)",
+          "exam": "ex-charter",
+          "name": "용선계약(정기·항해·나용선)·체선료/조출료(Laytime/Demurrage)",
+          "short": "용선",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "ex-psc:항만국통제(PSC)·ISM/ISPS 코드·위험물 해상운송(IMDG)",
+          "exam": "ex-psc",
+          "name": "항만국통제(PSC)·ISM/ISPS 코드·위험물 해상운송(IMDG)",
+          "short": "PSC·IMDG",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/euro-maritime-imo-stcw-law-2026_pack.json.gz",
+      "bytes": 234064,
+      "sha256": "4c6e7c8ac0c06509089a981b1941de8c071dee861764512e6e9f5419d4343c4a",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:23:03+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage4",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-maritime-imo-stcw-law-2026-pack.json",
+        "sha256": "4c6e7c8ac0c06509089a981b1941de8c071dee861764512e6e9f5419d4343c4a",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2375147,
+      "sha256Gz": "9a88f71059e36695ee666596c3d6eddad28455213d31b9f7f9984fc28365aa55"
+    },
+    {
+      "appSlug": "euro-uk-cta-aca-tax-audit-2026",
+      "appId": "euro-uk-cta-aca-tax-audit-2026",
+      "packageId": "kr.workinvision.euro-uk-cta-aca-tax-audit-2026",
+      "title": "EuroCert Master · 영국 ACA·CTA 세무사·EU VAT·필라2 글로벌 최저한세 마스터",
+      "subtitle": "영국 ICAEW ACA(FRS 102) / 영국 CTA 세무 / EU VAT·관세 / OECD 이전가격 / 필라2 / EU 법정감사·AML 6과목 2,160문항",
+      "tagline": "영국 세무·EU 부가세·이전가격·필라2 6과목 2,160문항 · 한계구제·CGT·GloBE 추가세액·사분위 조정 계산문항 전수 검산 · 2018~2026 연도·회차 태깅",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex-aca",
+          "name": "영국 ICAEW ACA · 재무보고(FRS 102)",
+          "short": "영국 ACA",
+          "org": "Institute of Chartered Accountants in England and Wales (ICAEW)",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex-cta",
+          "name": "영국 CTA · Chartered Tax Adviser 자격시험",
+          "short": "영국 CTA",
+          "org": "Chartered Institute of Taxation (CIOT)",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "ex-vat",
+          "name": "EU 부가가치세·관세 실무 (VAT Directive 2006/112/EC)",
+          "short": "EU VAT",
+          "org": "유럽연합 집행위원회 · 각국 세무당국",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex-tp",
+          "name": "OECD 이전가격 실무 (Transfer Pricing Guidelines)",
+          "short": "이전가격",
+          "org": "OECD · 각국 과세당국",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex-p2",
+          "name": "글로벌 최저한세 (Pillar Two · GloBE Rules)",
+          "short": "필라2",
+          "org": "OECD/G20 포용적 체계 · EU · 각국 입법",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex-audit",
+          "name": "EU 법정감사·내부통제·자금세탁방지",
+          "short": "법정감사",
+          "org": "EU 회계감독기구 협의체 · 각국 감독기구",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "영국 ICAEW ACA · 재무보고(FRS 102)",
+        "영국 CTA · Chartered Tax Adviser 자격시험",
+        "EU 부가가치세·관세 실무 (VAT Directive 2006/112/EC)",
+        "OECD 이전가격 실무 (Transfer Pricing Guidelines)",
+        "글로벌 최저한세 (Pillar Two · GloBE Rules)",
+        "EU 법정감사·내부통제·자금세탁방지"
+      ],
+      "subjects": [
+        {
+          "key": "ex-aca:영국 ICAEW ACA · 재무보고(FRS 102)·UK GAAP vs IFRS",
+          "exam": "ex-aca",
+          "name": "영국 ICAEW ACA · 재무보고(FRS 102)·UK GAAP vs IFRS",
+          "short": "영국 ACA",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex-cta:영국 CTA 세무사 · 법인세·소득세·CGT·IHT",
+          "exam": "ex-cta",
+          "name": "영국 CTA 세무사 · 법인세·소득세·CGT·IHT",
+          "short": "영국 CTA",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ex-vat:EU VAT 지침·국경간 부가가치세·관세·OSS/IOSS 실무",
+          "exam": "ex-vat",
+          "name": "EU VAT 지침·국경간 부가가치세·관세·OSS/IOSS 실무",
+          "short": "EU VAT",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "ex-tp:OECD BEPS·이전가격(Transfer Pricing)·정상가격 산출방법",
+          "exam": "ex-tp",
+          "name": "OECD BEPS·이전가격(Transfer Pricing)·정상가격 산출방법",
+          "short": "이전가격",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "ex-p2:글로벌 최저한세(Pillar Two · GloBE 15%)·IIR·UTPR·QDMTT",
+          "exam": "ex-p2",
+          "name": "글로벌 최저한세(Pillar Two · GloBE 15%)·IIR·UTPR·QDMTT",
+          "short": "필라2",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "ex-audit:EU 법정감사(ISA UK/EU)·내부통제·자금세탁방지(AML)",
+          "exam": "ex-audit",
+          "name": "EU 법정감사(ISA UK/EU)·내부통제·자금세탁방지(AML)",
+          "short": "법정감사",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/euro-uk-cta-aca-tax-audit-2026_pack.json.gz",
+      "bytes": 269415,
+      "sha256": "4589fbad448136e2a3584c0751f247783052016210aada1d8298826b7f5a2d77",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:47:53+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-uk-cta-aca-tax-audit-2026-pack.json",
+        "sha256": "4589fbad448136e2a3584c0751f247783052016210aada1d8298826b7f5a2d77",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2613214,
+      "sha256Gz": "c6995cf16692fa657adf05f68cbb2e0b2680acfecff04748b33cb460b476b173"
+    },
+    {
+      "appSlug": "euro-mdr-ivdr-ema-gmp-2026",
+      "appId": "euro-mdr-ivdr-ema-gmp-2026",
+      "packageId": "kr.workinvision.euro-mdr-ivdr-ema-gmp-2026",
+      "title": "EuroCert Master · 유럽 MDR·IVDR 의료기기·EMA 의약품 인허가·EU GMP 마스터",
+      "subtitle": "MDR 부속서 VIII 등급분류·GSPR·UDI·EUDAMED, IVDR Class A~D·성능평가·동반진단, ISO 13485·14971·CER, EMA 중앙심사·CTR, Annex 1 무균·QP 배치출하, PSUR·리콜·ICH 6개 과목 2,160문항 · 4지선다",
+      "tagline": "수술적 침습 30일 기준 등급 판정과 Class I 상향, 진단 민감도·특이도·LoD, RPN·5×5 위험 매트릭스, CP 210일·시계정지, Grade A~D 입자·침강균 한도, F0·SAL·LRV, PSUR 주기와 15일 보고, 회수율·PRR까지 계산형·판정형 문항으로 훈련하는 유럽 규제 마스터 팩",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "EU MDR(2017/745) · 의료기기 등급분류(Class I~III)·GSPR·UDI·EUDAMED",
+          "short": "EU MDR",
+          "org": "European Commission · MDCG · Notified Bodies",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "EU IVDR(2017/746) · 체외진단기기(Class A~D)·성능평가·동반진단",
+          "short": "EU IVDR",
+          "org": "European Commission · MDCG · EU reference laboratories",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "ISO 13485·ISO 14971 · QMS 품질경영·위험관리·임상평가(CER)·PMCF",
+          "short": "의료기기 QMS",
+          "org": "ISO/TC 210 · GHTF · MDCG",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "EMA 의약품 인허가 · 중앙심사(CP)·유럽임상시험규정(EU CTR 536/2014)",
+          "short": "EMA 인허가",
+          "org": "EMA · CHMP · European Commission",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "EU GMP Annex 1(무균제제)·QP(Qualified Person) 배치 출하·약물감시(GVP)",
+          "short": "무균 GMP",
+          "org": "European Commission · GMDP Inspectors · PIC/S",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "EU 의약품·의료기기 시판후감시(PMS)·PSUR·리콜·규제조화(ICH)",
+          "short": "PMS·ICH",
+          "org": "EMA/PRAC · MDCG · ICH · IMDRF",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "EU MDR(2017/745) · 의료기기 등급분류(Class I~III)·GSPR·UDI·EUDAMED",
+        "EU IVDR(2017/746) · 체외진단기기(Class A~D)·성능평가·동반진단",
+        "ISO 13485·ISO 14971 · QMS 품질경영·위험관리·임상평가(CER)·PMCF",
+        "EMA 의약품 인허가 · 중앙심사(CP)·유럽임상시험규정(EU CTR 536/2014)",
+        "EU GMP Annex 1(무균제제)·QP(Qualified Person) 배치 출하·약물감시(GVP)",
+        "EU 의약품·의료기기 시판후감시(PMS)·PSUR·리콜·규제조화(ICH)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:EU MDR(2017/745) · 의료기기 등급분류(Class I~III)·GSPR·UDI·EUDAMED",
+          "exam": "ex1",
+          "name": "EU MDR(2017/745) · 의료기기 등급분류(Class I~III)·GSPR·UDI·EUDAMED",
+          "short": "EU MDR",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex2:EU IVDR(2017/746) · 체외진단기기(Class A~D)·성능평가·동반진단",
+          "exam": "ex2",
+          "name": "EU IVDR(2017/746) · 체외진단기기(Class A~D)·성능평가·동반진단",
+          "short": "EU IVDR",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex3:ISO 13485·ISO 14971 · QMS 품질경영·위험관리·임상평가(CER)·PMCF",
+          "exam": "ex3",
+          "name": "ISO 13485·ISO 14971 · QMS 품질경영·위험관리·임상평가(CER)·PMCF",
+          "short": "의료기기 QMS",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex4:EMA 의약품 인허가 · 중앙심사(CP)·유럽임상시험규정(EU CTR 536/2014)",
+          "exam": "ex4",
+          "name": "EMA 의약품 인허가 · 중앙심사(CP)·유럽임상시험규정(EU CTR 536/2014)",
+          "short": "EMA 인허가",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex5:EU GMP Annex 1(무균제제)·QP(Qualified Person) 배치 출하·약물감시(GVP)",
+          "exam": "ex5",
+          "name": "EU GMP Annex 1(무균제제)·QP(Qualified Person) 배치 출하·약물감시(GVP)",
+          "short": "무균 GMP",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex6:EU 의약품·의료기기 시판후감시(PMS)·PSUR·리콜·규제조화(ICH)",
+          "exam": "ex6",
+          "name": "EU 의약품·의료기기 시판후감시(PMS)·PSUR·리콜·규제조화(ICH)",
+          "short": "PMS·ICH",
+          "no": 1,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/euro-mdr-ivdr-ema-gmp-2026_pack.json.gz",
+      "bytes": 255630,
+      "sha256": "db3b2a3b076371b543ed1605a9f2df06e6d959a74844315a7e480fdc66209215",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T19:11:07+09:00",
+      "source": {
+        "folder": "local:downloads/incoming32_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-mdr-ivdr-ema-gmp-2026-pack.json",
+        "sha256": "db3b2a3b076371b543ed1605a9f2df06e6d959a74844315a7e480fdc66209215",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2615482,
+      "sha256Gz": "7958996cbb4c972d15c9a8917b366202b388d25bab7deb98c949781c4e2b6834"
+    },
+    {
+      "appSlug": "euro-sqe-crfpa-staatsexamen-2026",
+      "appId": "euro-sqe-crfpa-staatsexamen-2026",
+      "packageId": "kr.workinvision.euro-sqe-crfpa-staatsexamen-2026",
+      "title": "EuroCert · 유럽 변호사·사법시험 마스터 (영국 SQE1·2 · 프랑스 CRFPA · 독일 Staatsexamen · EU법)",
+      "subtitle": "영국 SQE1 FLK1·FLK2 / 프랑스 CRFPA / 독일 Staatsexamen / 독·프 공법 / EU 실체법 6과목 2,160문항",
+      "tagline": "유럽 변호사·사법시험 6과목 2,160문항 · 상속분·유류분·과실상계·과징금 상한 계산문항 전수 검산 · 2018~2026 연도·회차 태깅",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex-sqe",
+          "name": "영국 SQE1 · Solicitors Qualifying Examination 1단계",
+          "short": "영국 SQE1",
+          "org": "Solicitors Regulation Authority (SRA) · Kaplan",
+          "subjectCount": 2,
+          "minutes": 280,
+          "pass": null
+        },
+        {
+          "key": "ex-crfpa",
+          "name": "프랑스 CRFPA · 변호사 자격 예비시험",
+          "short": "프랑스 CRFPA",
+          "org": "프랑스 변호사 직업훈련원(EFB) · 각 변호사회",
+          "subjectCount": 1,
+          "minutes": 300,
+          "pass": null
+        },
+        {
+          "key": "ex-staats",
+          "name": "독일 Juristisches Staatsexamen · 제1차 국가시험",
+          "short": "독일 Staatsexamen",
+          "org": "독일 각 주 법무부 · 대학 법학부",
+          "subjectCount": 1,
+          "minutes": 300,
+          "pass": null
+        },
+        {
+          "key": "ex-pub",
+          "name": "독일·프랑스 공법 · 기본권·행정소송·헌법재판",
+          "short": "독·프 공법",
+          "org": "독일 연방헌법재판소(BVerfG) · 프랑스 헌법위원회·국사원",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": null
+        },
+        {
+          "key": "ex-eu",
+          "name": "EU 실체법 · 경쟁법·내부시장·디지털규제",
+          "short": "EU법",
+          "org": "유럽연합 집행위원회 · EU 법원",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "영국 SQE1 · Solicitors Qualifying Examination 1단계",
+        "프랑스 CRFPA · 변호사 자격 예비시험",
+        "독일 Juristisches Staatsexamen · 제1차 국가시험",
+        "독일·프랑스 공법 · 기본권·행정소송·헌법재판",
+        "EU 실체법 · 경쟁법·내부시장·디지털규제"
+      ],
+      "subjects": [
+        {
+          "key": "ex-sqe:영국 SQE1 FLK1 · 계약·불법행위·헌법·행정법",
+          "exam": "ex-sqe",
+          "name": "영국 SQE1 FLK1 · 계약·불법행위·헌법·행정법",
+          "short": "SQE1 FLK1",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex-sqe:영국 SQE1 FLK2 · 재산법·신탁·형법·변호사윤리",
+          "exam": "ex-sqe",
+          "name": "영국 SQE1 FLK2 · 재산법·신탁·형법·변호사윤리",
+          "short": "SQE1 FLK2",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ex-crfpa:프랑스 CRFPA · 민법·채권법·상법·형사소송",
+          "exam": "ex-crfpa",
+          "name": "프랑스 CRFPA · 민법·채권법·상법·형사소송",
+          "short": "CRFPA",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "ex-staats:독일 Juristisches Staatsexamen · BGB 민법총칙·채권·물권",
+          "exam": "ex-staats",
+          "name": "독일 Juristisches Staatsexamen · BGB 민법총칙·채권·물권",
+          "short": "독일 BGB",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "ex-pub:독일·프랑스 공법 · 기본권·행정소송·헌법재판",
+          "exam": "ex-pub",
+          "name": "독일·프랑스 공법 · 기본권·행정소송·헌법재판",
+          "short": "독·프 공법",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "ex-eu:EU 실체법 · EU 경쟁법·내부시장·디지털규제 소송실무",
+          "exam": "ex-eu",
+          "name": "EU 실체법 · EU 경쟁법·내부시장·디지털규제 소송실무",
+          "short": "EU 실체법",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/euro-sqe-crfpa-staatsexamen-2026_pack.json.gz",
+      "bytes": 294873,
+      "sha256": "d00088eb28d07d2be4570cb4ab872bf4d7d8c0fa12749847597460956e8dcf25",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:26:47+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-sqe-crfpa-staatsexamen-2026-pack.json",
+        "sha256": "d00088eb28d07d2be4570cb4ab872bf4d7d8c0fa12749847597460956e8dcf25",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2844126,
+      "sha256Gz": "5dbb80e6120e6e9c741b1d55f0485bd913845e3904a3f87f8db73243d222c89c"
+    },
+    {
+      "appSlug": "euro-bac-abitur-ucat-2026",
+      "appId": "euro-bac-abitur-ucat-2026",
+      "packageId": "kr.workinvision.euro-bac-abitur-ucat-2026",
+      "title": "EuroCert · 유럽 주요국 대입·의대적성 마스터 (독일 Abitur·TMS · 프랑스 Bac · 스페인 EBAU · 영국 UCAT)",
+      "subtitle": "독일 Abitur·TMS / 프랑스 Bac·PASS / 스페인 EBAU / 영국 UCAT 6과목 2,160제",
+      "tagline": "유럽 4국 대입·의대적성 6과목 2,160문항 · 계산문항 전수 검산 · 2018~2026 연도·회차 태깅",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex-abitur",
+          "name": "독일 Abitur · 수학·자연과학·인문사회",
+          "short": "독일 Abitur",
+          "org": "독일 각 주 교육부(Kultusministerkonferenz 공동 기준) · Abitur 교과 과정",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex-tms",
+          "name": "독일 TMS · 의대적성검사 (도형추론·정량·의학텍스트)",
+          "short": "독일 TMS",
+          "org": "독일 의대적성검사 TMS(Test für medizinische Studiengänge) · Institut für Test- und Begabungsforschung",
+          "subjectCount": 1,
+          "minutes": 300,
+          "pass": null
+        },
+        {
+          "key": "ex-bac",
+          "name": "프랑스 Baccalauréat · 철학·역사·경제사회(SES)",
+          "short": "프랑스 Bac",
+          "org": "프랑스 교육부 · Baccalauréat général(철학·역사지리·SES·프랑스어)",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": null
+        },
+        {
+          "key": "ex-pass",
+          "name": "프랑스 PASS/LAS · 의약학 기초생물·화학",
+          "short": "프랑스 PASS/LAS",
+          "org": "프랑스 보건부 · 대학 PASS(LAS) 의약학 입학 과정(생물·화학·생화학)",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "ex-ebau",
+          "name": "스페인 EBAU(PAU) · 스페인어·역사·수학·생물",
+          "short": "스페인 EBAU",
+          "org": "스페인 대학입학시험 EBAU(EvAU/PAU) · UNED 및 자치주 대학",
+          "subjectCount": 1,
+          "minutes": 270,
+          "pass": null
+        },
+        {
+          "key": "ex-ucat",
+          "name": "영국 UCAT · 언어·의사결정·정량추론·상황판단",
+          "short": "영국 UCAT",
+          "org": "UCAT Consortium · 영국 의치대 입학 표준시험",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "독일 Abitur · 수학·자연과학·인문사회",
+        "독일 TMS · 의대적성검사 (도형추론·정량·의학텍스트)",
+        "프랑스 Baccalauréat · 철학·역사·경제사회(SES)",
+        "프랑스 PASS/LAS · 의약학 기초생물·화학",
+        "스페인 EBAU(PAU) · 스페인어·역사·수학·생물",
+        "영국 UCAT · 언어·의사결정·정량추론·상황판단"
+      ],
+      "subjects": [
+        {
+          "key": "ex-abitur:독일 Abitur · 수학·자연과학·인문사회",
+          "exam": "ex-abitur",
+          "name": "독일 Abitur · 수학·자연과학·인문사회",
+          "short": "독일 Abitur",
+          "no": 1,
+          "q": 400
+        },
+        {
+          "key": "ex-tms:독일 TMS · 의대적성검사 (도형추론·정량·의학텍스트)",
+          "exam": "ex-tms",
+          "name": "독일 TMS · 의대적성검사 (도형추론·정량·의학텍스트)",
+          "short": "독일 TMS",
+          "no": 2,
+          "q": 340
+        },
+        {
+          "key": "ex-bac:프랑스 Baccalauréat · 철학·역사·경제사회(SES)",
+          "exam": "ex-bac",
+          "name": "프랑스 Baccalauréat · 철학·역사·경제사회(SES)",
+          "short": "프랑스 Bac",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "ex-pass:프랑스 PASS/LAS · 의약학 기초생물·화학",
+          "exam": "ex-pass",
+          "name": "프랑스 PASS/LAS · 의약학 기초생물·화학",
+          "short": "프랑스 PASS/LAS",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "ex-ebau:스페인 EBAU(PAU) · 스페인어·역사·수학·생물",
+          "exam": "ex-ebau",
+          "name": "스페인 EBAU(PAU) · 스페인어·역사·수학·생물",
+          "short": "스페인 EBAU",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "ex-ucat:영국 UCAT · 언어·의사결정·정량추론·상황판단",
+          "exam": "ex-ucat",
+          "name": "영국 UCAT · 언어·의사결정·정량추론·상황판단",
+          "short": "영국 UCAT",
+          "no": 6,
+          "q": 340
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/euro-bac-abitur-ucat-2026_pack.json.gz",
+      "bytes": 176031,
+      "sha256": "3229675cae4219f09e22574b66a4e8353211945e69744833ed29578558cc5590",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:26:47+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-bac-abitur-ucat-2026-pack.json",
+        "sha256": "3229675cae4219f09e22574b66a4e8353211945e69744833ed29578558cc5590",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2128865,
+      "sha256Gz": "7d3dd5ebbb6df3919cfd906b540687e488132266744717dad72636871984d366"
+    },
+    {
+      "appSlug": "euro-uk-fintech-mica-fca-2026",
+      "appId": "euro-uk-fintech-mica-fca-2026",
+      "packageId": "kr.workinvision.euro-uk-fintech-mica-fca-2026",
+      "title": "EuroPass EU · MiCA·PSD3·UK FCA 핀테크·결제규제 마스터",
+      "subtitle": "MiCA 암호자산 · PSD2/PSD3·SEPA 즉시이체 · UK FCA Consumer Duty·SM&CR · AMLR·트래블룰 · AI Act 금융 고위험 AI·EUDI 지갑 · 국경간 여권·자본 계산 6과목 2,100문항 · 4지선다 · 한국어 해설",
+      "tagline": "CASP 자기자본 5만·12만5천·15만 유로, ART 준비금 2%, SCA 30·100·500유로 한도, Consumer Duty 4대 성과, TFR 1천 유로, 고위험 AI 3천5백만 유로, 안전보관 1대1까지 2,100제로 계산하는 유럽 핀테크 규제 통합 팩",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "EU MiCA · 암호자산 규제",
+          "short": "MiCA",
+          "org": "유럽증권시장감독청(ESMA) · 유럽은행감독청(EBA) · 회원국 감독당국",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "EU PSD2 · PSD3 · SEPA 즉시이체",
+          "short": "PSD·SCA",
+          "org": "유럽은행감독청(EBA) · 회원국 감독당국 · 유럽지급결제위원회(EPC)",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "UK FCA 규제체계 · 소비자의무 · SM&CR",
+          "short": "FCA",
+          "org": "영국 금융행위감독청(FCA) · 건전성감독청(PRA) · 금융옴부즈만(FOS)",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "EU 자금세탁방지 · 트래블룰",
+          "short": "AML·TFR",
+          "org": "유럽 자금세탁방지청(AMLA) · 금융정보분석원(FIU) · FATF",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex5",
+          "name": "EU AI Act · eIDAS 2.0 · EUDI 지갑",
+          "short": "AI·eIDAS",
+          "org": "유럽 집행위원회 · 유럽 감독청(ESAs) · 회원국 감독당국",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex6",
+          "name": "EU·UK 국경간 진입 · 자본·안전보관",
+          "short": "여권·계산",
+          "org": "유럽 감독청 · 영국 FCA/PRA · 회원국 감독당국",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "EU MiCA · 암호자산 규제",
+        "EU PSD2 · PSD3 · SEPA 즉시이체",
+        "UK FCA 규제체계 · 소비자의무 · SM&CR",
+        "EU 자금세탁방지 · 트래블룰",
+        "EU AI Act · eIDAS 2.0 · EUDI 지갑",
+        "EU·UK 국경간 진입 · 자본·안전보관"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:EU MiCA · 암호자산 발행·CASP 인가·시장남용",
+          "exam": "ex1",
+          "name": "EU MiCA · 암호자산 발행·CASP 인가·시장남용",
+          "short": "MiCA",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex2:EU PSD2·PSD3·PSR · SCA·오픈뱅킹·SEPA 즉시이체",
+          "exam": "ex2",
+          "name": "EU PSD2·PSD3·PSR · SCA·오픈뱅킹·SEPA 즉시이체",
+          "short": "PSD·SCA",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "ex3:UK FCA 규제체계 · Consumer Duty·SM&CR·전자화폐",
+          "exam": "ex3",
+          "name": "UK FCA 규제체계 · Consumer Duty·SM&CR·전자화폐",
+          "short": "FCA",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ex4:EU AMLR·TFR · 6AMLD·암호자산 자금세탁방지",
+          "exam": "ex4",
+          "name": "EU AMLR·TFR · 6AMLD·암호자산 자금세탁방지",
+          "short": "AML·TFR",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "ex5:EU AI Act 금융 고위험 AI · eIDAS 2.0·EUDI 지갑",
+          "exam": "ex5",
+          "name": "EU AI Act 금융 고위험 AI · eIDAS 2.0·EUDI 지갑",
+          "short": "AI·eIDAS",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex6:EU·UK 국경간 여권 · 자기자본·안전보관 계산·사례",
+          "exam": "ex6",
+          "name": "EU·UK 국경간 여권 · 자기자본·안전보관 계산·사례",
+          "short": "여권·계산",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 5,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 522,
+        "4": 522
+      },
+      "file": "packs/euro-uk-fintech-mica-fca-2026_pack.json.gz",
+      "bytes": 227256,
+      "sha256": "790648a4af7f506ba5e898f807213ef2f68450faba57d72e891fb6cd070426cb",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T23:18:10+09:00",
+      "source": {
+        "folder": "local:downloads/incoming34_passD",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-uk-fintech-mica-fca-2026-pack.json",
+        "sha256": "790648a4af7f506ba5e898f807213ef2f68450faba57d72e891fb6cd070426cb",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3798392,
+      "sha256Gz": "8b64e35f2af4f213028d6b2258275fac26c6faac3088aff44efc16cc786bf52a"
     },
     {
       "appSlug": "noforerkort",
@@ -987,7 +2232,7 @@
         "4": 553
       },
       "file": "packs/noforerkort_pack.json.gz",
-      "bytes": 343580,
+      "bytes": 341023,
       "sha256": "a25eab743f73cd91b7ba877b048138a320ed4cc41f029b7f75952bfc374aa044",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:34+09:00",
@@ -1004,7 +2249,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4185568,
-      "sha256Gz": "13d4647d69dabdfd0f81ac9fdacf4dc113e16f83caa42d6b80eeb309053d37ca"
+      "sha256Gz": "31dbe1411fa93c5137e1231fe6ad5588e99064d2306d6aa9ec74e9925155ffca"
     },
     {
       "appSlug": "iedtt",
@@ -1084,7 +2329,7 @@
         "4": 535
       },
       "file": "packs/iedtt_pack.json.gz",
-      "bytes": 214575,
+      "bytes": 212866,
       "sha256": "0684fbae61e2540c605ce8416e737e3ad7f2cef38ebe075d332abc4c008a0383",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:44+09:00",
@@ -1101,7 +2346,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3852392,
-      "sha256Gz": "b215295b6de3fec4f2808196ef692ed60a1ebd8c5fb4e0f97ca57fc284cfcea0"
+      "sha256Gz": "aa652af14869e97604267e9a4946c691caf58e7f743dfbca9c04f221ff73b0f8"
     },
     {
       "appSlug": "dkkorekort",
@@ -1205,7 +2450,7 @@
         "4": 533
       },
       "file": "packs/dkkorekort_pack.json.gz",
-      "bytes": 398800,
+      "bytes": 395227,
       "sha256": "b920d63188262eb16fc9ae6cb1ca822fc065587900514c965171293aaf3608a1",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:28+09:00",
@@ -1222,7 +2467,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4807821,
-      "sha256Gz": "aaff04b640c3fd44c029201c76dbd6a38f5e5cf44eace7ada81a86ee92a83624"
+      "sha256Gz": "ee9d9c8ed04f23d2cb9370eee872cc1289fdcb71165db5ac3a5b6a129f4321cf"
     },
     {
       "appSlug": "lvcsdd",
@@ -1326,7 +2571,7 @@
         "4": 529
       },
       "file": "packs/lvcsdd_pack.json.gz",
-      "bytes": 427739,
+      "bytes": 422147,
       "sha256": "d2bae0792fee190f1876614fcefa1a4c5073ad64732695ee3e066f2ba07db640",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:15+09:00",
@@ -1343,7 +2588,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5290280,
-      "sha256Gz": "65b701123f22229806bb286200dd0e592edda37653767336c94c8f0a8cafbfd6"
+      "sha256Gz": "760e3df33de22403295cc438a8bf9ef23f42a8cfa39776df561264b880cb4ce8"
     },
     {
       "appSlug": "prince2pass",
@@ -1464,7 +2709,7 @@
         "4": 825
       },
       "file": "packs/prince2pass_pack.json.gz",
-      "bytes": 354134,
+      "bytes": 344460,
       "sha256": "230562aaa8fec20bcfcb49a23175f8bd6c67250fdf7621fa5eefb0c476c54590",
       "version": "1.0.1",
       "updatedAt": "2026-12-12T06:08:08+09:00",
@@ -1481,7 +2726,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3946926,
-      "sha256Gz": "1092cf1e6c057ef9cb1e7116e06eb2938d1b744063405714b99f23e4d31abd98"
+      "sha256Gz": "8d0aa11ee37755ccae4be666f88c86ca0c6e87a25f880057e9eb43197b2a42fa"
     },
     {
       "appSlug": "it-patente-b-2026",
@@ -1545,7 +2790,7 @@
         "4": 536
       },
       "file": "packs/it-patente-b-2026_pack.json.gz",
-      "bytes": 148540,
+      "bytes": 146533,
       "sha256": "861da6c2a6b2b0b765e58fe0f2cc07b257b8c82fd62b87248868a937a2f62c32",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:44+09:00",
@@ -1562,7 +2807,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1682331,
-      "sha256Gz": "b7f9a4c2146d15706964ca07c24b2802d987caa50c9a3c879af444718aaf0284"
+      "sha256Gz": "524764d85e4d2a5ea79c0110720f90e9b16ea37e1c46df0dfc6ea86cf1c18fb4"
     },
     {
       "appSlug": "pl-prawo-jazdy-2026",
@@ -1626,7 +2871,7 @@
         "4": 525
       },
       "file": "packs/pl-prawo-jazdy-2026_pack.json.gz",
-      "bytes": 131422,
+      "bytes": 128286,
       "sha256": "071866f41c18ce19ac9b668553a6d2fc7950e7fa0351c0716ed639b7b9fcd47b",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:47+09:00",
@@ -1643,7 +2888,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1386491,
-      "sha256Gz": "6a147a268265207f4fcef065c37560a8f2f8362d6cdea90c89f5019ed7fd772f"
+      "sha256Gz": "b75ad484c1b73c2784f4905261346625e4091efbdb270d789ee998c6e29d5c2b"
     },
     {
       "appSlug": "berijbewijs",
@@ -1747,7 +2992,7 @@
         "4": 542
       },
       "file": "packs/berijbewijs_pack.json.gz",
-      "bytes": 413414,
+      "bytes": 409203,
       "sha256": "03a9c83ef591015b4634c48bd8cf973b7c53a03eb814bebc27b9a73e7abe65ca",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:38+09:00",
@@ -1764,7 +3009,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4951910,
-      "sha256Gz": "0a8b3f94ec8cadc14fc0e0eb672e6aad4ae37bd1ed9e9d1bb326ab95f192dafa"
+      "sha256Gz": "2e9bdb7fd973396fae96d24b043bf4badaaf539949e9733af5146ba91b2c155b"
     },
     {
       "appSlug": "tolcpass",
@@ -1886,7 +3131,7 @@
         "5": 660
       },
       "file": "packs/tolcpass_pack.json.gz",
-      "bytes": 230065,
+      "bytes": 223468,
       "sha256": "099755259b90d34bd93606ef7bed7953915046900346275448c8ec9771e7c7f1",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:26+09:00",
@@ -1903,7 +3148,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2199658,
-      "sha256Gz": "13b7434d6f748c1b4540d014f18b05aaaa93b277cc10f447a63489422ca9552c"
+      "sha256Gz": "e07b0bef853c77dfb28bc78e3227462376a8ee2adb552f45d9505a116417c1f4"
     },
     {
       "appSlug": "ltregitra",
@@ -2015,7 +3260,7 @@
         "4": 526
       },
       "file": "packs/ltregitra_pack.json.gz",
-      "bytes": 433084,
+      "bytes": 428248,
       "sha256": "c86c8c580124dcdef57ab00bc15c60993bec91a72d19372e579f9b15321d4923",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:14+09:00",
@@ -2032,7 +3277,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5214552,
-      "sha256Gz": "83a44f3737ad4b204c705636b1e515220dda6c526529db55b6713c62bc8c76e1"
+      "sha256Gz": "c6e78bf2f3b9f43e2852de6cf983f1a2f843a2c4d794c0a98048191b6e377dde"
     },
     {
       "appSlug": "ukgcapass",
@@ -2217,7 +3462,7 @@
         "4": 525
       },
       "file": "packs/ukgcapass_pack.json.gz",
-      "bytes": 169987,
+      "bytes": 165855,
       "sha256": "a79216f480a73bacf4909ca9eab523cd384d04830daa0aa8a338535256aa6fe9",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T15:12:16+09:00",
@@ -2234,7 +3479,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2091999,
-      "sha256Gz": "987f21cb52a454251d114ccc315fad974a3eeeab785cdfa8634140284bdf1b37"
+      "sha256Gz": "69f8f061bce4e373d27d97fc20b9402ea827a444fb5a3b17c42a7c545e3211d1"
     },
     {
       "appSlug": "atfuehrerschein",
@@ -2370,7 +3615,7 @@
         "4": 535
       },
       "file": "packs/atfuehrerschein_pack.json.gz",
-      "bytes": 241580,
+      "bytes": 240207,
       "sha256": "d75c874b56593273b05f63ad6a08585fc3899949b5347b702413cc1b6486a5e1",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:37+09:00",
@@ -2387,7 +3632,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4394883,
-      "sha256Gz": "ccd81b214c0c08b0ee8a646c937a74a4d363b93625d58e8f6c054a8458ad9787"
+      "sha256Gz": "39aa58bbe43f53613e317593b681fe000b81c513a2fb8afce6937ee0e35f431f"
     },
     {
       "appSlug": "gryme",
@@ -2491,7 +3736,7 @@
         "4": 523
       },
       "file": "packs/gryme_pack.json.gz",
-      "bytes": 454921,
+      "bytes": 441483,
       "sha256": "188fc84f6fb8cdb64925f3d92e946541dc4600cd6a7afac10192dde099b432de",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T13:21:04+09:00",
@@ -2508,7 +3753,121 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6700081,
-      "sha256Gz": "194ff136d22088cbc3e4ff06cd6303b9495a9fbd8fd04321311ca828a4aac267"
+      "sha256Gz": "da8150fea4ae47abb55e477f71beef33bb994c09611cba6606a3739a6e7377f1"
+    },
+    {
+      "appSlug": "icdlpass",
+      "appId": "icdlpass",
+      "packageId": "kr.workinvision.icdlpass",
+      "title": "국제 디지털 리터러시 자격 마스터 — International Certification of Digital Literacy",
+      "subtitle": "Computer & Online Essentials · Documents · Presentation · Spreadsheets · Teamwork · Cyber Security · Information Literacy · 4지선다 3,300문항",
+      "tagline": "100개국 2만 개 시험센터·누적 7,000만 회 응시의 글로벌 디지털 자격 — ICDL Workforce 7모듈 3,300문항",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "icdlw",
+          "name": "International Certification of Digital Literacy — ICDL Workforce",
+          "short": "ICDL",
+          "org": "ICDL Foundation (아일랜드 더블린 · 전신 European Computer Driving Licence)",
+          "subjectCount": 7,
+          "minutes": 45,
+          "pass": 75
+        }
+      ],
+      "examNames": [
+        "International Certification of Digital Literacy — ICDL Workforce"
+      ],
+      "subjects": [
+        {
+          "key": "icdlw:Computer & Online Essentials",
+          "exam": "icdlw",
+          "name": "Computer & Online Essentials",
+          "short": "컴퓨터·온라인",
+          "no": 1,
+          "q": 500
+        },
+        {
+          "key": "icdlw:Documents",
+          "exam": "icdlw",
+          "name": "Documents",
+          "short": "문서",
+          "no": 2,
+          "q": 500
+        },
+        {
+          "key": "icdlw:Presentation",
+          "exam": "icdlw",
+          "name": "Presentation",
+          "short": "프레젠테이션",
+          "no": 3,
+          "q": 450
+        },
+        {
+          "key": "icdlw:Spreadsheets",
+          "exam": "icdlw",
+          "name": "Spreadsheets",
+          "short": "스프레드시트",
+          "no": 4,
+          "q": 550
+        },
+        {
+          "key": "icdlw:Teamwork",
+          "exam": "icdlw",
+          "name": "Teamwork",
+          "short": "팀워크",
+          "no": 5,
+          "q": 400
+        },
+        {
+          "key": "icdlw:Cyber Security",
+          "exam": "icdlw",
+          "name": "Cyber Security",
+          "short": "사이버보안",
+          "no": 6,
+          "q": 450
+        },
+        {
+          "key": "icdlw:Information Literacy",
+          "exam": "icdlw",
+          "name": "Information Literacy",
+          "short": "정보리터러시",
+          "no": 7,
+          "q": 450
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/icdlpass_pack.json.gz",
+      "bytes": 367586,
+      "sha256": "a197bf9b5cacd470a5eea36f857fce5fea911f9f7d3085f237ffdafa57c06524",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:26:53+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "icdlpass_pack.json",
+        "sha256": "a197bf9b5cacd470a5eea36f857fce5fea911f9f7d3085f237ffdafa57c06524",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3204689,
+      "sha256Gz": "601025b0fe8fbb9f1c63f7eaf6dc3e75c8bd22ca6ea792ef0de75747a4afcc5a"
     },
     {
       "appSlug": "fr-de-cert-master",
@@ -2556,7 +3915,7 @@
         "4": 115
       },
       "file": "packs/fr-de-cert-master_pack.json.gz",
-      "bytes": 36477,
+      "bytes": 36152,
       "sha256": "58001bcb4685737c2c94add12eed0e601286a07617f6a20eca3b1f47f2632c90",
       "version": "1.0.1",
       "updatedAt": "2026-12-12T00:00:58+09:00",
@@ -2566,7 +3925,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 202244,
-      "sha256Gz": "7d6b2f780c3c677285a28f0f65100fa5b6883c2e043a73e0652d0f0f80f5a29f"
+      "sha256Gz": "b2c56c754079ae57004054b70b91bae0e8b4f1dcd4c8df1a764f2e1f4ea058d6"
     },
     {
       "appSlug": "de-angelschein-2026",
@@ -2647,7 +4006,7 @@
         "4": 524
       },
       "file": "packs/de-angelschein-2026_pack.json.gz",
-      "bytes": 279155,
+      "bytes": 273456,
       "sha256": "4c7b8cb55351c8ac31f69c9bc281d624dda785127e7efea52dd2520d40e20ed8",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T17:04:54+09:00",
@@ -2691,7 +4050,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3391900,
-      "sha256Gz": "7f3d27c52c58ba7ca56a44dd568e62b4122c8ee37cd2f040aba1fdcc3c0699aa"
+      "sha256Gz": "864ff626324db613086db402d1abb9e9b432eb51adb96415176c1e665c68698e"
     },
     {
       "appSlug": "eu-de-tax-wp-ihk-pro",
@@ -2915,7 +4274,7 @@
         "4": 629
       },
       "file": "packs/eu-de-tax-wp-ihk-pro_pack.json.gz",
-      "bytes": 244709,
+      "bytes": 237336,
       "sha256": "77ef51dc3d9d045066e4d585d0698c1ffeb464ffe2c438d853a5be5961bdf8c7",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:19+09:00",
@@ -2925,7 +4284,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2454560,
-      "sha256Gz": "8d73cd6e2928fa32976f7d7d93e6dca1192810db5a5d2b6daf4e8110736a848d"
+      "sha256Gz": "6bf0d0563b0d5189798f5929f45b98145043065f923b9dedc28534fcfae05ec4"
     },
     {
       "appSlug": "de-jagdschein-2026",
@@ -3006,7 +4365,7 @@
         "4": 742
       },
       "file": "packs/de-jagdschein-2026_pack.json.gz",
-      "bytes": 400234,
+      "bytes": 390444,
       "sha256": "a52f19e88bbe3576f99ca990655c73ea50c0472d59da3feca39d9a7a4ac36c51",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T17:04:55+09:00",
@@ -3050,7 +4409,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 5002471,
-      "sha256Gz": "db0f8775e6927a9a9cd25d99910d1d7959a81353cf575ff228ff17f6fa66c34c"
+      "sha256Gz": "3e443931eaea6cea40025af452b9d821a07b98e0e37781b24d96bb7c7acf20b7"
     },
     {
       "appSlug": "20-ttalki-de-fuehrerschein",
@@ -3109,7 +4468,7 @@
         "4": 533
       },
       "file": "packs/20-ttalki-de-fuehrerschein_pack.json.gz",
-      "bytes": 146610,
+      "bytes": 145881,
       "sha256": "e14221875e87562ea581f8009af191e095b495989dbaf52cf4a6201b2e0ba1ba",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:19+09:00",
@@ -3119,7 +4478,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1102922,
-      "sha256Gz": "07f6b62c107705d9ab878290f3222e52e89765f64c3d7cb974469f99c0a7bad6"
+      "sha256Gz": "8b23ca01ad3812eb09b812de8a722a6189ebe77b0db52fd2b62759618134d0c1"
     },
     {
       "appSlug": "euro-baltics-adriatic-driving-2026",
@@ -3233,7 +4592,7 @@
         "4": 525
       },
       "file": "packs/euro-baltics-adriatic-driving-2026_pack.json.gz",
-      "bytes": 175431,
+      "bytes": 171714,
       "sha256": "b4cbe9acfb4c11f1fc12183c44d7403de1a80b1fc8e80e0d000568fd813938ab",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T14:28:59+09:00",
@@ -3250,7 +4609,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1634657,
-      "sha256Gz": "c88116d42c1a477d4f8b0f38be1e801f2ac4d0aafb81fd4c374aedea12d9613f"
+      "sha256Gz": "d39901d80281b7ec1f9d19dcfe024b802321bb3c330a4e6fb22c50d806490034"
     },
     {
       "appSlug": "nordic-no-dk-fi-driving-2026",
@@ -3340,7 +4699,7 @@
         "4": 528
       },
       "file": "packs/nordic-no-dk-fi-driving-2026_pack.json.gz",
-      "bytes": 166425,
+      "bytes": 163455,
       "sha256": "be2a174f2799f4de59ddac7b3daac3b8cba41c426f89510c9bbdd944e57476c4",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T11:09:34+09:00",
@@ -3357,7 +4716,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1445587,
-      "sha256Gz": "996b3618aeb499eb37e5fefc0c62021bb8d2ec04c304615fdaf98e9c108da5f5"
+      "sha256Gz": "a2e12f0dc9c52208623b9099de4c15be7022e0dad1c72eec22f27c2cc1f1ace4"
     },
     {
       "appSlug": "se-korkort-2026",
@@ -3752,7 +5111,7 @@
         "4": 494
       },
       "file": "packs/se-korkort-2026_pack.json.gz",
-      "bytes": 156534,
+      "bytes": 154923,
       "sha256": "7f11443239c19b073dde998c37f54767aa9083fcd5ba727c25052a75942c2131",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:19+09:00",
@@ -3762,7 +5121,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1055841,
-      "sha256Gz": "cf5d784e4b20c45611a3503b724ba038e8f039e9655a64ed053f68779a1dad28"
+      "sha256Gz": "fa0c0108dab6f8697dd6974257ac4643ad18e0f37e170bad49d85c79e0117b31"
     },
     {
       "appSlug": "18-ttalki-es-testdgt",
@@ -3820,7 +5179,7 @@
         "3": 700
       },
       "file": "packs/18-ttalki-es-testdgt_pack.json.gz",
-      "bytes": 133532,
+      "bytes": 132849,
       "sha256": "3eb08564d5f0cf0d72728e2baed54a21d231b60c302e2ae24eb6d85f29530d56",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:19+09:00",
@@ -3830,7 +5189,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 934643,
-      "sha256Gz": "9f8d583358d465526facaf71f1be17645063e132e504193ad15d9c4b8d12883c"
+      "sha256Gz": "ce17aa35a6c99c5038cad7094a14a2bd705922be09b512122dbd9b59454b79cc"
     },
     {
       "appSlug": "citb-hse-2026",
@@ -3889,7 +5248,7 @@
         "4": 508
       },
       "file": "packs/citb-hse-2026_pack.json.gz",
-      "bytes": 195502,
+      "bytes": 192096,
       "sha256": "cad9994b896f72494c438b081fe0690f79263d057cd1ba4a2bdbfd334b55a0d7",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:19+09:00",
@@ -3899,7 +5258,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1435147,
-      "sha256Gz": "7ba8c2dd2189270be92190a66103b09ad7ee8012dfca060946cfe7f0f9a44778"
+      "sha256Gz": "9c3f4665c00c122dea2ea7bb19955cbd363d6f51cf110d7d840928f6efbfe909"
     },
     {
       "appSlug": "uk-lifeinuk-2026",
@@ -4020,7 +5379,7 @@
         "4": 502
       },
       "file": "packs/uk-lifeinuk-2026_pack.json.gz",
-      "bytes": 252729,
+      "bytes": 249130,
       "sha256": "55a0359d8b4b87cbdb84b252d6387b552b8e107d0de1d034615f4ede00f8614e",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:47:13+09:00",
@@ -4064,7 +5423,145 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2787407,
-      "sha256Gz": "853716fc403f955b69d4721b3bcc6b072351874c1918ec19731cb692da9eb2aa"
+      "sha256Gz": "c7c6a866533f11095d6a1ffa7b9d3a6b106e45dba6454a57fb17b93214c7dec7"
+    },
+    {
+      "appSlug": "nmccbtpass",
+      "appId": "nmccbtpass",
+      "packageId": "kr.workinvision.nmccbtpass",
+      "title": "영국 NMC 간호 역량시험 마스터 — Nursing and Midwifery Council Test of Competence 2021 Nursing",
+      "subtitle": "Part A: Numeracy · Platform 1~7 · Annexe A · Annexe B — 10개 출제영역 · 4지선다 3,300문항",
+      "tagline": "해외 간호사의 영국 등록 관문 — 115문항·180분 블루프린트를 10개 영역 3,300문항으로",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "nmc21",
+          "name": "Nursing and Midwifery Council Test of Competence 2021 — Nursing",
+          "short": "영국 등록역량",
+          "org": "Nursing and Midwifery Council (시험 운영: Pearson Professional Assessments)",
+          "subjectCount": 10,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Nursing and Midwifery Council Test of Competence 2021 — Nursing"
+      ],
+      "subjects": [
+        {
+          "key": "nmc21:Part A: Numeracy",
+          "exam": "nmc21",
+          "name": "Part A: Numeracy",
+          "short": "Part A 수리",
+          "no": 1,
+          "q": 300
+        },
+        {
+          "key": "nmc21:Platform 1: Being an accountable professional",
+          "exam": "nmc21",
+          "name": "Platform 1: Being an accountable professional",
+          "short": "P1 책임",
+          "no": 2,
+          "q": 510
+        },
+        {
+          "key": "nmc21:Platform 2: Promoting health and preventing ill health",
+          "exam": "nmc21",
+          "name": "Platform 2: Promoting health and preventing ill health",
+          "short": "P2 예방",
+          "no": 3,
+          "q": 300
+        },
+        {
+          "key": "nmc21:Platform 3: Assessing needs and planning care",
+          "exam": "nmc21",
+          "name": "Platform 3: Assessing needs and planning care",
+          "short": "P3 사정",
+          "no": 4,
+          "q": 420
+        },
+        {
+          "key": "nmc21:Platform 4: Providing and evaluating care",
+          "exam": "nmc21",
+          "name": "Platform 4: Providing and evaluating care",
+          "short": "P4 간호",
+          "no": 5,
+          "q": 450
+        },
+        {
+          "key": "nmc21:Platform 5: Leading and managing nursing care and working in teams",
+          "exam": "nmc21",
+          "name": "Platform 5: Leading and managing nursing care and working in teams",
+          "short": "P5 리더십",
+          "no": 6,
+          "q": 300
+        },
+        {
+          "key": "nmc21:Platform 6: Improving safety and quality of care",
+          "exam": "nmc21",
+          "name": "Platform 6: Improving safety and quality of care",
+          "short": "P6 안전",
+          "no": 7,
+          "q": 300
+        },
+        {
+          "key": "nmc21:Platform 7: Coordinating care",
+          "exam": "nmc21",
+          "name": "Platform 7: Coordinating care",
+          "short": "P7 조정",
+          "no": 8,
+          "q": 300
+        },
+        {
+          "key": "nmc21:Annexe A: Communication and relationship management skills",
+          "exam": "nmc21",
+          "name": "Annexe A: Communication and relationship management skills",
+          "short": "Annexe A",
+          "no": 9,
+          "q": 210
+        },
+        {
+          "key": "nmc21:Annexe B: Nursing procedures",
+          "exam": "nmc21",
+          "name": "Annexe B: Nursing procedures",
+          "short": "Annexe B",
+          "no": 10,
+          "q": 210
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2021,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/nmccbtpass_pack.json.gz",
+      "bytes": 578901,
+      "sha256": "e13175154b2c25e6848c52e67c77295bf86fdd1b93d93770226a9dc40d8aaae8",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:49:02+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "nmccbtpass_pack.json",
+        "sha256": "e13175154b2c25e6848c52e67c77295bf86fdd1b93d93770226a9dc40d8aaae8",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5014863,
+      "sha256Gz": "a767ff61b2bcc60b3a9d651d19296a566cb0279e356a86bb27bd4a8bc18bb75e"
     },
     {
       "appSlug": "siapass",
@@ -4153,7 +5650,7 @@
         "4": 525
       },
       "file": "packs/siapass_pack.json.gz",
-      "bytes": 230363,
+      "bytes": 228165,
       "sha256": "d25ec176ec7dd88cb16f3966db4dbe8a68942bb881053345da937da5c56089e3",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:52+09:00",
@@ -4170,7 +5667,207 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2441703,
-      "sha256Gz": "225d3b13ab8a8cd00bfad4f4d4358da58e40246d666ab74b41c763126159ca14"
+      "sha256Gz": "a03840c4a395eb55d9abc8ee386d9129710d69a2983a0889b7ec1eb60924fe7d"
+    },
+    {
+      "appSlug": "cemappass",
+      "appId": "cemappass",
+      "packageId": "kr.workinvision.cemappass",
+      "title": "영국 모기지 자문 자격 마스터 — Certificate in Mortgage Advice and Practice (CeMAP)",
+      "subtitle": "Industry, Regulation and Key Parties · Skills, Principles and Ethical Behaviours · Mortgage Law, Practice and Application · Mortgage Products and Post Completion · Assessment of Mortgage Advice Knowledge — 5개 단원 · 4지선다 3,300문항",
+      "tagline": "CeMAP — 단원별 40·40·50·40·60문항, 70% 합격, 5개 단원 3,300문항",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "cemappass",
+          "name": "Certificate in Mortgage Advice and Practice (CeMAP)",
+          "short": "영국 모기지 자문 자격",
+          "org": "LIBF (London Institute of Banking & Finance) · Walbrook Institute London",
+          "subjectCount": 5,
+          "minutes": 360,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "Certificate in Mortgage Advice and Practice (CeMAP)"
+      ],
+      "subjects": [
+        {
+          "key": "cemappass:Industry, Regulation and Key Parties",
+          "exam": "cemappass",
+          "name": "Industry, Regulation and Key Parties",
+          "short": "Industry, Regulation and Key Parties",
+          "no": 1,
+          "q": 574
+        },
+        {
+          "key": "cemappass:Skills, Principles and Ethical Behaviours",
+          "exam": "cemappass",
+          "name": "Skills, Principles and Ethical Behaviours",
+          "short": "Skills, Principles and Ethical Behaviours",
+          "no": 2,
+          "q": 574
+        },
+        {
+          "key": "cemappass:Mortgage Law, Practice and Application",
+          "exam": "cemappass",
+          "name": "Mortgage Law, Practice and Application",
+          "short": "Mortgage Law, Practice and Application",
+          "no": 3,
+          "q": 717
+        },
+        {
+          "key": "cemappass:Mortgage Products and Post Completion",
+          "exam": "cemappass",
+          "name": "Mortgage Products and Post Completion",
+          "short": "Mortgage Products and Post Completion",
+          "no": 4,
+          "q": 574
+        },
+        {
+          "key": "cemappass:Assessment of Mortgage Advice Knowledge",
+          "exam": "cemappass",
+          "name": "Assessment of Mortgage Advice Knowledge",
+          "short": "Assessment of Mortgage Advice Knowledge",
+          "no": 5,
+          "q": 861
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/cemappass_pack.json.gz",
+      "bytes": 684682,
+      "sha256": "660b3866c0377839eca1955722586a6bc8cb88b5da16e952e8d6978e24c7b601",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:24:55+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage5",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cemappass_pack.json",
+        "sha256": "660b3866c0377839eca1955722586a6bc8cb88b5da16e952e8d6978e24c7b601",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4249147,
+      "sha256Gz": "98603b7d001b0d645a71037db83216bad92c7c57a7b96985a16de54fdcc43d75"
+    },
+    {
+      "appSlug": "ciiinsurpass",
+      "appId": "ciiinsurpass",
+      "packageId": "kr.workinvision.ciiinsurpass",
+      "title": "영국 보험 자격증 마스터 — Certificate in Insurance (Chartered Insurance Institute) IF1·IF2·IF3·IF4",
+      "subtitle": "Insurance, Legal and Regulatory · General Insurance Business · Insurance Underwriting Process · Insurance Claims Handling Process — 4개 단원 · 4지선다",
+      "tagline": "CII Certificate in Insurance — 단원별 100·100·75·75문항, 70% 합격, 4개 단원 3,300문항",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "cii-coi",
+          "name": "Certificate in Insurance (Chartered Insurance Institute)",
+          "short": "CII COI",
+          "org": "The Chartered Insurance Institute (CII), United Kingdom",
+          "subjectCount": 4,
+          "minutes": 120,
+          "pass": 70
+        }
+      ],
+      "examNames": [
+        "Certificate in Insurance (Chartered Insurance Institute)"
+      ],
+      "subjects": [
+        {
+          "key": "cii-coi:Insurance, Legal and Regulatory",
+          "exam": "cii-coi",
+          "name": "Insurance, Legal and Regulatory",
+          "short": "보험법규",
+          "no": 1,
+          "q": 943
+        },
+        {
+          "key": "cii-coi:General Insurance Business",
+          "exam": "cii-coi",
+          "name": "General Insurance Business",
+          "short": "일반보험",
+          "no": 2,
+          "q": 943
+        },
+        {
+          "key": "cii-coi:Insurance Underwriting Process",
+          "exam": "cii-coi",
+          "name": "Insurance Underwriting Process",
+          "short": "인수심사",
+          "no": 3,
+          "q": 707
+        },
+        {
+          "key": "cii-coi:Insurance Claims Handling Process",
+          "exam": "cii-coi",
+          "name": "Insurance Claims Handling Process",
+          "short": "보험금처리",
+          "no": 4,
+          "q": 707
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/ciiinsurpass_pack.json.gz",
+      "bytes": 1095338,
+      "sha256": "d09cd601ea4214c7821445ed3ba8d61c50e2c4a2988adc81050a0f0399dd873e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:47:52+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "ciiinsurpass_pack.json",
+        "sha256": "d09cd601ea4214c7821445ed3ba8d61c50e2c4a2988adc81050a0f0399dd873e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6126263,
+      "sha256Gz": "e6a4805f4ec9411a2611c200d188336d20d322059dc0180fd954e542dd4dd4a9"
     },
     {
       "appSlug": "uk-driving-theory-2026",
@@ -4307,7 +6004,7 @@
         "4": 517
       },
       "file": "packs/uk-driving-theory-2026_pack.json.gz",
-      "bytes": 405785,
+      "bytes": 399717,
       "sha256": "721bc3ef3bca9e6d865ac9ae97ad237915a97aff8d74fd270afde73ebca6c6ac",
       "version": "1.0.1",
       "updatedAt": "2026-12-10T17:05:02+09:00",
@@ -4351,7 +6048,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3205806,
-      "sha256Gz": "8f465d874d6036094b897c5fe7caff5a63ef86b817875428b4aef4be1bbda316"
+      "sha256Gz": "cf0b9852004085c76a04e790c88f45713a0c413bbab6d4ede778252615956d2a"
     },
     {
       "appSlug": "nmtpass",
@@ -4464,7 +6161,7 @@
         "4": 825
       },
       "file": "packs/nmtpass_pack.json.gz",
-      "bytes": 474706,
+      "bytes": 459679,
       "sha256": "c427d4c12cf62271c6d6b7b1ab93db769df484738c12bdf696010176c381dcf2",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:29+09:00",
@@ -4481,7 +6178,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4183263,
-      "sha256Gz": "6bced666f5ac7a491c7e56a42c955720b921b85b785c7054b894790c580b1955"
+      "sha256Gz": "b797baf6a2b7a2e35ed4274a3c0a2c2c36cda067849177a58f8f739ea9c85ada"
     },
     {
       "appSlug": "euro-drone-adr-gdpr-2026",
@@ -4583,7 +6280,7 @@
         "4": 525
       },
       "file": "packs/euro-drone-adr-gdpr-2026_pack.json.gz",
-      "bytes": 158856,
+      "bytes": 156288,
       "sha256": "1fd3a20a3fa5bd097f30c44490bf150d83ba8e69bf0b32ec6fac51c5946fa0aa",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T15:11:56+09:00",
@@ -4600,7 +6297,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1209590,
-      "sha256Gz": "6d32906ee0068591a5fb98577501513bc574d9185d6a8e976d5569adc045e8d5"
+      "sha256Gz": "065db8bdad3cbdea6d0e1222ad96db7dc3c71beec3671a4c8fd49a4381bc86ed"
     },
     {
       "appSlug": "euro-dora-nis2-cyber-2026",
@@ -4976,7 +6673,7 @@
         "4": 598
       },
       "file": "packs/euro-dora-nis2-cyber-2026_pack.json.gz",
-      "bytes": 164391,
+      "bytes": 161102,
       "sha256": "aa9aac95a64e7fe502b88b94d6dd7a2eaf2c3f2395d7e1855bc715de7ae322fb",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T07:17:30+09:00",
@@ -4993,7 +6690,187 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2305275,
-      "sha256Gz": "a634ca9563e4b784722393650a04d8face89903412453adf8a9dcbadc122083f"
+      "sha256Gz": "d142f2da7e2635693b257a5fd6841685fed93d68af103c9731d02b00b0d05ced"
+    },
+    {
+      "appSlug": "part66pass",
+      "appId": "part66pass",
+      "packageId": "kr.workinvision.part66pass",
+      "title": "유럽 항공기 정비사 면허 기본지식시험 마스터 — Aircraft Maintenance Licence (Part-66) Basic Knowledge Examination (B1.1 터빈 항공기 · B2 항공전자)",
+      "subtitle": "Module 1~11 · 13 · 14 · 15 · 17 — B1.1·B2 15개 모듈 · 4지선다 3,300문항",
+      "tagline": "유럽연합 규정 (EU) No 1321/2014 Part-66 — B1.1·B2 기본지식 15개 모듈 3,300문항, 모듈별 실제 문항 수·시간 모의고사",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "part66",
+          "name": "Aircraft Maintenance Licence (Part-66) Basic Knowledge Examination — B1.1 Aeroplanes Turbine · B2 Avionics",
+          "short": "항공정비 면허",
+          "org": "European Union Aviation Safety Agency (EASA) — Commission Regulation (EU) No 1321/2014, Annex III (Part-66)",
+          "subjectCount": 15,
+          "minutes": 1235,
+          "pass": {
+            "score": 75
+          }
+        }
+      ],
+      "examNames": [
+        "Aircraft Maintenance Licence (Part-66) Basic Knowledge Examination — B1.1 Aeroplanes Turbine · B2 Avionics"
+      ],
+      "subjects": [
+        {
+          "key": "part66:Module 1: Mathematics",
+          "exam": "part66",
+          "name": "Module 1: Mathematics",
+          "short": "수학",
+          "no": 1,
+          "q": 107
+        },
+        {
+          "key": "part66:Module 2: Physics",
+          "exam": "part66",
+          "name": "Module 2: Physics",
+          "short": "물리",
+          "no": 2,
+          "q": 174
+        },
+        {
+          "key": "part66:Module 3: Electrical Fundamentals",
+          "exam": "part66",
+          "name": "Module 3: Electrical Fundamentals",
+          "short": "전기기초",
+          "no": 3,
+          "q": 174
+        },
+        {
+          "key": "part66:Module 4: Electronic Fundamentals",
+          "exam": "part66",
+          "name": "Module 4: Electronic Fundamentals",
+          "short": "전자기초",
+          "no": 4,
+          "q": 134
+        },
+        {
+          "key": "part66:Module 5: Digital Techniques / Electronic Instrument Systems",
+          "exam": "part66",
+          "name": "Module 5: Digital Techniques / Electronic Instrument Systems",
+          "short": "디지털·계기",
+          "no": 5,
+          "q": 240
+        },
+        {
+          "key": "part66:Module 6: Materials and Hardware",
+          "exam": "part66",
+          "name": "Module 6: Materials and Hardware",
+          "short": "재료·하드웨어",
+          "no": 6,
+          "q": 267
+        },
+        {
+          "key": "part66:Module 7: Maintenance Practices",
+          "exam": "part66",
+          "name": "Module 7: Maintenance Practices",
+          "short": "정비실무",
+          "no": 7,
+          "q": 267
+        },
+        {
+          "key": "part66:Module 8: Basic Aerodynamics",
+          "exam": "part66",
+          "name": "Module 8: Basic Aerodynamics",
+          "short": "기초항공역학",
+          "no": 8,
+          "q": 80
+        },
+        {
+          "key": "part66:Module 9: Human Factors",
+          "exam": "part66",
+          "name": "Module 9: Human Factors",
+          "short": "인적요소",
+          "no": 9,
+          "q": 93
+        },
+        {
+          "key": "part66:Module 10: Aviation Legislation",
+          "exam": "part66",
+          "name": "Module 10: Aviation Legislation",
+          "short": "항공법규",
+          "no": 10,
+          "q": 147
+        },
+        {
+          "key": "part66:Module 11: Turbine Aeroplane Aerodynamics, Structures and Systems",
+          "exam": "part66",
+          "name": "Module 11: Turbine Aeroplane Aerodynamics, Structures and Systems",
+          "short": "터빈항공기 구조·계통",
+          "no": 11,
+          "q": 468
+        },
+        {
+          "key": "part66:Module 13: Aircraft Aerodynamics, Structures and Systems",
+          "exam": "part66",
+          "name": "Module 13: Aircraft Aerodynamics, Structures and Systems",
+          "short": "항공기 구조·계통",
+          "no": 12,
+          "q": 628
+        },
+        {
+          "key": "part66:Module 14: Propulsion",
+          "exam": "part66",
+          "name": "Module 14: Propulsion",
+          "short": "추진",
+          "no": 13,
+          "q": 107
+        },
+        {
+          "key": "part66:Module 15: Gas Turbine Engine",
+          "exam": "part66",
+          "name": "Module 15: Gas Turbine Engine",
+          "short": "가스터빈",
+          "no": 14,
+          "q": 307
+        },
+        {
+          "key": "part66:Module 17: Propeller",
+          "exam": "part66",
+          "name": "Module 17: Propeller",
+          "short": "프로펠러",
+          "no": 15,
+          "q": 107
+        }
+      ],
+      "subjectCount": 15,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 32,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/part66pass_pack.json.gz",
+      "bytes": 559976,
+      "sha256": "03f3617f5e18937b0cfff6c7067cb96cf45ecece397b613716011ffd09e7e520",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-12T17:07:15+09:00",
+      "source": {
+        "folder": "local:downloads/incoming30_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "part66pass_pack.json",
+        "sha256": "03f3617f5e18937b0cfff6c7067cb96cf45ecece397b613716011ffd09e7e520",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4307424,
+      "sha256Gz": "84b811af7b7d3098dda95049580ad0879fbb5a24c16611c6004f8b4d8313a1d4"
     },
     {
       "appSlug": "euro-central-east-driving-2026",
@@ -5103,7 +6980,7 @@
         "4": 525
       },
       "file": "packs/euro-central-east-driving-2026_pack.json.gz",
-      "bytes": 151493,
+      "bytes": 147689,
       "sha256": "bfcb5c1a9b3f17304da1a6b88f305bd7e1271525799b8d4608c80271c21a8f15",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:33+09:00",
@@ -5120,7 +6997,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1614385,
-      "sha256Gz": "ac4251dda9051210c153593bb8648865fdedb536e0ff5bfb505819d2caf98ceb"
+      "sha256Gz": "aa70fe403f94403f57be9bfaa33e79cd31362ad722cab56bd9d6c6490bf336fe"
     },
     {
       "appSlug": "civiquepass",
@@ -5200,7 +7077,7 @@
         "4": 525
       },
       "file": "packs/civiquepass_pack.json.gz",
-      "bytes": 212839,
+      "bytes": 210484,
       "sha256": "412ee4bcf87d47546412ecebc95753e75203633e1d50d4f201a580bf84664359",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T13:06:55+09:00",
@@ -5217,7 +7094,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2311877,
-      "sha256Gz": "466e80f5ed343de879f55f73d8bb876dd7df698fe8bd6c830b925acc2c26c668"
+      "sha256Gz": "ad0296d90a6f2d71ca45c65ac500ddc298dc536eaa8d8ea269f5b7fc91bf44f1"
     },
     {
       "appSlug": "19-ttalki-fr-codedelaroute",
@@ -5276,7 +7153,7 @@
         "4": 500
       },
       "file": "packs/19-ttalki-fr-codedelaroute_pack.json.gz",
-      "bytes": 145463,
+      "bytes": 144987,
       "sha256": "e8db30d7d36909840c24fc829ffc6fb90b977fad834ff48ebe18ca127fb139cd",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:19+09:00",
@@ -5286,14 +7163,14 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1002913,
-      "sha256Gz": "a8ea8f2244a26e4ccc7c4f8c6fd8aad9dc5cc15a267870955d0fbaa24877b22b"
+      "sha256Gz": "63216f097050be003835c73fb8ca250ef9e0545927357829f7e4cc2497e58457"
     }
   ],
-  "updatedAt": "2026-12-12T12:05:46+09:00",
+  "updatedAt": "2026-12-12T23:21:22+09:00",
   "categoryNo": 6,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 156,
-  "bundleVersion": "2.7.0",
+  "roundCount": 270,
+  "bundleVersion": "3.4.0",
   "cdnProfile": "gzip"
 }
