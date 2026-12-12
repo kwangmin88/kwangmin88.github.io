@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 58,
-  "questionCount": 153758,
-  "subjectCount": 562,
+  "packCount": 60,
+  "questionCount": 159268,
+  "subjectCount": 580,
   "packs": [
     {
       "appSlug": "aws-pro-specialty-master",
@@ -4176,6 +4176,174 @@
       "sha256Gz": "b917baea30de1fdd79934cb121a9f84d8cbed66c3d9c953307f939401baa0eb6"
     },
     {
+      "appSlug": "tech-streaming-kafka-flink-2026",
+      "appId": "tech-streaming-kafka-flink-2026",
+      "packageId": "kr.workinvision.tech-streaming-kafka-flink-2026",
+      "title": "TechCert Pro · 실시간 스트리밍 데이터 엔지니어링 마스터 (Kafka·Flink·CDC)",
+      "subtitle": "Kafka 코어·운영, Flink 런타임, 스트림 SQL·CDC, 이벤트 기반 아키텍처, 용량 산정 6개 영역 2,100문항 · 4지선다",
+      "tagline": "파티션 하나, 오프셋 하나, 체크포인트 하나를 계산으로 확인하는 스트리밍 마스터 팩 — 처리량·보존 디스크·컨슈머 랙·워터마크 지연·상태 크기·이벤트 유실률까지 전부 파이썬으로 검산한 계산·판정 문항",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "Apache Kafka 코어 — 토픽·파티션·복제·프로듀서·컨슈머·전달 보장",
+          "short": "Kafka 코어",
+          "org": "Apache Kafka 문서·KIP · Confluent 문서",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "Kafka 운영·클러스터 아키텍처 — KRaft·용량 설계·튜닝·모니터링·Connect·보안",
+          "short": "Kafka 운영",
+          "org": "Apache Kafka 운영 문서 · Kafka Connect · Strimzi",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "Apache Flink 런타임 — 병렬성·이벤트 시간·상태·체크포인트·백프레셔",
+          "short": "Flink 런타임",
+          "org": "Apache Flink 문서 · Flink KIP",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "스트림 SQL·CDC — Flink SQL·동적 테이블·Debezium·조인·중복 제거",
+          "short": "스트림 SQL·CDC",
+          "org": "Flink SQL 문서 · Debezium 문서 · Apache Kafka Connect",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "이벤트 기반 아키텍처·거버넌스 — 사가·아웃박스·스키마 진화·보안·SLO",
+          "short": "이벤트 아키텍처",
+          "org": "이벤트 드리븐 아키텍처 공개 패턴 · Confluent Schema Registry 문서",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "스트리밍 용량 산정·성능 모델링 — 처리량·파티션·보존·상태 크기·비용",
+          "short": "용량 산정",
+          "org": "Kafka·Flink 운영 문서의 용량 지표 · 대기행렬 이론(Little's law)",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "Apache Kafka 코어 — 토픽·파티션·복제·프로듀서·컨슈머·전달 보장",
+        "Kafka 운영·클러스터 아키텍처 — KRaft·용량 설계·튜닝·모니터링·Connect·보안",
+        "Apache Flink 런타임 — 병렬성·이벤트 시간·상태·체크포인트·백프레셔",
+        "스트림 SQL·CDC — Flink SQL·동적 테이블·Debezium·조인·중복 제거",
+        "이벤트 기반 아키텍처·거버넌스 — 사가·아웃박스·스키마 진화·보안·SLO",
+        "스트리밍 용량 산정·성능 모델링 — 처리량·파티션·보존·상태 크기·비용"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:Apache Kafka 코어 — 토픽·파티션·복제·프로듀서·컨슈머·전달 보장",
+          "exam": "ex1",
+          "name": "Apache Kafka 코어 — 토픽·파티션·복제·프로듀서·컨슈머·전달 보장",
+          "short": "Kafka 코어",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex2:Kafka 운영·클러스터 아키텍처 — KRaft·용량 설계·튜닝·모니터링·Connect·보안",
+          "exam": "ex2",
+          "name": "Kafka 운영·클러스터 아키텍처 — KRaft·용량 설계·튜닝·모니터링·Connect·보안",
+          "short": "Kafka 운영",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex3:Apache Flink 런타임 — 병렬성·이벤트 시간·상태·체크포인트·백프레셔",
+          "exam": "ex3",
+          "name": "Apache Flink 런타임 — 병렬성·이벤트 시간·상태·체크포인트·백프레셔",
+          "short": "Flink 런타임",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex4:스트림 SQL·CDC — Flink SQL·동적 테이블·Debezium·조인·중복 제거",
+          "exam": "ex4",
+          "name": "스트림 SQL·CDC — Flink SQL·동적 테이블·Debezium·조인·중복 제거",
+          "short": "스트림 SQL·CDC",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex5:이벤트 기반 아키텍처·거버넌스 — 사가·아웃박스·스키마 진화·보안·SLO",
+          "exam": "ex5",
+          "name": "이벤트 기반 아키텍처·거버넌스 — 사가·아웃박스·스키마 진화·보안·SLO",
+          "short": "이벤트 아키텍처",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex6:스트리밍 용량 산정·성능 모델링 — 처리량·파티션·보존·상태 크기·비용",
+          "exam": "ex6",
+          "name": "스트리밍 용량 산정·성능 모델링 — 처리량·파티션·보존·상태 크기·비용",
+          "short": "용량 산정",
+          "no": 1,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 10,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/tech-streaming-kafka-flink-2026_pack.json.gz",
+      "bytes": 275044,
+      "sha256": "905d7b4d3dea66041c4cfd397554252a1e7b23adaee642aeda3b056f4bbec1df",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T04:43:08+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v350",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "tech-streaming-kafka-flink-2026-pack.json",
+        "sha256": "905d7b4d3dea66041c4cfd397554252a1e7b23adaee642aeda3b056f4bbec1df",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2621965,
+      "sha256Gz": "c6e58c7400b738211766f8730c390b5199659ac9e0c1bd05bdf5fdd0ee642bfe"
+    },
+    {
       "appSlug": "tech-quantum-web3-rust-wasm-2026",
       "appId": "tech-quantum-web3-rust-wasm-2026",
       "packageId": "kr.workinvision.tech-quantum-web3-rust-wasm-2026",
@@ -5096,6 +5264,187 @@
       "encoding": "gzip",
       "bytesRaw": 6320608,
       "sha256Gz": "bc8f1b058b8c46f0fcf97739de3dfff819f3088fd3aa6faf1d3e044816b6a7b2"
+    },
+    {
+      "appSlug": "us-certified-construction-manager-pro",
+      "appId": "us-certified-construction-manager-pro",
+      "packageId": "com.workinvision.uscmaaccmpro",
+      "title": "US Certified Construction Manager (CMAA CCM) Pro — 미국 건설사업관리 12과목 통합 문제은행",
+      "subtitle": "US Certified Construction Manager (CMAA CCM) Pro",
+      "tagline": "US Certified Construction Manager (CMAA CCM) Pro",
+      "category": "8. TechCert Pro",
+      "exams": [
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Certified Construction Manager Practice Track",
+          "short": "CERTIFIED CONSTRUCTION MANAGER",
+          "org": null,
+          "subjectCount": 12,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Certified Construction Manager Practice Track"
+      ],
+      "subjects": [
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Project Management and Delivery Methods",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Project Management and Delivery Methods",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Cost Management and Estimating",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Cost Management and Estimating",
+          "short": null,
+          "no": null,
+          "q": 309
+        },
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Time Management and Critical Path Scheduling",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Time Management and Critical Path Scheduling",
+          "short": null,
+          "no": null,
+          "q": 295
+        },
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Quality Management and Constructability Review",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Quality Management and Constructability Review",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Contract Administration and Procurement",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Contract Administration and Procurement",
+          "short": null,
+          "no": null,
+          "q": 280
+        },
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Safety Management and Occupational Health",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Safety Management and Occupational Health",
+          "short": null,
+          "no": null,
+          "q": 280
+        },
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Risk Management and Claims Mitigation",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Risk Management and Claims Mitigation",
+          "short": null,
+          "no": null,
+          "q": 296
+        },
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Sustainability and Green Building Delivery",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Sustainability and Green Building Delivery",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Building Information Modeling and Technology Integration",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Building Information Modeling and Technology Integration",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Leadership, Ethics and Stakeholder Communication",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Leadership, Ethics and Stakeholder Communication",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Pre-Design, Design Phase and Bidding Management",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Pre-Design, Design Phase and Bidding Management",
+          "short": null,
+          "no": null,
+          "q": 275
+        },
+        {
+          "key": "CERTIFIED CONSTRUCTION MANAGER:Construction Phase, Closeout and Commissioning",
+          "exam": "CERTIFIED CONSTRUCTION MANAGER",
+          "name": "Construction Phase, Closeout and Commissioning",
+          "short": null,
+          "no": null,
+          "q": 300
+        }
+      ],
+      "subjectCount": 12,
+      "questionCount": 3410,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 22,
+      "answerDistribution": {
+        "1": 853,
+        "2": 853,
+        "3": 852,
+        "4": 852
+      },
+      "file": "packs/us-certified-construction-manager-pro_pack.json.gz",
+      "bytes": 914662,
+      "sha256": "ab4277b985b7419758ad684b406cd6e03f100ffdaa508b8d3dbf0609123cac84",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T05:30:40+09:00",
+      "source": {
+        "folder": "local:downloads/incoming38_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "us-cmaa-ccm-pro-pack.json",
+        "sha256": "ab4277b985b7419758ad684b406cd6e03f100ffdaa508b8d3dbf0609123cac84",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [
+          "N_SCHEMA_VERSION",
+          "N_PACK_TYPE",
+          "N_APP_SLUG",
+          "N_APP_ID",
+          "N_PACKAGE_ID",
+          "N_TITLE",
+          "N_SUBTITLE",
+          "N_TAGLINE",
+          "N_DESIGN_SYSTEM",
+          "N_ACCENT",
+          "N_SOURCE_META",
+          "N_SOURCE_META",
+          "N_QUESTION_STEM",
+          "N_QUESTION_CHOICES",
+          "N_EXAMS",
+          "N_QUESTION_EXAM",
+          "N_ANSWER_BASE",
+          "N_ANSWER_VALUE",
+          "N_QUESTION_COUNT",
+          "N_CHOICE_COUNT",
+          "N_ANSWER_DISTRIBUTION",
+          "N_PER_SUBJECT",
+          "N_YEARS",
+          "N_ROUND_COUNT",
+          "N_GENERATED_AT",
+          "N_EXAM_SUBJECTS"
+        ],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 12394024,
+      "sha256Gz": "107f7a18367079672a1c31b11d851b2997f004adeaa88ee4bb7909951c854b27"
     },
     {
       "appSlug": "us-aee-cem-cem-pro",
@@ -9295,11 +9644,11 @@
       "sha256Gz": "1968d89c999329b28fc516551e769f3dcc1ff146fad9ff4b909e8d314e5bd1cb"
     }
   ],
-  "updatedAt": "2026-12-12T23:21:22+09:00",
+  "updatedAt": "2026-12-13T05:33:08+09:00",
   "categoryNo": 8,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 435,
-  "bundleVersion": "3.4.0",
+  "roundCount": 467,
+  "bundleVersion": "3.6.0",
   "cdnProfile": "gzip"
 }
