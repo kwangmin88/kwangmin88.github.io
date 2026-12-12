@@ -11,10 +11,130 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 26,
-  "questionCount": 65492,
-  "subjectCount": 307,
+  "packCount": 38,
+  "questionCount": 96752,
+  "subjectCount": 409,
   "packs": [
+    {
+      "appSlug": "asispass",
+      "appId": "asispass",
+      "packageId": "kr.workinvision.asispass",
+      "title": "ASIS CPP 마스터 — 국제 보안관리 전문가 7도메인",
+      "subtitle": "Security Principles and Practices · Business Principles and Practices · Investigations · Personnel Security · Physical Security · Information Security · Crisis Management — 7개 도메인 · 4지선다",
+      "tagline": "ASIS CPP — 채점 200문항·240분, 도메인 가중치 22/15/9/11/16/14/13, 3,300문항",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "asis",
+          "name": "Certified Protection Professional (CPP) — ASIS Board Certification in Security Management",
+          "short": "ASIS CPP",
+          "org": "ASIS International",
+          "subjectCount": 7,
+          "minutes": 240,
+          "pass": 75
+        }
+      ],
+      "examNames": [
+        "Certified Protection Professional (CPP) — ASIS Board Certification in Security Management"
+      ],
+      "subjects": [
+        {
+          "key": "asis:Security Principles and Practices",
+          "exam": "asis",
+          "name": "Security Principles and Practices",
+          "short": "보안 원칙·실무",
+          "no": 1,
+          "q": 726
+        },
+        {
+          "key": "asis:Business Principles and Practices",
+          "exam": "asis",
+          "name": "Business Principles and Practices",
+          "short": "경영 원칙·실무",
+          "no": 2,
+          "q": 495
+        },
+        {
+          "key": "asis:Investigations",
+          "exam": "asis",
+          "name": "Investigations",
+          "short": "조사",
+          "no": 3,
+          "q": 297
+        },
+        {
+          "key": "asis:Personnel Security",
+          "exam": "asis",
+          "name": "Personnel Security",
+          "short": "인사 보안",
+          "no": 4,
+          "q": 363
+        },
+        {
+          "key": "asis:Physical Security",
+          "exam": "asis",
+          "name": "Physical Security",
+          "short": "물리 보안",
+          "no": 5,
+          "q": 528
+        },
+        {
+          "key": "asis:Information Security",
+          "exam": "asis",
+          "name": "Information Security",
+          "short": "정보 보안",
+          "no": 6,
+          "q": 462
+        },
+        {
+          "key": "asis:Crisis Management",
+          "exam": "asis",
+          "name": "Crisis Management",
+          "short": "위기 관리",
+          "no": 7,
+          "q": 429
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/asispass_pack.json.gz",
+      "bytes": 827617,
+      "sha256": "ebaa52aff4149b68c3771d1bd7665690376fb3eca74cb153ea78a7c5c6ab9181",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T19:13:30+09:00",
+      "source": {
+        "folder": "local:downloads/incoming32_stage2",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asispass_pack.json",
+        "sha256": "ebaa52aff4149b68c3771d1bd7665690376fb3eca74cb153ea78a7c5c6ab9181",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5796512,
+      "sha256Gz": "c211dc43e24e947481b558029831c4ac3cee7ae0bdc6e7a974ecd53b2956aca4"
+    },
     {
       "appSlug": "audkt",
       "appId": "audkt",
@@ -101,7 +221,7 @@
         "4": 542
       },
       "file": "packs/audkt_pack.json.gz",
-      "bytes": 201613,
+      "bytes": 200003,
       "sha256": "5d92c4153f1226f15aafe5421f0a48abab8eb567618a90187aaab1446274e419",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T07:38:37+09:00",
@@ -121,7 +241,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3739812,
-      "sha256Gz": "494c1430cb66fde1e0ddfa8729b299c7080eb9a9d2fcd91287a6ab29e7038d55"
+      "sha256Gz": "9768a708c4980d8da7fbb91c57c50ce443beabb0b2aee5aa31aa80f9bc3f7e67"
     },
     {
       "appSlug": "global-aml-audit-treasury-2026",
@@ -256,7 +376,7 @@
         "4": 525
       },
       "file": "packs/global-aml-audit-treasury-2026_pack.json.gz",
-      "bytes": 236068,
+      "bytes": 231367,
       "sha256": "437244a5210d837c0def024f3303b39daed687dc019adf8c680ff415e9b561cd",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T08:41:57+09:00",
@@ -273,7 +393,122 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1965913,
-      "sha256Gz": "1a5cd85216d878b7fe43d8fa2dfbd72a012685c62982fe29e8d0a5c9d01ebd88"
+      "sha256Gz": "c83089b6324190305a8112b318f0d9b0dc13e3cb46f62deee90aa694e50f626d"
+    },
+    {
+      "appSlug": "cipmpass",
+      "appId": "cipmpass",
+      "packageId": "kr.workinvision.cipmpass",
+      "title": "CFA CIPM 마스터 — 투자성과평가 국제자격 Level I·II",
+      "subtitle": "Ethics and Professionalism · Performance Measurement · Performance Attribution Analysis · Performance Evaluation and Appraisal · Portfolio Performance Presentation · Manager Selection — 6개 토픽 · 4지선다",
+      "tagline": "CFA Institute CIPM — Level I 100문항·Level II 80문항, 6토픽 배분 3,300문항",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "cipm",
+          "name": "Certificate in Investment Performance Measurement (CIPM) — Level I and Level II",
+          "short": "CFA CIPM",
+          "org": "CFA Institute",
+          "subjectCount": 6,
+          "minutes": 180,
+          "pass": {
+            "level1Items": 100,
+            "level2Items": 80,
+            "passRate": "Level I 40% · Level II 36%",
+            "items": "Level I 100문항·3시간 / Level II 20개 아이템세트(80문항)·3시간"
+          }
+        }
+      ],
+      "examNames": [
+        "Certificate in Investment Performance Measurement (CIPM) — Level I and Level II"
+      ],
+      "subjects": [
+        {
+          "key": "cipm:Ethics and Professionalism",
+          "exam": "cipm",
+          "name": "Ethics and Professionalism",
+          "short": "윤리와 전문성",
+          "no": 1,
+          "q": 495
+        },
+        {
+          "key": "cipm:Performance Measurement",
+          "exam": "cipm",
+          "name": "Performance Measurement",
+          "short": "성과 측정",
+          "no": 2,
+          "q": 701
+        },
+        {
+          "key": "cipm:Performance Attribution Analysis",
+          "exam": "cipm",
+          "name": "Performance Attribution Analysis",
+          "short": "성과 귀속 분석",
+          "no": 3,
+          "q": 701
+        },
+        {
+          "key": "cipm:Performance Evaluation and Appraisal",
+          "exam": "cipm",
+          "name": "Performance Evaluation and Appraisal",
+          "short": "성과 평가와 진단",
+          "no": 4,
+          "q": 454
+        },
+        {
+          "key": "cipm:Portfolio Performance Presentation",
+          "exam": "cipm",
+          "name": "Portfolio Performance Presentation",
+          "short": "포트폴리오 성과 표시",
+          "no": 5,
+          "q": 454
+        },
+        {
+          "key": "cipm:Manager Selection",
+          "exam": "cipm",
+          "name": "Manager Selection",
+          "short": "운용역 선정",
+          "no": 6,
+          "q": 495
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/cipmpass_pack.json.gz",
+      "bytes": 949885,
+      "sha256": "139970d7835deb220f671d15a1ebbead32203c8350b7361258fb22b0ea85fd56",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T23:12:04+09:00",
+      "source": {
+        "folder": "local:downloads/incoming34_passB",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cipmpass_pack.json",
+        "sha256": "139970d7835deb220f671d15a1ebbead32203c8350b7361258fb22b0ea85fd56",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6169553,
+      "sha256Gz": "a02e6b825500c5b715344a3c46736e1598ec33833733695fbc1576aa4e8dc40b"
     },
     {
       "appSlug": "global-cfa-frm-acca-2026",
@@ -387,7 +622,7 @@
         "4": 525
       },
       "file": "packs/global-cfa-frm-acca-2026_pack.json.gz",
-      "bytes": 195447,
+      "bytes": 190364,
       "sha256": "a5b930b846fb5a39967837d3ef571de15f5be2766cb32f32f98a3909450244f6",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T14:29:00+09:00",
@@ -404,7 +639,140 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1868607,
-      "sha256Gz": "38ff808620b9af02339eda4c17b6f1df837636e79b7fa99c37398b9fc6c6fb0d"
+      "sha256Gz": "694ef6822f88a86406f7f66bf462c9102f3ff19738c7b8d4640a773491777664"
+    },
+    {
+      "appSlug": "cipsl4pass",
+      "appId": "cipsl4pass",
+      "packageId": "kr.workinvision.cipsl4pass",
+      "title": "CIPS Level 4 마스터 — 국제 조달·공급망 전문자격 8모듈",
+      "subtitle": "Scope and Influence of Procurement and Supply · Defining Business Need · Commercial Contracting · Ethical and Responsible Sourcing · Commercial Negotiation · Supplier Relationships · Whole Life Asset Management · Procurement and Supply in Practice — 8개 모듈 · 4지선다 3,300문항",
+      "tagline": "CIPS Level 4 Diploma — 8모듈 60크레딧·Objective Response 70% 합격, 크레딧 비례 3,300문항",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "cips-l4",
+          "name": "CIPS Level 4 Diploma in Procurement and Supply",
+          "short": "CIPS Level 4",
+          "org": "CIPS (Chartered Institute of Procurement & Supply)",
+          "subjectCount": 8,
+          "minutes": 90,
+          "pass": {
+            "min": 70,
+            "max": 100,
+            "items": "60문항 · 90분",
+            "percent": 70
+          }
+        }
+      ],
+      "examNames": [
+        "CIPS Level 4 Diploma in Procurement and Supply"
+      ],
+      "subjects": [
+        {
+          "key": "cips-l4:Scope and Influence of Procurement and Supply",
+          "exam": "cips-l4",
+          "name": "Scope and Influence of Procurement and Supply",
+          "short": "조달의 범위·영향",
+          "no": 1,
+          "q": 660
+        },
+        {
+          "key": "cips-l4:Defining Business Need",
+          "exam": "cips-l4",
+          "name": "Defining Business Need",
+          "short": "요구 정의",
+          "no": 2,
+          "q": 330
+        },
+        {
+          "key": "cips-l4:Commercial Contracting",
+          "exam": "cips-l4",
+          "name": "Commercial Contracting",
+          "short": "상업계약",
+          "no": 3,
+          "q": 330
+        },
+        {
+          "key": "cips-l4:Ethical and Responsible Sourcing",
+          "exam": "cips-l4",
+          "name": "Ethical and Responsible Sourcing",
+          "short": "윤리적 소싱",
+          "no": 4,
+          "q": 330
+        },
+        {
+          "key": "cips-l4:Commercial Negotiation",
+          "exam": "cips-l4",
+          "name": "Commercial Negotiation",
+          "short": "상업협상",
+          "no": 5,
+          "q": 330
+        },
+        {
+          "key": "cips-l4:Supplier Relationships",
+          "exam": "cips-l4",
+          "name": "Supplier Relationships",
+          "short": "공급자 관계",
+          "no": 6,
+          "q": 330
+        },
+        {
+          "key": "cips-l4:Whole Life Asset Management",
+          "exam": "cips-l4",
+          "name": "Whole Life Asset Management",
+          "short": "자산 수명주기 관리",
+          "no": 7,
+          "q": 330
+        },
+        {
+          "key": "cips-l4:Procurement and Supply in Practice",
+          "exam": "cips-l4",
+          "name": "Procurement and Supply in Practice",
+          "short": "조달 실무 적용",
+          "no": 8,
+          "q": 660
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 5,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/cipsl4pass_pack.json.gz",
+      "bytes": 433227,
+      "sha256": "829f312a603168f8bf0f21f0eb3d8223e42619ca90816a7cc1409a0afd1aba48",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:00:50+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cipsl4pass_pack.json",
+        "sha256": "829f312a603168f8bf0f21f0eb3d8223e42619ca90816a7cc1409a0afd1aba48",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5444243,
+      "sha256Gz": "82de7cd3edeba00f83908e42ac1199c2b6cb17c1c905e7daccecd8d500288557"
     },
     {
       "appSlug": "csecpass",
@@ -525,7 +893,7 @@
         "4": 825
       },
       "file": "packs/csecpass_pack.json.gz",
-      "bytes": 331142,
+      "bytes": 322635,
       "sha256": "c34a02ce42cbbf99b7ce9e11ef4ffe8fac53f61cca6943654e1ff6a8a91c8726",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:44:59+09:00",
@@ -542,7 +910,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3993687,
-      "sha256Gz": "911be649fb29b220967a876eb4ba7e109d71894049868cf617bc36519050a764"
+      "sha256Gz": "2d14887afbc5944c669ca932b649e1fd1f30602cda80acd80aaf80ef1886370a"
     },
     {
       "appSlug": "enem16anos",
@@ -613,7 +981,7 @@
         "5": 569
       },
       "file": "packs/enem16anos_pack.json.gz",
-      "bytes": 1819933,
+      "bytes": 1808727,
       "sha256": "c3d015faf20326c4883044865aca35e4dc2e7d59d1005d794401c81eb32b98b7",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:46:43+09:00",
@@ -661,7 +1029,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 11305750,
-      "sha256Gz": "866a4bc11f84d7fcdf96836af13a1c4936c21738676672f59c9588605292dda0"
+      "sha256Gz": "b8ff87c1ac9e681f43c9053f1bb985e2e6404148c532cbf1302907b99e65927a"
     },
     {
       "appSlug": "mx-exani-driving-2026",
@@ -739,7 +1107,7 @@
         "4": 525
       },
       "file": "packs/mx-exani-driving-2026_pack.json.gz",
-      "bytes": 133818,
+      "bytes": 128332,
       "sha256": "70327c811aeebca52062ce220df4767192050645773384b8f6953a87e36c4374",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:45+09:00",
@@ -756,7 +1124,1364 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1374599,
-      "sha256Gz": "d8f7ca6705f53051338dfa788dcf8adf7688fa99dd59a9672b05d615392a7719"
+      "sha256Gz": "52e37dba82f8fad0ba87c4185f018acfa23e983e9dff7cba47c83fb9ba3f5894"
+    },
+    {
+      "appSlug": "global-trade-shipping-iata-2026",
+      "appId": "global-trade-shipping-iata-2026",
+      "packageId": "kr.workinvision.global-trade-shipping-iata-2026",
+      "title": "GlobalPass · 국제무역·해운·항공물류 마스터 (FIATA · IATA DGR · 해운용선 · WCO 관세)",
+      "subtitle": "FIATA 국제물류주선인, IATA 항공화물·DGR, 해운용선, 해상보험·공동해손, WCO 관세평가·HS·원산지, UCP 600 무역결제 6개 영역 통합 2,100문항",
+      "tagline": "GlobalPass · 국제무역·해운·항공물류·관세 실무 6개 영역 2,100문항 마스터 팩",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "FIATA 국제물류주선인 (복합운송·선하증권)",
+          "short": "FIATA",
+          "org": "FIATA (국제물류주선인연맹)",
+          "subjectCount": 3,
+          "minutes": 180,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "IATA 항공화물·위험물(DGR) 전문가",
+          "short": "IATA DGR",
+          "org": "IATA (국제항공운송협회)",
+          "subjectCount": 3,
+          "minutes": 180,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "해운실무·용선계약(Charter Party) 전문가",
+          "short": "해운용선",
+          "org": "BIMCO 표준계약·해운실무",
+          "subjectCount": 3,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "해상보험·공동해손(York-Antwerp) 전문가",
+          "short": "해상보험",
+          "org": "해상보험 실무 (ICC·York-Antwerp Rules)",
+          "subjectCount": 3,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "WCO 관세평가·HS 품목분류·원산지 전문가",
+          "short": "WCO 관세",
+          "org": "WCO (세계관세기구)",
+          "subjectCount": 3,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "무역결제·신용장(UCP 600) 전문가",
+          "short": "무역결제",
+          "org": "ICC (국제상업회의소)",
+          "subjectCount": 3,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "FIATA 국제물류주선인 (복합운송·선하증권)",
+        "IATA 항공화물·위험물(DGR) 전문가",
+        "해운실무·용선계약(Charter Party) 전문가",
+        "해상보험·공동해손(York-Antwerp) 전문가",
+        "WCO 관세평가·HS 품목분류·원산지 전문가",
+        "무역결제·신용장(UCP 600) 전문가"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:FIATA 복합운송·인터모달 실무",
+          "exam": "ex1",
+          "name": "FIATA 복합운송·인터모달 실무",
+          "short": "FIATA 복합운송·인터모달 실무",
+          "no": 1,
+          "q": 120
+        },
+        {
+          "key": "ex1:FIATA 주선인 업무·운임·인코텀즈",
+          "exam": "ex1",
+          "name": "FIATA 주선인 업무·운임·인코텀즈",
+          "short": "FIATA 주선인 업무·운임·인코텀즈",
+          "no": 2,
+          "q": 118
+        },
+        {
+          "key": "ex1:FIATA 선하증권(B/L)·해상운송서류",
+          "exam": "ex1",
+          "name": "FIATA 선하증권(B/L)·해상운송서류",
+          "short": "FIATA 선하증권(B/L)·해상운송서류",
+          "no": 3,
+          "q": 112
+        },
+        {
+          "key": "ex2:IATA 항공화물 운임·TACT·AWB",
+          "exam": "ex2",
+          "name": "IATA 항공화물 운임·TACT·AWB",
+          "short": "IATA 항공화물 운임·TACT·AWB",
+          "no": 1,
+          "q": 123
+        },
+        {
+          "key": "ex2:IATA DGR 위험물 분류·포장·표시",
+          "exam": "ex2",
+          "name": "IATA DGR 위험물 분류·포장·표시",
+          "short": "IATA DGR 위험물 분류·포장·표시",
+          "no": 2,
+          "q": 115
+        },
+        {
+          "key": "ex2:IATA 위험물 서류·취급·비상대응",
+          "exam": "ex2",
+          "name": "IATA 위험물 서류·취급·비상대응",
+          "short": "IATA 위험물 서류·취급·비상대응",
+          "no": 3,
+          "q": 112
+        },
+        {
+          "key": "ex3:해운 체선료·조출료와 정박기간",
+          "exam": "ex3",
+          "name": "해운 체선료·조출료와 정박기간",
+          "short": "해운 체선료·조출료와 정박기간",
+          "no": 1,
+          "q": 121
+        },
+        {
+          "key": "ex3:해운 정기선·부정기선과 용선계약",
+          "exam": "ex3",
+          "name": "해운 정기선·부정기선과 용선계약",
+          "short": "해운 정기선·부정기선과 용선계약",
+          "no": 2,
+          "q": 115
+        },
+        {
+          "key": "ex3:해운시장·운임지수·항해일수",
+          "exam": "ex3",
+          "name": "해운시장·운임지수·항해일수",
+          "short": "해운시장·운임지수·항해일수",
+          "no": 3,
+          "q": 114
+        },
+        {
+          "key": "ex4:해상보험 적하보험 약관(ICC A·B·C)",
+          "exam": "ex4",
+          "name": "해상보험 적하보험 약관(ICC A·B·C)",
+          "short": "해상보험 적하보험 약관(ICC A·B·C)",
+          "no": 1,
+          "q": 118
+        },
+        {
+          "key": "ex4:해상보험 화물클레임·운송인 책임",
+          "exam": "ex4",
+          "name": "해상보험 화물클레임·운송인 책임",
+          "short": "해상보험 화물클레임·운송인 책임",
+          "no": 2,
+          "q": 117
+        },
+        {
+          "key": "ex4:해상보험 공동해손·York-Antwerp Rules",
+          "exam": "ex4",
+          "name": "해상보험 공동해손·York-Antwerp Rules",
+          "short": "해상보험 공동해손·York-Antwerp Rules",
+          "no": 3,
+          "q": 115
+        },
+        {
+          "key": "ex5:관세평가·과세가격 산정",
+          "exam": "ex5",
+          "name": "관세평가·과세가격 산정",
+          "short": "관세평가·과세가격 산정",
+          "no": 1,
+          "q": 121
+        },
+        {
+          "key": "ex5:원산지규정·FTA 협정세율",
+          "exam": "ex5",
+          "name": "원산지규정·FTA 협정세율",
+          "short": "원산지규정·FTA 협정세율",
+          "no": 2,
+          "q": 117
+        },
+        {
+          "key": "ex5:HS 품목분류(GRI·6자리)",
+          "exam": "ex5",
+          "name": "HS 품목분류(GRI·6자리)",
+          "short": "HS 품목분류(GRI·6자리)",
+          "no": 3,
+          "q": 112
+        },
+        {
+          "key": "ex6:추심·송금·보증과 무역금융",
+          "exam": "ex6",
+          "name": "추심·송금·보증과 무역금융",
+          "short": "추심·송금·보증과 무역금융",
+          "no": 1,
+          "q": 120
+        },
+        {
+          "key": "ex6:신용장 UCP 600·ISBP 745",
+          "exam": "ex6",
+          "name": "신용장 UCP 600·ISBP 745",
+          "short": "신용장 UCP 600·ISBP 745",
+          "no": 2,
+          "q": 115
+        },
+        {
+          "key": "ex6:수출입 통관·결제리스크 관리",
+          "exam": "ex6",
+          "name": "수출입 통관·결제리스크 관리",
+          "short": "수출입 통관·결제리스크 관리",
+          "no": 3,
+          "q": 115
+        }
+      ],
+      "subjectCount": 18,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/global-trade-shipping-iata-2026_pack.json.gz",
+      "bytes": 246439,
+      "sha256": "4ee8467924ab52a2ea59ec94d837611f45f0ed192bb622bc45c463d4bb973df2",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:07:12+09:00",
+      "source": {
+        "folder": "local:downloads/incoming30_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-trade-shipping-iata-2026-pack.json",
+        "sha256": "4ee8467924ab52a2ea59ec94d837611f45f0ed192bb622bc45c463d4bb973df2",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2292673,
+      "sha256Gz": "03426b93aa8fe69455cae79381ba97d63f9796939e0ee2afe086105c4e7855c1"
+    },
+    {
+      "appSlug": "global-intl-law-icc-geneva-2026",
+      "appId": "global-intl-law-icc-geneva-2026",
+      "packageId": "kr.workinvision.global-intl-law-icc-geneva-2026",
+      "title": "GlobalPass · 국제법·국제형사재판소(ICC)·제네바협약·UN 인권/난민법 마스터",
+      "subtitle": "국제공법·조약법·해양법 · ICJ·분쟁해결·중재 · ICC 로마규정 · 국제인도법·제네바협약 · UN 인권조약·난민법 · UN헌장·WTO·외교관계법 6과목 2,100문항 · 4지선다 · 한국어 해설",
+      "tagline": "영해 12·접속수역 24·EEZ 200해리, 안보리 9표와 거부권, 잠정조치의 구속력, 보충성과 중대성, 구별·비례성, 난민의 정의와 농르풀망, DSU 60·90일 기한까지 2,100제로 훈련하는 국제법 통합 팩",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "국제공법 총론 · 조약법·국가책임·해양법",
+          "short": "국제공법·조약·해양",
+          "org": "국제법위원회(ILC) · UN 조약국 · UNCLOS 당사국회의",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "ICJ · 분쟁해결 · 중재",
+          "short": "ICJ·분쟁해결·중재",
+          "org": "국제사법재판소(ICJ) · 상설중재재판소(PCA) · ICSID",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "ICC · 로마규정",
+          "short": "ICC·로마규정",
+          "org": "국제형사재판소(ICC) · 당사국총회(ASP)",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "국제인도법 · 제네바협약",
+          "short": "IHL·제네바협약",
+          "org": "ICRC · 제네바협약 당사국 · 국제인도법 학계",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex5",
+          "name": "UN 인권조약 · 난민법",
+          "short": "UN인권·난민법",
+          "org": "UN 인권이사회 · OHCHR · UNHCR",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex6",
+          "name": "UN 헌장 · WTO · 외교관계법",
+          "short": "UN·WTO·외교",
+          "org": "국제연합(UN) · 세계무역기구(WTO) · 외교관계협약 체약국",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "국제공법 총론 · 조약법·국가책임·해양법",
+        "ICJ · 분쟁해결 · 중재",
+        "ICC · 로마규정",
+        "국제인도법 · 제네바협약",
+        "UN 인권조약 · 난민법",
+        "UN 헌장 · WTO · 외교관계법"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:국제공법 총론 · 조약법(비엔나협약)·국가책임·면제·영토/해양법(UNCLOS)",
+          "exam": "ex1",
+          "name": "국제공법 총론 · 조약법(비엔나협약)·국가책임·면제·영토/해양법(UNCLOS)",
+          "short": "국제공법·조약·해양",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex2:국제사법재판소(ICJ)·분쟁해결 · 관할권·잠정조치·권고적 의견·중재(PCA)",
+          "exam": "ex2",
+          "name": "국제사법재판소(ICJ)·분쟁해결 · 관할권·잠정조치·권고적 의견·중재(PCA)",
+          "short": "ICJ·분쟁해결·중재",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "ex3:국제형사재판소(ICC) 로마규정 · 집단살해·인도반범죄·전쟁범죄·보충성 원칙",
+          "exam": "ex3",
+          "name": "국제형사재판소(ICC) 로마규정 · 집단살해·인도반범죄·전쟁범죄·보충성 원칙",
+          "short": "ICC·로마규정",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ex4:국제인도법(IHL) · 제네바 4개 협약·추가의정서·비례성/구별 원칙·포로 대우",
+          "exam": "ex4",
+          "name": "국제인도법(IHL) · 제네바 4개 협약·추가의정서·비례성/구별 원칙·포로 대우",
+          "short": "IHL·제네바협약",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "ex5:UN 인권조약·난민법 · 자유권·사회권 규약·난민협약(농르풀망)·고문방지협약",
+          "exam": "ex5",
+          "name": "UN 인권조약·난민법 · 자유권·사회권 규약·난민협약(농르풀망)·고문방지협약",
+          "short": "UN인권·난민법",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex6:국제경제/기구법 · UN 헌장·안보리 거부권/제재·WTO 분쟁해결(DSU)·외교관계협약",
+          "exam": "ex6",
+          "name": "국제경제/기구법 · UN 헌장·안보리 거부권/제재·WTO 분쟁해결(DSU)·외교관계협약",
+          "short": "UN·WTO·외교",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 5,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 522,
+        "4": 522
+      },
+      "file": "packs/global-intl-law-icc-geneva-2026_pack.json.gz",
+      "bytes": 268139,
+      "sha256": "f6467849afb9b60f96ae9aed66e06cd08576266f0dffedf44097fae54766fb30",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:04:42+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage3",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-intl-law-icc-geneva-2026-pack.json",
+        "sha256": "f6467849afb9b60f96ae9aed66e06cd08576266f0dffedf44097fae54766fb30",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4282000,
+      "sha256Gz": "e43b44829771ca7157cc938a205b8da42050d17cdea883bcbafd5e26f4748ab4"
+    },
+    {
+      "appSlug": "global-supply-quality-safety-2026",
+      "appId": "global-supply-quality-safety-2026",
+      "packageId": "kr.workinvision.global-supply-quality-safety-2026",
+      "title": "GlobalPass · 글로벌 공급망·품질·안전 마스터 (APICS CPIM·CSCP · ASQ CSSBB·CQE · NEBOSH · LEED)",
+      "subtitle": "APICS CPIM·CSCP, ASQ CSSBB·CQE, NEBOSH IGC, LEED AP 6개 자격 통합 2,100문항",
+      "tagline": "GlobalPass · 공급망·품질·국제안전·친환경건축 6개 자격 2,100문항 마스터 팩",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "APICS CPIM · 생산·재고관리 전문가",
+          "short": "APICS CPIM",
+          "org": "ASCM (구 APICS)",
+          "subjectCount": 3,
+          "minutes": 210,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "APICS CSCP · 공급망 전문가 (글로벌 물류)",
+          "short": "APICS CSCP",
+          "org": "ASCM (구 APICS)",
+          "subjectCount": 3,
+          "minutes": 210,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "ASQ CSSBB · 린 식스시그마 블랙벨트",
+          "short": "ASQ CSSBB",
+          "org": "ASQ (미국품질학회)",
+          "subjectCount": 3,
+          "minutes": 270,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "ASQ CQE · 품질공학자",
+          "short": "ASQ CQE",
+          "org": "ASQ (미국품질학회)",
+          "subjectCount": 3,
+          "minutes": 300,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "NEBOSH IGC · 국제 산업안전보건",
+          "short": "NEBOSH IGC",
+          "org": "NEBOSH (영국 국가안전보건위원회)",
+          "subjectCount": 3,
+          "minutes": 120,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "LEED AP · 친환경 건축 인증전문가",
+          "short": "LEED AP",
+          "org": "USGBC · GBCI",
+          "subjectCount": 3,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "APICS CPIM · 생산·재고관리 전문가",
+        "APICS CSCP · 공급망 전문가 (글로벌 물류)",
+        "ASQ CSSBB · 린 식스시그마 블랙벨트",
+        "ASQ CQE · 품질공학자",
+        "NEBOSH IGC · 국제 산업안전보건",
+        "LEED AP · 친환경 건축 인증전문가"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:CPIM 재고·조달·물류관리",
+          "exam": "ex1",
+          "name": "CPIM 재고·조달·물류관리",
+          "short": "CPIM 재고·조달·물류관리",
+          "no": 1,
+          "q": 126
+        },
+        {
+          "key": "ex1:CPIM 생산계획·S&OP·수요예측",
+          "exam": "ex1",
+          "name": "CPIM 생산계획·S&OP·수요예측",
+          "short": "CPIM 생산계획·S&OP·수요예측",
+          "no": 2,
+          "q": 113
+        },
+        {
+          "key": "ex1:CPIM 자재소요·능력계획·린",
+          "exam": "ex1",
+          "name": "CPIM 자재소요·능력계획·린",
+          "short": "CPIM 자재소요·능력계획·린",
+          "no": 3,
+          "q": 111
+        },
+        {
+          "key": "ex2:CSCP S&OP·수요·공급 협업",
+          "exam": "ex2",
+          "name": "CSCP S&OP·수요·공급 협업",
+          "short": "CSCP S&OP·수요·공급 협업",
+          "no": 1,
+          "q": 122
+        },
+        {
+          "key": "ex2:CSCP 물류·운송·창고",
+          "exam": "ex2",
+          "name": "CSCP 물류·운송·창고",
+          "short": "CSCP 물류·운송·창고",
+          "no": 2,
+          "q": 114
+        },
+        {
+          "key": "ex2:CSCP 글로벌 공급망 전략·설계",
+          "exam": "ex2",
+          "name": "CSCP 글로벌 공급망 전략·설계",
+          "short": "CSCP 글로벌 공급망 전략·설계",
+          "no": 3,
+          "q": 114
+        },
+        {
+          "key": "ex3:CSSBB SPC·공정능력·MSA",
+          "exam": "ex3",
+          "name": "CSSBB SPC·공정능력·MSA",
+          "short": "CSSBB SPC·공정능력·MSA",
+          "no": 1,
+          "q": 124
+        },
+        {
+          "key": "ex3:CSSBB DMAIC·린 식스시그마 방법론",
+          "exam": "ex3",
+          "name": "CSSBB DMAIC·린 식스시그마 방법론",
+          "short": "CSSBB DMAIC·린 식스시그마 방법론",
+          "no": 2,
+          "q": 116
+        },
+        {
+          "key": "ex3:CSSBB 통계·가설검정·회귀",
+          "exam": "ex3",
+          "name": "CSSBB 통계·가설검정·회귀",
+          "short": "CSSBB 통계·가설검정·회귀",
+          "no": 3,
+          "q": 110
+        },
+        {
+          "key": "ex4:CQE 신뢰성·유지보수",
+          "exam": "ex4",
+          "name": "CQE 신뢰성·유지보수",
+          "short": "CQE 신뢰성·유지보수",
+          "no": 1,
+          "q": 126
+        },
+        {
+          "key": "ex4:CQE 품질공학·DOE·다구치",
+          "exam": "ex4",
+          "name": "CQE 품질공학·DOE·다구치",
+          "short": "CQE 품질공학·DOE·다구치",
+          "no": 2,
+          "q": 113
+        },
+        {
+          "key": "ex4:CQE 샘플링·수용검사·측정",
+          "exam": "ex4",
+          "name": "CQE 샘플링·수용검사·측정",
+          "short": "CQE 샘플링·수용검사·측정",
+          "no": 3,
+          "q": 111
+        },
+        {
+          "key": "ex5:NEBOSH 안전보건경영·법규·위험성평가",
+          "exam": "ex5",
+          "name": "NEBOSH 안전보건경영·법규·위험성평가",
+          "short": "NEBOSH 안전보건경영·법규·위험성평가",
+          "no": 1,
+          "q": 126
+        },
+        {
+          "key": "ex5:NEBOSH 작업장 유해요인·산업위생",
+          "exam": "ex5",
+          "name": "NEBOSH 작업장 유해요인·산업위생",
+          "short": "NEBOSH 작업장 유해요인·산업위생",
+          "no": 2,
+          "q": 118
+        },
+        {
+          "key": "ex5:NEBOSH 사고조사·화재·비상",
+          "exam": "ex5",
+          "name": "NEBOSH 사고조사·화재·비상",
+          "short": "NEBOSH 사고조사·화재·비상",
+          "no": 3,
+          "q": 106
+        },
+        {
+          "key": "ex6:LEED 에너지·대기·수자원",
+          "exam": "ex6",
+          "name": "LEED 에너지·대기·수자원",
+          "short": "LEED 에너지·대기·수자원",
+          "no": 1,
+          "q": 124
+        },
+        {
+          "key": "ex6:LEED 인증체계·프로세스·입지",
+          "exam": "ex6",
+          "name": "LEED 인증체계·프로세스·입지",
+          "short": "LEED 인증체계·프로세스·입지",
+          "no": 2,
+          "q": 114
+        },
+        {
+          "key": "ex6:LEED 재료·실내환경·탄소",
+          "exam": "ex6",
+          "name": "LEED 재료·실내환경·탄소",
+          "short": "LEED 재료·실내환경·탄소",
+          "no": 3,
+          "q": 112
+        }
+      ],
+      "subjectCount": 18,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/global-supply-quality-safety-2026_pack.json.gz",
+      "bytes": 230707,
+      "sha256": "a62fc07c183c7e07d260b2a5400d670ae96063bbdfac0b187859c760783ba030",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:26:52+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-supply-quality-safety-2026-pack.json",
+        "sha256": "a62fc07c183c7e07d260b2a5400d670ae96063bbdfac0b187859c760783ba030",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1970606,
+      "sha256Gz": "56de252c49a2c053ccbaa8bfb98b61372d83fb4b096591f29e09592b3229d50b"
+    },
+    {
+      "appSlug": "global-actuarial-pension-2026",
+      "appId": "global-actuarial-pension-2026",
+      "packageId": "kr.workinvision.global-actuarial-pension-2026",
+      "title": "GlobalPass · 글로벌 보험계리·연금 마스터 (SOA·CAS·IFoA)",
+      "subtitle": "SOA Exam P·FM·FAM·SRM · CAS 손해보험 요율·준비금 · IFoA CS1·CM1 6과목 2,100+문항",
+      "tagline": "베이즈 사후확률·연금현가·채권 듀레이션, 생명표 생존확률·순보험료·준비금 재귀식, 복합포아송 총보험금·신뢰도 Z, 체인래더 IBNR·BF법, DB 연금 적립률·PUC 부채, 공동생명·최후생존자 연금까지 4지선다 2,100+제",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex-soa-p",
+          "name": "SOA Exam P · 계리확률론 (Probability)",
+          "short": null,
+          "org": "Society of Actuaries (SOA)",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": {
+            "score": null,
+            "of": 30
+          }
+        },
+        {
+          "key": "ex-soa-fm",
+          "name": "SOA Exam FM · 금융수학·이자론 (Financial Mathematics)",
+          "short": null,
+          "org": "Society of Actuaries (SOA)",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": {
+            "score": null,
+            "of": 30
+          }
+        },
+        {
+          "key": "ex-soa-fam",
+          "name": "SOA FAM · 단기·장기 계리모형 (Actuarial Models)",
+          "short": null,
+          "org": "Society of Actuaries (SOA)",
+          "subjectCount": 1,
+          "minutes": 195,
+          "pass": {
+            "score": null,
+            "of": 40
+          }
+        },
+        {
+          "key": "ex-soa-srm",
+          "name": "SOA SRM · 통계적 위험모형 (Statistics for Risk Modeling)",
+          "short": null,
+          "org": "Society of Actuaries (SOA)",
+          "subjectCount": 1,
+          "minutes": 195,
+          "pass": {
+            "score": null,
+            "of": 40
+          }
+        },
+        {
+          "key": "ex-cas-pc",
+          "name": "CAS P&C · 손해보험 요율·준비금 (Ratemaking & Reserving)",
+          "short": null,
+          "org": "Casualty Actuarial Society (CAS)",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": null,
+            "of": 100
+          }
+        },
+        {
+          "key": "ex-ifoa-cs1cm1",
+          "name": "IFoA CS1·CM1 · 연금계리·생명표 (Life Contingencies)",
+          "short": null,
+          "org": "Institute and Faculty of Actuaries (IFoA)",
+          "subjectCount": 1,
+          "minutes": 195,
+          "pass": {
+            "score": null,
+            "of": 100
+          }
+        }
+      ],
+      "examNames": [
+        "SOA Exam P · 계리확률론 (Probability)",
+        "SOA Exam FM · 금융수학·이자론 (Financial Mathematics)",
+        "SOA FAM · 단기·장기 계리모형 (Actuarial Models)",
+        "SOA SRM · 통계적 위험모형 (Statistics for Risk Modeling)",
+        "CAS P&C · 손해보험 요율·준비금 (Ratemaking & Reserving)",
+        "IFoA CS1·CM1 · 연금계리·생명표 (Life Contingencies)"
+      ],
+      "subjects": [
+        {
+          "key": "ex-soa-p:SOA Exam P · 계리확률론 (Probability)",
+          "exam": "ex-soa-p",
+          "name": "SOA Exam P · 계리확률론 (Probability)",
+          "short": "Exam P 확률",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex-soa-fm:SOA Exam FM · 금융수학·이자론 (Financial Mathematics)",
+          "exam": "ex-soa-fm",
+          "name": "SOA Exam FM · 금융수학·이자론 (Financial Mathematics)",
+          "short": "Exam FM 금융수학",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ex-soa-fam:SOA FAM · 단기·장기 계리모형 (Actuarial Models)",
+          "exam": "ex-soa-fam",
+          "name": "SOA FAM · 단기·장기 계리모형 (Actuarial Models)",
+          "short": "FAM 계리모형",
+          "no": 3,
+          "q": 356
+        },
+        {
+          "key": "ex-soa-srm:SOA SRM · 통계적 위험모형 (Statistics for Risk Modeling)",
+          "exam": "ex-soa-srm",
+          "name": "SOA SRM · 통계적 위험모형 (Statistics for Risk Modeling)",
+          "short": "SRM 위험모형",
+          "no": 4,
+          "q": 352
+        },
+        {
+          "key": "ex-cas-pc:CAS P&C · 손해보험 요율·준비금 (Ratemaking & Reserving)",
+          "exam": "ex-cas-pc",
+          "name": "CAS P&C · 손해보험 요율·준비금 (Ratemaking & Reserving)",
+          "short": "CAS 손해보험",
+          "no": 5,
+          "q": 364
+        },
+        {
+          "key": "ex-ifoa-cs1cm1:IFoA CS1·CM1 · 연금계리·생명표 (Life Contingencies)",
+          "exam": "ex-ifoa-cs1cm1",
+          "name": "IFoA CS1·CM1 · 연금계리·생명표 (Life Contingencies)",
+          "short": "IFoA 연금계리",
+          "no": 6,
+          "q": 364
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2148,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 184,
+      "answerDistribution": {
+        "1": 537,
+        "2": 537,
+        "3": 537,
+        "4": 537
+      },
+      "file": "packs/global-actuarial-pension-2026_pack.json.gz",
+      "bytes": 187078,
+      "sha256": "047d0384f9a708f2947781b182a7bec64034e1c5d5865eff4fcbaaaf3b7873a2",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T14:48:10+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming28_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-actuarial-pension-2026-pack.json",
+        "sha256": "047d0384f9a708f2947781b182a7bec64034e1c5d5865eff4fcbaaaf3b7873a2",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 1938299,
+      "sha256Gz": "daf58f2fc77d275b096fdbf4f2f7b444c18bc44e8922869196232f15b994d6a9"
+    },
+    {
+      "appSlug": "global-realestate-esg-rics-2026",
+      "appId": "global-realestate-esg-rics-2026",
+      "packageId": "kr.workinvision.global-realestate-esg-rics-2026",
+      "title": "GlobalPass · 글로벌 부동산·감정평가·ESG 투자 마스터 (RICS·CCIM·CFA ESG·GRI)",
+      "subtitle": "RICS Red Book·IVS 감정평가 · CCIM 상업용 투자분석 · CFA 지속가능투자(ESG) · GRI·ISSB(IFRS S1·S2) 공시 · PF·인프라·리츠 · 국제 개발·임대차·그린파이낸스 6과목 2,100문항 · 4지선다 · 한국어 해설",
+      "tagline": "시장가치와 5대 평가법, NOI·Cap Rate·IRR·DSCR, Scope 1·2·3와 PCAF 금융배출량, IFRS S1·S2 공시 요구, LLCR·FFO·NAV, 잔여지가와 그린본드·택소노미까지 2,100제로 훈련하는 글로벌 부동산·ESG 통합 팩",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "RICS Red Book Global Standards · IVS 2025 · 5대 평가법",
+          "short": "RICS·IVS",
+          "org": "Royal Institution of Chartered Surveyors(RICS) · International Valuation Standards Council(IVSC)",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "CCIM Institute 상업용 부동산 투자분석 (CI 101~104 개념)",
+          "short": "CCIM",
+          "org": "CCIM Institute (미국 상업부동산 투자자 협의회)",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": null
+        },
+        {
+          "key": "ex3",
+          "name": "CFA Institute 지속가능투자 인증 (구 ESG 투자 인증)",
+          "short": "CFA ESG",
+          "org": "CFA Institute",
+          "subjectCount": 1,
+          "minutes": 140,
+          "pass": null
+        },
+        {
+          "key": "ex4",
+          "name": "GRI Standards 2021 · IFRS S1·S2 지속가능성 공시",
+          "short": "GRI·ISSB",
+          "org": "Global Reporting Initiative(GRI) · International Sustainability Standards Board(ISSB)",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex5",
+          "name": "프로젝트 파이낸스·인프라 투자·리츠 가치평가",
+          "short": "PF·인프라·리츠",
+          "org": "프로젝트파이낸스 실무 표준(LLCR·DSCR·DSRA) · NAREIT · EPRA",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex6",
+          "name": "국제 부동산 개발·임대차·그린파이낸스 실무",
+          "short": "개발·임대·그린금융",
+          "org": "RICS·FIDIC·JCT 계약 실무 · ICMA 그린본드 원칙 · EU 택소노미",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "RICS Red Book Global Standards · IVS 2025 · 5대 평가법",
+        "CCIM Institute 상업용 부동산 투자분석 (CI 101~104 개념)",
+        "CFA Institute 지속가능투자 인증 (구 ESG 투자 인증)",
+        "GRI Standards 2021 · IFRS S1·S2 지속가능성 공시",
+        "프로젝트 파이낸스·인프라 투자·리츠 가치평가",
+        "국제 부동산 개발·임대차·그린파이낸스 실무"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:RICS Red Book · 국제 감정평가기준·5대 평가법",
+          "exam": "ex1",
+          "name": "RICS Red Book · 국제 감정평가기준·5대 평가법",
+          "short": "RICS·IVS",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex2:CCIM · 상업용 부동산 투자분석·NOI·Cap Rate·IRR",
+          "exam": "ex2",
+          "name": "CCIM · 상업용 부동산 투자분석·NOI·Cap Rate·IRR",
+          "short": "CCIM",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "ex3:CFA ESG Investing · 환경·사회·거버넌스 통합분석",
+          "exam": "ex3",
+          "name": "CFA ESG Investing · 환경·사회·거버넌스 통합분석",
+          "short": "CFA ESG",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ex4:GRI·ISSB(IFRS S1·S2) · 글로벌 지속가능성 공시",
+          "exam": "ex4",
+          "name": "GRI·ISSB(IFRS S1·S2) · 글로벌 지속가능성 공시",
+          "short": "GRI·ISSB",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "ex5:프로젝트 파이낸스(PF)·인프라·리츠(REITs) 가치평가",
+          "exam": "ex5",
+          "name": "프로젝트 파이낸스(PF)·인프라·리츠(REITs) 가치평가",
+          "short": "PF·인프라·리츠",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex6:국제 부동산 개발·임대차·그린파이낸스 실무",
+          "exam": "ex6",
+          "name": "국제 부동산 개발·임대차·그린파이낸스 실무",
+          "short": "개발·임대·그린금융",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 5,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 522,
+        "4": 522
+      },
+      "file": "packs/global-realestate-esg-rics-2026_pack.json.gz",
+      "bytes": 200540,
+      "sha256": "0e1adce785cc346b258680c94665aac5be3e5157294c2d7983bcec83f5ec7636",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:07:11+09:00",
+      "source": {
+        "folder": "local:downloads/incoming30_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-realestate-esg-rics-2026-pack.json",
+        "sha256": "0e1adce785cc346b258680c94665aac5be3e5157294c2d7983bcec83f5ec7636",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3361038,
+      "sha256Gz": "78d0e5da5aaa0a76026c1c7baa3f8199674d969a0937177ec53e8c0e1f587c26"
+    },
+    {
+      "appSlug": "global-energy-grid-hydrogen-2026",
+      "appId": "global-energy-grid-hydrogen-2026",
+      "packageId": "kr.workinvision.global-energy-grid-hydrogen-2026",
+      "title": "GlobalPass · 글로벌 에너지관리(CEM)·신재생·수소·전력계통 마스터",
+      "subtitle": "AEE CEM 에너지진단, 태양광·풍력·BESS 설계, 수전해·암모니아·연료전지, HVDC·VPP·DR·PPA, SMR·지열·바이오·열역학, CCUS·LCOE·CBAM 6과목 2,100문항",
+      "tagline": "GlobalPass · 에너지진단부터 LCOE·CBAM까지 국제 에너지·전력 실무 2,100문항 마스터 팩",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "AEE CEM · Certified Energy Manager 국제 에너지관리사",
+          "short": "AEE CEM 에너지관리",
+          "org": "Association of Energy Engineers(AEE) · ASHRAE · ISO 50001/50006 · IPMVP",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "태양광·풍력·BESS 설계 실무 (IEC 61215·61730·61400 · IEEE 1547)",
+          "short": "태양광·풍력·BESS",
+          "org": "IEC TC82·TC88 · IEEE 1547 · NREL System Advisor Model · NFPA 855",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "수소경제 실무 (수전해·암모니아·연료전지·RFNBO 인증)",
+          "short": "수소·수전해·연료전지",
+          "org": "IEA Hydrogen · ISO 14687 · ISO 19880 · CertifHy · EU RFNBO 위임규정 · DOE Hydrogen Program",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "스마트그리드·전력시장 실무 (HVDC·VPP·DR·PPA)",
+          "short": "계통·HVDC·VPP·PPA",
+          "org": "CIGRE · IEEE PES · IEEE 1547 · ENTSO-E · 전력시장 운영규칙 · RE100/PPA 지침",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "SMR·지열·바이오에너지·열역학 실무",
+          "short": "SMR·지열·바이오",
+          "org": "IAEA · NRC · IGA(International Geothermal Association) · IEA Bioenergy · Moran & Shapiro 열역학",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "CCUS·발전원가·CBAM 실무 (LCOE/LCOS·EU CBAM)",
+          "short": "CCUS·LCOE·CBAM",
+          "org": "IEA CCUS · Global CCS Institute · Lazard LCOE · NREL ATB · EU CBAM Regulation (EU) 2023/956",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "AEE CEM · Certified Energy Manager 국제 에너지관리사",
+        "태양광·풍력·BESS 설계 실무 (IEC 61215·61730·61400 · IEEE 1547)",
+        "수소경제 실무 (수전해·암모니아·연료전지·RFNBO 인증)",
+        "스마트그리드·전력시장 실무 (HVDC·VPP·DR·PPA)",
+        "SMR·지열·바이오에너지·열역학 실무",
+        "CCUS·발전원가·CBAM 실무 (LCOE/LCOS·EU CBAM)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:AEE CEM · 국제 에너지관리사 · 에너지진단·열병합·HVAC 최적화",
+          "exam": "ex1",
+          "name": "AEE CEM · 국제 에너지관리사 · 에너지진단·열병합·HVAC 최적화",
+          "short": "AEE CEM 에너지관리",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "ex2:태양광·풍력(육상/해상)·ESS 배터리 에너지저장장치(BESS) 설계",
+          "exam": "ex2",
+          "name": "태양광·풍력(육상/해상)·ESS 배터리 에너지저장장치(BESS) 설계",
+          "short": "태양광·풍력·BESS",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "ex3:수소경제 · 수전해(PEM/AEM/SOEC)·암모니아 크래킹·연료전지",
+          "exam": "ex3",
+          "name": "수소경제 · 수전해(PEM/AEM/SOEC)·암모니아 크래킹·연료전지",
+          "short": "수소·수전해·연료전지",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "ex4:스마트그리드·전력계통(HVDC·VPP·DR)·PPA 전력구매계약",
+          "exam": "ex4",
+          "name": "스마트그리드·전력계통(HVDC·VPP·DR)·PPA 전력구매계약",
+          "short": "계통·HVDC·VPP·PPA",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "ex5:원자력(SMR 소형모듈원전)·지열·바이오에너지·열역학 사이클",
+          "exam": "ex5",
+          "name": "원자력(SMR 소형모듈원전)·지열·바이오에너지·열역학 사이클",
+          "short": "SMR·지열·바이오",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex6:CCUS 탄소포집·LCOE/LCOS 균등화발전원가·탄소국경조정(CBAM) 실무",
+          "exam": "ex6",
+          "name": "CCUS 탄소포집·LCOE/LCOS 균등화발전원가·탄소국경조정(CBAM) 실무",
+          "short": "CCUS·LCOE·CBAM",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 525,
+        "2": 525,
+        "3": 525,
+        "4": 525
+      },
+      "file": "packs/global-energy-grid-hydrogen-2026_pack.json.gz",
+      "bytes": 223734,
+      "sha256": "ed38f1609557d9a48412ca377e74a557ecd46dc45d2c66ac558ea2124c74c45e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T17:47:55+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-energy-grid-hydrogen-2026-pack.json",
+        "sha256": "ed38f1609557d9a48412ca377e74a557ecd46dc45d2c66ac558ea2124c74c45e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2168250,
+      "sha256Gz": "603211d245666f8e671d59de4ce3c466d06ad315fada9a27130e4a855e2a979b"
+    },
+    {
+      "appSlug": "global-aerospace-satellite-as9100-2026",
+      "appId": "global-aerospace-satellite-as9100-2026",
+      "packageId": "kr.workinvision.global-aerospace-satellite-as9100-2026",
+      "title": "GlobalPass · 우주·위성·궤도역학·AS9100·DO-178C 항공우주 마스터",
+      "subtitle": "케플러·호만전이·치올코프스키, 위성통신·GNSS·링크버짓, AS9100D·NADCAP, DO-178C·DO-254·ARP4754A DAL, ECSS·NASA SE·TVAC, OST·우주쓰레기·ITAR 6개 과목 2,112문항 · 4지선다",
+      "tagline": "궤도역학 계산부터 링크버짓 FSPL·C/N0, AS9102 초도품검사, DO-178C 구조적 커버리지·MC/DC, TRL·열진공 시험, 25년 규칙·ITAR 분류까지 계산형·판정형 문항으로 훈련하는 항공우주 마스터 팩",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "궤도역학·추진·자세제어 (케플러 궤도·호만전이·치올코프스키)",
+          "short": "궤도역학·추진",
+          "org": "AIAA · NASA 궤도역학 표준 교재",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "위성통신·GNSS·링크버짓·우주방사선 (EIRP·C/N0·GPS/Galileo)",
+          "short": "위성통신·GNSS",
+          "org": "ITU · GPS/Galileo · DVB",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "AS9100D·NADCAP·FOD·초도품검사 (항공우주 품질경영)",
+          "short": "AS9100·NADCAP",
+          "org": "IAQG · PRI(NADCAP)",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "DO-178C·DO-254·ARP4754A (항공 소프트웨어·하드웨어 DAL 인증)",
+          "short": "DO-178C·DAL",
+          "org": "RTCA · SAE · FAA/EASA",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "ECSS·NASA SE·TRL·열진공·진동시험 (우주 시스템 엔지니어링)",
+          "short": "ECSS·NASA SE",
+          "org": "ESA/ECSS · NASA",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "국제우주법·우주쓰레기·수출통제 (OST·책임협약·ITAR/EAR)",
+          "short": "우주법·수출통제",
+          "org": "UNOOSA · IADC · DDTC/BIS",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "궤도역학·추진·자세제어 (케플러 궤도·호만전이·치올코프스키)",
+        "위성통신·GNSS·링크버짓·우주방사선 (EIRP·C/N0·GPS/Galileo)",
+        "AS9100D·NADCAP·FOD·초도품검사 (항공우주 품질경영)",
+        "DO-178C·DO-254·ARP4754A (항공 소프트웨어·하드웨어 DAL 인증)",
+        "ECSS·NASA SE·TRL·열진공·진동시험 (우주 시스템 엔지니어링)",
+        "국제우주법·우주쓰레기·수출통제 (OST·책임협약·ITAR/EAR)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:궤도역학·추진·자세제어 (케플러 궤도·호만전이·치올코프스키)",
+          "exam": "ex1",
+          "name": "궤도역학·추진·자세제어 (케플러 궤도·호만전이·치올코프스키)",
+          "short": "궤도역학·추진",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex2:위성통신·GNSS·링크버짓·우주방사선 (EIRP·C/N0·GPS/Galileo)",
+          "exam": "ex2",
+          "name": "위성통신·GNSS·링크버짓·우주방사선 (EIRP·C/N0·GPS/Galileo)",
+          "short": "위성통신·GNSS",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex3:AS9100D·NADCAP·FOD·초도품검사 (항공우주 품질경영)",
+          "exam": "ex3",
+          "name": "AS9100D·NADCAP·FOD·초도품검사 (항공우주 품질경영)",
+          "short": "AS9100·NADCAP",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex4:DO-178C·DO-254·ARP4754A (항공 소프트웨어·하드웨어 DAL 인증)",
+          "exam": "ex4",
+          "name": "DO-178C·DO-254·ARP4754A (항공 소프트웨어·하드웨어 DAL 인증)",
+          "short": "DO-178C·DAL",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex5:ECSS·NASA SE·TRL·열진공·진동시험 (우주 시스템 엔지니어링)",
+          "exam": "ex5",
+          "name": "ECSS·NASA SE·TRL·열진공·진동시험 (우주 시스템 엔지니어링)",
+          "short": "ECSS·NASA SE",
+          "no": 1,
+          "q": 352
+        },
+        {
+          "key": "ex6:국제우주법·우주쓰레기·수출통제 (OST·책임협약·ITAR/EAR)",
+          "exam": "ex6",
+          "name": "국제우주법·우주쓰레기·수출통제 (OST·책임협약·ITAR/EAR)",
+          "short": "우주법·수출통제",
+          "no": 1,
+          "q": 352
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/global-aerospace-satellite-as9100-2026_pack.json.gz",
+      "bytes": 262332,
+      "sha256": "2a680e431aa14400882025241d27713b346a59dd482110042eeaf9a307f0eab7",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T18:39:33+09:00",
+      "source": {
+        "folder": "local:downloads/incoming31_stage6",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-aerospace-satellite-as9100-2026-pack.json",
+        "sha256": "2a680e431aa14400882025241d27713b346a59dd482110042eeaf9a307f0eab7",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2591464,
+      "sha256Gz": "44f007137e60505fae10591c8101c565435a4114fdd6de9299596cdf5ef743cd"
     },
     {
       "appSlug": "jambpass",
@@ -886,7 +2611,7 @@
         "4": 525
       },
       "file": "packs/jambpass_pack.json.gz",
-      "bytes": 212827,
+      "bytes": 208774,
       "sha256": "18f1d304f5e6988b2b31d3e4350fdb35d21ecd6bdf46251be36bbacb503c352e",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:39+09:00",
@@ -903,7 +2628,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2027675,
-      "sha256Gz": "4652bea6680f84a406cb95fcc78add69530dbe19023e885b2ae639fb6ef7e41c"
+      "sha256Gz": "db7a4a4b3879c7d2f572c90a8fe0d85c0932ca3a19dd061cd43f270885cd16b9"
     },
     {
       "appSlug": "kcsepass",
@@ -1032,7 +2757,7 @@
         "4": 750
       },
       "file": "packs/kcsepass_pack.json.gz",
-      "bytes": 266838,
+      "bytes": 258930,
       "sha256": "9cde7f502bb6ab6402dcc4d08e394899c56cc931d69e2d7ed29909cee9b802ac",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:05+09:00",
@@ -1049,7 +2774,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3231105,
-      "sha256Gz": "777281f412edb5c5a8997f7b5505dff80aeac83b31e4881b0f6cb5d040414e61"
+      "sha256Gz": "94314648ed8f6ab763714fbcef95f6dbd96f73dd25a87d1ab97deaa89c06373f"
     },
     {
       "appSlug": "nectapass",
@@ -1162,7 +2887,7 @@
         "4": 825
       },
       "file": "packs/nectapass_pack.json.gz",
-      "bytes": 329704,
+      "bytes": 320163,
       "sha256": "f66e9f96687ea837bdd082ab1f24793dc2061669d277dce7725910cb5737347e",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T07:17:56+09:00",
@@ -1179,7 +2904,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4058124,
-      "sha256Gz": "09461e5dff09846646c026be548f9d393829643161d839da01501e575512f824"
+      "sha256Gz": "e0d6526b263d656b7edcd0b0ccc08fb579eb70d027aee165adaba87e1d147a6a"
     },
     {
       "appSlug": "nzroadcode",
@@ -1259,7 +2984,7 @@
         "4": 537
       },
       "file": "packs/nzroadcode_pack.json.gz",
-      "bytes": 235333,
+      "bytes": 233370,
       "sha256": "7ad80467f90b7fd791703ed67b508f3480afc98880858935e80035a5909cefb2",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:46+09:00",
@@ -1276,7 +3001,163 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4204681,
-      "sha256Gz": "1bcffa7729e72b83cb5b24f181b9b4bfb0521bfe78dc1432a72462a026115205"
+      "sha256Gz": "d9801707e57be19d0f8f0e692e824c2bc0761acc20d137ebbad35bb7c224ed77"
+    },
+    {
+      "appSlug": "prmpass",
+      "appId": "prmpass",
+      "packageId": "kr.workinvision.prmpass",
+      "title": "PRMIA PRM 마스터 — 국제 리스크관리 전문가 9영역",
+      "subtitle": "Finance Theory · Financial Instruments · Financial Markets · Mathematical Foundations of Risk Measurement · Risk Management Frameworks and Operational Risk · Credit Risk and Counterparty Credit Risk · Market Risk, Asset Liability Management and Funds Transfer Pricing · Case Study Practicum · PRMIA Standards and Governance — 9개 영역 · 4지선다 3,300문항",
+      "tagline": "PRMIA PRM — Exam 1 60문항·Exam 2 84문항·각 4시간·60%, 9개 공식 영역 배분 3,300문항",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "prm1",
+          "name": "Professional Risk Manager (PRM) — Exam 1 Finance Foundations",
+          "short": "PRM Exam 1",
+          "org": "PRMIA (Professional Risk Managers' International Association)",
+          "subjectCount": 4,
+          "minutes": 240,
+          "pass": {
+            "min": 60,
+            "max": 100,
+            "items": "60문항 · 240분",
+            "percent": 60
+          }
+        },
+        {
+          "key": "prm2",
+          "name": "Professional Risk Manager (PRM) — Exam 2 Risk Management Practices",
+          "short": "PRM Exam 2",
+          "org": "PRMIA (Professional Risk Managers' International Association)",
+          "subjectCount": 5,
+          "minutes": 240,
+          "pass": {
+            "min": 60,
+            "max": 100,
+            "items": "84문항 · 240분",
+            "percent": 60
+          }
+        }
+      ],
+      "examNames": [
+        "Professional Risk Manager (PRM) — Exam 1 Finance Foundations",
+        "Professional Risk Manager (PRM) — Exam 2 Risk Management Practices"
+      ],
+      "subjects": [
+        {
+          "key": "prm1:Finance Theory",
+          "exam": "prm1",
+          "name": "Finance Theory",
+          "short": "재무이론",
+          "no": 1,
+          "q": 344
+        },
+        {
+          "key": "prm1:Financial Instruments",
+          "exam": "prm1",
+          "name": "Financial Instruments",
+          "short": "금융상품",
+          "no": 2,
+          "q": 344
+        },
+        {
+          "key": "prm1:Financial Markets",
+          "exam": "prm1",
+          "name": "Financial Markets",
+          "short": "금융시장",
+          "no": 3,
+          "q": 344
+        },
+        {
+          "key": "prm1:Mathematical Foundations of Risk Measurement",
+          "exam": "prm1",
+          "name": "Mathematical Foundations of Risk Measurement",
+          "short": "리스크 수리",
+          "no": 4,
+          "q": 344
+        },
+        {
+          "key": "prm2:Risk Management Frameworks and Operational Risk",
+          "exam": "prm2",
+          "name": "Risk Management Frameworks and Operational Risk",
+          "short": "리스크체계·운영",
+          "no": 5,
+          "q": 458
+        },
+        {
+          "key": "prm2:Credit Risk and Counterparty Credit Risk",
+          "exam": "prm2",
+          "name": "Credit Risk and Counterparty Credit Risk",
+          "short": "신용·거래상대방",
+          "no": 6,
+          "q": 458
+        },
+        {
+          "key": "prm2:Market Risk, Asset Liability Management and Funds Transfer Pricing",
+          "exam": "prm2",
+          "name": "Market Risk, Asset Liability Management and Funds Transfer Pricing",
+          "short": "시장·ALM·FTP",
+          "no": 7,
+          "q": 458
+        },
+        {
+          "key": "prm2:Case Study Practicum",
+          "exam": "prm2",
+          "name": "Case Study Practicum",
+          "short": "사례연구",
+          "no": 8,
+          "q": 458
+        },
+        {
+          "key": "prm2:PRMIA Standards and Governance",
+          "exam": "prm2",
+          "name": "PRMIA Standards and Governance",
+          "short": "PRMIA 표준·거버넌스",
+          "no": 9,
+          "q": 92
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/prmpass_pack.json.gz",
+      "bytes": 461376,
+      "sha256": "13c408e78805e19fb5144dfa7f7f66875c46bbdb4f6babfd2d0f52eca2f3a3cd",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T22:02:04+09:00",
+      "source": {
+        "folder": "local:downloads/incoming33_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "prmpass_pack.json",
+        "sha256": "13c408e78805e19fb5144dfa7f7f66875c46bbdb4f6babfd2d0f52eca2f3a3cd",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6211055,
+      "sha256Gz": "8c9a263b6059ddddada71f1aa1a4b947c11e7646421ae1c986d7cfa24693653a"
     },
     {
       "appSlug": "uaerta",
@@ -1380,7 +3261,7 @@
         "4": 534
       },
       "file": "packs/uaerta_pack.json.gz",
-      "bytes": 399242,
+      "bytes": 395786,
       "sha256": "ed491f8d42c8d2c6c94a3db6bb052c2dd22ebd7331df0beb56f6b1909e7de865",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T12:52:54+09:00",
@@ -1397,7 +3278,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 4754897,
-      "sha256Gz": "8c97f6e7bd62ee4563bbd0727ac0c8b4325a2d7a1839efcfa1bf47cc53095e14"
+      "sha256Gz": "a369c8e28a91fa6882c71887a67ca2b9fd9e63d0e8dfb0b713cb61f49c5f62c4"
     },
     {
       "appSlug": "wasscepass",
@@ -1535,7 +3416,7 @@
         "4": 525
       },
       "file": "packs/wasscepass_pack.json.gz",
-      "bytes": 198593,
+      "bytes": 194687,
       "sha256": "5e0bc987c70f2e0b78b62087ceb66448d5e10be1d5df30cd58d6b57ba7541290",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T13:07:09+09:00",
@@ -1552,7 +3433,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2186729,
-      "sha256Gz": "faf99ea37912549008c781af1012141f60879db17eeeb2208661ed663a7a2878"
+      "sha256Gz": "41a6aa0a2bb3390ff0a71babf0843657072ce74bda7dd7077dfc66e270c099e6"
     },
     {
       "appSlug": "ykspass",
@@ -1764,7 +3645,7 @@
         "5": 420
       },
       "file": "packs/ykspass_pack.json.gz",
-      "bytes": 150746,
+      "bytes": 147577,
       "sha256": "0f61d12465c29cc8c90352424e31c845651081a17d6b17dd3e4989d5f76c9560",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T09:17:53+09:00",
@@ -1781,7 +3662,115 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1493268,
-      "sha256Gz": "a1a988bdc948e48c7174aa9de4960d29d4f7e308746a7a4477c68b84f160daa1"
+      "sha256Gz": "4b53fc5cd27db02dd267024b67732722eb352d2d3a987e7baffe1a3e65ae7c9e"
+    },
+    {
+      "appSlug": "cbappass",
+      "appId": "cbappass",
+      "packageId": "kr.workinvision.cbappass",
+      "title": "국제 비즈니스 분석 전문가 인증 마스터 — Certified Business Analysis Professional (CBAP)",
+      "subtitle": "Business Analysis Planning and Monitoring · Elicitation and Collaboration · Requirements Life Cycle Management · Strategy Analysis · Requirements Analysis and Design Definition · Solution Evaluation — 6개 지식영역 4지선다 3,300문항",
+      "tagline": "IIBA CBAP — 120문항·210분, 6개 지식영역 비중 14/12/15/15/30/14% 그대로 담은 3,300문항",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "cbap",
+          "name": "Certified Business Analysis Professional (CBAP)",
+          "short": "비즈니스 분석 전문가",
+          "org": "International Institute of Business Analysis (IIBA)",
+          "subjectCount": 6,
+          "minutes": 210,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "Certified Business Analysis Professional (CBAP)"
+      ],
+      "subjects": [
+        {
+          "key": "cbap:Business Analysis Planning and Monitoring",
+          "exam": "cbap",
+          "name": "Business Analysis Planning and Monitoring",
+          "short": "BA 계획·모니터링",
+          "no": 1,
+          "q": 462
+        },
+        {
+          "key": "cbap:Elicitation and Collaboration",
+          "exam": "cbap",
+          "name": "Elicitation and Collaboration",
+          "short": "도출·협업",
+          "no": 2,
+          "q": 396
+        },
+        {
+          "key": "cbap:Requirements Life Cycle Management",
+          "exam": "cbap",
+          "name": "Requirements Life Cycle Management",
+          "short": "요구사항 생애주기",
+          "no": 3,
+          "q": 495
+        },
+        {
+          "key": "cbap:Strategy Analysis",
+          "exam": "cbap",
+          "name": "Strategy Analysis",
+          "short": "전략 분석",
+          "no": 4,
+          "q": 495
+        },
+        {
+          "key": "cbap:Requirements Analysis and Design Definition",
+          "exam": "cbap",
+          "name": "Requirements Analysis and Design Definition",
+          "short": "요구사항 분석·설계",
+          "no": 5,
+          "q": 990
+        },
+        {
+          "key": "cbap:Solution Evaluation",
+          "exam": "cbap",
+          "name": "Solution Evaluation",
+          "short": "해결책 평가",
+          "no": 6,
+          "q": 462
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/cbappass_pack.json.gz",
+      "bytes": 514158,
+      "sha256": "1feac561298fc8b30329acd24c270a340cc055beb7d903c4f5c21837b9bcd7ed",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-12T16:26:36+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming29_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "cbappass_pack.json",
+        "sha256": "1feac561298fc8b30329acd24c270a340cc055beb7d903c4f5c21837b9bcd7ed",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4273660,
+      "sha256Gz": "06a0d4d5370ede3aa2d77175814c32184eeb37abdf071c0985225789f0f499fc"
     },
     {
       "appSlug": "nscpass",
@@ -1910,7 +3899,7 @@
         "4": 525
       },
       "file": "packs/nscpass_pack.json.gz",
-      "bytes": 207262,
+      "bytes": 202789,
       "sha256": "f184a655ca102f51ba3243c2ed96a8a32e3e048eb212cf90c633e2c5fc065d4f",
       "version": "1.0.1",
       "updatedAt": "2026-12-11T14:29:07+09:00",
@@ -1927,7 +3916,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2137434,
-      "sha256Gz": "d25c4fd2ba49c9ae488172324031ec7adc8083c6fb1a326d76c071a405cad0e5"
+      "sha256Gz": "e5ba255ab7f5d5747e4d1846cd1d45cdb6c749021376dd8cde1f7fbd41cd3643"
     },
     {
       "appSlug": "latam-br-oab-crc-concursos-pro",
@@ -2199,7 +4188,7 @@
         "4": 609
       },
       "file": "packs/latam-br-oab-crc-concursos-pro_pack.json.gz",
-      "bytes": 248241,
+      "bytes": 241698,
       "sha256": "48e66639e16041f3828f82f45d1c9153e28a26e720b3317854cb49608beab625",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -2209,7 +4198,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2339025,
-      "sha256Gz": "a8d7ddb2e7cd0367b104c3ec75013bf6e9b9583cd9b9f39a73f1ad615ac2bf92"
+      "sha256Gz": "08ee8e19b6c7ae90ef2b8b12f5e851ca512b33bfa5dceecdfc65a7b3ef1b4c2a"
     },
     {
       "appSlug": "br-oab-2026",
@@ -2257,7 +4246,7 @@
         "4": 906
       },
       "file": "packs/br-oab-2026_pack.json.gz",
-      "bytes": 1943660,
+      "bytes": 1933924,
       "sha256": "0cf45fffec9d7d5b9ab9a588ae1296547abb74f69652020e34734127ed926a7a",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -2267,7 +4256,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 8446793,
-      "sha256Gz": "9f2b254a41c60f1e7b0d1a697ce41dc3dda6c69a2101a2b309a959adc048707f"
+      "sha256Gz": "79815a599aa154b6d3a79d838ae290e3aa55aa9f72edde3df11738a4c0fc4733"
     },
     {
       "appSlug": "eueepass",
@@ -2380,7 +4369,7 @@
         "4": 825
       },
       "file": "packs/eueepass_pack.json.gz",
-      "bytes": 245705,
+      "bytes": 237541,
       "sha256": "6db91b3dc79eebc94f670b6c6907021f3755df1ddffa22b8b99707c80d0fd1d5",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T18:45:01+09:00",
@@ -2397,7 +4386,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3252435,
-      "sha256Gz": "eb31cc3ddc54cf60a6b309f86455cfab789256a69dde681e6e1677f37bcedf46"
+      "sha256Gz": "66c0852246feae0024d03864e5c84d77aaddf057711a6c50a97116d2825a034f"
     },
     {
       "appSlug": "uzbdtmpass",
@@ -2526,7 +4515,7 @@
         "4": 825
       },
       "file": "packs/uzbdtmpass_pack.json.gz",
-      "bytes": 254445,
+      "bytes": 246140,
       "sha256": "cad77bfaa1ccf7da8bf0afdcf47c94fabe4aa603be2cba2eaf7cabfd0d04b07e",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:50+09:00",
@@ -2543,7 +4532,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2925965,
-      "sha256Gz": "f09c2b62608963efe0d135e856bfe231aed6aaa9cb24449edd8b3814beefea50"
+      "sha256Gz": "a7356ab5ef2180e3c20592192fcb6ccffb2f746562f6ea63c9c0620e12a3978e"
     },
     {
       "appSlug": "global-latam-za-driving-2026",
@@ -2633,7 +4622,7 @@
         "4": 525
       },
       "file": "packs/global-latam-za-driving-2026_pack.json.gz",
-      "bytes": 143495,
+      "bytes": 139097,
       "sha256": "5b77b913f4e5c7fded239fc11c7282911a0623bf178167e9d26e0c9b4e818a9b",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T13:06:58+09:00",
@@ -2650,7 +4639,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1994984,
-      "sha256Gz": "9976fb55d27fc87a310be04d3cb57e285c59bf867c74cd67963dbc61c2c23f3c"
+      "sha256Gz": "bd2262ec5dd350e93b6df7cdec3858bafe600e616f016379657a9a21b70b3662"
     },
     {
       "appSlug": "global-latam-cis-citizenship-2026",
@@ -2812,7 +4801,7 @@
         "4": 540
       },
       "file": "packs/global-latam-cis-citizenship-2026_pack.json.gz",
-      "bytes": 245019,
+      "bytes": 239832,
       "sha256": "50028b96ccbfc1b65ff349a9ecbdcae98f02a5fb431b04ecdf6168a890a0bbd6",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T07:17:33+09:00",
@@ -2829,7 +4818,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3410709,
-      "sha256Gz": "a5160fc583138b365d7f01c9f8f5563ebe6232e8f58400935881232d6163a214"
+      "sha256Gz": "3f6dd6231dbc53c55e6037b092a50fd9a3c36ff2cbff14e0de9ad2f06208ed44"
     },
     {
       "appSlug": "global-mena-africa-citizenship-2026",
@@ -3035,7 +5024,7 @@
         "4": 536
       },
       "file": "packs/global-mena-africa-citizenship-2026_pack.json.gz",
-      "bytes": 243379,
+      "bytes": 238882,
       "sha256": "e0a00c12987cae024b63eef3489818eb07bf62a5845ad29d26ad64463254d9df",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T06:07:50+09:00",
@@ -3052,7 +5041,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3344199,
-      "sha256Gz": "7589c3e67dee925f718b40ea03a33a80b825b9886e515b55bb533ad311624c19"
+      "sha256Gz": "607e13f372f8248b02cf295c3f473e6edeaf3b728f8e9060b69e02a9db735e69"
     },
     {
       "appSlug": "칠레-paes-psu",
@@ -3150,7 +5139,7 @@
         "4": 518
       },
       "file": "packs/칠레-paes-psu_pack.json.gz",
-      "bytes": 147649,
+      "bytes": 143578,
       "sha256": "e227a09864bf1f8204eab72a23667d30b1532a0debef80160a8b54ecbe8ac51d",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -3160,7 +5149,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1075155,
-      "sha256Gz": "545ac7f4475c959795a09159e8f9c6be3f04a8315663e3c8e67e634fa50f14f3"
+      "sha256Gz": "990eb38f3bd65ba2b38245785653ef3ec8868a80f0ba4dbd321636558df17909"
     },
     {
       "appSlug": "kazakhuntpass",
@@ -3305,7 +5294,7 @@
         "4": 825
       },
       "file": "packs/kazakhuntpass_pack.json.gz",
-      "bytes": 300249,
+      "bytes": 288742,
       "sha256": "429f024af0c767d25410d005cebc2a25917bfd74affe4d2aa2ae36afd231ee05",
       "version": "1.0.0",
       "updatedAt": "2026-12-12T11:47:03+09:00",
@@ -3322,7 +5311,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 3742808,
-      "sha256Gz": "870ad0865793813589e5ed8027c2b65adc57b407604143e2d59a16b752f79cbf"
+      "sha256Gz": "50a1901429c951dbe34096fdf7ac88d7ed51480945168e58d81bc8b9a5488a1c"
     },
     {
       "appSlug": "ca-g1-citizenship-2026",
@@ -3442,7 +5431,7 @@
         "4": 544
       },
       "file": "packs/ca-g1-citizenship-2026_pack.json.gz",
-      "bytes": 150107,
+      "bytes": 149355,
       "sha256": "a73603d989a77ccbd5ca39fa07875dc6d13fc7dd952119d787077390ca49cbdd",
       "version": "1.0.0",
       "updatedAt": "2026-12-11T07:38:38+09:00",
@@ -3459,7 +5448,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 2278257,
-      "sha256Gz": "cc125793bd28616a07ecb779874197825460da5c352f801d58726c8f75a4d94b"
+      "sha256Gz": "7157168a4ab52e13551d8e4b23c1cd5961ccb5d96ddf8c22b812ee995969d0ea"
     },
     {
       "appSlug": "col-icfes-2026",
@@ -4124,7 +6113,7 @@
         "4": 556
       },
       "file": "packs/col-icfes-2026_pack.json.gz",
-      "bytes": 184937,
+      "bytes": 179956,
       "sha256": "471b80b26bb53bf3302f6ba6d1a34f78cc61941104639ea93c4eef2dda77ebac",
       "version": "1.0.0",
       "updatedAt": "2026-12-10T15:49:20+09:00",
@@ -4134,7 +6123,7 @@
       },
       "encoding": "gzip",
       "bytesRaw": 1262844,
-      "sha256Gz": "d20c49a71458081b2e12e6e2c8d3fcfe2e48f071b730fde900f3f2b61078246a"
+      "sha256Gz": "31b0f8e72ac5a72a0e822cebfaabee367712d45c977f4522bd69e92a19f78a2c"
     },
     {
       "appSlug": "pe-enam-2026",
@@ -4256,7 +6245,7 @@
         "5": 88
       },
       "file": "packs/pe-enam-2026_pack.json.gz",
-      "bytes": 880703,
+      "bytes": 866012,
       "sha256": "7c696457e2a6de10888df6fb20bb97a15e89ca94b25a321656b25be16de1b6fc",
       "version": "1.0.2",
       "updatedAt": "2026-12-10T15:59:52+09:00",
@@ -4266,14 +6255,14 @@
       },
       "encoding": "gzip",
       "bytesRaw": 6879651,
-      "sha256Gz": "ed38b512f0a985ad40b72edd3925a53fa9e49166f2523bedf58bac5b15825dac"
+      "sha256Gz": "6f416d1515de36fa87d29f23d3d34a8a2da7b7176a8a568202432607b54c9130"
     }
   ],
-  "updatedAt": "2026-12-12T12:05:46+09:00",
+  "updatedAt": "2026-12-12T23:21:22+09:00",
   "categoryNo": 7,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 64,
-  "bundleVersion": "2.7.0",
+  "roundCount": 313,
+  "bundleVersion": "3.4.0",
   "cdnProfile": "gzip"
 }
