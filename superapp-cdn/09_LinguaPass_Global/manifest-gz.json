@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 44,
-  "questionCount": 110116,
-  "subjectCount": 447,
+  "packCount": 45,
+  "questionCount": 112242,
+  "subjectCount": 457,
   "packs": [
     {
       "appSlug": "celpippass",
@@ -1300,6 +1300,144 @@
       "encoding": "gzip",
       "bytesRaw": 4779623,
       "sha256Gz": "b390c71033baf2e4740380788ab8b9d18d1e946f2dbd124f586c85f7a2ffe190"
+    },
+    {
+      "appSlug": "lingua-linguaskill-bulats-biz-2026",
+      "appId": "lingua-linguaskill-bulats-biz-2026",
+      "packageId": "kr.workinvision.lingua-linguaskill-bulats-biz-2026",
+      "title": "LinguaPass Global · Cambridge Linguaskill Business & BULATS 비즈니스 영어 마스터 — 10과목",
+      "subtitle": "Linguaskill Business(케임브리지) 4개 모듈(Reading·Listening·Writing·Speaking) 대비 — 비즈니스 핵심 어휘·콜로케이션·문법·실무 독해·회의 청취·격식 표현·기능 표현·구동사 2,126문항 · 4지선다 · 한국어 해설",
+      "tagline": "구매·판매·재무·인사·물류 현장의 영어를 어휘부터 회의 발화, 이메일 격식, 협상 표현까지 2,126제로 훈련하는 Linguaskill Business (BULATS 후속) 대비 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "lsk",
+          "name": "Linguaskill Business (Cambridge University Press & Assessment) — 비즈니스 영어 인증시험",
+          "short": "Linguaskill Business",
+          "org": "Cambridge University Press & Assessment · Reading / Listening / Writing / Speaking 4개 모듈",
+          "subjectCount": 10,
+          "minutes": 151,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Linguaskill Business (Cambridge University Press & Assessment) — 비즈니스 영어 인증시험"
+      ],
+      "subjects": [
+        {
+          "key": "lsk:어휘 · 비즈니스 핵심 어휘(구매·판매·재무·인사·사무·물류)",
+          "exam": "lsk",
+          "name": "어휘 · 비즈니스 핵심 어휘(구매·판매·재무·인사·사무·물류)",
+          "short": "핵심 어휘",
+          "no": 1,
+          "q": 344
+        },
+        {
+          "key": "lsk:어휘 · 비즈니스 콜로케이션(동사·명사·전치사 결합)",
+          "exam": "lsk",
+          "name": "어휘 · 비즈니스 콜로케이션(동사·명사·전치사 결합)",
+          "short": "콜로케이션",
+          "no": 2,
+          "q": 270
+        },
+        {
+          "key": "lsk:문법 · 동사·시제·태·조동사(문장 완성)",
+          "exam": "lsk",
+          "name": "문법 · 동사·시제·태·조동사(문장 완성)",
+          "short": "문법(동사·시제)",
+          "no": 3,
+          "q": 240
+        },
+        {
+          "key": "lsk:문법 · 전치사·관사·연결어·비교·관계사",
+          "exam": "lsk",
+          "name": "문법 · 전치사·관사·연결어·비교·관계사",
+          "short": "문법(전치사·연결)",
+          "no": 4,
+          "q": 240
+        },
+        {
+          "key": "lsk:독해 · 이메일·공지·메모·보고서(실무 단문)",
+          "exam": "lsk",
+          "name": "독해 · 이메일·공지·메모·보고서(실무 단문)",
+          "short": "독해(실무 단문)",
+          "no": 5,
+          "q": 140
+        },
+        {
+          "key": "lsk:독해 · 기사·보도자료·계약·분기보고서(장문)",
+          "exam": "lsk",
+          "name": "독해 · 기사·보도자료·계약·분기보고서(장문)",
+          "short": "독해(장문)",
+          "no": 6,
+          "q": 112
+        },
+        {
+          "key": "lsk:듣기 · 회의·전화·발표·음성메시지 녹취록",
+          "exam": "lsk",
+          "name": "듣기 · 회의·전화·발표·음성메시지 녹취록",
+          "short": "듣기(녹취록)",
+          "no": 7,
+          "q": 140
+        },
+        {
+          "key": "lsk:쓰기 · 이메일·보고서 문장(격식·정중·간결)",
+          "exam": "lsk",
+          "name": "쓰기 · 이메일·보고서 문장(격식·정중·간결)",
+          "short": "쓰기(격식 표현)",
+          "no": 8,
+          "q": 160
+        },
+        {
+          "key": "lsk:실무 · 회의·협상·발표 기능 표현",
+          "exam": "lsk",
+          "name": "실무 · 회의·협상·발표 기능 표현",
+          "short": "실무 기능 표현",
+          "no": 9,
+          "q": 240
+        },
+        {
+          "key": "lsk:응용 · 구동사·관용 표현·비즈니스 숙어",
+          "exam": "lsk",
+          "name": "응용 · 구동사·관용 표현·비즈니스 숙어",
+          "short": "구동사·관용",
+          "no": 10,
+          "q": 240
+        }
+      ],
+      "subjectCount": 10,
+      "questionCount": 2126,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 532,
+        "2": 532,
+        "3": 531,
+        "4": 531
+      },
+      "file": "packs/lingua-linguaskill-bulats-biz-2026_pack.json.gz",
+      "bytes": 235784,
+      "sha256": "134c554ec97f1373b4c76fbe68c0387d469bba295fb803e955314a669808ad99",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T06:18:34+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming40_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-linguaskill-bulats-biz-2026-pack.json",
+        "sha256": "134c554ec97f1373b4c76fbe68c0387d469bba295fb803e955314a669808ad99",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2678316,
+      "sha256Gz": "9573f4167c0c80bfb74fb340cf7654e3d239cc21f7f9b9538df3b42c3c5d4ac2"
     },
     {
       "appSlug": "lingua-toefl-junior-2026",
@@ -7037,11 +7175,11 @@
       "sha256Gz": "0f199f094f62f89be9dab62160bebe535bb79d94bb5289d634667a87dc9b0824"
     }
   ],
-  "updatedAt": "2026-12-13T05:33:08+09:00",
+  "updatedAt": "2026-12-13T08:12:28+09:00",
   "categoryNo": 9,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 404,
-  "bundleVersion": "3.6.0",
+  "roundCount": 408,
+  "bundleVersion": "3.8.0",
   "cdnProfile": "gzip"
 }
