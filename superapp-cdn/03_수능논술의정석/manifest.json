@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 31,
-  "questionCount": 63769,
-  "subjectCount": 182,
+  "packCount": 32,
+  "questionCount": 65869,
+  "subjectCount": 188,
   "packs": [
     {
       "appSlug": "suneung-2028-integrated-2026",
@@ -2442,6 +2442,182 @@
       "sha256Gz": "268f88a4b006ddd4e7708c7441c1de581ffbcf5b81ed092ee8a99da4e1c022ab"
     },
     {
+      "appSlug": "suneung-vocational-inquiry-2026",
+      "appId": "suneung-vocational-inquiry-2026",
+      "packageId": "kr.workinvision.suneung-vocational-inquiry-2026",
+      "title": "수능 직업탐구 마스터 — 성공적인 직업생활·농업·공업·상업·수산해운·인간 발달",
+      "subtitle": "수능 직업탐구 6과목 2,100제(과목당 350문항) · 5지선다 실전 규격",
+      "tagline": "성공적인 직업생활 + 농업 기초 기술·공업 일반·상업 경제·수산·해운 산업 기초·인간 발달 6과목 2,100문항 · 전 문항 5지선다 · 과목별 5회 모의고사",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "career",
+          "name": "성공적인 직업생활",
+          "short": "성공적인 직업생활",
+          "org": "한국교육과정평가원 수능 직업탐구 전문 공통과목(2015 개정 전문 교과Ⅱ)",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "agri",
+          "name": "농업 기초 기술",
+          "short": "농업 기초 기술",
+          "org": "한국교육과정평가원 수능 직업탐구 농업 계열 선택과목",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "industry",
+          "name": "공업 일반",
+          "short": "공업 일반",
+          "org": "한국교육과정평가원 수능 직업탐구 공업 계열 선택과목",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "business",
+          "name": "상업 경제",
+          "short": "상업 경제",
+          "org": "한국교육과정평가원 수능 직업탐구 상업 계열 선택과목",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "fishery",
+          "name": "수산·해운 산업 기초",
+          "short": "수산·해운 기초",
+          "org": "한국교육과정평가원 수능 직업탐구 수산·해운 계열 선택과목",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        },
+        {
+          "key": "human",
+          "name": "인간 발달",
+          "short": "인간 발달",
+          "org": "한국교육과정평가원 수능 직업탐구 인간 발달 선택과목",
+          "subjectCount": 1,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "성공적인 직업생활",
+        "농업 기초 기술",
+        "공업 일반",
+        "상업 경제",
+        "수산·해운 산업 기초",
+        "인간 발달"
+      ],
+      "subjects": [
+        {
+          "key": "career:성공적인 직업생활",
+          "exam": "career",
+          "name": "성공적인 직업생활",
+          "short": "성공적인 직업생활",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "agri:농업 기초 기술",
+          "exam": "agri",
+          "name": "농업 기초 기술",
+          "short": "농업 기초 기술",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "industry:공업 일반",
+          "exam": "industry",
+          "name": "공업 일반",
+          "short": "공업 일반",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "business:상업 경제",
+          "exam": "business",
+          "name": "상업 경제",
+          "short": "상업 경제",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "fishery:수산·해운 산업 기초",
+          "exam": "fishery",
+          "name": "수산·해운 산업 기초",
+          "short": "수산·해운 기초",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "human:인간 발달",
+          "exam": "human",
+          "name": "인간 발달",
+          "short": "인간 발달",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 13,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-vocational-inquiry-2026_pack.json.gz",
+      "bytes": 362669,
+      "sha256": "6cc1427932ed833bbc0f2f843b3e09ce39cf272bdc47ceb218a98deb4361e6d5",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T05:30:39+09:00",
+      "source": {
+        "folder": "local:downloads/incoming38_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-vocational-inquiry-2026-pack.json",
+        "sha256": "6cc1427932ed833bbc0f2f843b3e09ce39cf272bdc47ceb218a98deb4361e6d5",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3888554,
+      "sha256Gz": "c1c1385d54204363d98f1f48af5ed6d3afa77da43ea15bc52548d28aed924cce"
+    },
+    {
       "appSlug": "suneung-history-essay-2026",
       "appId": "suneung-history-essay-2026",
       "packageId": "kr.workinvision.suneunghistoryessay2026",
@@ -3727,11 +3903,11 @@
       "sha256Gz": "0d04d7f21743266d79e99dd290cb7d609ccfed430e2b8c0b0c0ed4f11536e9ed"
     }
   ],
-  "updatedAt": "2026-12-12T23:21:22+09:00",
+  "updatedAt": "2026-12-13T05:33:08+09:00",
   "categoryNo": 3,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 183,
-  "bundleVersion": "3.4.0",
+  "roundCount": 196,
+  "bundleVersion": "3.6.0",
   "cdnProfile": "gzip"
 }
