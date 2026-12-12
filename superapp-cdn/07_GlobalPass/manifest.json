@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 38,
-  "questionCount": 96752,
-  "subjectCount": 409,
+  "packCount": 39,
+  "questionCount": 98852,
+  "subjectCount": 415,
   "packs": [
     {
       "appSlug": "asispass",
@@ -1125,6 +1125,162 @@
       "encoding": "gzip",
       "bytesRaw": 1374599,
       "sha256Gz": "52e37dba82f8fad0ba87c4185f018acfa23e983e9dff7cba47c83fb9ba3f5894"
+    },
+    {
+      "appSlug": "global-rail-safety-signalling-2026",
+      "appId": "global-rail-safety-signalling-2026",
+      "packageId": "kr.workinvision.global-rail-safety-signalling-2026",
+      "title": "GlobalPass · 국제 철도 안전·신호·RAMS·ETCS/ERTMS 마스터 (IRSE·EN 5012x·TSI)",
+      "subtitle": "IRSE 신호 라이선스 · EN 50126/50129 RAMS·기능안전 · ETCS/ERTMS · EU TSI·안전인증 · 운영 SMS·RID 위험물 · 차량·인프라 기술기준 6과목 2,100문항 · 4지선다 · 한국어 해설",
+      "tagline": "SIL 4의 THR 10⁻⁹~10⁻⁸/h, ETCS B4R1과 FRMCS B0, TSI CCS 2023/1695, EN 50155 0.7~1.25Un, 15kV 16.7Hz의 12~18kV까지 2,100제로 훈련하는 국제 철도 안전·신호 통합 팩",
+      "category": "7. GlobalPass",
+      "exams": [
+        {
+          "key": "grs-irse",
+          "name": "IRSE Licence · 철도신호 원리와 실무",
+          "short": "IRSE·신호원리",
+          "org": "Institution of Railway Signal Engineers (IRSE) · IRSE Licensing",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "grs-rams",
+          "name": "EN 50126 · EN 50129 기능안전과 RAMS",
+          "short": "RAMS·기능안전",
+          "org": "CENELEC TC 9X · 독립안전평가자(ISA) · 철도 안전당국",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "grs-etcs",
+          "name": "ERTMS/ETCS 차상·지상 시스템과 운영",
+          "short": "ETCS·ERTMS",
+          "org": "European Union Agency for Railways (ERA) · ERTMS Users Group",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "grs-eu",
+          "name": "EU 철도 상호운용성(TSI)과 안전인증 체계",
+          "short": "TSI·EU인증",
+          "org": "ERA · 국가안전당국(NSA) · 지정기관(Notified Body)",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "grs-ops",
+          "name": "철도 운영 안전관리와 위험물 운송",
+          "short": "운영·SMS·위험물",
+          "org": "철도운영자(RU) · 인프라관리자(IM) · OTIF",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "grs-vehicle",
+          "name": "철도차량 전자장비와 인프라 기술기준",
+          "short": "차량·인프라",
+          "org": "CENELEC TC 9X · UIC · 차량 제작사",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "IRSE Licence · 철도신호 원리와 실무",
+        "EN 50126 · EN 50129 기능안전과 RAMS",
+        "ERTMS/ETCS 차상·지상 시스템과 운영",
+        "EU 철도 상호운용성(TSI)과 안전인증 체계",
+        "철도 운영 안전관리와 위험물 운송",
+        "철도차량 전자장비와 인프라 기술기준"
+      ],
+      "subjects": [
+        {
+          "key": "grs-irse:IRSE 철도신호 라이선스 — 신호 원리·폐색·연동·열차검지·선로변 설비",
+          "exam": "grs-irse",
+          "name": "IRSE 철도신호 라이선스 — 신호 원리·폐색·연동·열차검지·선로변 설비",
+          "short": "IRSE·신호원리",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "grs-rams:EN 50126/50129 RAMS·기능안전 — 생애주기·SIL·안전사례·소프트웨어/통신",
+          "exam": "grs-rams",
+          "name": "EN 50126/50129 RAMS·기능안전 — 생애주기·SIL·안전사례·소프트웨어/통신",
+          "short": "RAMS·기능안전",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "grs-etcs:ETCS/ERTMS — 베이스라인·레벨·발리스·RBC·제동곡선·ATO/FRMCS",
+          "exam": "grs-etcs",
+          "name": "ETCS/ERTMS — 베이스라인·레벨·발리스·RBC·제동곡선·ATO/FRMCS",
+          "short": "ETCS·ERTMS",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "grs-eu:EU 상호운용성·안전인증 — TSI·ERA 단일안전인증·CSM RA·ECM·운전면허",
+          "exam": "grs-eu",
+          "name": "EU 상호운용성·안전인증 — TSI·ERA 단일안전인증·CSM RA·ECM·운전면허",
+          "short": "TSI·EU인증",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "grs-ops:철도 운영·안전관리체계(SMS)·위험물(RID)·인간요인·사고대응",
+          "exam": "grs-ops",
+          "name": "철도 운영·안전관리체계(SMS)·위험물(RID)·인간요인·사고대응",
+          "short": "운영·SMS·위험물",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "grs-vehicle:철도차량·인프라 — EN 50155·EMC·견인전력·주행동역학·충돌/화재",
+          "exam": "grs-vehicle",
+          "name": "철도차량·인프라 — EN 50155·EMC·견인전력·주행동역학·충돌/화재",
+          "short": "차량·인프라",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 5,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 522,
+        "4": 522
+      },
+      "file": "packs/global-rail-safety-signalling-2026_pack.json.gz",
+      "bytes": 203326,
+      "sha256": "d2b0736b33e1ee7a10d2810deb8211d27de0f93cef97587bed84dc681bdf757b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T05:30:23+09:00",
+      "source": {
+        "folder": "local:downloads/incoming38_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "global-rail-safety-signalling-2026-pack.json",
+        "sha256": "d2b0736b33e1ee7a10d2810deb8211d27de0f93cef97587bed84dc681bdf757b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3362885,
+      "sha256Gz": "94c5d077bbf11f8c49dfae789500ecf70c1dc68a94b4694de84674ade8fd5d15"
     },
     {
       "appSlug": "global-trade-shipping-iata-2026",
@@ -6258,11 +6414,11 @@
       "sha256Gz": "6f416d1515de36fa87d29f23d3d34a8a2da7b7176a8a568202432607b54c9130"
     }
   ],
-  "updatedAt": "2026-12-12T23:21:22+09:00",
+  "updatedAt": "2026-12-13T05:33:08+09:00",
   "categoryNo": 7,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 313,
-  "bundleVersion": "3.4.0",
+  "roundCount": 318,
+  "bundleVersion": "3.6.0",
   "cdnProfile": "gzip"
 }
