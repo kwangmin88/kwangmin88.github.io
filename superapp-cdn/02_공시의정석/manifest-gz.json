@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 36,
-  "questionCount": 70533,
-  "subjectCount": 245,
+  "packCount": 38,
+  "questionCount": 74791,
+  "subjectCount": 257,
   "packs": [
     {
       "appSlug": "psatpass",
@@ -1138,10 +1138,10 @@
         "4": 563
       },
       "file": "packs/gongsi-env-chem-land-2026_pack.json.gz",
-      "bytes": 190628,
-      "sha256": "667f618484c860125f11b9066de6cc4cc5825c24521fddfbfe79bc43789d259d",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T07:32:00+09:00",
+      "bytes": 191282,
+      "sha256": "1bfd5dc7105600ab75a9d5020d34ed1b08862fed9f718e18dc6b572a2e807187",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:51:56+09:00",
       "source": {
         "folder": "local:products/superapp-packs/_staging/v380",
         "fileId": null,
@@ -1154,8 +1154,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 2579536,
-      "sha256Gz": "83969bf19e9ecf1b3a772f2a3fef1ea0b0b4e25e896e13e01313f2e86b1a88d2"
+      "bytesRaw": 2638140,
+      "sha256Gz": "c0377bf6951f2a795b3e9ecb2383cbfb8ec013a913a8a7d1337d9ab278d6bfe7"
     },
     {
       "appSlug": "gongsi-audit-election-immig-2026",
@@ -1244,10 +1244,10 @@
         "4": 548
       },
       "file": "packs/gongsi-audit-election-immig-2026_pack.json.gz",
-      "bytes": 167506,
-      "sha256": "5d62d5d1deaec18fd66a8a6ed4db490e6cc11ff0f82775f080315912657dd401",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T23:12:06+09:00",
+      "bytes": 168418,
+      "sha256": "6d67724c4e9a877aded351f683b7448fa89d14d46591d2de84131294a8c87190",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:51:55+09:00",
       "source": {
         "folder": "local:downloads/incoming34_passB",
         "fileId": null,
@@ -1260,8 +1260,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 2615912,
-      "sha256Gz": "c0ac0fd3f5e3de9e032b03b5a868f435d154099005181fea4fe1411c8a05bbd3"
+      "bytesRaw": 2688248,
+      "sha256Gz": "4fb3340e29da787bed0544cf2665c463b7a667d7b4aea576652c958b023b2286"
     },
     {
       "appSlug": "gongsi-audit-election-2026",
@@ -1721,10 +1721,10 @@
         "4": 559
       },
       "file": "packs/gongsi-labor-welfare-97-2026_pack.json.gz",
-      "bytes": 210808,
-      "sha256": "2abc5efb8683bad3684a1c818a200f36584ab3597557d24325a87df5540bdc2a",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T19:13:32+09:00",
+      "bytes": 211678,
+      "sha256": "c6679215c50920103cb823e777e62238f84b57f6c7c5128dab857f134e134080",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:51:56+09:00",
       "source": {
         "folder": "local:downloads/incoming32_stage2",
         "fileId": null,
@@ -1737,8 +1737,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 2763988,
-      "sha256Gz": "4de6433897fd607f06b0652e9440b21b690a9268c70516d3c4624ad0a2faba1f"
+      "bytesRaw": 2828890,
+      "sha256Gz": "7a03ef920f0425d613eba750269783739147599baa9b67ae9fe51f18a0993e8c"
     },
     {
       "appSlug": "gongsi-public-enterprise-major-2026",
@@ -3247,10 +3247,10 @@
         "4": 569
       },
       "file": "packs/gongsi-agri-forest-2026_pack.json.gz",
-      "bytes": 222949,
-      "sha256": "dbc41ca317c0ead5085e20a1b1e773fc09fa271e81ab97375d18b11f2fc7a891",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T05:30:24+09:00",
+      "bytes": 223819,
+      "sha256": "f4b7d83d35f8073114d4c8ba9dda1ca038f4f4cef322477b1c6cc891083db45d",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:51:55+09:00",
       "source": {
         "folder": "local:downloads/incoming38_stage",
         "fileId": null,
@@ -3263,8 +3263,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 3387324,
-      "sha256Gz": "8859853eb73511892e3e3ea1c0837b2039aa40d69cedc96a706c746b95021284"
+      "bytesRaw": 3441972,
+      "sha256Gz": "60ec3c17eb8fa58fba849a9132a7da6f14a7e96d53720b827bf29f9c685c925c"
     },
     {
       "appSlug": "gongsi-bangjae-safety-2026",
@@ -3353,10 +3353,10 @@
         "4": 533
       },
       "file": "packs/gongsi-bangjae-safety-2026_pack.json.gz",
-      "bytes": 170257,
-      "sha256": "a7a4b8ccf6fa5bef99e8dd15ae9cb0cf9cf55a151beafd78899673b79f31e804",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T04:42:28+09:00",
+      "bytes": 170831,
+      "sha256": "7100bf63ceadf03646b3d254dcbfe1c310b19f9246e207d5e9e345426751cbb0",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:51:55+09:00",
       "source": {
         "folder": "local:products/superapp-packs/_staging/v350",
         "fileId": null,
@@ -3369,8 +3369,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 2399540,
-      "sha256Gz": "db7ddac87b643ba7661630a58ec06dc7169d504e007b9b423cb2fb96ea95cafc"
+      "bytesRaw": 2457185,
+      "sha256Gz": "843384247147f0b3edd50eee88a00fe3dd2e97787df60ddedddd2683c1a4853d"
     },
     {
       "appSlug": "gongsi-court-prosecution-2026",
@@ -3506,6 +3506,112 @@
       "encoding": "gzip",
       "bytesRaw": 1532598,
       "sha256Gz": "d77b451122868dbf1540cb0838f5adca5bf2e2e45a0be5bf9535a665a0c02e48"
+    },
+    {
+      "appSlug": "gongsi-public-health-nurse-2026",
+      "appId": "gongsi-public-health-nurse-2026",
+      "packageId": "kr.workinvision.gongsi-public-health-nurse-2026",
+      "title": "공시의 정석 · 보건·간호직(8·9급) 전공 마스터",
+      "subtitle": "보건직(공중보건학·보건행정·식품위생학), 간호직(지역사회간호학·간호관리학·간호학 보론) 6과목 2,120문항",
+      "tagline": "공무원 보건직·간호직·의료기술직·식품위생직 8·9급 대비 6과목 2,120문항 · 지역보건법·국민건강증진법·의료법·감염병예방법·식품위생법 조문 · 영아사망률·민감도·DALY·수액 속도·소아 용량 전수 Python 검산 · 연도·회차 태깅 · 과목별 모의고사 3회",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "지방직·국가직 8·9급 보건·간호직(보건·의료기술·식품위생) 공개경쟁채용",
+          "short": "보건·간호직",
+          "org": "인사혁신처·보건복지부·지방자치단체",
+          "subjectCount": 6,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "지방직·국가직 8·9급 보건·간호직(보건·의료기술·식품위생) 공개경쟁채용"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:보건직 · 공중보건학",
+          "exam": "ex1",
+          "name": "보건직 · 공중보건학",
+          "short": "공중보건학",
+          "no": 1,
+          "q": 367
+        },
+        {
+          "key": "ex1:보건직 · 보건행정",
+          "exam": "ex1",
+          "name": "보건직 · 보건행정",
+          "short": "보건행정",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "ex1:간호직 · 지역사회간호학",
+          "exam": "ex1",
+          "name": "간호직 · 지역사회간호학",
+          "short": "지역사회간호학",
+          "no": 3,
+          "q": 348
+        },
+        {
+          "key": "ex1:간호직 · 간호관리학",
+          "exam": "ex1",
+          "name": "간호직 · 간호관리학",
+          "short": "간호관리학",
+          "no": 4,
+          "q": 351
+        },
+        {
+          "key": "ex1:보건·간호직 · 식품위생학",
+          "exam": "ex1",
+          "name": "보건·간호직 · 식품위생학",
+          "short": "식품위생학",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "ex1:간호직 · 간호학 보론",
+          "exam": "ex1",
+          "name": "간호직 · 간호학 보론",
+          "short": "간호학 보론",
+          "no": 6,
+          "q": 354
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2120,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 530,
+        "2": 530,
+        "3": 530,
+        "4": 530
+      },
+      "file": "packs/gongsi-public-health-nurse-2026_pack.json.gz",
+      "bytes": 202585,
+      "sha256": "2d0d64dab30089ec49f8dc64f1d556933b178554ed46938272437e7faf10b36f",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T12:11:01+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v3110",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-public-health-nurse-2026-pack.json",
+        "sha256": "b8183f500e6d6d9f1eae8e536d551ee29614b36a2342e1db278c47a39dfbf5e4",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2971544,
+      "sha256Gz": "4ef1c3ef357522828fc4a48aab88108f14ba67e0a8980f6346e93f2b97803b6e"
     },
     {
       "appSlug": "gongsi-tax-customs-acct-2026",
@@ -3993,6 +4099,122 @@
       "sha256Gz": "22ed3f6839271d35f3d0d3a5d15f5a34f3a4ffff4973f5302a5733e0178732d3"
     },
     {
+      "appSlug": "gongsi-urban-cadastral-2026",
+      "appId": "gongsi-urban-cadastral-2026",
+      "packageId": "kr.workinvision.gongsi-urban-cadastral-2026",
+      "title": "공시의 정석 · 지방직 9급 도시계획직·지적직 공간정보·토지행정 마스터",
+      "subtitle": "도시계획직(도시계획개론·토지이용계획·단지계획)과 지적직(지적측량·지적전산학개론·지적법규) 6과목 2,138문항",
+      "tagline": "도시계획·지적 9급 대비 6과목 2,138문항 · 국토계획법 용도지역 21종·용도지구·개발행위허가 · 공간정보관리법 지적공부·토지이동·지적재조사 · 트래버스 폐합차·좌표면적·축척 환산 전수 Python 검산 · 연도·회차 태깅 · 과목별 모의고사 3회",
+      "category": "2. 공시의 정석",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "지방직 9급 도시계획직 공개경쟁채용",
+          "short": "도시계획직",
+          "org": "지방자치단체(시·도 인사위원회)",
+          "subjectCount": 3,
+          "minutes": 110,
+          "pass": null
+        },
+        {
+          "key": "ex2",
+          "name": "지방직 9급 지적직 공개경쟁채용",
+          "short": "지적직",
+          "org": "지방자치단체(시·도 인사위원회)",
+          "subjectCount": 3,
+          "minutes": 110,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "지방직 9급 도시계획직 공개경쟁채용",
+        "지방직 9급 지적직 공개경쟁채용"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:도시계획개론",
+          "exam": "ex1",
+          "name": "도시계획개론",
+          "short": "도시계획개론",
+          "no": 1,
+          "q": 365
+        },
+        {
+          "key": "ex1:토지이용계획",
+          "exam": "ex1",
+          "name": "토지이용계획",
+          "short": "토지이용계획",
+          "no": 2,
+          "q": 351
+        },
+        {
+          "key": "ex1:단지계획",
+          "exam": "ex1",
+          "name": "단지계획",
+          "short": "단지계획",
+          "no": 3,
+          "q": 356
+        },
+        {
+          "key": "ex2:지적측량",
+          "exam": "ex2",
+          "name": "지적측량",
+          "short": "지적측량",
+          "no": 4,
+          "q": 370
+        },
+        {
+          "key": "ex2:지적전산학개론",
+          "exam": "ex2",
+          "name": "지적전산학개론",
+          "short": "지적전산학개론",
+          "no": 5,
+          "q": 347
+        },
+        {
+          "key": "ex2:지적법규",
+          "exam": "ex2",
+          "name": "지적법규",
+          "short": "지적법규",
+          "no": 6,
+          "q": 349
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2138,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 535,
+        "2": 535,
+        "3": 534,
+        "4": 534
+      },
+      "file": "packs/gongsi-urban-cadastral-2026_pack.json.gz",
+      "bytes": 244912,
+      "sha256": "2266ff211473dbf2933f928061cdf43ded23c37fbbda74edea99a937dcd893d0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T11:00:03+09:00",
+      "source": {
+        "folder": "local:../../products/superapp-packs/_staging/v3100",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "gongsi-urban-cadastral-2026-pack.json",
+        "sha256": "2266ff211473dbf2933f928061cdf43ded23c37fbbda74edea99a937dcd893d0",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4013517,
+      "sha256Gz": "f718702e154418e9dd4c473f5ea031cd8976c2267e98d0f54ab1d3b41554ea88"
+    },
+    {
       "appSlug": "gongsi-region7-private-psat-2026",
       "appId": "gongsi-region7-private-psat-2026",
       "packageId": "kr.workinvision.gongsi-region7-private-psat-2026",
@@ -4080,10 +4302,10 @@
         "5": 434
       },
       "file": "packs/gongsi-region7-private-psat-2026_pack.json.gz",
-      "bytes": 168829,
-      "sha256": "2178c565c03e3aba5038639cc0f1b7395bf73ed70933775cc1b909ab181ba9d1",
-      "version": "1.0.1",
-      "updatedAt": "2026-12-12T23:10:47+09:00",
+      "bytes": 170034,
+      "sha256": "271264901cbc51ec252bc82c5c9cf9dd5069feb4e7166e0204bc7bd20f6759e5",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-13T17:51:56+09:00",
       "source": {
         "folder": "local:downloads/incoming34_passA",
         "fileId": null,
@@ -4096,8 +4318,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 2604824,
-      "sha256Gz": "e3136c5ab9f3e3cb22f1eb39550f744471ef6ab03e9ddcec275f0857b9630de3"
+      "bytesRaw": 2680856,
+      "sha256Gz": "e54444a13ca9e0b1e5e40905e8edc803e7474a5c0367b43071f5e7320b83827e"
     },
     {
       "appSlug": "gongsi-coastguard-driver-2026",
@@ -4295,10 +4517,10 @@
         "4": 558
       },
       "file": "packs/gongsi-criminal-law-police-2026_pack.json.gz",
-      "bytes": 193472,
-      "sha256": "a9567d30c8a4ad4f56e47c84a4b2a928073381ceb1abf02eddf6e577b1cd8e43",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T17:07:12+09:00",
+      "bytes": 194338,
+      "sha256": "d8c8034002526fa22bd80211804f081a5355e82dfc122a2cc19831572dbf63f4",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:51:55+09:00",
       "source": {
         "folder": "local:downloads/incoming30_stage",
         "fileId": null,
@@ -4311,8 +4533,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 2445146,
-      "sha256Gz": "655ef781089456abf885287206404b4ab8791d5194b210f0c9cec0a99fb66cac"
+      "bytesRaw": 2516570,
+      "sha256Gz": "4a297e87d9d7f3f614e1ae0ac4cbaf2d36195f1842de51b68240fe5a2d78aaf7"
     },
     {
       "appSlug": "app4-military-civil",
@@ -4971,11 +5193,11 @@
       "sha256Gz": "70c3318ea8a65e498f6bd6b8cdf20c12bf057d5cd30b2df0aa28650c7cc13c5b"
     }
   ],
-  "updatedAt": "2026-12-13T08:12:28+09:00",
+  "updatedAt": "2026-12-14T06:05:11+09:00",
   "categoryNo": 2,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 189,
-  "bundleVersion": "3.8.0",
+  "roundCount": 195,
+  "bundleVersion": "3.16.0",
   "cdnProfile": "gzip"
 }
