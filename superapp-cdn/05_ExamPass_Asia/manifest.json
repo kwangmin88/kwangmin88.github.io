@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 50,
-  "questionCount": 170145,
-  "subjectCount": 450,
+  "packCount": 72,
+  "questionCount": 238149,
+  "subjectCount": 578,
   "packs": [
     {
       "appSlug": "clatpass",
@@ -494,6 +494,186 @@
       "sha256Gz": "2c11e646103abcb478dad8b4901bfab0739587d04142f17d15d7ff64f27ac308"
     },
     {
+      "appSlug": "asia-sg-hk-tw-surveying-arch-2026",
+      "appId": "asia-sg-hk-tw-surveying-arch-2026",
+      "packageId": "kr.workinvision.asia-sg-hk-tw-surveying-arch-2026",
+      "title": "ExamPass Asia · 싱가포르·홍콩·대만 건축·측량·부동산 전문자격 마스터 (HKIS QSD·BS · SISV · PEB · 대만 建築師·技師)",
+      "subtitle": "HKIS 수량·건축측량, 홍콩 건축법규, SISV 측량·감정, PEB·BCA 건축통제, 대만 건축사·기사 6과목 48단원 2,160문항",
+      "tagline": "공사비 산정에서 허가·감리·감정·지적·보상까지 — 동아시아 건설·부동산 전문자격의 규제와 계산을 한 흐름으로 정리한 마스터 팩입니다",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "홍콩 HKIS 수량측량·건축측량 실무 (QSD·BS·GP)",
+          "short": "HKIS 수량·건축측량",
+          "org": "The Hong Kong Institute of Surveyors (HKIS) — Quantity Surveying / Building Surveying Divisions",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "홍콩 건축법규·허가행정 (Buildings Ordinance·AP·RSE)",
+          "short": "홍콩 건축법규",
+          "org": "Hong Kong Buildings Department — Buildings Ordinance (Cap. 123) 체계",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "싱가포르 SISV 측량·감정평가·수량측량 (LS·QS·VGP)",
+          "short": "SISV 측량·감정",
+          "org": "Singapore Institute of Surveyors and Valuers (SISV) — LS / QS / V&GP Divisions",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "싱가포르 건축통제·PEB·BCA (QP·AC·CONQUAS)",
+          "short": "싱가포르 건축통제",
+          "org": "Professional Engineers Board (PEB) · Building and Construction Authority (BCA)",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "대만 건축사 (建築師) — 계획·법규·구조·시공·환경",
+          "short": "대만 건축사",
+          "org": "대만 고시원(考選部) 전문직고시 建築師",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "대만 技師·측량·지적·부동산 (土木·測量技師·地政士·估價師)",
+          "short": "대만 기사·측량·부동산",
+          "org": "대만 고시원 전문직고시 技師 · 地政士 · 不動產估價師",
+          "subjectCount": 1,
+          "minutes": 240,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        }
+      ],
+      "examNames": [
+        "홍콩 HKIS 수량측량·건축측량 실무 (QSD·BS·GP)",
+        "홍콩 건축법규·허가행정 (Buildings Ordinance·AP·RSE)",
+        "싱가포르 SISV 측량·감정평가·수량측량 (LS·QS·VGP)",
+        "싱가포르 건축통제·PEB·BCA (QP·AC·CONQUAS)",
+        "대만 건축사 (建築師) — 계획·법규·구조·시공·환경",
+        "대만 技師·측량·지적·부동산 (土木·測量技師·地政士·估價師)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:홍콩 HKIS 수량측량·건축측량 실무 (QSD·BS·GP)",
+          "exam": "ex1",
+          "name": "홍콩 HKIS 수량측량·건축측량 실무 (QSD·BS·GP)",
+          "short": "HKIS 수량·건축측량",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex2:홍콩 건축법규·허가행정 (Buildings Ordinance·AP·RSE)",
+          "exam": "ex2",
+          "name": "홍콩 건축법규·허가행정 (Buildings Ordinance·AP·RSE)",
+          "short": "홍콩 건축법규",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex3:싱가포르 SISV 측량·감정평가·수량측량 (LS·QS·VGP)",
+          "exam": "ex3",
+          "name": "싱가포르 SISV 측량·감정평가·수량측량 (LS·QS·VGP)",
+          "short": "SISV 측량·감정",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex4:싱가포르 건축통제·PEB·BCA (QP·AC·CONQUAS)",
+          "exam": "ex4",
+          "name": "싱가포르 건축통제·PEB·BCA (QP·AC·CONQUAS)",
+          "short": "싱가포르 건축통제",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex5:대만 건축사 (建築師) — 계획·법규·구조·시공·환경",
+          "exam": "ex5",
+          "name": "대만 건축사 (建築師) — 계획·법규·구조·시공·환경",
+          "short": "대만 건축사",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex6:대만 技師·측량·지적·부동산 (土木·測量技師·地政士·估價師)",
+          "exam": "ex6",
+          "name": "대만 技師·측량·지적·부동산 (土木·測量技師·地政士·估價師)",
+          "short": "대만 기사·측량·부동산",
+          "no": 1,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/asia-sg-hk-tw-surveying-arch-2026_pack.json.gz",
+      "bytes": 384186,
+      "sha256": "e008be867cce40997f82923c800cd53e39ed3d44c4cd9e1fbb51bf05049926a2",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T12:39:32+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v3120",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-sg-hk-tw-surveying-arch-2026-pack.json",
+        "sha256": "e008be867cce40997f82923c800cd53e39ed3d44c4cd9e1fbb51bf05049926a2",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3888505,
+      "sha256Gz": "8940692447666d2beeb1934be2848e8e72cec91d5493f35371dd38e7032c990e"
+    },
+    {
       "appSlug": "asia-india-asean-ca-tax-law-2026",
       "appId": "asia-india-asean-ca-tax-law-2026",
       "packageId": "kr.workinvision.asia-india-asean-ca-tax-law-2026",
@@ -904,6 +1084,298 @@
       "sha256Gz": "c84d276e1b23537d123772cd27f1f921259c5a6545732f394eba8d86f40dc992"
     },
     {
+      "appSlug": "asia-jp-shoshi-kantei-cma-2026",
+      "appId": "asia-jp-shoshi-kantei-cma-2026",
+      "packageId": "kr.workinvision.asia-jp-shoshi-kantei-cma-2026",
+      "title": "ExamPass Asia · 일본 사법서사·부동산감정사·증권아나리스트(CMA) 마스터 — 司法書士 · 不動産鑑定士 · 証券アナリスト 2,144문항",
+      "subtitle": "司法書士 11법과목과 등기서식, 不動産鑑定士 단답식 행정법규·감정이론과 논문식, 証券アナリスト 1·2차 6개 학습분야 — 13과목 104단원 2,144문항 · 4지선다 · 한국어 해설",
+      "tagline": "등기의 효력과 신청 방식, 감정평가 3방식과 가격형성요인, CAPM·듀레이션·WACC — 일본 법무·부동산·금융 전문자격의 판단 기준을 한국어 해설로 정리했습니다",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "shoshi",
+          "name": "司法書士試験(사법서사) 筆記試験",
+          "short": "사법서사",
+          "org": "法務省(司法書士試験)",
+          "subjectCount": 7,
+          "minutes": 300,
+          "pass": {
+            "morning": 84,
+            "afternoon": 75,
+            "essay": 70.0,
+            "total": 258.0
+          }
+        },
+        {
+          "key": "kantei",
+          "name": "不動産鑑定士試験(부동산감정사) 短答式·論文式",
+          "short": "부동산감정사",
+          "org": "国土交通省 土地鑑定委員会",
+          "subjectCount": 4,
+          "minutes": 240,
+          "pass": {
+            "tanki": 70,
+            "ronbun": 60
+          }
+        },
+        {
+          "key": "cma",
+          "name": "証券アナリスト(CMA) 第1次·第2次試験",
+          "short": "CMA",
+          "org": "公益社団法人 日本証券アナリスト協会",
+          "subjectCount": 2,
+          "minutes": 360,
+          "pass": {
+            "total": 360
+          }
+        }
+      ],
+      "examNames": [
+        "司法書士試験(사법서사) 筆記試験",
+        "不動産鑑定士試験(부동산감정사) 短答式·論文式",
+        "証券アナリスト(CMA) 第1次·第2次試験"
+      ],
+      "subjects": [
+        {
+          "key": "shoshi:憲法·刑法",
+          "exam": "shoshi",
+          "name": "憲法·刑法",
+          "short": "憲刑",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "shoshi:民法",
+          "exam": "shoshi",
+          "name": "民法",
+          "short": "民法",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "shoshi:会社法·商法",
+          "exam": "shoshi",
+          "name": "会社法·商法",
+          "short": "会社",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "shoshi:民事訴訟法·民事執行法·民事保全法",
+          "exam": "shoshi",
+          "name": "民事訴訟法·民事執行法·民事保全法",
+          "short": "民訴·執行",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "shoshi:不動産登記法",
+          "exam": "shoshi",
+          "name": "不動産登記法",
+          "short": "不動産登記",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "shoshi:商業登記法",
+          "exam": "shoshi",
+          "name": "商業登記法",
+          "short": "商業登記",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "shoshi:供託法·司法書士法·登記書式",
+          "exam": "shoshi",
+          "name": "供託法·司法書士法·登記書式",
+          "short": "供託·書士",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "kantei:不動産の鑑定評価に関する理論(鑑定理論)",
+          "exam": "kantei",
+          "name": "不動産の鑑定評価に関する理論(鑑定理論)",
+          "short": "鑑定理論",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "kantei:不動産に関する行政法規",
+          "exam": "kantei",
+          "name": "不動産に関する行政法規",
+          "short": "行政法規",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "kantei:経済学·会計学",
+          "exam": "kantei",
+          "name": "経済学·会計学",
+          "short": "経済·会計",
+          "no": 1,
+          "q": 168
+        },
+        {
+          "key": "kantei:不動産市場·証券化·価格形成実務",
+          "exam": "kantei",
+          "name": "不動産市場·証券化·価格形成実務",
+          "short": "市場·証券化",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "cma:証券分析とポートフォリオ・マネジメント",
+          "exam": "cma",
+          "name": "証券分析とポートフォリオ・マネジメント",
+          "short": "証券分析",
+          "no": 1,
+          "q": 168
+        },
+        {
+          "key": "cma:財務分析·市場と経済·コーポレート・ファイナンス",
+          "exam": "cma",
+          "name": "財務分析·市場と経済·コーポレート・ファイナンス",
+          "short": "財務·経済·CF",
+          "no": 1,
+          "q": 168
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 2144,
+      "choiceCount": 4,
+      "years": [
+        2022,
+        2027
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 536,
+        "2": 536,
+        "3": 536,
+        "4": 536
+      },
+      "file": "packs/asia-jp-shoshi-kantei-cma-2026_pack.json.gz",
+      "bytes": 332598,
+      "sha256": "3761a29c7e3be23faa1a2b8a36261a96e5717a6b3b07ba6ab4627c9a9c248771",
+      "version": "1.0.5",
+      "updatedAt": "2026-12-14T04:37:56+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming52_c1",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-jp-shoshi-kantei-cma-2026-pack.json",
+        "sha256": "3761a29c7e3be23faa1a2b8a36261a96e5717a6b3b07ba6ab4627c9a9c248771",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3957943,
+      "sha256Gz": "9d43a0616a8baef7f83d9cad45c1b970408095b09dd47cb868a8d10980cf7641"
+    },
+    {
+      "appSlug": "asia-jp-zeirishi-2026",
+      "appId": "asia-jp-zeirishi-2026",
+      "packageId": "kr.workinvision.asia-jp-zeirishi-2026",
+      "title": "ExamPass Asia · 일본 세리사(税理士) 시험 마스터 — 簿記論·財務諸表論·法人税法·所得税法·相続税法·消費税法·国税徴収法 2,152문항",
+      "subtitle": "세리사 5과목 66단원 — 복식부기·재무제표 이론, 법인세 조정, 소득·상속세 계산, 소비세와 국세징수 절차까지 2,152문항 4지선다",
+      "tagline": "일본 세리사 시험의 회계 2과목과 세법 3과목을 한 팩에 — 한도 계산과 조정 논리를 한국어 해설로 정리했습니다",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "zr",
+          "name": "일본 세리사(税理士) 시험",
+          "short": "税理士",
+          "org": "일본 국세청(国税庁) 税理士試験",
+          "subjectCount": 5,
+          "minutes": 120,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "일본 세리사(税理士) 시험"
+      ],
+      "subjects": [
+        {
+          "key": "zr:簿記論",
+          "exam": "zr",
+          "name": "簿記論",
+          "short": "簿記論",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "zr:財務諸表論",
+          "exam": "zr",
+          "name": "財務諸表論",
+          "short": "財務諸表論",
+          "no": 2,
+          "q": 456
+        },
+        {
+          "key": "zr:法人税法",
+          "exam": "zr",
+          "name": "法人税法",
+          "short": "法人税法",
+          "no": 3,
+          "q": 424
+        },
+        {
+          "key": "zr:所得税法・相続税法",
+          "exam": "zr",
+          "name": "所得税法・相続税法",
+          "short": "소득·상속세법",
+          "no": 4,
+          "q": 424
+        },
+        {
+          "key": "zr:消費税法・国税徴収法",
+          "exam": "zr",
+          "name": "消費税法・国税徴収法",
+          "short": "소비·징수세법",
+          "no": 5,
+          "q": 424
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2152,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 538,
+        "2": 538,
+        "3": 538,
+        "4": 538
+      },
+      "file": "packs/asia-jp-zeirishi-2026_pack.json.gz",
+      "bytes": 415298,
+      "sha256": "a5b3f58b37bfe4dd130a332f2361e4b27279eee9e05a4de555667cb57b4d648b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T10:59:51+09:00",
+      "source": {
+        "folder": "local:../../products/superapp-packs/_staging/v3100",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "asia-jp-zeirishi-2026-pack.json",
+        "sha256": "a5b3f58b37bfe4dd130a332f2361e4b27279eee9e05a4de555667cb57b4d648b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3771553,
+      "sha256Gz": "e2d2a7e695ffae18a613d0ceeb9796f80e360f55193df4cef4d1713e6a6e0b91"
+    },
+    {
       "appSlug": "asia-jp-medical-pharma-nurse-2026",
       "appId": "asia-jp-medical-pharma-nurse-2026",
       "packageId": "kr.workinvision.asia-jp-medical-pharma-nurse-2026",
@@ -1034,6 +1506,207 @@
       "encoding": "gzip",
       "bytesRaw": 2357717,
       "sha256Gz": "e6f3380df8722785b9cfb776a8f3a8133f48033658d5dec800845e0b8fba8b7e"
+    },
+    {
+      "appSlug": "asia-jp-denken-energy-gijutsushi-2026",
+      "appId": "asia-jp-denken-energy-gijutsushi-2026",
+      "packageId": "kr.workinvision.asia-jp-denken-energy-gijutsushi-2026",
+      "title": "ExamPass Asia · 일본 전기·에너지·기술사 마스터 — 電験二種 · エネルギー管理士 · 技術士 1차·2차 2,148문항",
+      "subtitle": "電験二種 1차 4과목, エネルギー管理士 4課目, 技術士 1차 3과목과 2차 필수·선택·구술까지 13과목 104단원 2,148문항 · 4지선다",
+      "tagline": "발전과 송배전의 계산, 에너지 관리의 법령과 열설비, 기술사의 문제해결과 윤리 — 일본 전기·에너지·기술 분야 국가자격의 판단 기준을 한국어 해설로 정리했습니다",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "den2",
+          "name": "第二種電気主任技術者試験(電験二種) 一次",
+          "short": "電験二種",
+          "org": "一般財団法人 電気技術者試験センター",
+          "subjectCount": 4,
+          "minutes": 335,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "enekan",
+          "name": "エネルギー管理士試験 (열분야 전문구분)",
+          "short": "에너지관리사",
+          "org": "一般財団法人 省エネルギーセンター(ECCJ)",
+          "subjectCount": 4,
+          "minutes": 380,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "pe1",
+          "name": "技術士 第一次試験",
+          "short": "기술사 1차",
+          "org": "公益社団法人 日本技術士会",
+          "subjectCount": 3,
+          "minutes": 240,
+          "pass": {
+            "score": 50
+          }
+        },
+        {
+          "key": "pe2",
+          "name": "技術士 第二次試験",
+          "short": "기술사 2차",
+          "org": "文部科学省·公益社団法人 日本技術士会",
+          "subjectCount": 2,
+          "minutes": 0,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "第二種電気主任技術者試験(電験二種) 一次",
+        "エネルギー管理士試験 (열분야 전문구분)",
+        "技術士 第一次試験",
+        "技術士 第二次試験"
+      ],
+      "subjects": [
+        {
+          "key": "den2:理論",
+          "exam": "den2",
+          "name": "理論",
+          "short": "理論",
+          "no": 1,
+          "q": 166
+        },
+        {
+          "key": "den2:電力",
+          "exam": "den2",
+          "name": "電力",
+          "short": "電力",
+          "no": 1,
+          "q": 166
+        },
+        {
+          "key": "den2:機械",
+          "exam": "den2",
+          "name": "機械",
+          "short": "機械",
+          "no": 1,
+          "q": 166
+        },
+        {
+          "key": "den2:法規",
+          "exam": "den2",
+          "name": "法規",
+          "short": "法規",
+          "no": 1,
+          "q": 166
+        },
+        {
+          "key": "enekan:課目Ⅰ 에너지종합관리·법규",
+          "exam": "enekan",
+          "name": "課目Ⅰ 에너지종합관리·법규",
+          "short": "課目Ⅰ",
+          "no": 1,
+          "q": 166
+        },
+        {
+          "key": "enekan:課目Ⅱ 열과 유체의 흐름 기초",
+          "exam": "enekan",
+          "name": "課目Ⅱ 열과 유체의 흐름 기초",
+          "short": "課目Ⅱ",
+          "no": 1,
+          "q": 166
+        },
+        {
+          "key": "enekan:課目Ⅲ 연료와 연소",
+          "exam": "enekan",
+          "name": "課目Ⅲ 연료와 연소",
+          "short": "課目Ⅲ",
+          "no": 1,
+          "q": 166
+        },
+        {
+          "key": "enekan:課目Ⅳ 열이용설비 및 그 관리",
+          "exam": "enekan",
+          "name": "課目Ⅳ 열이용설비 및 그 관리",
+          "short": "課目Ⅳ",
+          "no": 1,
+          "q": 166
+        },
+        {
+          "key": "pe1:基礎科目",
+          "exam": "pe1",
+          "name": "基礎科目",
+          "short": "基礎",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "pe1:適性科目",
+          "exam": "pe1",
+          "name": "適性科目",
+          "short": "適性",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "pe1:専門科目",
+          "exam": "pe1",
+          "name": "専門科目",
+          "short": "専門",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "pe2:必須科目",
+          "exam": "pe2",
+          "name": "必須科目",
+          "short": "必須",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "pe2:選択科目·口述",
+          "exam": "pe2",
+          "name": "選択科目·口述",
+          "short": "選択·口述",
+          "no": 1,
+          "q": 164
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 2148,
+      "choiceCount": 4,
+      "years": [
+        2022,
+        2027
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 537,
+        "2": 537,
+        "3": 537,
+        "4": 537
+      },
+      "file": "packs/asia-jp-denken-energy-gijutsushi-2026_pack.json.gz",
+      "bytes": 341810,
+      "sha256": "6fa57c31861b59882fcaefb02c2f356cde5e54b00c8305976c3a0d462d4960a7",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T17:40:41+09:00",
+      "source": {
+        "folder": "drive:1x1ehM2rrbWUuytY1iACLhZJl7YQn23M9",
+        "fileId": "19lNZ1FbF0iiROJnfLwo-xOGHVZmqH-m6",
+        "modifiedTime": "2026-12-13T07:55:30.079Z",
+        "fileName": "asia-jp-denken-energy-gijutsushi-2026-pack.json",
+        "sha256": "6fa57c31861b59882fcaefb02c2f356cde5e54b00c8305976c3a0d462d4960a7",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0,
+        "driveAccount": "km55970007@gmail.com"
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4122249,
+      "sha256Gz": "5d88484ae8ff2b962edb1d1c16a5f7170fb10d473bb54c68437019559ffca93c"
     },
     {
       "appSlug": "asia-jp-it-sec-nw-2026",
@@ -1840,6 +2513,124 @@
       "sha256Gz": "056da76804e44b188202e72da370955bef0672438ee8e4ada0a736ddb97e6098"
     },
     {
+      "appSlug": "iiqepass",
+      "appId": "iiqepass",
+      "packageId": "kr.workinvision.iiqepass",
+      "title": "IIQE Paper I 마스터 — 홍콩 보험중개인 자격시험 보험이론·원칙",
+      "subtitle": "RISK AND INSURANCE · LEGAL PRINCIPLES · PRINCIPLES OF INSURANCE · CORE FUNCTIONS OF AN INSURANCE COMPANY · STRUCTURE OF HONG KONG INSURANCE INDUSTRY · REGULATORY FRAMEWORK OF INSURANCE INDUSTRY · ETHICAL AND OTHER RELATED ISSUES",
+      "tagline": "IIQE 공식 Study Notes가 공개한 7개 장과 장별 비중(12/16/30/9/5/21/7)을 그대로 옮긴 4지선다 3,300문항 — Paper I 75문항·120분·70% 합격 기준 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "iiqe-paper1",
+          "name": "Insurance Intermediaries Qualifying Examination (IIQE) Paper I — Principles and Practice of Insurance · PEAK Exam Centre (VTC) for the Insurance Authority",
+          "short": "IIQE Paper I",
+          "org": "PEAK Exam Centre, Vocational Training Council (appointed by the Insurance Authority)",
+          "subjectCount": 7,
+          "minutes": 120,
+          "pass": {
+            "published": true,
+            "items": "75문항 중 53문항 이상(70%)",
+            "negative": 0
+          }
+        }
+      ],
+      "examNames": [
+        "Insurance Intermediaries Qualifying Examination (IIQE) Paper I — Principles and Practice of Insurance · PEAK Exam Centre (VTC) for the Insurance Authority"
+      ],
+      "subjects": [
+        {
+          "key": "iiqe-paper1:RISK AND INSURANCE",
+          "exam": "iiqe-paper1",
+          "name": "RISK AND INSURANCE",
+          "short": "위험·보험",
+          "no": 1,
+          "q": 396
+        },
+        {
+          "key": "iiqe-paper1:LEGAL PRINCIPLES",
+          "exam": "iiqe-paper1",
+          "name": "LEGAL PRINCIPLES",
+          "short": "법률원칙",
+          "no": 2,
+          "q": 528
+        },
+        {
+          "key": "iiqe-paper1:PRINCIPLES OF INSURANCE",
+          "exam": "iiqe-paper1",
+          "name": "PRINCIPLES OF INSURANCE",
+          "short": "보험원칙",
+          "no": 3,
+          "q": 990
+        },
+        {
+          "key": "iiqe-paper1:CORE FUNCTIONS OF AN INSURANCE COMPANY",
+          "exam": "iiqe-paper1",
+          "name": "CORE FUNCTIONS OF AN INSURANCE COMPANY",
+          "short": "보험회사 기능",
+          "no": 4,
+          "q": 297
+        },
+        {
+          "key": "iiqe-paper1:STRUCTURE OF HONG KONG INSURANCE INDUSTRY",
+          "exam": "iiqe-paper1",
+          "name": "STRUCTURE OF HONG KONG INSURANCE INDUSTRY",
+          "short": "홍콩 보험산업",
+          "no": 5,
+          "q": 165
+        },
+        {
+          "key": "iiqe-paper1:REGULATORY FRAMEWORK OF INSURANCE INDUSTRY",
+          "exam": "iiqe-paper1",
+          "name": "REGULATORY FRAMEWORK OF INSURANCE INDUSTRY",
+          "short": "규제체계",
+          "no": 6,
+          "q": 693
+        },
+        {
+          "key": "iiqe-paper1:ETHICAL AND OTHER RELATED ISSUES",
+          "exam": "iiqe-paper1",
+          "name": "ETHICAL AND OTHER RELATED ISSUES",
+          "short": "윤리·기타",
+          "no": 7,
+          "q": 231
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/iiqepass_pack.json.gz",
+      "bytes": 844346,
+      "sha256": "fe7b43b382ac3d98adf0d70ac25555ad024bc3120e352eb550f6a3b03354810b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T13:57:16+09:00",
+      "source": {
+        "folder": "local:downloads/incoming45_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "iiqepass_pack.json",
+        "sha256": "fe7b43b382ac3d98adf0d70ac25555ad024bc3120e352eb550f6a3b03354810b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6746589,
+      "sha256Gz": "78726cb262db58a17013741cf2e58c351fa68482ae3ae88f0a65f85287dbeae3"
+    },
+    {
       "appSlug": "mdcatpass",
       "appId": "mdcatpass",
       "packageId": "kr.workinvision.mdcatpass",
@@ -2225,6 +3016,116 @@
       "sha256Gz": "d8271ea6229f5360beeb989ff601b407de3fc31a7e8889a8356adbc5c1b72690"
     },
     {
+      "appSlug": "criminologistpass",
+      "appId": "criminologistpass",
+      "packageId": "kr.workinvision.criminologistpass",
+      "title": "PRC Criminologist 마스터 — 필리핀 범죄학자 국가시험 (Licensure Examination for Criminologists)",
+      "subtitle": "Criminal Law and Jurisprudence · Criminology · Crime Detection and Investigation · Law Enforcement Administration · Forensic Science · Correctional Administration — 6개 공식 과목 · 4지선다 3,300문항",
+      "tagline": "PRC 2024 표준출제표의 6과목·과목당 100문항 구성을 그대로 옮긴 4지선다 3,300문항 — 가중평균 75%·과목별 60% 미만 불가 기준 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "prc-cle",
+          "name": "Licensure Examination for Criminologists — Professional Regulation Commission, Republic of the Philippines",
+          "short": "PRC CLE",
+          "org": "Professional Regulatory Board of Criminology, Professional Regulation Commission (PRC)",
+          "subjectCount": 6,
+          "minutes": 210,
+          "pass": {
+            "weightedAverage": 75,
+            "lowestSubject": 60,
+            "deferredRetake": 80
+          }
+        }
+      ],
+      "examNames": [
+        "Licensure Examination for Criminologists — Professional Regulation Commission, Republic of the Philippines"
+      ],
+      "subjects": [
+        {
+          "key": "prc-cle:Criminal Law and Jurisprudence",
+          "exam": "prc-cle",
+          "name": "Criminal Law and Jurisprudence",
+          "short": "형법·법리",
+          "no": 1,
+          "q": 660
+        },
+        {
+          "key": "prc-cle:Criminology",
+          "exam": "prc-cle",
+          "name": "Criminology",
+          "short": "범죄학",
+          "no": 2,
+          "q": 660
+        },
+        {
+          "key": "prc-cle:Crime Detection and Investigation",
+          "exam": "prc-cle",
+          "name": "Crime Detection and Investigation",
+          "short": "범죄수사",
+          "no": 3,
+          "q": 660
+        },
+        {
+          "key": "prc-cle:Law Enforcement Administration",
+          "exam": "prc-cle",
+          "name": "Law Enforcement Administration",
+          "short": "경찰행정",
+          "no": 4,
+          "q": 495
+        },
+        {
+          "key": "prc-cle:Forensic Science",
+          "exam": "prc-cle",
+          "name": "Forensic Science",
+          "short": "법과학",
+          "no": 5,
+          "q": 495
+        },
+        {
+          "key": "prc-cle:Correctional Administration",
+          "exam": "prc-cle",
+          "name": "Correctional Administration",
+          "short": "교정행정",
+          "no": 6,
+          "q": 330
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/criminologistpass_pack.json.gz",
+      "bytes": 955695,
+      "sha256": "8d35b248add9c738cbfd85987a754262db4244baf0e12071e6d128611d45b9fc",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T09:47:13+09:00",
+      "source": {
+        "folder": "local:../../tmp/v390_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "criminologistpass_pack.json",
+        "sha256": "8d35b248add9c738cbfd85987a754262db4244baf0e12071e6d128611d45b9fc",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6052944,
+      "sha256Gz": "eda257983adf36dbb4bf50a0360024d99be73514be3e5b5b91105e674d2f6e44"
+    },
+    {
       "appSlug": "letpass",
       "appId": "letpass",
       "packageId": "kr.workinvision.letpass",
@@ -2520,6 +3421,280 @@
       "encoding": "gzip",
       "bytesRaw": 2479664,
       "sha256Gz": "09079cdf2bcf6a3472884bdaa0ebd11a4a34236d44aab7ccc3daa0a3d755f887"
+    },
+    {
+      "appSlug": "mentalhealthpass",
+      "appId": "mentalhealthpass",
+      "packageId": "kr.workinvision.mentalhealthpass",
+      "title": "メンタルヘルス・マネジメント検定Ⅱ種 마스터 — 일본 멘탈헬스 매니지먼트 검정 Ⅱ종（ラインケアコース）",
+      "subtitle": "メンタルヘルスケアの意義と管理監督者の役割 · ストレスおよびメンタルヘルスに関する基礎知識 · 職場環境等の評価および改善の方法 · 個々の労働者への配慮 · 労働者からの相談への対応（話の聴き方、情報提供および助言の方法等） · 社内外資源との連携 · 心の健康問題をもつ復職者への支援の方法",
+      "tagline": "오사카상공회의소 검정시험이 공개한 7개 출제내용을 그대로 옮긴 4지선다 3,300문항 — 선택문제 50문항·120분·100점 만점 70점 합격 기준 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "mhm-2",
+          "name": "メンタルヘルス・マネジメント®検定試験 Ⅱ種（ラインケアコース） — 大阪商工会議所",
+          "short": "MHM Ⅱ種",
+          "org": "大阪商工会議所",
+          "subjectCount": 7,
+          "minutes": 120,
+          "pass": {
+            "published": true,
+            "items": "50문항 중 35문항 이상(70%)",
+            "negative": 0
+          }
+        }
+      ],
+      "examNames": [
+        "メンタルヘルス・マネジメント®検定試験 Ⅱ種（ラインケアコース） — 大阪商工会議所"
+      ],
+      "subjects": [
+        {
+          "key": "mhm-2:メンタルヘルスケアの意義と管理監督者の役割",
+          "exam": "mhm-2",
+          "name": "メンタルヘルスケアの意義と管理監督者の役割",
+          "short": "의의·역할",
+          "no": 1,
+          "q": 792
+        },
+        {
+          "key": "mhm-2:ストレスおよびメンタルヘルスに関する基礎知識",
+          "exam": "mhm-2",
+          "name": "ストレスおよびメンタルヘルスに関する基礎知識",
+          "short": "기초지식",
+          "no": 2,
+          "q": 462
+        },
+        {
+          "key": "mhm-2:職場環境等の評価および改善の方法",
+          "exam": "mhm-2",
+          "name": "職場環境等の評価および改善の方法",
+          "short": "직장환경 개선",
+          "no": 3,
+          "q": 330
+        },
+        {
+          "key": "mhm-2:個々の労働者への配慮",
+          "exam": "mhm-2",
+          "name": "個々の労働者への配慮",
+          "short": "개별 배려",
+          "no": 4,
+          "q": 726
+        },
+        {
+          "key": "mhm-2:労働者からの相談への対応（話の聴き方、情報提供および助言の方法等）",
+          "exam": "mhm-2",
+          "name": "労働者からの相談への対応（話の聴き方、情報提供および助言の方法等）",
+          "short": "상담 대응",
+          "no": 5,
+          "q": 462
+        },
+        {
+          "key": "mhm-2:社内外資源との連携",
+          "exam": "mhm-2",
+          "name": "社内外資源との連携",
+          "short": "사내외 자원",
+          "no": 6,
+          "q": 264
+        },
+        {
+          "key": "mhm-2:心の健康問題をもつ復職者への支援の方法",
+          "exam": "mhm-2",
+          "name": "心の健康問題をもつ復職者への支援の方法",
+          "short": "복직 지원",
+          "no": 7,
+          "q": 264
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/mentalhealthpass_pack.json.gz",
+      "bytes": 566194,
+      "sha256": "144bfb3a2dd573ea42dd36687df1d8f9985d21fc136be392fa21d71bb4ea95f1",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T11:46:24+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v3110",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "mentalhealthpass_pack.json",
+        "sha256": "144bfb3a2dd573ea42dd36687df1d8f9985d21fc136be392fa21d71bb4ea95f1",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5617474,
+      "sha256Gz": "ac71932ba943217feabb950396aa6bcf187d52f076c8318c9db575ef67486fd9"
+    },
+    {
+      "appSlug": "kojinhogopass",
+      "appId": "kojinhogopass",
+      "packageId": "kr.workinvision.kojinhogopass",
+      "title": "個人情報保護士 마스터 — 일본 개인정보보호사 인정시험",
+      "subtitle": "個人情報保護法とマイナンバー法の理解 · 個人情報保護の対策と情報セキュリティ",
+      "tagline": "전일본정보학습진흥협회가 공개한 2개 과제와 12·4개 출제영역을 그대로 옮긴 4지선다 3,300문항 — 100문항·150분·과제별 70% 합격 기준 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "kojin-hogoshi",
+          "name": "個人情報保護士認定試験 — 一般財団法人 全日本情報学習振興協会",
+          "short": "個人情報保護士",
+          "org": "一般財団法人 全日本情報学習振興協会",
+          "subjectCount": 2,
+          "minutes": 150,
+          "pass": {
+            "published": true,
+            "items": "과제별 50문항 중 35문항 이상(70%)",
+            "negative": 0
+          }
+        }
+      ],
+      "examNames": [
+        "個人情報保護士認定試験 — 一般財団法人 全日本情報学習振興協会"
+      ],
+      "subjects": [
+        {
+          "key": "kojin-hogoshi:個人情報保護法とマイナンバー法の理解",
+          "exam": "kojin-hogoshi",
+          "name": "個人情報保護法とマイナンバー法の理解",
+          "short": "법·마이넘버",
+          "no": 1,
+          "q": 1650
+        },
+        {
+          "key": "kojin-hogoshi:個人情報保護の対策と情報セキュリティ",
+          "exam": "kojin-hogoshi",
+          "name": "個人情報保護の対策と情報セキュリティ",
+          "short": "대책·정보보안",
+          "no": 2,
+          "q": 1650
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/kojinhogopass_pack.json.gz",
+      "bytes": 1155998,
+      "sha256": "d39a83a7100472626f115ef4e6f77872b825582f438f150e09167142921a7ad1",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T12:39:40+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v3120",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "kojinhogopass_pack.json",
+        "sha256": "d39a83a7100472626f115ef4e6f77872b825582f438f150e09167142921a7ad1",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7047403,
+      "sha256Gz": "0ae19e5a8c90cb161d6a0506f2dad174dce6d2bde86934cdf994046be9fbb6ff"
+    },
+    {
+      "appSlug": "twcreditpass",
+      "appId": "twcreditpass",
+      "packageId": "kr.workinvision.twcreditpass",
+      "title": "初階授信人員 마스터 — 대만 금융연수원(TABF) 여신 자격",
+      "subtitle": "授信法規 · 授信實務",
+      "tagline": "TABF 114.6.1適用 簡章의 전문과목 2과목, 50·80문항·60·90분·4選1 단일정답, 과목별 70점 합격 기준을 그대로 옮긴 4지선다 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-credit",
+          "name": "財團法人台灣金融研訓院 初階授信人員專業能力測驗",
+          "short": "初階授信人員專業能力測驗",
+          "org": "財團法人台灣金融研訓院（TABF）",
+          "subjectCount": 2,
+          "minutes": 150,
+          "pass": {
+            "published": true,
+            "items": "각 과목 70점 이상",
+            "negative": 0
+          }
+        }
+      ],
+      "examNames": [
+        "財團法人台灣金融研訓院 初階授信人員專業能力測驗"
+      ],
+      "subjects": [
+        {
+          "key": "tw-credit:授信法規",
+          "exam": "tw-credit",
+          "name": "授信法規",
+          "short": "授信法規",
+          "no": 1,
+          "q": 1270
+        },
+        {
+          "key": "tw-credit:授信實務",
+          "exam": "tw-credit",
+          "name": "授信實務",
+          "short": "授信實務",
+          "no": 2,
+          "q": 2030
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/twcreditpass_pack.json.gz",
+      "bytes": 1341415,
+      "sha256": "35dc5334c99201082ba7e1deb4824a9c6ea266185993d661b9d4aa1d95caf17c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14T05:10:31+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming52c_ing",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "twcreditpass_pack.json",
+        "sha256": "35dc5334c99201082ba7e1deb4824a9c6ea266185993d661b9d4aa1d95caf17c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7247017,
+      "sha256Gz": "8dc73a72c9a6db1a5efebb63f8efb06700687b7a0387fe0c23a224ca322e0c54"
     },
     {
       "appSlug": "jpkikenbutsu4",
@@ -3663,6 +4838,226 @@
       "sha256Gz": "7ad77b15813b3c4b7cb5eb608103e9234691562677c6070fb2667bb63e731fb9"
     },
     {
+      "appSlug": "twbakerypass",
+      "appId": "twbakerypass",
+      "packageId": "kr.workinvision.twbakerypass",
+      "title": "烘焙食品-麵包 丙級 마스터 — 대만 勞動部 技術士技能檢定",
+      "subtitle": "產品分類 · 原料之選用 · 產品製作 · 品質鑑定 · 包裝 · 貯存 · 食品安全衛生 및 영양 공용과목",
+      "tagline": "勞動部 115年度全國技術士技能檢定簡章의 丙級 학과(單選 80題·1.25점·100분·4選1, 60점 합격)와 烘焙食品 職類規範·食品安全衛生 공용규범을 그대로 옮긴 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-skill-bake",
+          "name": "技術士技能檢定 烘焙食品-麵包 丙級（職類代號 07721）",
+          "short": "烘焙食品-麵包 丙級",
+          "org": "勞動部勞動力發展署技能檢定中心",
+          "subjectCount": 11,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "技術士技能檢定 烘焙食品-麵包 丙級（職類代號 07721）"
+      ],
+      "subjects": [
+        {
+          "key": "tw-skill-bake:產品分類",
+          "exam": "tw-skill-bake",
+          "name": "產品分類",
+          "short": "產品分類",
+          "no": 1,
+          "q": 330
+        },
+        {
+          "key": "tw-skill-bake:原料之選用",
+          "exam": "tw-skill-bake",
+          "name": "原料之選用",
+          "short": "原料選用",
+          "no": 2,
+          "q": 330
+        },
+        {
+          "key": "tw-skill-bake:產品製作",
+          "exam": "tw-skill-bake",
+          "name": "產品製作",
+          "short": "產品製作",
+          "no": 3,
+          "q": 330
+        },
+        {
+          "key": "tw-skill-bake:品質鑑定",
+          "exam": "tw-skill-bake",
+          "name": "品質鑑定",
+          "short": "品質鑑定",
+          "no": 4,
+          "q": 330
+        },
+        {
+          "key": "tw-skill-bake:烘焙食品之包裝",
+          "exam": "tw-skill-bake",
+          "name": "烘焙食品之包裝",
+          "short": "包裝",
+          "no": 5,
+          "q": 330
+        },
+        {
+          "key": "tw-skill-bake:食品之貯存",
+          "exam": "tw-skill-bake",
+          "name": "食品之貯存",
+          "short": "貯存",
+          "no": 6,
+          "q": 330
+        },
+        {
+          "key": "tw-skill-bake:食品安全衛生及營養相關職類共用科目",
+          "exam": "tw-skill-bake",
+          "name": "食品安全衛生及營養相關職類共用科目",
+          "short": "食安共用",
+          "no": 7,
+          "q": 660
+        },
+        {
+          "key": "tw-skill-bake:職業安全衛生",
+          "exam": "tw-skill-bake",
+          "name": "職業安全衛生",
+          "short": "職安衛",
+          "no": 8,
+          "q": 165
+        },
+        {
+          "key": "tw-skill-bake:工作倫理與職業道德",
+          "exam": "tw-skill-bake",
+          "name": "工作倫理與職業道德",
+          "short": "工作倫理",
+          "no": 9,
+          "q": 165
+        },
+        {
+          "key": "tw-skill-bake:環境保護",
+          "exam": "tw-skill-bake",
+          "name": "環境保護",
+          "short": "環境保護",
+          "no": 10,
+          "q": 165
+        },
+        {
+          "key": "tw-skill-bake:節能減碳",
+          "exam": "tw-skill-bake",
+          "name": "節能減碳",
+          "short": "節能減碳",
+          "no": 11,
+          "q": 165
+        }
+      ],
+      "subjectCount": 11,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/twbakerypass_pack.json.gz",
+      "bytes": 501893,
+      "sha256": "226f80fc716439e907afe91b61da8e564ee1e9ddd1774dfc49d7cc008b3761d0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14T06:05:01+09:00",
+      "source": {
+        "folder": "local:downloads/incoming52g_ing",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "twbakerypass_pack.json",
+        "sha256": "226f80fc716439e907afe91b61da8e564ee1e9ddd1774dfc49d7cc008b3761d0",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6641023,
+      "sha256Gz": "b503827e6297021fa78e8ab550a27ac54d6f878d69220870bebaab9be341d7c1"
+    },
+    {
+      "appSlug": "twwealthpass",
+      "appId": "twwealthpass",
+      "packageId": "kr.workinvision.twwealthpass",
+      "title": "理財規劃人員 마스터 — 대만 금융연수원(TABF) 자산관리 자격",
+      "subtitle": "理財工具 · 理財規劃實務",
+      "tagline": "TABF 113.1.1適用 電腦應試說明의 2개 응시과목, 각 50문항·60·90분·4選1 단일정답, 과목별 70점 합격 기준을 그대로 옮긴 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-wealth",
+          "name": "財團法人台灣金融研訓院 理財規劃人員專業能力測驗",
+          "short": "理財規劃人員",
+          "org": "財團法人台灣金融研訓院（TABF）",
+          "subjectCount": 2,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "財團法人台灣金融研訓院 理財規劃人員專業能力測驗"
+      ],
+      "subjects": [
+        {
+          "key": "tw-wealth:理財工具",
+          "exam": "tw-wealth",
+          "name": "理財工具",
+          "short": "理財工具",
+          "no": 1,
+          "q": 1650
+        },
+        {
+          "key": "tw-wealth:理財規劃實務",
+          "exam": "tw-wealth",
+          "name": "理財規劃實務",
+          "short": "規劃實務",
+          "no": 2,
+          "q": 1650
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/twwealthpass_pack.json.gz",
+      "bytes": 806076,
+      "sha256": "f3ed45a4346a0ebebe248b78408658a6a47824d53534392d81f9519a9ded66ab",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14T05:26:28+09:00",
+      "source": {
+        "folder": "local:downloads/incoming52d_ing",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "twwealthpass_pack.json",
+        "sha256": "f3ed45a4346a0ebebe248b78408658a6a47824d53534392d81f9519a9ded66ab",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5626623,
+      "sha256Gz": "d999c7de4851c2e5c18ad01cd3f35d76cffa86817179d24dfa24570c316b7a99"
+    },
+    {
       "appSlug": "china-question-bank",
       "appId": "china-question-bank",
       "packageId": "kr.workinvision.superapp.chinaquestionbank",
@@ -3987,6 +5382,1103 @@
       "encoding": "gzip",
       "bytesRaw": 4000666,
       "sha256Gz": "a5f43d71823f1ec89f82a31e3a81e0a949910157e3410e3a5460e5575bb0e783"
+    },
+    {
+      "appSlug": "twotpass",
+      "appId": "twotpass",
+      "packageId": "kr.workinvision.twotpass",
+      "title": "職能治療師 마스터 — 대만 의료기술 국가시험(專技高考)",
+      "subtitle": "解剖學與生理學 · 職能治療學概論（包括職能治療之歷史、哲學、角色與功能、理論基礎、倫理與規範、行政管理） · 生理障礙職能治療學 · 心理障礙職能治療學 · 小兒職能治療學 · 職能治療技術學（包括職能治療之評估方法與技術、活動分析與應用、治療方法與技術）",
+      "tagline": "대만 考選部가 공고한 6개 응시과목과 80문항·60분·단일선택 형식을 그대로 옮긴 4지선다 3,300문항 — 6과목 평균 60점 및 3개 임상과목 각 60점 기준 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-ot",
+          "name": "專門職業及技術人員高等考試職能治療師考試 — 考選部(中華民國考試院)",
+          "short": "職能治療師",
+          "org": "考選部（中華民國考試院）",
+          "subjectCount": 6,
+          "minutes": 360,
+          "pass": {
+            "published": true,
+            "items": "6과목 평균 60점 이상 + 3개 임상과목 각 60점 이상 + 0점 과목 없음",
+            "negative": 0
+          }
+        }
+      ],
+      "examNames": [
+        "專門職業及技術人員高等考試職能治療師考試 — 考選部(中華民國考試院)"
+      ],
+      "subjects": [
+        {
+          "key": "tw-ot:解剖學與生理學",
+          "exam": "tw-ot",
+          "name": "解剖學與生理學",
+          "short": "해부·생리",
+          "no": 1,
+          "q": 550
+        },
+        {
+          "key": "tw-ot:職能治療學概論（包括職能治療之歷史、哲學、角色與功能、理論基礎、倫理與規範、行政管理）",
+          "exam": "tw-ot",
+          "name": "職能治療學概論（包括職能治療之歷史、哲學、角色與功能、理論基礎、倫理與規範、行政管理）",
+          "short": "개론·윤리",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "tw-ot:生理障礙職能治療學",
+          "exam": "tw-ot",
+          "name": "生理障礙職能治療學",
+          "short": "생리장애",
+          "no": 3,
+          "q": 550
+        },
+        {
+          "key": "tw-ot:心理障礙職能治療學",
+          "exam": "tw-ot",
+          "name": "心理障礙職能治療學",
+          "short": "심리장애",
+          "no": 4,
+          "q": 550
+        },
+        {
+          "key": "tw-ot:小兒職能治療學",
+          "exam": "tw-ot",
+          "name": "小兒職能治療學",
+          "short": "소아",
+          "no": 5,
+          "q": 550
+        },
+        {
+          "key": "tw-ot:職能治療技術學（包括職能治療之評估方法與技術、活動分析與應用、治療方法與技術）",
+          "exam": "tw-ot",
+          "name": "職能治療技術學（包括職能治療之評估方法與技術、活動分析與應用、治療方法與技術）",
+          "short": "평가·기술",
+          "no": 6,
+          "q": 550
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/twotpass_pack.json.gz",
+      "bytes": 620781,
+      "sha256": "225c171b7480dacf0d1d441d929cb83138bc65bd471e955d90240c10715659b3",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T13:57:27+09:00",
+      "source": {
+        "folder": "local:downloads/incoming45_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "twotpass_pack.json",
+        "sha256": "225c171b7480dacf0d1d441d929cb83138bc65bd471e955d90240c10715659b3",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5277140,
+      "sha256Gz": "367ade2ede05e227f5ec0363203d5acd1440f2b856a462adce4270eba54cf691"
+    },
+    {
+      "appSlug": "twcguidepass",
+      "appId": "twcguidepass",
+      "packageId": "kr.workinvision.twcguidepass",
+      "title": "華語導遊人員 마스터 — 대만 관광 導遊評量(交通部觀光署)",
+      "subtitle": "導遊執業實務（包括導覽解說、旅遊安全與緊急事件處理、觀光心理與行為、航空票務、急救常識、國際禮儀） · 導遊執業法規（包括觀光行政與法規、臺灣地區與大陸地區人民關係條例、兩岸現況認識） · 觀光資源概要（包括臺灣歷史、臺灣地理、觀光資源維護）",
+      "tagline": "대만 交通部觀光署 116年 評量簡章의 3개 응시과목과 50문항·60분·4지선다 단일정답을 그대로 옮긴 3,300문항 — 과목 평균 60점 합격 기준 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-cguide",
+          "name": "交通部觀光署 導遊人員及領隊人員評量測驗 — 華語導遊人員",
+          "short": "華語導遊人員",
+          "org": "交通部觀光署（委託社團法人台灣評鑑協會執行）",
+          "subjectCount": 3,
+          "minutes": 60,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "交通部觀光署 導遊人員及領隊人員評量測驗 — 華語導遊人員"
+      ],
+      "subjects": [
+        {
+          "key": "tw-cguide:導遊執業實務（包括導覽解說、旅遊安全與緊急事件處理、觀光心理與行為、航空票務、急救常識、國際禮儀）",
+          "exam": "tw-cguide",
+          "name": "導遊執業實務（包括導覽解說、旅遊安全與緊急事件處理、觀光心理與行為、航空票務、急救常識、國際禮儀）",
+          "short": "실무",
+          "no": 1,
+          "q": 1100
+        },
+        {
+          "key": "tw-cguide:導遊執業法規（包括觀光行政與法規、臺灣地區與大陸地區人民關係條例、兩岸現況認識）",
+          "exam": "tw-cguide",
+          "name": "導遊執業法規（包括觀光行政與法規、臺灣地區與大陸地區人民關係條例、兩岸現況認識）",
+          "short": "법규",
+          "no": 2,
+          "q": 1100
+        },
+        {
+          "key": "tw-cguide:觀光資源概要（包括臺灣歷史、臺灣地理、觀光資源維護）",
+          "exam": "tw-cguide",
+          "name": "觀光資源概要（包括臺灣歷史、臺灣地理、觀光資源維護）",
+          "short": "관광자원",
+          "no": 3,
+          "q": 1100
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/twcguidepass_pack.json.gz",
+      "bytes": 1263759,
+      "sha256": "934e6f56ca0618dcd2885db9fd045355f0557a32a44bffe5c8de8bb8ae728bda",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T15:11:17+09:00",
+      "source": {
+        "folder": "local:downloads/incoming46_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "twcguidepass_pack.json",
+        "sha256": "934e6f56ca0618dcd2885db9fd045355f0557a32a44bffe5c8de8bb8ae728bda",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7902209,
+      "sha256Gz": "1a36328acdd3f434e7e27f43aa9120e6fbe30390ef49c721b850e1194087c32d"
+    },
+    {
+      "appSlug": "twcleaderpass",
+      "appId": "twcleaderpass",
+      "packageId": "kr.workinvision.twcleaderpass",
+      "title": "華語領隊 마스터 — 대만 관광 국가평가(評量測驗)",
+      "subtitle": "領隊執業實務（包括領隊技巧、航空票務、急救常識、旅遊安全與緊急事件處理、國際禮儀） · 領隊執業法規（包括觀光法規、入出境相關法規、外匯常識、民法債編旅遊專節與國外旅遊定型化契約、臺灣地區與大陸地區人民關係條例、兩岸現況認識） · 觀光資源概要（包括世界歷史、世界地理、觀光資源維護）",
+      "tagline": "대만 交通部觀光署가 공고한 華語領隊 3개 응시과목과 50문항·60분·단일선택 형식을 그대로 옮긴 4지선다 3,300문항 — 3과목 평균 60점·0점 과목 불가 합격 기준 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-cleader",
+          "name": "交通部觀光署 華語領隊人員評量測驗 — 交通部觀光署",
+          "short": "華語領隊",
+          "org": "交通部觀光署",
+          "subjectCount": 3,
+          "minutes": 60,
+          "pass": {
+            "published": true,
+            "items": "3과목 평균 60점 이상 · 0점 과목 불가",
+            "negative": 0
+          }
+        }
+      ],
+      "examNames": [
+        "交通部觀光署 華語領隊人員評量測驗 — 交通部觀光署"
+      ],
+      "subjects": [
+        {
+          "key": "tw-cleader:領隊執業實務（包括領隊技巧、航空票務、急救常識、旅遊安全與緊急事件處理、國際禮儀）",
+          "exam": "tw-cleader",
+          "name": "領隊執業實務（包括領隊技巧、航空票務、急救常識、旅遊安全與緊急事件處理、國際禮儀）",
+          "short": "領隊實務",
+          "no": 1,
+          "q": 1100
+        },
+        {
+          "key": "tw-cleader:領隊執業法規（包括觀光法規、入出境相關法規、外匯常識、民法債編旅遊專節與國外旅遊定型化契約、臺灣地區與大陸地區人民關係條例、兩岸現況認識）",
+          "exam": "tw-cleader",
+          "name": "領隊執業法規（包括觀光法規、入出境相關法規、外匯常識、民法債編旅遊專節與國外旅遊定型化契約、臺灣地區與大陸地區人民關係條例、兩岸現況認識）",
+          "short": "領隊法規",
+          "no": 2,
+          "q": 1100
+        },
+        {
+          "key": "tw-cleader:觀光資源概要（包括世界歷史、世界地理、觀光資源維護）",
+          "exam": "tw-cleader",
+          "name": "觀光資源概要（包括世界歷史、世界地理、觀光資源維護）",
+          "short": "觀光資源",
+          "no": 3,
+          "q": 1100
+        }
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/twcleaderpass_pack.json.gz",
+      "bytes": 1448829,
+      "sha256": "0cb9afa4e952ad99e773278856dae61d014023ec5eb3cbcaffa3a7ecc53c780c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T15:11:18+09:00",
+      "source": {
+        "folder": "local:downloads/incoming46_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "twcleaderpass_pack.json",
+        "sha256": "0cb9afa4e952ad99e773278856dae61d014023ec5eb3cbcaffa3a7ecc53c780c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7167335,
+      "sha256Gz": "77262410f652803220a308901b3bc63fa5f11015d51e4a0001a61a2ada4608d1"
+    },
+    {
+      "appSlug": "kashikinpass",
+      "appId": "kashikinpass",
+      "packageId": "kr.workinvision.kashikinpass",
+      "title": "貸金業務取扱主任者 마스터 — 일본 대금업무취급주임자 국가자격시험",
+      "subtitle": "法及び関係法令に関すること · 貸付け及び貸付けに付随する取引に関する法令及び実務に関すること · 資金需要者等の保護に関すること · 財務及び会計に関すること",
+      "tagline": "일본貸金業協会가 공개한 4개 시험과목과 제20회 실제 출제수(27/15/5/3)를 그대로 옮긴 4지선다 3,300문항 — 50문항·120분·제20회 합격기준 31/50 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "kashikin-shunin",
+          "name": "貸金業務取扱主任者資格試験 — 日本貸金業協会（貸金業法第24条の8第1項の指定試験機関）",
+          "short": "貸金業務取扱主任者",
+          "org": "日本貸金業協会",
+          "subjectCount": 4,
+          "minutes": 120,
+          "pass": {
+            "published": true,
+            "items": "50문항 중 31문항 이상(제20회 기준)",
+            "negative": 0
+          }
+        }
+      ],
+      "examNames": [
+        "貸金業務取扱主任者資格試験 — 日本貸金業協会（貸金業法第24条の8第1項の指定試験機関）"
+      ],
+      "subjects": [
+        {
+          "key": "kashikin-shunin:法及び関係法令に関すること",
+          "exam": "kashikin-shunin",
+          "name": "法及び関係法令に関すること",
+          "short": "법·관계법령",
+          "no": 1,
+          "q": 1782
+        },
+        {
+          "key": "kashikin-shunin:貸付け及び貸付けに付随する取引に関する法令及び実務に関すること",
+          "exam": "kashikin-shunin",
+          "name": "貸付け及び貸付けに付随する取引に関する法令及び実務に関すること",
+          "short": "대부·부수거래",
+          "no": 2,
+          "q": 990
+        },
+        {
+          "key": "kashikin-shunin:資金需要者等の保護に関すること",
+          "exam": "kashikin-shunin",
+          "name": "資金需要者等の保護に関すること",
+          "short": "자금수요자 보호",
+          "no": 3,
+          "q": 330
+        },
+        {
+          "key": "kashikin-shunin:財務及び会計に関すること",
+          "exam": "kashikin-shunin",
+          "name": "財務及び会計に関すること",
+          "short": "재무·회계",
+          "no": 4,
+          "q": 198
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/kashikinpass_pack.json.gz",
+      "bytes": 250158,
+      "sha256": "203ba4697e251ed3ef032f046ead4821ac6d1c640b142dd3f497ce49f26f8f71",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T12:39:39+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v3120",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "kashikinpass_pack.json",
+        "sha256": "203ba4697e251ed3ef032f046ead4821ac6d1c640b142dd3f497ce49f26f8f71",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6366042,
+      "sha256Gz": "15757e2eb43e72586442025d04a8241cc07882b15e748ec523d5c81a98496195"
+    },
+    {
+      "appSlug": "chintaipass",
+      "appId": "chintaipass",
+      "packageId": "kr.workinvision.chintaipass",
+      "title": "賃貸不動産経営管理士 마스터 — 일본 임대주택 경영관리사 (국가자격·国土交通大臣登録試験)",
+      "subtitle": "法に関する事項 · 管理受託契約に関する事項 · 賃貸住宅の賃貸借に関する事項 · 管理業務として行う賃貸住宅の維持保全に関する事項 · 家賃、敷金、共益費その他の金銭の管理に関する事項 · 管理業務その他の賃貸住宅の管理の実務に関する事項",
+      "tagline": "国土交通省令이 정한 공식 출제범위 6항목을 그대로 옮긴 4지선다 3,300문항 — 실제 50문항·120분·38문항 이상 합격 기준에 맞춘 모의고사 포함",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "chintai",
+          "name": "賃貸不動産経営管理士試験（国土交通大臣登録試験） — 一般社団法人賃貸不動産経営管理士協議会",
+          "short": "賃貸不動産経営管理士",
+          "org": "一般社団法人賃貸不動産経営管理士協議会",
+          "subjectCount": 6,
+          "minutes": 120,
+          "pass": {
+            "published": true,
+            "items": "50문항 중 38문항 이상",
+            "negative": 0
+          }
+        }
+      ],
+      "examNames": [
+        "賃貸不動産経営管理士試験（国土交通大臣登録試験） — 一般社団法人賃貸不動産経営管理士協議会"
+      ],
+      "subjects": [
+        {
+          "key": "chintai:法に関する事項",
+          "exam": "chintai",
+          "name": "法に関する事項",
+          "short": "법령",
+          "no": 1,
+          "q": 900
+        },
+        {
+          "key": "chintai:管理受託契約に関する事項",
+          "exam": "chintai",
+          "name": "管理受託契約に関する事項",
+          "short": "관리수탁계약",
+          "no": 2,
+          "q": 600
+        },
+        {
+          "key": "chintai:賃貸住宅の賃貸借に関する事項",
+          "exam": "chintai",
+          "name": "賃貸住宅の賃貸借に関する事項",
+          "short": "임대차",
+          "no": 3,
+          "q": 600
+        },
+        {
+          "key": "chintai:管理業務として行う賃貸住宅の維持保全に関する事項",
+          "exam": "chintai",
+          "name": "管理業務として行う賃貸住宅の維持保全に関する事項",
+          "short": "유지보전",
+          "no": 4,
+          "q": 500
+        },
+        {
+          "key": "chintai:家賃、敷金、共益費その他の金銭の管理に関する事項",
+          "exam": "chintai",
+          "name": "家賃、敷金、共益費その他の金銭の管理に関する事項",
+          "short": "금전관리",
+          "no": 5,
+          "q": 400
+        },
+        {
+          "key": "chintai:管理業務その他の賃貸住宅の管理の実務に関する事項",
+          "exam": "chintai",
+          "name": "管理業務その他の賃貸住宅の管理の実務に関する事項",
+          "short": "관리실무",
+          "no": 6,
+          "q": 300
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/chintaipass_pack.json.gz",
+      "bytes": 664553,
+      "sha256": "4fb252ac759869114d556642fc31840097b1c143ea1643d63ec80deeb18d4dba",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T09:47:10+09:00",
+      "source": {
+        "folder": "local:../../tmp/v390_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "chintaipass_pack.json",
+        "sha256": "4fb252ac759869114d556642fc31840097b1c143ea1643d63ec80deeb18d4dba",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4937557,
+      "sha256Gz": "2fd9c00828d9176f4443b8febd604f95cd449f89c583ad5f5c844c5ed6b17a21"
+    },
+    {
+      "appSlug": "twfleaderpass",
+      "appId": "twfleaderpass",
+      "packageId": "kr.workinvision.twfleaderpass",
+      "title": "通用制外語領隊人員(英語) 마스터 — 대만 관광 領隊評量",
+      "subtitle": "領隊執業實務（包括領隊技巧、航空票務、急救常識、旅遊安全與緊急事件處理、國際禮儀） · 領隊執業法規（包括觀光法規、入出境相關法規、外匯常識、民法債編旅遊專節與國外旅遊定型化契約、臺灣地區與大陸地區人民關係條例、兩岸現況認識） · 觀光資源概要（包括世界歷史、世界地理、觀光資源維護） · 外國語（英語）",
+      "tagline": "대만 交通部觀光署 116年 評量簡章의 4개 응시과목(전문 3과목 50문항·60분 + 영어 80문항·80분)과 4지선다 단일정답을 그대로 옮긴 3,300문항 — 평균 60점 및 영어 50점 기준 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-fleader",
+          "name": "交通部觀光署 導遊人員及領隊人員評量測驗 — 通用制外語領隊人員(英語)",
+          "short": "通用制外語領隊人員(英語)",
+          "org": "交通部觀光署（委託社團法人台灣評鑑協會執行）",
+          "subjectCount": 4,
+          "minutes": 60,
+          "pass": {
+            "published": true,
+            "items": "4과목 평균 60점 이상 · 영어 50점 이상 · 0점 과목 불가",
+            "negative": 0
+          }
+        }
+      ],
+      "examNames": [
+        "交通部觀光署 導遊人員及領隊人員評量測驗 — 通用制外語領隊人員(英語)"
+      ],
+      "subjects": [
+        {
+          "key": "tw-fleader:領隊執業實務（包括領隊技巧、航空票務、急救常識、旅遊安全與緊急事件處理、國際禮儀）",
+          "exam": "tw-fleader",
+          "name": "領隊執業實務（包括領隊技巧、航空票務、急救常識、旅遊安全與緊急事件處理、國際禮儀）",
+          "short": "실무",
+          "no": 1,
+          "q": 825
+        },
+        {
+          "key": "tw-fleader:領隊執業法規（包括觀光法規、入出境相關法規、外匯常識、民法債編旅遊專節與國外旅遊定型化契約、臺灣地區與大陸地區人民關係條例、兩岸現況認識）",
+          "exam": "tw-fleader",
+          "name": "領隊執業法規（包括觀光法規、入出境相關法規、外匯常識、民法債編旅遊專節與國外旅遊定型化契約、臺灣地區與大陸地區人民關係條例、兩岸現況認識）",
+          "short": "법규",
+          "no": 2,
+          "q": 825
+        },
+        {
+          "key": "tw-fleader:觀光資源概要（包括世界歷史、世界地理、觀光資源維護）",
+          "exam": "tw-fleader",
+          "name": "觀光資源概要（包括世界歷史、世界地理、觀光資源維護）",
+          "short": "관광자원",
+          "no": 3,
+          "q": 825
+        },
+        {
+          "key": "tw-fleader:外國語（英語）",
+          "exam": "tw-fleader",
+          "name": "外國語（英語）",
+          "short": "영어",
+          "no": 4,
+          "q": 825
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/twfleaderpass_pack.json.gz",
+      "bytes": 866362,
+      "sha256": "b6a6e330a52eb2ebb7886ec514edbb1f821614d2b846c91207875616d9afe60f",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T15:11:19+09:00",
+      "source": {
+        "folder": "local:downloads/incoming46_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "twfleaderpass_pack.json",
+        "sha256": "b6a6e330a52eb2ebb7886ec514edbb1f821614d2b846c91207875616d9afe60f",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6895239,
+      "sha256Gz": "28c8ae440016c9c7b4af68a28ea1bb17f291c0778b8ff7290af8a1abb0f710fb"
+    },
+    {
+      "appSlug": "unkanpass",
+      "appId": "unkanpass",
+      "packageId": "kr.workinvision.unkanpass",
+      "title": "運行管理者（貨物）マスター — 일본 화물자동차운송사업 운행관리자 국가시험",
+      "subtitle": "貨物自動車運送事業法関係 · 道路運送車両法関係 · 道路交通法関係 · 労働基準法関係 · その他運行管理者の業務に関し必要な実務上の知識及び能力",
+      "tagline": "운행관리자시험센터가 공개한 5개 출제분야와 문항수(8/4/5/6/7)를 그대로 옮긴 4지선다 3,300문항 — 30문항·90분·60%(18문항)와 분야별 최소정답 합격 기준 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "unkan-kamotsu",
+          "name": "運行管理者試験（貨物自動車運送事業の試験）",
+          "short": "運行管理者",
+          "org": "公益財団法人 運行管理者試験センター（国土交通大臣指定試験機関）",
+          "subjectCount": 5,
+          "minutes": 90,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "運行管理者試験（貨物自動車運送事業の試験）"
+      ],
+      "subjects": [
+        {
+          "key": "unkan-kamotsu:貨物自動車運送事業法関係",
+          "exam": "unkan-kamotsu",
+          "name": "貨物自動車運送事業法関係",
+          "short": "사업법",
+          "no": 1,
+          "q": 880
+        },
+        {
+          "key": "unkan-kamotsu:道路運送車両法関係",
+          "exam": "unkan-kamotsu",
+          "name": "道路運送車両法関係",
+          "short": "차량법",
+          "no": 2,
+          "q": 440
+        },
+        {
+          "key": "unkan-kamotsu:道路交通法関係",
+          "exam": "unkan-kamotsu",
+          "name": "道路交通法関係",
+          "short": "도로교통법",
+          "no": 3,
+          "q": 550
+        },
+        {
+          "key": "unkan-kamotsu:労働基準法関係",
+          "exam": "unkan-kamotsu",
+          "name": "労働基準法関係",
+          "short": "노동기준법",
+          "no": 4,
+          "q": 660
+        },
+        {
+          "key": "unkan-kamotsu:その他運行管理者の業務に関し必要な実務上の知識及び能力",
+          "exam": "unkan-kamotsu",
+          "name": "その他運行管理者の業務に関し必要な実務上の知識及び能力",
+          "short": "운행관리 실무",
+          "no": 5,
+          "q": 770
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/unkanpass_pack.json.gz",
+      "bytes": 897741,
+      "sha256": "da68594cd7f81b1ad8bb61c0437a4b41eb942ff650be0a56d4e3711baade10bd",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T12:39:44+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v3120",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "unkanpass_pack.json",
+        "sha256": "da68594cd7f81b1ad8bb61c0437a4b41eb942ff650be0a56d4e3711baade10bd",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 7059839,
+      "sha256Gz": "5cc7ba0414f83a1dda46c8d43b98c0c005914df0a54fedb3242149a3949e6d63"
+    },
+    {
+      "appSlug": "twradtechpass",
+      "appId": "twradtechpass",
+      "packageId": "kr.workinvision.twradtechpass",
+      "title": "醫事放射師 마스터 — 대만 의료기술 국가시험(專技高考)",
+      "subtitle": "基礎醫學（包括解剖學、生理學與病理學） · 醫學物理學與輻射安全 · 放射線器材學（包括磁振學與超音波學） · 放射線診斷原理與技術學 · 放射線治療原理與技術學 · 核子醫學診療原理與技術學",
+      "tagline": "대만 考選部가 공고한 6개 응시과목과 80문항·60분·단일선택 형식을 그대로 옮긴 4지선다 3,300문항 — 총점 평균 60점 합격 기준 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-radtech",
+          "name": "專門職業及技術人員高等考試醫事放射師考試 — 考選部(中華民國)",
+          "short": "醫事放射師",
+          "org": "考選部（中華民國考試院）",
+          "subjectCount": 6,
+          "minutes": 60,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "專門職業及技術人員高等考試醫事放射師考試 — 考選部(中華民國)"
+      ],
+      "subjects": [
+        {
+          "key": "tw-radtech:基礎醫學（包括解剖學、生理學與病理學）",
+          "exam": "tw-radtech",
+          "name": "基礎醫學（包括解剖學、生理學與病理學）",
+          "short": "기초의학",
+          "no": 1,
+          "q": 550
+        },
+        {
+          "key": "tw-radtech:醫學物理學與輻射安全",
+          "exam": "tw-radtech",
+          "name": "醫學物理學與輻射安全",
+          "short": "의학물리·방사선안전",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "tw-radtech:放射線器材學（包括磁振學與超音波學）",
+          "exam": "tw-radtech",
+          "name": "放射線器材學（包括磁振學與超音波學）",
+          "short": "방사선기재",
+          "no": 3,
+          "q": 550
+        },
+        {
+          "key": "tw-radtech:放射線診斷原理與技術學",
+          "exam": "tw-radtech",
+          "name": "放射線診斷原理與技術學",
+          "short": "진단기술",
+          "no": 4,
+          "q": 550
+        },
+        {
+          "key": "tw-radtech:放射線治療原理與技術學",
+          "exam": "tw-radtech",
+          "name": "放射線治療原理與技術學",
+          "short": "치료기술",
+          "no": 5,
+          "q": 550
+        },
+        {
+          "key": "tw-radtech:核子醫學診療原理與技術學",
+          "exam": "tw-radtech",
+          "name": "核子醫學診療原理與技術學",
+          "short": "핵의학",
+          "no": 6,
+          "q": 550
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/twradtechpass_pack.json.gz",
+      "bytes": 685610,
+      "sha256": "daa77a724af69a4682448ade7c82321b411e041006aad5b0c0bfd0ede5236941",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T13:57:28+09:00",
+      "source": {
+        "folder": "local:downloads/incoming45_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "twradtechpass_pack.json",
+        "sha256": "daa77a724af69a4682448ade7c82321b411e041006aad5b0c0bfd0ede5236941",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5935713,
+      "sha256Gz": "6152f3d061eb3b0f91a8d4436465202e21246864e78f80539026f73b8a451390"
+    },
+    {
+      "appSlug": "twmedtechpass",
+      "appId": "twmedtechpass",
+      "packageId": "kr.workinvision.twmedtechpass",
+      "title": "醫事檢驗師 마스터 — 대만 의료기술 국가시험(專技高考)",
+      "subtitle": "臨床生理學與病理學 · 臨床血液學與血庫學 · 醫學分子檢驗學與臨床鏡檢學（包括寄生蟲學） · 微生物學與臨床微生物學（包括細菌與黴菌） · 生物化學與臨床生化學 · 臨床血清免疫學與臨床病毒學",
+      "tagline": "대만 考選部가 공고한 6개 응시과목과 80문항·60분·단일선택 형식을 그대로 옮긴 4지선다 3,300문항 — 6과목 평균 60점·0점 과목 불가 합격 기준 반영",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-medtech",
+          "name": "專門職業及技術人員高等考試醫事檢驗師考試 — 考選部(中華民國考試院)",
+          "short": "醫事檢驗師",
+          "org": "考選部（中華民國考試院）",
+          "subjectCount": 6,
+          "minutes": 60,
+          "pass": {
+            "published": true,
+            "items": "6과목 평균 60점 이상 · 0점 과목 불가",
+            "negative": 0
+          }
+        }
+      ],
+      "examNames": [
+        "專門職業及技術人員高等考試醫事檢驗師考試 — 考選部(中華民國考試院)"
+      ],
+      "subjects": [
+        {
+          "key": "tw-medtech:臨床生理學與病理學",
+          "exam": "tw-medtech",
+          "name": "臨床生理學與病理學",
+          "short": "생리·병리",
+          "no": 1,
+          "q": 550
+        },
+        {
+          "key": "tw-medtech:臨床血液學與血庫學",
+          "exam": "tw-medtech",
+          "name": "臨床血液學與血庫學",
+          "short": "혈액·혈은행",
+          "no": 2,
+          "q": 550
+        },
+        {
+          "key": "tw-medtech:醫學分子檢驗學與臨床鏡檢學（包括寄生蟲學）",
+          "exam": "tw-medtech",
+          "name": "醫學分子檢驗學與臨床鏡檢學（包括寄生蟲學）",
+          "short": "분자·현미경",
+          "no": 3,
+          "q": 550
+        },
+        {
+          "key": "tw-medtech:微生物學與臨床微生物學（包括細菌與黴菌）",
+          "exam": "tw-medtech",
+          "name": "微生物學與臨床微生物學（包括細菌與黴菌）",
+          "short": "미생물",
+          "no": 4,
+          "q": 550
+        },
+        {
+          "key": "tw-medtech:生物化學與臨床生化學",
+          "exam": "tw-medtech",
+          "name": "生物化學與臨床生化學",
+          "short": "생화학",
+          "no": 5,
+          "q": 550
+        },
+        {
+          "key": "tw-medtech:臨床血清免疫學與臨床病毒學",
+          "exam": "tw-medtech",
+          "name": "臨床血清免疫學與臨床病毒學",
+          "short": "면역·바이러스",
+          "no": 6,
+          "q": 550
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 2,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/twmedtechpass_pack.json.gz",
+      "bytes": 738290,
+      "sha256": "39c5079d81393808d6cd1d08599b8dd5e6840f303d0e382ecd8d1615a77a44ec",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T13:57:27+09:00",
+      "source": {
+        "folder": "local:downloads/incoming45_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "twmedtechpass_pack.json",
+        "sha256": "39c5079d81393808d6cd1d08599b8dd5e6840f303d0e382ecd8d1615a77a44ec",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5873429,
+      "sha256Gz": "798fa75d1120bf0d808ca1c75893e84245beec971f4cb9f1132396d293beba30"
+    },
+    {
+      "appSlug": "twbankicpass",
+      "appId": "twbankicpass",
+      "packageId": "kr.workinvision.twbankicpass",
+      "title": "銀行內部控制與內部稽核 마스터 — 대만 금융연수원(TABF) 자격",
+      "subtitle": "銀行內部控制與內部稽核法規 · 銀行內部控制與內部稽核",
+      "tagline": "TABF 113.1.1適用 電腦應試說明의 2개 응시과목, 50·80문항·60·90분·4選1 단일정답, 과목별 70점 합격 기준을 그대로 옮긴 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-bankic",
+          "name": "財團法人台灣金融研訓院 銀行內部控制與內部稽核測驗",
+          "short": "銀行內部控制與內部稽核測驗",
+          "org": "財團法人台灣金融研訓院（TABF）",
+          "subjectCount": 2,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "財團法人台灣金融研訓院 銀行內部控制與內部稽核測驗"
+      ],
+      "subjects": [
+        {
+          "key": "tw-bankic:銀行內部控制與內部稽核法規",
+          "exam": "tw-bankic",
+          "name": "銀行內部控制與內部稽核法規",
+          "short": "內控法規",
+          "no": 1,
+          "q": 1270
+        },
+        {
+          "key": "tw-bankic:銀行內部控制與內部稽核",
+          "exam": "tw-bankic",
+          "name": "銀行內部控制與內部稽核",
+          "short": "內控制度",
+          "no": 2,
+          "q": 2030
+        }
+      ],
+      "subjectCount": 2,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/twbankicpass_pack.json.gz",
+      "bytes": 792678,
+      "sha256": "ad79e86c895a72d04a2bcf5186bd19aff1fe83c0f970e5f3f4800a53a2713455",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14T05:26:27+09:00",
+      "source": {
+        "folder": "local:downloads/incoming52d_ing",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "twbankicpass_pack.json",
+        "sha256": "ad79e86c895a72d04a2bcf5186bd19aff1fe83c0f970e5f3f4800a53a2713455",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6538826,
+      "sha256Gz": "57b32247e8865fab616612d4f322b7dc9e66905260970cb7240a2c8e191d3353"
+    },
+    {
+      "appSlug": "twofficeapppass",
+      "appId": "twofficeapppass",
+      "packageId": "kr.workinvision.twofficeapppass",
+      "title": "電腦軟體應用 丙級 마스터 — 대만 勞動部 技術士技能檢定",
+      "subtitle": "電腦概論 · 應用軟體使用 · 系統軟體使用 · 資訊安全 · 資訊相關職類共用 · 공통 4과목",
+      "tagline": "勞動部 115年度全國技術士技能檢定簡章의 丙級 학과(單選 80題·1.25점·100분·4選1, 60점 합격)를 그대로 옮긴 3,300문항",
+      "category": "5. ExamPass Asia",
+      "exams": [
+        {
+          "key": "tw-skill-office",
+          "name": "技術士技能檢定 電腦軟體應用 丙級（職類代號 11800）",
+          "short": "電腦軟體應用 丙級",
+          "org": "勞動部勞動力發展署技能檢定中心",
+          "subjectCount": 9,
+          "minutes": 100,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "技術士技能檢定 電腦軟體應用 丙級（職類代號 11800）"
+      ],
+      "subjects": [
+        {
+          "key": "tw-skill-office:電腦概論",
+          "exam": "tw-skill-office",
+          "name": "電腦概論",
+          "short": "電腦概論",
+          "no": 1,
+          "q": 537
+        },
+        {
+          "key": "tw-skill-office:應用軟體使用",
+          "exam": "tw-skill-office",
+          "name": "應用軟體使用",
+          "short": "應用軟體",
+          "no": 2,
+          "q": 536
+        },
+        {
+          "key": "tw-skill-office:系統軟體使用",
+          "exam": "tw-skill-office",
+          "name": "系統軟體使用",
+          "short": "系統軟體",
+          "no": 3,
+          "q": 536
+        },
+        {
+          "key": "tw-skill-office:資訊安全",
+          "exam": "tw-skill-office",
+          "name": "資訊安全",
+          "short": "資訊安全",
+          "no": 4,
+          "q": 536
+        },
+        {
+          "key": "tw-skill-office:資訊相關職類共用科目",
+          "exam": "tw-skill-office",
+          "name": "資訊相關職類共用科目",
+          "short": "資訊共用",
+          "no": 5,
+          "q": 495
+        },
+        {
+          "key": "tw-skill-office:職業安全衛生",
+          "exam": "tw-skill-office",
+          "name": "職業安全衛生",
+          "short": "職安衛",
+          "no": 6,
+          "q": 165
+        },
+        {
+          "key": "tw-skill-office:工作倫理與職業道德",
+          "exam": "tw-skill-office",
+          "name": "工作倫理與職業道德",
+          "short": "工作倫理",
+          "no": 7,
+          "q": 165
+        },
+        {
+          "key": "tw-skill-office:環境保護",
+          "exam": "tw-skill-office",
+          "name": "環境保護",
+          "short": "環境保護",
+          "no": 8,
+          "q": 165
+        },
+        {
+          "key": "tw-skill-office:節能減碳",
+          "exam": "tw-skill-office",
+          "name": "節能減碳",
+          "short": "節能減碳",
+          "no": 9,
+          "q": 165
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/twofficeapppass_pack.json.gz",
+      "bytes": 668981,
+      "sha256": "6cc423ff24f24af619a8be4465baac9d7f7d5213658854a560aaf1d96be4e201",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14T06:05:02+09:00",
+      "source": {
+        "folder": "local:downloads/incoming52g_ing",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "twofficeapppass_pack.json",
+        "sha256": "6cc423ff24f24af619a8be4465baac9d7f7d5213658854a560aaf1d96be4e201",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 6646665,
+      "sha256Gz": "1a71f8fa1c1d490d5c05e8f3729e693ccc8820f8b56dd4fadc79afd4285f4048"
     },
     {
       "appSlug": "denken3pass",
@@ -4820,10 +7312,10 @@
         "4": 528
       },
       "file": "packs/ch-autotheorie-2026_pack.json.gz",
-      "bytes": 289810,
-      "sha256": "2299b356809f0419ac3e76899728ab14485303a47954b36c460aeabcc8acf85e",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:46:44+09:00",
+      "bytes": 291785,
+      "sha256": "78765fd8833777282f531885a7b4ebe1a92e823ae924aed440fab2ecc9ef6729",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:24+09:00",
       "source": {
         "folder": "local:/workspace/downloads/incoming11",
         "fileId": null,
@@ -4865,8 +7357,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 3264652,
-      "sha256Gz": "1f19cd1146dc96e4ab6edb4281395d0bc42bbc0910563c2ad0455db26839606e"
+      "bytesRaw": 3388652,
+      "sha256Gz": "2968615b988de8fa54fe01c1b0b8ca77a9cc5edcece99b760ae9594fd44a1c7b"
     },
     {
       "appSlug": "asia-dlt-lto-upsc-2026",
@@ -5625,17 +8117,17 @@
         "4": 490
       },
       "file": "packs/02-ttalki-jp-itpassport-fe_pack.json.gz",
-      "bytes": 188783,
-      "sha256": "e44d4a0ee5ec5da1b8713d8f240944db50fd981c014c5c25c57b47a1b3f3039b",
-      "version": "1.0.1",
-      "updatedAt": "2026-12-12T00:00:56+09:00",
+      "bytes": 190391,
+      "sha256": "7049925e45d5f1c0327ad48c26acbe92916ea36aac8520834b12f9e4dcfb14ff",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-13T17:52:23+09:00",
       "source": {
         "folder": "local:consolidation-v1.0",
         "fileName": "02-ttalki-jp-itpassport-fe_pack.json"
       },
       "encoding": "gzip",
-      "bytesRaw": 1359913,
-      "sha256Gz": "9ddde22dd2a93a6ce9a87f0007cc97d487a51854a94498e90c62b2c4ab160d2c"
+      "bytesRaw": 1410754,
+      "sha256Gz": "e0f93df42fa2d217c471e87b16ca0387806f97c3fdbe4a3b4b6f405df33f32fe"
     },
     {
       "appSlug": "jp-kaigo-2026",
@@ -7061,17 +9553,17 @@
         "5": 163
       },
       "file": "packs/일본-행정서사-15개년-실제기출-앱_pack.json.gz",
-      "bytes": 360239,
-      "sha256": "52d3b0b77219d12f33ab71c99f96e22abba570d810810751c584e55d23f62a86",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "bytes": 361690,
+      "sha256": "244c11d3d91f3ba70bb2b55f4270e54748976616cfa099da0ef231764faf3ca8",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:28+09:00",
       "source": {
         "folder": "local:consolidation-v1.0",
         "fileName": "일본-행정서사-15개년-실제기출-앱_pack.json"
       },
       "encoding": "gzip",
-      "bytesRaw": 1459462,
-      "sha256Gz": "5d63be2643be459689c900f2c5bafb5f0e0f8b765c63cc4fa8c775d588c203fa"
+      "bytesRaw": 1493686,
+      "sha256Gz": "af056b47772261ac8c7150d0af731f7c8def95b31903c6e2c69f9f95fbee4d87"
     },
     {
       "appSlug": "asia-hk-sg-tw-pro-2026",
@@ -7201,11 +9693,11 @@
       "sha256Gz": "661d678807a08ce50dce8596261d3cbf594e50f79385cf2326198afd42c94363"
     }
   ],
-  "updatedAt": "2026-12-13T08:12:28+09:00",
+  "updatedAt": "2026-12-14T06:05:11+09:00",
   "categoryNo": 5,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 628,
-  "bundleVersion": "3.8.0",
+  "roundCount": 703,
+  "bundleVersion": "3.16.0",
   "cdnProfile": "gzip"
 }
