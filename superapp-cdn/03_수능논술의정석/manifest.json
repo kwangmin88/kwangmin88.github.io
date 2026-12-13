@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 32,
-  "questionCount": 65869,
-  "subjectCount": 188,
+  "packCount": 34,
+  "questionCount": 70069,
+  "subjectCount": 201,
   "packs": [
     {
       "appSlug": "suneung-2028-integrated-2026",
@@ -1110,10 +1110,10 @@
         "5": 420
       },
       "file": "packs/suneung-sci2-lang-2026_pack.json.gz",
-      "bytes": 128592,
-      "sha256": "4d76bf5a58cf0834162253ee52a652e2d9c672add6b823699113588b2577056b",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T05:27:30+09:00",
+      "bytes": 129399,
+      "sha256": "081875f1bfa10409bd72a673e042601594ded7fbd0bf8b115349aa659a50f5ec",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:51:58+09:00",
       "source": {
         "folder": "local:../../downloads/incoming13_full",
         "fileId": null,
@@ -1126,8 +1126,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 1430431,
-      "sha256Gz": "6a55932cee6e6f69c1b104f320d7b92a7a5ed4411b3a6125c822d83f2e20b83f"
+      "bytesRaw": 1478731,
+      "sha256Gz": "bbb2c0b567b29b2ef97ffe13a3d8e5bc408d506a9a8136375954ce627d4019a5"
     },
     {
       "appSlug": "suneung-sci2-soc2-2026",
@@ -1879,10 +1879,10 @@
         "5": 472
       },
       "file": "packs/suneung-soc-lang-2026_pack.json.gz",
-      "bytes": 239742,
-      "sha256": "ed7c40f41d9663ac0ae1a9c76d87a66b1e9183bb822602a4fa21e41fd3fb0a5e",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T07:18:10+09:00",
+      "bytes": 240545,
+      "sha256": "7f9951b37eade8a01b58fce89ea7edda535c8f4245361b2643384b2a68def839",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:51:58+09:00",
       "source": {
         "folder": "local:downloads/incoming25_stage",
         "fileId": null,
@@ -1895,8 +1895,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 2589570,
-      "sha256Gz": "cf48fc4b147757eb0706de3aee11e83f2bbbad45f0e6655ddbbfc3e902d51ee3"
+      "bytesRaw": 2641468,
+      "sha256Gz": "ec580b61de454f6824c07d7dffce44b8beb719de751f96541d26ba9e1d3c1e71"
     },
     {
       "appSlug": "suneung-soc2-essay-2026",
@@ -3262,6 +3262,99 @@
       "sha256Gz": "ada5978cfe2048a4a6c20ed1ce8d8e6ece252643b573fdfdf016aba8f6205658"
     },
     {
+      "appSlug": "suneung-history-geo-1grade-2026",
+      "appId": "suneung-history-geo-1grade-2026",
+      "packageId": "kr.workinvision.suneung-history-geo-1grade-2026",
+      "title": "수능·논술의 정석 · 수능 사탐 1등급 킬러 — 동아시아사·세계사·한국지리·세계지리 마스터 2,100문항",
+      "subtitle": "동아시아사·세계사·한국지리·세계지리 4과목 32단원 2,100문항. 자료 해석·사례 적용·계산 판정까지 전 문항 5지선다와 선택지별 한국어 해설",
+      "tagline": "1등급을 가르는 자료 해석과 계산·판정 문항을 따로 모아, 사료·통계·지도 서술을 읽고 판단하는 훈련에 맞췄습니다.",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "shg",
+          "name": "대학수학능력시험 사회탐구 1등급 대비 — 동아시아사·세계사·한국지리·세계지리(자체 제작)",
+          "short": "수능 사탐 1등급",
+          "org": "한국교육과정평가원 출제 기준 · 2022 개정 사회과 교육과정 참고",
+          "subjectCount": 4,
+          "minutes": 120,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "대학수학능력시험 사회탐구 1등급 대비 — 동아시아사·세계사·한국지리·세계지리(자체 제작)"
+      ],
+      "subjects": [
+        {
+          "key": "shg:동아시아사",
+          "exam": "shg",
+          "name": "동아시아사",
+          "short": "동아시아사",
+          "no": 1,
+          "q": 525
+        },
+        {
+          "key": "shg:세계사",
+          "exam": "shg",
+          "name": "세계사",
+          "short": "세계사",
+          "no": 2,
+          "q": 525
+        },
+        {
+          "key": "shg:한국지리",
+          "exam": "shg",
+          "name": "한국지리",
+          "short": "한국지리",
+          "no": 3,
+          "q": 525
+        },
+        {
+          "key": "shg:세계지리",
+          "exam": "shg",
+          "name": "세계지리",
+          "short": "세계지리",
+          "no": 4,
+          "q": 525
+        }
+      ],
+      "subjectCount": 4,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-history-geo-1grade-2026_pack.json.gz",
+      "bytes": 586287,
+      "sha256": "13cabf523c39e472be2f4ff552807c0900938d9dd58f257a938dbd3a25141a0c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T15:11:14+09:00",
+      "source": {
+        "folder": "local:downloads/incoming46_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-history-geo-1grade-2026-pack.json",
+        "sha256": "13cabf523c39e472be2f4ff552807c0900938d9dd58f257a938dbd3a25141a0c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4592788,
+      "sha256Gz": "cdd73bdef2594e1d2cda2d341a3e462bf52571bec9c95705656edf8cd6207784"
+    },
+    {
       "appSlug": "suneung-english-grammar-syntax-2026",
       "appId": "suneung-english-grammar-syntax-2026",
       "packageId": "kr.workinvision.suneung-english-grammar-syntax-2026",
@@ -3369,6 +3462,139 @@
       "encoding": "gzip",
       "bytesRaw": 2884315,
       "sha256Gz": "caf4eed3d1eda7343c05b3e0a7c3c67d44bc66c529c0f6d737221152a6999f7a"
+    },
+    {
+      "appSlug": "suneung-second-lang-hanja-2026",
+      "appId": "suneung-second-lang-hanja-2026",
+      "packageId": "kr.workinvision.suneung-second-lang-hanja-2026",
+      "title": "수능·논술의 정석 · 수능 제2외국어·한문 1등급 마스터 — 일본어·중국어·프랑스어·독일어·스페인어·러시아어·아랍어·베트남어·한문Ⅰ 2,100문항",
+      "subtitle": "수능 제2외국어/한문 영역 9과목 2,100문항. 발음·표기, 어휘, 문법, 의사소통 표현, 독해, 문화까지 전 문항 5지선다와 선택지별 한국어 해설",
+      "tagline": "실제 수능 제2외국어/한문 영역처럼 5지선다로 구성하고, 오답마다 왜 틀렸는지를 번호와 함께 짚어 주는 해설로 1등급 실전 감각을 만듭니다.",
+      "category": "3. 수능·논술의 정석",
+      "exams": [
+        {
+          "key": "s2l",
+          "name": "대학수학능력시험 제2외국어/한문 영역 1등급 대비 — 8개 언어·한문Ⅰ(자체 제작)",
+          "short": "수능 제2외국어·한문",
+          "org": "한국교육과정평가원 출제 범위(제2외국어/한문 영역) · 2022 개정 교육과정 참고",
+          "subjectCount": 9,
+          "minutes": 30,
+          "pass": {
+            "score": 0
+          }
+        }
+      ],
+      "examNames": [
+        "대학수학능력시험 제2외국어/한문 영역 1등급 대비 — 8개 언어·한문Ⅰ(자체 제작)"
+      ],
+      "subjects": [
+        {
+          "key": "s2l:일본어Ⅰ",
+          "exam": "s2l",
+          "name": "일본어Ⅰ",
+          "short": "일본어",
+          "no": 1,
+          "q": 225
+        },
+        {
+          "key": "s2l:중국어Ⅰ",
+          "exam": "s2l",
+          "name": "중국어Ⅰ",
+          "short": "중국어",
+          "no": 2,
+          "q": 225
+        },
+        {
+          "key": "s2l:프랑스어Ⅰ",
+          "exam": "s2l",
+          "name": "프랑스어Ⅰ",
+          "short": "프랑스어",
+          "no": 3,
+          "q": 225
+        },
+        {
+          "key": "s2l:독일어Ⅰ",
+          "exam": "s2l",
+          "name": "독일어Ⅰ",
+          "short": "독일어",
+          "no": 4,
+          "q": 225
+        },
+        {
+          "key": "s2l:스페인어Ⅰ",
+          "exam": "s2l",
+          "name": "스페인어Ⅰ",
+          "short": "스페인어",
+          "no": 5,
+          "q": 225
+        },
+        {
+          "key": "s2l:러시아어Ⅰ",
+          "exam": "s2l",
+          "name": "러시아어Ⅰ",
+          "short": "러시아어",
+          "no": 6,
+          "q": 225
+        },
+        {
+          "key": "s2l:아랍어Ⅰ",
+          "exam": "s2l",
+          "name": "아랍어Ⅰ",
+          "short": "아랍어",
+          "no": 7,
+          "q": 225
+        },
+        {
+          "key": "s2l:베트남어Ⅰ",
+          "exam": "s2l",
+          "name": "베트남어Ⅰ",
+          "short": "베트남어",
+          "no": 8,
+          "q": 225
+        },
+        {
+          "key": "s2l:한문Ⅰ",
+          "exam": "s2l",
+          "name": "한문Ⅰ",
+          "short": "한문",
+          "no": 9,
+          "q": 300
+        }
+      ],
+      "subjectCount": 9,
+      "questionCount": 2100,
+      "choiceCount": 5,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 420,
+        "2": 420,
+        "3": 420,
+        "4": 420,
+        "5": 420
+      },
+      "file": "packs/suneung-second-lang-hanja-2026_pack.json.gz",
+      "bytes": 291235,
+      "sha256": "01333851622c8f6ce3d9962bbd573676443befc5a10f67e6dfd4d085f267c258",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14T05:26:25+09:00",
+      "source": {
+        "folder": "local:downloads/incoming52d_ing",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "suneung-second-lang-hanja-2026-pack.json",
+        "sha256": "01333851622c8f6ce3d9962bbd573676443befc5a10f67e6dfd4d085f267c258",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2799353,
+      "sha256Gz": "e903fe0f58d4a97ce6d9a31b4419210a35bf804b56c5d67454bb5cad07dfed5c"
     },
     {
       "appSlug": "suneung-math-killer-2026",
@@ -3903,11 +4129,11 @@
       "sha256Gz": "0d04d7f21743266d79e99dd290cb7d609ccfed430e2b8c0b0c0ed4f11536e9ed"
     }
   ],
-  "updatedAt": "2026-12-13T08:12:28+09:00",
+  "updatedAt": "2026-12-14T06:05:11+09:00",
   "categoryNo": 3,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 196,
-  "bundleVersion": "3.8.0",
+  "roundCount": 214,
+  "bundleVersion": "3.16.0",
   "cdnProfile": "gzip"
 }
