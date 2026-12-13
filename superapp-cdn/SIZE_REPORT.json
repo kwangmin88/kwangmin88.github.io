@@ -1,70 +1,70 @@
 {
-  "generatedAt": "2026-12-13T08:15:12+09:00",
-  "bundleVersion": "3.8.0",
+  "generatedAt": "2026-12-14T06:33:19+09:00",
+  "bundleVersion": "3.16.0",
   "packsRoot": "products/superapp-packs",
   "stage": "products/superapp-cdn-stage",
-  "packCount": 1233,
-  "questionCount": 3850945,
+  "packCount": 1526,
+  "questionCount": 4723252,
   "plainStagedQuestionCount": 0,
-  "jsonTotalBytes": 6384147863,
-  "jsonTotalMB": 6384.1,
-  "gzipTotalBytes": 595909803,
-  "gzipTotalMB": 595.9,
-  "gzipRatio": 0.0933,
+  "jsonTotalBytes": 8803488886,
+  "jsonTotalMB": 8803.5,
+  "gzipTotalBytes": 795917170,
+  "gzipTotalMB": 795.9,
+  "gzipRatio": 0.0904,
   "plainStagedBytes": 0,
   "plainStagedMB": 0.0,
   "plainStagedPacks": [],
-  "deployTotalBytes": 595909803,
-  "deployTotalMB": 595.9,
+  "deployTotalBytes": 795917170,
+  "deployTotalMB": 795.9,
   "githubPagesLimitBytes": 1000000000,
   "fitsJson": false,
   "fitsGzip": true,
-  "headroomBytesGB": 404.1,
+  "headroomBytesGB": 204.1,
   "perCategory": {
     "01_자격의정석": {
-      "packs": 771,
-      "jsonMB": 4082.4,
-      "gzipMB": 388.3
+      "packs": 912,
+      "jsonMB": 5023.6,
+      "gzipMB": 479.9
     },
     "02_공시의정석": {
-      "packs": 36,
-      "jsonMB": 72.7,
-      "gzipMB": 6.1
+      "packs": 38,
+      "jsonMB": 80.2,
+      "gzipMB": 6.5
     },
     "03_수능논술의정석": {
-      "packs": 32,
-      "jsonMB": 81.5,
-      "gzipMB": 6.8
+      "packs": 34,
+      "jsonMB": 89.0,
+      "gzipMB": 7.7
     },
     "04_CertAtlas_US": {
-      "packs": 136,
-      "jsonMB": 1089.5,
-      "gzipMB": 95.4
+      "packs": 196,
+      "jsonMB": 2056.9,
+      "gzipMB": 157.8
     },
     "05_ExamPass_Asia": {
-      "packs": 50,
-      "jsonMB": 202.2,
-      "gzipMB": 18.4
+      "packs": 72,
+      "jsonMB": 333.7,
+      "gzipMB": 35.0
     },
     "06_EuroCert_Master": {
-      "packs": 54,
-      "jsonMB": 178.9,
-      "gzipMB": 17.0
+      "packs": 66,
+      "jsonMB": 228.7,
+      "gzipMB": 20.7
     },
     "07_GlobalPass": {
-      "packs": 41,
-      "jsonMB": 146.3,
-      "gzipMB": 15.4
+      "packs": 64,
+      "jsonMB": 240.2,
+      "gzipMB": 24.4
     },
     "08_TechCert_Pro": {
-      "packs": 68,
-      "jsonMB": 405.5,
-      "gzipMB": 36.0
+      "packs": 93,
+      "jsonMB": 605.4,
+      "gzipMB": 49.8
     },
     "09_LinguaPass_Global": {
-      "packs": 45,
-      "jsonMB": 125.1,
-      "gzipMB": 12.4
+      "packs": 51,
+      "jsonMB": 145.8,
+      "gzipMB": 14.1
     }
   },
   "uncompressedLimitIEC": 1073741824

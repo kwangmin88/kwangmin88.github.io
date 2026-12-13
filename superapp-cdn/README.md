@@ -1,26 +1,26 @@
 # superapp-cdn 스테이징 (GitHub Pages 1GB 최적화)
 
-생성: 2026-12-13T08:15:12+09:00 · 소스: `products/superapp-packs`
+생성: 2026-12-14T06:33:19+09:00 · 소스: `products/superapp-packs`
 
 ## 용량 실측
 
 | 카테고리 | 팩 | .json | .json.gz |
 |---|---:|---:|---:|
-| 01_자격의정석 | 771 | 4,082.4 MB | 388.3 MB |
-| 02_공시의정석 | 36 | 72.7 MB | 6.1 MB |
-| 03_수능논술의정석 | 32 | 81.5 MB | 6.8 MB |
-| 04_CertAtlas_US | 136 | 1,089.5 MB | 95.4 MB |
-| 05_ExamPass_Asia | 50 | 202.2 MB | 18.4 MB |
-| 06_EuroCert_Master | 54 | 178.9 MB | 17.0 MB |
-| 07_GlobalPass | 41 | 146.3 MB | 15.4 MB |
-| 08_TechCert_Pro | 68 | 405.5 MB | 36.0 MB |
-| 09_LinguaPass_Global | 45 | 125.1 MB | 12.4 MB |
-| **합계** | **1233** | **6,384.1 MB** | **595.9 MB** |
+| 01_자격의정석 | 912 | 5,023.6 MB | 479.9 MB |
+| 02_공시의정석 | 38 | 80.2 MB | 6.5 MB |
+| 03_수능논술의정석 | 34 | 89.0 MB | 7.7 MB |
+| 04_CertAtlas_US | 196 | 2,056.9 MB | 157.8 MB |
+| 05_ExamPass_Asia | 72 | 333.7 MB | 35.0 MB |
+| 06_EuroCert_Master | 66 | 228.7 MB | 20.7 MB |
+| 07_GlobalPass | 64 | 240.2 MB | 24.4 MB |
+| 08_TechCert_Pro | 93 | 605.4 MB | 49.8 MB |
+| 09_LinguaPass_Global | 51 | 145.8 MB | 14.1 MB |
+| **합계** | **1526** | **8,803.5 MB** | **795.9 MB** |
 
-- 평문 .json 전체 6,384.1 MB → GitHub Pages 1GB 한도 **초과**(fits=False)
-- gzip 전체 595.9 MB (압축률 9.3%)
-- 평문 스테이징(수정 반영 팩) 0.0 MB · 배포 합계 **595.9 MB** → 1GB **이내**
-- 남는 여유 404.1 MB
+- 평문 .json 전체 8,803.5 MB → GitHub Pages 1GB 한도 **초과**(fits=False)
+- gzip 전체 795.9 MB (압축률 9.0%)
+- 평문 스테이징(수정 반영 팩) 0.0 MB · 배포 합계 **795.9 MB** → 1GB **이내**
+- 남는 여유 204.1 MB
 
 ## 프로파일
 
