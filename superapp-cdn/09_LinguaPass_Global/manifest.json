@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 45,
-  "questionCount": 112242,
-  "subjectCount": 457,
+  "packCount": 51,
+  "questionCount": 125112,
+  "subjectCount": 502,
   "packs": [
     {
       "appSlug": "celpippass",
@@ -1873,6 +1873,343 @@
       "sha256Gz": "5772d30201ddeb4c87e6f326c91a6da7e5a80743d45ddbb3ff5717baefb2c4bc"
     },
     {
+      "appSlug": "lingua-iberia-centralasia-regional-2026",
+      "appId": "lingua-iberia-centralasia-regional-2026",
+      "packageId": "kr.workinvision.lingua-iberia-centralasia-regional-2026",
+      "title": "LinguaPass Global · 이베리아·중앙아시아 지역공용어 7개 언어 마스터(카탈루냐·바스크·갈리시아·카자흐·우즈벡·키르기스·타지크)",
+      "subtitle": "카탈루냐어 Llull C1 · 바스크어 EGA/HABE · 갈리시아어 CELGA 4·5 · 카자흐어 KAZTEST · 우즈벡어 Davlat tili · 키르기스어 Кыргыз тили · 타지크어 Тоҷикӣ 2,198문항 · 4지선다 · 한국어 해설",
+      "tagline": "유럽연합 공용어가 아닌 이베리아 지역공용어와 중앙아시아 국가어의 격변화·모음조화·동사 활용·정서법을 2,198제로 훈련하는 지역어 인증 대비 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex-ca",
+          "name": "카탈루냐어 Institut Ramon Llull C1 · CIFOL(자치주 공무원 언어인증)",
+          "short": "카탈루냐어",
+          "org": "Institut Ramon Llull(카탈루냐어 C1·C2 인증) · Generalitat de Catalunya CIFOL · Valencia JQCV · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-eu",
+          "name": "바스크어 EGA(자격증) · HABE B2·C1(IVAP 인증)",
+          "short": "바스크어",
+          "org": "Euskararen Erakunde Publikoa · HABE · Eusko Jaurlaritza 언어정책부 (EGA·HABE 인증) · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-gl",
+          "name": "갈리시아어 CELGA(Certificado de Lingua Galega) 4·5",
+          "short": "갈리시아어",
+          "org": "Xunta de Galicia 교육·언어정책부 CELGA · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-kk",
+          "name": "카자흐어 KAZTEST · Qazaq tili(국가언어 능력평가) B2·C1",
+          "short": "카자흐어",
+          "org": "카자흐스탄 과학고등교육부 국가시험센터(KAZTEST·testcenter.kz) · Мемлекеттік тіл(국가어) 능력평가 · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-uz",
+          "name": "우즈벡어 Davlat tili(국가어) 능력 평가 · CEFR B2·C1",
+          "short": "우즈벡어",
+          "org": "우즈베키스탄 지식·자격평가청(Bilim va malakalarni baholash agentligi, 구 Davlat test markazi) · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-ky",
+          "name": "키르기스어 Кыргыз тили(국가언어) 시험 · ORT 언어영역",
+          "short": "키르기스어",
+          "org": "키르기스스탄 교육과학부 국가언어 시험 · ҮБТ(전국종합시험) 언어영역 · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        },
+        {
+          "key": "ex-tj",
+          "name": "타지크어 Тоҷикӣ(국가언어) 시험 · CEFR B2·C1",
+          "short": "타지크어",
+          "org": "타지키스탄 교육과학부 국가언어 시험 · Тоҷикӣ забон курси давлатӣ · CEFR B2·C1",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "카탈루냐어 Institut Ramon Llull C1 · CIFOL(자치주 공무원 언어인증)",
+        "바스크어 EGA(자격증) · HABE B2·C1(IVAP 인증)",
+        "갈리시아어 CELGA(Certificado de Lingua Galega) 4·5",
+        "카자흐어 KAZTEST · Qazaq tili(국가언어 능력평가) B2·C1",
+        "우즈벡어 Davlat tili(국가어) 능력 평가 · CEFR B2·C1",
+        "키르기스어 Кыргыз тили(국가언어) 시험 · ORT 언어영역",
+        "타지크어 Тоҷикӣ(국가언어) 시험 · CEFR B2·C1"
+      ],
+      "subjects": [
+        {
+          "key": "ex-ca:카탈루냐어 · Llull C1 행정·EU 어휘·정서법·동사 활용",
+          "exam": "ex-ca",
+          "name": "카탈루냐어 · Llull C1 행정·EU 어휘·정서법·동사 활용",
+          "short": "카탈루냐어",
+          "no": 1,
+          "q": 314
+        },
+        {
+          "key": "ex-eu:바스크어 · EGA/HABE B2·C1 격변화·보조동사·행정 어휘",
+          "exam": "ex-eu",
+          "name": "바스크어 · EGA/HABE B2·C1 격변화·보조동사·행정 어휘",
+          "short": "바스크어",
+          "no": 1,
+          "q": 314
+        },
+        {
+          "key": "ex-gl:갈리시아어 · CELGA 4·5 문법·행정 문서·정서법",
+          "exam": "ex-gl",
+          "name": "갈리시아어 · CELGA 4·5 문법·행정 문서·정서법",
+          "short": "갈리시아어",
+          "no": 1,
+          "q": 314
+        },
+        {
+          "key": "ex-kk:카자흐어 · KAZTEST·Qazaq tili 격어미·모음조화·행정 실무",
+          "exam": "ex-kk",
+          "name": "카자흐어 · KAZTEST·Qazaq tili 격어미·모음조화·행정 실무",
+          "short": "카자흐어",
+          "no": 1,
+          "q": 314
+        },
+        {
+          "key": "ex-uz:우즈벡어 · Davlat tili 격어미·시제·상업 실무",
+          "exam": "ex-uz",
+          "name": "우즈벡어 · Davlat tili 격어미·시제·상업 실무",
+          "short": "우즈벡어",
+          "no": 1,
+          "q": 314
+        },
+        {
+          "key": "ex-ky:키르기스어 · Кыргыз тили 격어미·소유·행정 문화 어휘",
+          "exam": "ex-ky",
+          "name": "키르기스어 · Кыргыз тили 격어미·소유·행정 문화 어휘",
+          "short": "키르기스어",
+          "no": 1,
+          "q": 314
+        },
+        {
+          "key": "ex-tj:타지크어 · Тоҷикӣ 에자페·동사 시제·행정 문화 어휘",
+          "exam": "ex-tj",
+          "name": "타지크어 · Тоҷикӣ 에자페·동사 시제·행정 문화 어휘",
+          "short": "타지크어",
+          "no": 1,
+          "q": 314
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 2198,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 550,
+        "2": 550,
+        "3": 549,
+        "4": 549
+      },
+      "file": "packs/lingua-iberia-centralasia-regional-2026_pack.json.gz",
+      "bytes": 165767,
+      "sha256": "4e351f82f23b432b648d8f9fe6bd9ecfeb3f00c131481e3ff10054c0afdae97c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T12:39:43+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v3120",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-iberia-centralasia-regional-2026-pack.json",
+        "sha256": "4e351f82f23b432b648d8f9fe6bd9ecfeb3f00c131481e3ff10054c0afdae97c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2557559,
+      "sha256Gz": "6fad906a36823d3a663cec279f0b6e618f033908da721b46a667199605f9c148"
+    },
+    {
+      "appSlug": "lingua-central-europe-balkan-baltic-2026",
+      "appId": "lingua-central-europe-balkan-baltic-2026",
+      "packageId": "kr.workinvision.lingua-central-europe-balkan-baltic-2026",
+      "title": "LinguaPass Global · 중동부 유럽·발칸·발트 소수어 공인어학 마스터",
+      "subtitle": "루마니아어 · 불가리아어 · 헝가리어 · 슬로바키아어 · 세르비아·크로아티아어 · 발트 3국어 6과목 후치 정관사·격변화·동사 상·모음조화·악센트·행정 실무 2,160문항 · 4지선다 · 한국어 해설",
+      "tagline": "루마니아어 후치 정관사와 접속법, 불가리아어 후치 관사와 증거법, 헝가리어 18격과 동사 접두사, 슬로바키아어 7격과 리듬 법칙, BHS 7격과 두 문자, 발트 3국 격·길이·강세를 2,160제로 훈련하는 중동부 유럽·발칸·발트 공인어학 실무 팩",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex-ro",
+          "name": "루마니아어 공인 어학증명 (Atestatul de cunoaștere a limbii române) A1–C2",
+          "short": "루마니아어 ALR",
+          "org": "루마니아어 연구소(Institutul Limbii Române, ILR) · CEFR 6단계 어학증명 · 부쿠레슈티",
+          "subjectCount": 1,
+          "minutes": 135,
+          "pass": null
+        },
+        {
+          "key": "ex-bg",
+          "name": "불가리아어 CEFR 인증 (Български език като чужд) A2–C2",
+          "short": "불가리아어 CEFR",
+          "org": "소피아대학교 언어교육·계속교육학부(ДЕОПК) 표준화 시험 · ALTE 정회원 · CEFR A2~C2",
+          "subjectCount": 1,
+          "minutes": 200,
+          "pass": null
+        },
+        {
+          "key": "ex-hu",
+          "name": "헝가리어 ECL (Európai Nyelvi Vizsga) A2–C1",
+          "short": "헝가리어 ECL",
+          "org": "페치대학교 외국어센터 ECL 시험센터 · 헝가리 국가공인 A2~C1 · 4개 과제(읽기·쓰기·듣기·말하기)",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "ex-sk",
+          "name": "슬로바키아어 인증 (slovenčina ako cudzí jazyk) A1–C2",
+          "short": "슬로바키아어 인증",
+          "org": "코메니우스대학교 철학대학 Studia Academica Slovaca(ALTE 준회원) · UKF 니트라 ECL 국가시험센터",
+          "subjectCount": 1,
+          "minutes": 180,
+          "pass": null
+        },
+        {
+          "key": "ex-bhs",
+          "name": "세르비아·크로아티아·보스니아어(BHS) 공인 어학 A1–C2",
+          "short": "BHS 공인",
+          "org": "자그레브대 Croaticum 언어검정(CEFR A1~C2) · ECL 세르비아어·크로아티아어 · 키릴·라틴 두 문자",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "ex-baltic",
+          "name": "발트 3국 국가어 시험 (에스토니아·라트비아·리투아니아) A2–C1",
+          "short": "발트 국가어",
+          "org": "에스토니아 교육청(HARNO) · 라트비아 교육개발청(VIAA) · 리투아니아 국가교육청(NSA)",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "루마니아어 공인 어학증명 (Atestatul de cunoaștere a limbii române) A1–C2",
+        "불가리아어 CEFR 인증 (Български език като чужд) A2–C2",
+        "헝가리어 ECL (Európai Nyelvi Vizsga) A2–C1",
+        "슬로바키아어 인증 (slovenčina ako cudzí jazyk) A1–C2",
+        "세르비아·크로아티아·보스니아어(BHS) 공인 어학 A1–C2",
+        "발트 3국 국가어 시험 (에스토니아·라트비아·리투아니아) A2–C1"
+      ],
+      "subjects": [
+        {
+          "key": "ex-ro:루마니아어 · ILR 인증 후치 정관사·격·접속법·행정 실무",
+          "exam": "ex-ro",
+          "name": "루마니아어 · ILR 인증 후치 정관사·격·접속법·행정 실무",
+          "short": "루마니아어 ALR",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex-bg:불가리아어 · CEFR 인증 키릴 문자·후치 정관사·동사 상·증거법",
+          "exam": "ex-bg",
+          "name": "불가리아어 · CEFR 인증 키릴 문자·후치 정관사·동사 상·증거법",
+          "short": "불가리아어 CEFR",
+          "no": 2,
+          "q": 360
+        },
+        {
+          "key": "ex-hu:헝가리어 · ECL A2~C1 모음조화·18격·동사 접두사·행정 어휘",
+          "exam": "ex-hu",
+          "name": "헝가리어 · ECL A2~C1 모음조화·18격·동사 접두사·행정 어휘",
+          "short": "헝가리어 ECL",
+          "no": 3,
+          "q": 360
+        },
+        {
+          "key": "ex-sk:슬로바키아어 · 인증 A1~C2 장단·7격·동사 상·행정 실무",
+          "exam": "ex-sk",
+          "name": "슬로바키아어 · 인증 A1~C2 장단·7격·동사 상·행정 실무",
+          "short": "슬로바키아어 인증",
+          "no": 4,
+          "q": 360
+        },
+        {
+          "key": "ex-bhs:세르비아·크로아티아·보스니아어(BHS) · 7격·악센트·두 문자·행정",
+          "exam": "ex-bhs",
+          "name": "세르비아·크로아티아·보스니아어(BHS) · 7격·악센트·두 문자·행정",
+          "short": "BHS 공인",
+          "no": 5,
+          "q": 360
+        },
+        {
+          "key": "ex-baltic:발트 3국(에스토니아·라트비아·리투아니아) · 국가어 시험·격·강세·행정",
+          "exam": "ex-baltic",
+          "name": "발트 3국(에스토니아·라트비아·리투아니아) · 국가어 시험·격·강세·행정",
+          "short": "발트 국가어",
+          "no": 6,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/lingua-central-europe-balkan-baltic-2026_pack.json.gz",
+      "bytes": 224678,
+      "sha256": "8ef922e07ba09ca0d7c057dddcc7edb6bd39568a4d113971abd6b5c3f65547cf",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T11:00:07+09:00",
+      "source": {
+        "folder": "local:../../products/superapp-packs/_staging/v3100",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-central-europe-balkan-baltic-2026-pack.json",
+        "sha256": "8ef922e07ba09ca0d7c057dddcc7edb6bd39568a4d113971abd6b5c3f65547cf",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 2181614,
+      "sha256Gz": "b4903e98dbf5a6397cf17e626196bcd5c7e12c1367faf293f5137ed759fc5a3c"
+    },
+    {
       "appSlug": "lingua-sea-southasia-scripts-2026",
       "appId": "lingua-sea-southasia-scripts-2026",
       "packageId": "kr.workinvision.lingua-sea-southasia-scripts-2026",
@@ -2602,6 +2939,168 @@
       "sha256Gz": "d09c01f951d65707bf78777a1b0411e315319cb970cd7d38d4f35f9122622d52"
     },
     {
+      "appSlug": "lingua-un-eu-patent-legal-trans-2026",
+      "appId": "lingua-un-eu-patent-legal-trans-2026",
+      "packageId": "kr.workinvision.lingua-un-eu-patent-legal-trans-2026",
+      "title": "LinguaPass · 글로벌 국제기구(UN·EU·WTO) 공문서·특허 명세서·금융공시 전문번역 마스터",
+      "subtitle": "UN 문서기호·결의문 정형구 · EU 법령·IATE 용어 · WTO 협정·분쟁보고서 · 특허 청구항 전이구·선행기준 · PCT/EPC·KIPO 서식 · 증권신고서·IFRS 주석 · 계약 진술·보증 · ISO 17100·MQM 품질 · 공증·아포스티유 · 수치·단위·문체 13과목 2,120문항 · 4지선다",
+      "tagline": "문서 장르와 규범을 한국어로 정확히 옮기는 전문번역 마스터 — 국제기구 문서 2과목, EU·WTO 2과목, 특허 2과목, 금융·계약 2과목, 품질·인증·표기·실무 4과목, 견적·품질점수 계산·판정 200문항 전건 파이썬 재검산",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "글로벌 국제기구·특허·금융 전문번역 역량 (UN/EU/WTO Documents, Patent Specifications & Financial Disclosure Translation)",
+          "short": "국제기구·특허번역",
+          "org": "UN Editorial Manual · EU IATE·Interinstitutional Style Guide · WIPO PCT · EPO EPC · WTO · ISO 17100/18587 · Hague Apostille Convention 공개 자료",
+          "subjectCount": 13,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "글로벌 국제기구·특허·금융 전문번역 역량 (UN/EU/WTO Documents, Patent Specifications & Financial Disclosure Translation)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:UN 문서 체계·문서기호·편집 규범",
+          "exam": "ex1",
+          "name": "UN 문서 체계·문서기호·편집 규범",
+          "short": "UN 문서",
+          "no": 1,
+          "q": 160
+        },
+        {
+          "key": "ex1:국제기구 결의·조약 정형 표현과 의전·직위 명칭",
+          "exam": "ex1",
+          "name": "국제기구 결의·조약 정형 표현과 의전·직위 명칭",
+          "short": "정형 표현",
+          "no": 2,
+          "q": 160
+        },
+        {
+          "key": "ex1:EU 법령·문서 번역과 다국어 동등성",
+          "exam": "ex1",
+          "name": "EU 법령·문서 번역과 다국어 동등성",
+          "short": "EU 법령",
+          "no": 3,
+          "q": 160
+        },
+        {
+          "key": "ex1:WTO 협정·분쟁보고서·통상 문서 번역",
+          "exam": "ex1",
+          "name": "WTO 협정·분쟁보고서·통상 문서 번역",
+          "short": "WTO 통상",
+          "no": 4,
+          "q": 160
+        },
+        {
+          "key": "ex1:특허 명세서 구조와 청구항 번역",
+          "exam": "ex1",
+          "name": "특허 명세서 구조와 청구항 번역",
+          "short": "특허 명세서",
+          "no": 5,
+          "q": 160
+        },
+        {
+          "key": "ex1:특허 출원·심사 실무 문서 번역 (PCT·EPC·KIPO)",
+          "exam": "ex1",
+          "name": "특허 출원·심사 실무 문서 번역 (PCT·EPC·KIPO)",
+          "short": "특허 실무",
+          "no": 6,
+          "q": 160
+        },
+        {
+          "key": "ex1:금융공시·증권신고서 번역",
+          "exam": "ex1",
+          "name": "금융공시·증권신고서 번역",
+          "short": "금융공시",
+          "no": 7,
+          "q": 160
+        },
+        {
+          "key": "ex1:계약·법률문서 번역 실무",
+          "exam": "ex1",
+          "name": "계약·법률문서 번역 실무",
+          "short": "계약 번역",
+          "no": 8,
+          "q": 160
+        },
+        {
+          "key": "ex1:번역 품질·표준·용어 관리",
+          "exam": "ex1",
+          "name": "번역 품질·표준·용어 관리",
+          "short": "품질관리",
+          "no": 9,
+          "q": 160
+        },
+        {
+          "key": "ex1:공증·아포스티유·문서 인증 번역",
+          "exam": "ex1",
+          "name": "공증·아포스티유·문서 인증 번역",
+          "short": "문서 인증",
+          "no": 10,
+          "q": 160
+        },
+        {
+          "key": "ex1:수치·단위·문체 변환과 한국어 표기",
+          "exam": "ex1",
+          "name": "수치·단위·문체 변환과 한국어 표기",
+          "short": "표기·단위",
+          "no": 11,
+          "q": 160
+        },
+        {
+          "key": "ex1:번역 프로젝트 관리·정보보호·역자 윤리",
+          "exam": "ex1",
+          "name": "번역 프로젝트 관리·정보보호·역자 윤리",
+          "short": "프로젝트",
+          "no": 12,
+          "q": 160
+        },
+        {
+          "key": "ex1:번역 견적·일정·품질점수 계산·판정",
+          "exam": "ex1",
+          "name": "번역 견적·일정·품질점수 계산·판정",
+          "short": "번역계산",
+          "no": 13,
+          "q": 200
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 2120,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2027
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 530,
+        "2": 530,
+        "3": 530,
+        "4": 530
+      },
+      "file": "packs/lingua-un-eu-patent-legal-trans-2026_pack.json.gz",
+      "bytes": 201023,
+      "sha256": "102f5bbaa463d56bf0a96a68c673fa64826fcb21257f6efc96ac50e4df3083e7",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14T05:51:37+09:00",
+      "source": {
+        "folder": "local:downloads/incoming52e_ing",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-un-eu-patent-legal-trans-2026-pack.json",
+        "sha256": "102f5bbaa463d56bf0a96a68c673fa64826fcb21257f6efc96ac50e4df3083e7",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4359363,
+      "sha256Gz": "2be0e07369743b0c74a7d7744c025514e93c0ca35a10148a2cac0ce3769930f7"
+    },
+    {
       "appSlug": "lingua-legal-medical-interp-2026",
       "appId": "lingua-legal-medical-interp-2026",
       "packageId": "kr.workinvision.lingua-legal-medical-interp-2026",
@@ -2756,6 +3255,230 @@
       "encoding": "gzip",
       "bytesRaw": 2476058,
       "sha256Gz": "d40b1990c052b42ccf3605f1df6ebb32eefa78ba8d8e0ecd42c4ffe52d15fea4"
+    },
+    {
+      "appSlug": "lingua-l10n-i18n-cat-mqm-2026",
+      "appId": "lingua-l10n-i18n-cat-mqm-2026",
+      "packageId": "kr.workinvision.lingua-l10n-i18n-cat-mqm-2026",
+      "title": "LinguaPass · 글로벌 소프트웨어 현지화(L10n)·국제화(i18n)·CAT·번역품질(MQM) 마스터",
+      "subtitle": "국제화 설계 · CAT/TMS 교환 포맷 · MQM 번역품질 · 용어·스타일 · 프로젝트 관리 · 게임·미디어 · 표준·계약 · MT/AI 8과목 64단원 2,112문항 · 4지선다 · 한국어 해설",
+      "tagline": "번역 한 줄이 아니라 제품이 언어를 넘어가는 전 과정 — i18n 설계에서 CAT 교환 포맷, MQM 점수와 표본검사, ISO 계약, 기계번역 품질까지 한 흐름으로 잇는 글로벌 현지화 마스터 팩입니다",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "소프트웨어 국제화(i18n) 설계 — 유니코드·로캘·문자열 외부화·ICU",
+          "short": "국제화",
+          "org": "국제화 설계·유니코드·CLDR·ICU 기반 실무 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "CAT 도구·교환 포맷·TMS — TMX·XLIFF·TBX·문장 메모리",
+          "short": "CAT·TMS",
+          "org": "CAT·TMS 실무와 교환 표준(TMX·XLIFF·TBX) — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "번역 품질 평가(MQM·LQA) — 오류 유형·심각도·점수·표본",
+          "short": "번역품질",
+          "org": "MQM·LQA 오류 유형·심각도 체계와 표본검사 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "용어·스타일 가이드·한국어 표기 — 용어집·외래어·UI 문구",
+          "short": "용어·스타일",
+          "org": "용어 관리·스타일 가이드·한국어 표기 규범 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "현지화 프로젝트 관리 — 규모 산정·견적·일정·서비스 수준",
+          "short": "L10n PM",
+          "org": "현지화 프로젝트 관리·견적·일정·서비스 수준 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "게임·앱·웹·미디어 현지화 — UI 확장·자막·접근성·검색",
+          "short": "게임·미디어",
+          "org": "게임·앱·웹·미디어 현지화 실무 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex7",
+          "name": "표준·인증·계약 — ISO 17100·18587·11669·보안",
+          "short": "표준·계약",
+          "org": "번역 서비스 표준·인증·계약 실무 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex8",
+          "name": "기계번역·AI 번역 품질 — 엔진·지표·후편집·거버넌스",
+          "short": "MT·AI",
+          "org": "기계번역·AI 번역 품질 측정과 거버넌스 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        }
+      ],
+      "examNames": [
+        "소프트웨어 국제화(i18n) 설계 — 유니코드·로캘·문자열 외부화·ICU",
+        "CAT 도구·교환 포맷·TMS — TMX·XLIFF·TBX·문장 메모리",
+        "번역 품질 평가(MQM·LQA) — 오류 유형·심각도·점수·표본",
+        "용어·스타일 가이드·한국어 표기 — 용어집·외래어·UI 문구",
+        "현지화 프로젝트 관리 — 규모 산정·견적·일정·서비스 수준",
+        "게임·앱·웹·미디어 현지화 — UI 확장·자막·접근성·검색",
+        "표준·인증·계약 — ISO 17100·18587·11669·보안",
+        "기계번역·AI 번역 품질 — 엔진·지표·후편집·거버넌스"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:소프트웨어 국제화(i18n) 설계 — 유니코드·로캘·문자열 외부화·ICU",
+          "exam": "ex1",
+          "name": "소프트웨어 국제화(i18n) 설계 — 유니코드·로캘·문자열 외부화·ICU",
+          "short": "국제화",
+          "no": 1,
+          "q": 264
+        },
+        {
+          "key": "ex2:CAT 도구·교환 포맷·TMS — TMX·XLIFF·TBX·문장 메모리",
+          "exam": "ex2",
+          "name": "CAT 도구·교환 포맷·TMS — TMX·XLIFF·TBX·문장 메모리",
+          "short": "CAT·TMS",
+          "no": 1,
+          "q": 264
+        },
+        {
+          "key": "ex3:번역 품질 평가(MQM·LQA) — 오류 유형·심각도·점수·표본",
+          "exam": "ex3",
+          "name": "번역 품질 평가(MQM·LQA) — 오류 유형·심각도·점수·표본",
+          "short": "번역품질",
+          "no": 1,
+          "q": 264
+        },
+        {
+          "key": "ex4:용어·스타일 가이드·한국어 표기 — 용어집·외래어·UI 문구",
+          "exam": "ex4",
+          "name": "용어·스타일 가이드·한국어 표기 — 용어집·외래어·UI 문구",
+          "short": "용어·스타일",
+          "no": 1,
+          "q": 264
+        },
+        {
+          "key": "ex5:현지화 프로젝트 관리 — 규모 산정·견적·일정·서비스 수준",
+          "exam": "ex5",
+          "name": "현지화 프로젝트 관리 — 규모 산정·견적·일정·서비스 수준",
+          "short": "L10n PM",
+          "no": 1,
+          "q": 264
+        },
+        {
+          "key": "ex6:게임·앱·웹·미디어 현지화 — UI 확장·자막·접근성·검색",
+          "exam": "ex6",
+          "name": "게임·앱·웹·미디어 현지화 — UI 확장·자막·접근성·검색",
+          "short": "게임·미디어",
+          "no": 1,
+          "q": 264
+        },
+        {
+          "key": "ex7:표준·인증·계약 — ISO 17100·18587·11669·보안",
+          "exam": "ex7",
+          "name": "표준·인증·계약 — ISO 17100·18587·11669·보안",
+          "short": "표준·계약",
+          "no": 1,
+          "q": 264
+        },
+        {
+          "key": "ex8:기계번역·AI 번역 품질 — 엔진·지표·후편집·거버넌스",
+          "exam": "ex8",
+          "name": "기계번역·AI 번역 품질 — 엔진·지표·후편집·거버넌스",
+          "short": "MT·AI",
+          "no": 1,
+          "q": 264
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2022,
+        2027
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/lingua-l10n-i18n-cat-mqm-2026_pack.json.gz",
+      "bytes": 331930,
+      "sha256": "f1924dd897f2719afefc5669a8e93fc743cdf6103eb74e7c78d8d501cd4ad54b",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14T04:56:51+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming52b_ing",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-l10n-i18n-cat-mqm-2026-pack.json",
+        "sha256": "f1924dd897f2719afefc5669a8e93fc743cdf6103eb74e7c78d8d501cd4ad54b",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3863520,
+      "sha256Gz": "b7c58a996a1f1958e80bf4b7d5dfd4488c055a00197a124e813a130dcad34872"
     },
     {
       "appSlug": "lingua-global-strategic-lang-2026",
@@ -3093,6 +3816,154 @@
       "encoding": "gzip",
       "bytesRaw": 1653896,
       "sha256Gz": "858fa9ff97a0389841b331b9066d816f14529df6e9f194f728443f6abb322369"
+    },
+    {
+      "appSlug": "lingua-tocfl-kanji-pro-2026",
+      "appId": "lingua-tocfl-kanji-pro-2026",
+      "packageId": "kr.workinvision.lingua-tocfl-kanji-pro-2026",
+      "title": "LinguaPass · 대만 TOCFL Band B·C · 일본 한자검정 1~2급 · 한자 실무 마스터 — 2,120문항",
+      "subtitle": "TOCFL Band B·C(번체자·주음부호) · 漢検 1~2급 · 한·일·중 동형이의어와 계약·회계·통관 실무 한자 — 5과목 40단원 2,120문항 4지선다",
+      "tagline": "대만 화어시험과 일본 한자검정, 그리고 세 나라가 함께 쓰는 한자를 한 팩으로 — 번체자·신자체·약자 표기와 실무 어휘를 2,120문항으로 정리했습니다",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "TOCFL Band B(進階·高階) · 대만 화어 읽기·어휘·문법",
+          "short": "TOCFL Band B",
+          "org": "臺灣 國家華語測驗推動工作委員會(SC-TOP) · 華語文能力測驗 Band B",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "TOCFL Band C(流利·精通) · 대만 화어 성어·문어체·비즈니스",
+          "short": "TOCFL Band C",
+          "org": "臺灣 國家華語測驗推動工作委員會(SC-TOP) · 華語文教學 Band C",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "일본 한자검정(漢検) 1~2급 마스터 — 음독·훈독·오자·부수·고사성어",
+          "short": "한자검정 1~2급",
+          "org": "日本漢字能力検定協會 · 漢字検定 1級·準1級·2級",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 80
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "한·일·중 공통 한자 실무 — 동형이의어·계약·회계·통관·인사",
+          "short": "동아시아 실무 한자",
+          "org": "동아시아 한자 문화권 실무 어휘(한국·대만·일본)",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 60
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "한자문화권 심화 — 육서·번체/간체/신자체·숫자·역법·속담",
+          "short": "한자문화권 심화",
+          "org": "동아시아 한자 문화권 공통 소양(六書·字體·曆法)",
+          "subjectCount": 1,
+          "minutes": 60,
+          "pass": {
+            "score": 60
+          }
+        }
+      ],
+      "examNames": [
+        "TOCFL Band B(進階·高階) · 대만 화어 읽기·어휘·문법",
+        "TOCFL Band C(流利·精通) · 대만 화어 성어·문어체·비즈니스",
+        "일본 한자검정(漢検) 1~2급 마스터 — 음독·훈독·오자·부수·고사성어",
+        "한·일·중 공통 한자 실무 — 동형이의어·계약·회계·통관·인사",
+        "한자문화권 심화 — 육서·번체/간체/신자체·숫자·역법·속담"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:TOCFL Band B(進階·高階) · 대만 화어 읽기·어휘·문법",
+          "exam": "ex1",
+          "name": "TOCFL Band B(進階·高階) · 대만 화어 읽기·어휘·문법",
+          "short": "TOCFL Band B",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex2:TOCFL Band C(流利·精通) · 대만 화어 성어·문어체·비즈니스",
+          "exam": "ex2",
+          "name": "TOCFL Band C(流利·精通) · 대만 화어 성어·문어체·비즈니스",
+          "short": "TOCFL Band C",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex3:일본 한자검정(漢検) 1~2급 마스터 — 음독·훈독·오자·부수·고사성어",
+          "exam": "ex3",
+          "name": "일본 한자검정(漢検) 1~2급 마스터 — 음독·훈독·오자·부수·고사성어",
+          "short": "한자검정 1~2급",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex4:한·일·중 공통 한자 실무 — 동형이의어·계약·회계·통관·인사",
+          "exam": "ex4",
+          "name": "한·일·중 공통 한자 실무 — 동형이의어·계약·회계·통관·인사",
+          "short": "동아시아 실무 한자",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex5:한자문화권 심화 — 육서·번체/간체/신자체·숫자·역법·속담",
+          "exam": "ex5",
+          "name": "한자문화권 심화 — 육서·번체/간체/신자체·숫자·역법·속담",
+          "short": "한자문화권 심화",
+          "no": 1,
+          "q": 424
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2120,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 530,
+        "2": 530,
+        "3": 530,
+        "4": 530
+      },
+      "file": "packs/lingua-tocfl-kanji-pro-2026_pack.json.gz",
+      "bytes": 377225,
+      "sha256": "3dce7f85ce4a80638047843a06268568196b9ed9bb2362c3cd6fde070927d5e0",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T09:47:31+09:00",
+      "source": {
+        "folder": "local:../../tmp/v390_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-tocfl-kanji-pro-2026-pack.json",
+        "sha256": "3dce7f85ce4a80638047843a06268568196b9ed9bb2362c3cd6fde070927d5e0",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3712788,
+      "sha256Gz": "5c399de0a4e21ea5c26f4242fb4160b29a9c8ca0e589e66201a4c794ca3406bb"
     },
     {
       "appSlug": "lingua-de-jp-eu-c1-biz-2026",
@@ -4653,6 +5524,186 @@
       "encoding": "gzip",
       "bytesRaw": 1805080,
       "sha256Gz": "5e21ebd38d64a6e498e5b915770002c6599a52ca4971cf94f2c2401f1695e98f"
+    },
+    {
+      "appSlug": "lingua-tesol-tkt-celta-tefl-2026",
+      "appId": "lingua-tesol-tkt-celta-tefl-2026",
+      "packageId": "kr.workinvision.lingua-tesol-tkt-celta-tefl-2026",
+      "title": "LinguaPass · 영어교수법·TESOL 인증 마스터 (Cambridge TKT 3모듈 · CELTA · DELTA · TESOL/TEFL)",
+      "subtitle": "TKT 모듈1~3, CELTA·DELTA 교수 실습, 언어 분석, 평가·CLIL·유아·교재 개발 6과목 48단원 2,160문항",
+      "tagline": "교수요목의 개념에서 수업 설계·교실 관리·언어 분석·평가까지 — 영어를 가르치는 사람이 알아야 할 언어와 절차를 한 흐름으로 정리한 마스터 팩입니다",
+      "category": "9. LinguaPass Global",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "TKT 모듈1 · 언어 학습의 배경 이론",
+          "short": "TKT 모듈1",
+          "org": "Cambridge Assessment English — TKT Module 1 (Language and background to language learning and teaching)",
+          "subjectCount": 1,
+          "minutes": 80,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "TKT 모듈2 · 수업 설계와 자료 활용",
+          "short": "TKT 모듈2",
+          "org": "Cambridge Assessment English — TKT Module 2 (Lesson planning and use of resources for language teaching)",
+          "subjectCount": 1,
+          "minutes": 80,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "TKT 모듈3 · 수업과 학습 과정 관리",
+          "short": "TKT 모듈3",
+          "org": "Cambridge Assessment English — TKT Module 3 (Managing the teaching and learning process)",
+          "subjectCount": 1,
+          "minutes": 80,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "CELTA·DELTA · 교수 실습과 상급 자격",
+          "short": "CELTA·DELTA",
+          "org": "Cambridge Assessment English — CELTA / DELTA (teaching practice, language analysis and professional development)",
+          "subjectCount": 1,
+          "minutes": 80,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "영어 음성·어휘·문법 분석",
+          "short": "언어 분석",
+          "org": "TKT·CELTA 공통 언어 분석 영역 (phonology, lexis and grammar for teachers)",
+          "subjectCount": 1,
+          "minutes": 80,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "평가·CLIL·유아·교재 개발",
+          "short": "평가·CLIL",
+          "org": "TKT CLIL · TKT Young Learners 및 평가·교재 개발 영역",
+          "subjectCount": 1,
+          "minutes": 80,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        }
+      ],
+      "examNames": [
+        "TKT 모듈1 · 언어 학습의 배경 이론",
+        "TKT 모듈2 · 수업 설계와 자료 활용",
+        "TKT 모듈3 · 수업과 학습 과정 관리",
+        "CELTA·DELTA · 교수 실습과 상급 자격",
+        "영어 음성·어휘·문법 분석",
+        "평가·CLIL·유아·교재 개발"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:TKT 모듈1 · 언어 학습의 배경 이론",
+          "exam": "ex1",
+          "name": "TKT 모듈1 · 언어 학습의 배경 이론",
+          "short": "TKT 모듈1",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex2:TKT 모듈2 · 수업 설계와 자료 활용",
+          "exam": "ex2",
+          "name": "TKT 모듈2 · 수업 설계와 자료 활용",
+          "short": "TKT 모듈2",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex3:TKT 모듈3 · 수업과 학습 과정 관리",
+          "exam": "ex3",
+          "name": "TKT 모듈3 · 수업과 학습 과정 관리",
+          "short": "TKT 모듈3",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex4:CELTA·DELTA · 교수 실습과 상급 자격",
+          "exam": "ex4",
+          "name": "CELTA·DELTA · 교수 실습과 상급 자격",
+          "short": "CELTA·DELTA",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex5:영어 음성·어휘·문법 분석",
+          "exam": "ex5",
+          "name": "영어 음성·어휘·문법 분석",
+          "short": "언어 분석",
+          "no": 1,
+          "q": 360
+        },
+        {
+          "key": "ex6:평가·CLIL·유아·교재 개발",
+          "exam": "ex6",
+          "name": "평가·CLIL·유아·교재 개발",
+          "short": "평가·CLIL",
+          "no": 1,
+          "q": 360
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2160,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 540,
+        "2": 540,
+        "3": 540,
+        "4": 540
+      },
+      "file": "packs/lingua-tesol-tkt-celta-tefl-2026_pack.json.gz",
+      "bytes": 420155,
+      "sha256": "f2f34085b993974fe92c17957c1ffc5c560dfa8c293372d59c548c0130271a0e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T13:57:20+09:00",
+      "source": {
+        "folder": "local:downloads/incoming45_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "lingua-tesol-tkt-celta-tefl-2026-pack.json",
+        "sha256": "f2f34085b993974fe92c17957c1ffc5c560dfa8c293372d59c548c0130271a0e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3976471,
+      "sha256Gz": "b286dac87820decce8a36e5c4e1b160952281579f07ff7f0511f9c55d4c1baf2"
     },
     {
       "appSlug": "lingua-europe-romance-2026",
@@ -6690,17 +7741,17 @@
         "4": 438
       },
       "file": "packs/07-미국-변호사-ube-lsat_pack.json.gz",
-      "bytes": 272972,
-      "sha256": "dc841f0a9e5bd3bb4f492d47992e80911852eb2f741363a4a51bfb99076c2e10",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:20+09:00",
+      "bytes": 275251,
+      "sha256": "c203078a6e75a73c51849b559d0651dea8a90c8ad683f6c9e50da15d2d5334b0",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:47+09:00",
       "source": {
         "folder": "local:consolidation-v1.0",
         "fileName": "07-미국-변호사-ube-lsat_pack.json"
       },
       "encoding": "gzip",
-      "bytesRaw": 2189548,
-      "sha256Gz": "a94e86a0e7949956c5d211d4704785eaf218e4466590fafc2f98c140bf13f3f7"
+      "bytesRaw": 2250622,
+      "sha256Gz": "ca9fd0eae3acbc6568993b38bd4568cfcf913b330fe8c1d6d09d7e2022702a68"
     },
     {
       "appSlug": "saudisteppass",
@@ -7175,11 +8226,11 @@
       "sha256Gz": "0f199f094f62f89be9dab62160bebe535bb79d94bb5289d634667a87dc9b0824"
     }
   ],
-  "updatedAt": "2026-12-13T08:12:28+09:00",
+  "updatedAt": "2026-12-14T06:05:11+09:00",
   "categoryNo": 9,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 408,
-  "bundleVersion": "3.8.0",
+  "roundCount": 450,
+  "bundleVersion": "3.16.0",
   "cdnProfile": "gzip"
 }
