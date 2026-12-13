@@ -11,10 +11,138 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 54,
-  "questionCount": 126616,
-  "subjectCount": 446,
+  "packCount": 66,
+  "questionCount": 154167,
+  "subjectCount": 556,
   "packs": [
+    {
+      "appSlug": "bs7671pass",
+      "appId": "bs7671pass",
+      "packageId": "kr.workinvision.bs7671pass",
+      "title": "18th Edition 배선규정 마스터 — BS 7671:2018+A4:2026 (City & Guilds 2382-26)",
+      "subtitle": "Scope, object and fundamental principles · Definitions · Assessment of general characteristics · Protection for safety · Selection and erection of equipment · Inspection and testing · Special installations or locations · Functional requirements",
+      "tagline": "2382-26 시험 사양의 8개 학습성과(60문항·120분·약 60 % 합격·open book)를 그대로 옮긴 4지선다 3,300문항 — Part 4·5에 48 % 배분",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "cg-2382",
+          "name": "City & Guilds Level 3 Award in the Requirements for Electrical Installations BS 7671:2018 (2382-26) — City & Guilds of London Institute",
+          "short": "2382-26",
+          "org": "City & Guilds of London Institute",
+          "subjectCount": 8,
+          "minutes": 120,
+          "pass": {
+            "published": true,
+            "items": "60문항·120분",
+            "minPercent": {
+              "pass": 60
+            }
+          }
+        }
+      ],
+      "examNames": [
+        "City & Guilds Level 3 Award in the Requirements for Electrical Installations BS 7671:2018 (2382-26) — City & Guilds of London Institute"
+      ],
+      "subjects": [
+        {
+          "key": "cg-2382:Scope, object and fundamental principles",
+          "exam": "cg-2382",
+          "name": "Scope, object and fundamental principles",
+          "short": "총칙",
+          "no": 1,
+          "q": 231
+        },
+        {
+          "key": "cg-2382:Definitions",
+          "exam": "cg-2382",
+          "name": "Definitions",
+          "short": "정의",
+          "no": 2,
+          "q": 99
+        },
+        {
+          "key": "cg-2382:Assessment of general characteristics",
+          "exam": "cg-2382",
+          "name": "Assessment of general characteristics",
+          "short": "일반특성",
+          "no": 3,
+          "q": 330
+        },
+        {
+          "key": "cg-2382:Protection for safety",
+          "exam": "cg-2382",
+          "name": "Protection for safety",
+          "short": "안전보호",
+          "no": 4,
+          "q": 825
+        },
+        {
+          "key": "cg-2382:Selection and erection of equipment",
+          "exam": "cg-2382",
+          "name": "Selection and erection of equipment",
+          "short": "선정·시공",
+          "no": 5,
+          "q": 759
+        },
+        {
+          "key": "cg-2382:Inspection and testing",
+          "exam": "cg-2382",
+          "name": "Inspection and testing",
+          "short": "검사·시험",
+          "no": 6,
+          "q": 231
+        },
+        {
+          "key": "cg-2382:Special installations or locations",
+          "exam": "cg-2382",
+          "name": "Special installations or locations",
+          "short": "특수장소",
+          "no": 7,
+          "q": 396
+        },
+        {
+          "key": "cg-2382:Functional requirements",
+          "exam": "cg-2382",
+          "name": "Functional requirements",
+          "short": "기능요건",
+          "no": 8,
+          "q": 429
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 4,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/bs7671pass_pack.json.gz",
+      "bytes": 319737,
+      "sha256": "8967b53c187fdc7b70a2412a11696d7006fb92d2afe63d74fb113d745379d42c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T09:47:08+09:00",
+      "source": {
+        "folder": "local:../../tmp/v390_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "bs7671pass_pack.json",
+        "sha256": "8967b53c187fdc7b70a2412a11696d7006fb92d2afe63d74fb113d745379d42c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4666728,
+      "sha256Gz": "67b8fa9d35d68914432bee1ec71a9de9e4d4a7173111701b839c6af1cdb297ff"
+    },
     {
       "appSlug": "skmvsr",
       "appId": "skmvsr",
@@ -1026,6 +1154,164 @@
       "sha256Gz": "c1b0f7a9ad5d0c7111e91dd0da00170ce180a5bca8eda1b46b282ebda71f6c2a"
     },
     {
+      "appSlug": "euro-battery-crma-recycling-2026",
+      "appId": "euro-battery-crma-recycling-2026",
+      "packageId": "kr.workinvision.euro-battery-crma-recycling-2026",
+      "title": "EuroCert Master · EU 배터리 규정·핵심원자재법·순환경제 마스터 — 배터리 여권·탄소발자국·재활용·CRMA·WEEE/RoHS·폐기물 이동",
+      "subtitle": "EU 2023/1542 배터리 규정 · CRMA 2024/1252 · WEEE/RoHS · 폐기물 이동 5과목 40단원 2,120문항 · 4지선다",
+      "tagline": "배터리 한 개가 EU 시장에 들어가고, 쓰이고, 다시 원료가 되어 국경을 넘기까지 — 규정·계산·재활용·공급망을 한 흐름으로 정리한 유럽 환경규제 마스터 팩입니다",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "EU 배터리 규정(2023/1542) 기초 — 5분류·경제주체 의무·적합성·표시·배터리 여권",
+          "short": "배터리 규정",
+          "org": "유럽연합 규정 (EU) 2023/1542 배터리·폐배터리 규정 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "EU 배터리 지속가능성 — 탄소발자국·재활용 함량·성능·공급망 실사",
+          "short": "지속가능성",
+          "org": "유럽연합 규정 (EU) 2023/1542 제2장·제7장 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "폐배터리 회수·재활용·생산자책임 — 수집·처리·재활용 목표·경제성",
+          "short": "폐배터리",
+          "org": "유럽연합 규정 (EU) 2023/1542 제8장·부속서 XII — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "EU 핵심원자재법(CRMA 2024/1252) — 전략원자재·역량 벤치마크·허가·공급위험",
+          "short": "CRMA",
+          "org": "유럽연합 규정 (EU) 2024/1252 핵심원자재법 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "순환경제·WEEE·RoHS·폐기물 이동 — 전기전자 규제와 재활용 원료의 국경",
+          "short": "순환경제",
+          "org": "유럽연합 WEEE·RoHS 지침, ESPR, 폐기물 이동 규정 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        }
+      ],
+      "examNames": [
+        "EU 배터리 규정(2023/1542) 기초 — 5분류·경제주체 의무·적합성·표시·배터리 여권",
+        "EU 배터리 지속가능성 — 탄소발자국·재활용 함량·성능·공급망 실사",
+        "폐배터리 회수·재활용·생산자책임 — 수집·처리·재활용 목표·경제성",
+        "EU 핵심원자재법(CRMA 2024/1252) — 전략원자재·역량 벤치마크·허가·공급위험",
+        "순환경제·WEEE·RoHS·폐기물 이동 — 전기전자 규제와 재활용 원료의 국경"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:EU 배터리 규정(2023/1542) 기초 — 5분류·경제주체 의무·적합성·표시·배터리 여권",
+          "exam": "ex1",
+          "name": "EU 배터리 규정(2023/1542) 기초 — 5분류·경제주체 의무·적합성·표시·배터리 여권",
+          "short": "배터리 규정",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex2:EU 배터리 지속가능성 — 탄소발자국·재활용 함량·성능·공급망 실사",
+          "exam": "ex2",
+          "name": "EU 배터리 지속가능성 — 탄소발자국·재활용 함량·성능·공급망 실사",
+          "short": "지속가능성",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex3:폐배터리 회수·재활용·생산자책임 — 수집·처리·재활용 목표·경제성",
+          "exam": "ex3",
+          "name": "폐배터리 회수·재활용·생산자책임 — 수집·처리·재활용 목표·경제성",
+          "short": "폐배터리",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex4:EU 핵심원자재법(CRMA 2024/1252) — 전략원자재·역량 벤치마크·허가·공급위험",
+          "exam": "ex4",
+          "name": "EU 핵심원자재법(CRMA 2024/1252) — 전략원자재·역량 벤치마크·허가·공급위험",
+          "short": "CRMA",
+          "no": 1,
+          "q": 424
+        },
+        {
+          "key": "ex5:순환경제·WEEE·RoHS·폐기물 이동 — 전기전자 규제와 재활용 원료의 국경",
+          "exam": "ex5",
+          "name": "순환경제·WEEE·RoHS·폐기물 이동 — 전기전자 규제와 재활용 원료의 국경",
+          "short": "순환경제",
+          "no": 1,
+          "q": 424
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2120,
+      "choiceCount": 4,
+      "years": [
+        2022,
+        2027
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 530,
+        "2": 530,
+        "3": 530,
+        "4": 530
+      },
+      "file": "packs/euro-battery-crma-recycling-2026_pack.json.gz",
+      "bytes": 404873,
+      "sha256": "7774c73480f30ebaa17fdd31389956eceb448d7ed258340d024f28833926846a",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T15:11:01+09:00",
+      "source": {
+        "folder": "local:downloads/incoming46_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-battery-crma-recycling-2026-pack.json",
+        "sha256": "7774c73480f30ebaa17fdd31389956eceb448d7ed258340d024f28833926846a",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4169944,
+      "sha256Gz": "ef91bd670c03d93a6032a4b7fafdb082a44a8968890d7817d748ec412ed23e7c"
+    },
+    {
       "appSlug": "euro-chemical-product-compliance-2026",
       "appId": "euro-chemical-product-compliance-2026",
       "packageId": "kr.workinvision.euro-chemical-product-compliance-2026",
@@ -1498,10 +1784,10 @@
         "4": 540
       },
       "file": "packs/euro-maritime-imo-stcw-law-2026_pack.json.gz",
-      "bytes": 234064,
-      "sha256": "4c6e7c8ac0c06509089a981b1941de8c071dee861764512e6e9f5419d4343c4a",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T18:23:03+09:00",
+      "bytes": 237461,
+      "sha256": "72bb07bd1a79c4efb0059d18ad5cebf7de3d7f9c923d66f354449c575dfa6296",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:31+09:00",
       "source": {
         "folder": "local:downloads/incoming31_stage4",
         "fileId": null,
@@ -1514,8 +1800,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 2375147,
-      "sha256Gz": "9a88f71059e36695ee666596c3d6eddad28455213d31b9f7f9984fc28365aa55"
+      "bytesRaw": 2444267,
+      "sha256Gz": "740205aa8e66eb87f409ab4bbd160d439233ae5abfae97eb1c7adfdf9709bac6"
     },
     {
       "appSlug": "euro-uk-cta-aca-tax-audit-2026",
@@ -1654,10 +1940,10 @@
         "4": 540
       },
       "file": "packs/euro-uk-cta-aca-tax-audit-2026_pack.json.gz",
-      "bytes": 269415,
-      "sha256": "4589fbad448136e2a3584c0751f247783052016210aada1d8298826b7f5a2d77",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T17:47:53+09:00",
+      "bytes": 273018,
+      "sha256": "84ef591606061c8fd9eda2fd6e1ce50e9c527f755fb5f4357f4a15a8e5b45838",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:31+09:00",
       "source": {
         "folder": "local:downloads/incoming31_stage",
         "fileId": null,
@@ -1670,8 +1956,154 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 2613214,
-      "sha256Gz": "c6995cf16692fa657adf05f68cbb2e0b2680acfecff04748b33cb460b476b173"
+      "bytesRaw": 2680174,
+      "sha256Gz": "1c15b1645861137fc8e1d4dfe6a12387877703639395ec7bb864fa2138ae01ee"
+    },
+    {
+      "appSlug": "euro-csrd-esrs-breeam-lca-2026",
+      "appId": "euro-csrd-esrs-breeam-lca-2026",
+      "packageId": "kr.workinvision.euro-csrd-esrs-breeam-lca-2026",
+      "title": "EuroCert Master · 유럽 ESG 공시·건축환경 규격 마스터 (CSRD·ESRS·CBAM·BREEAM)",
+      "subtitle": "CSRD·ESRS·EU Taxonomy·CBAM·BREEAM·EN 15978 LCA 10과목 2,234문항",
+      "tagline": "유럽 ESG 공시·건축환경 규격 10과목 2,234문항 · CSRD 적용범위·단계적 시행·개정 옴니버스 · ESRS 1·2와 E1~E5·S1~S4·G1 데이터포인트 · 이중 중요성 · EU Taxonomy 실질기여·DNSH·최소보호조치와 3대 KPI · CBAM 내재배출·증서·신고 · BREEAM 등급·가중치·최소기준 · EN 15978 모듈 A~D와 EPD · 계산문항 전수 Python 교차검산",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "유럽 지속가능성 공시·건축환경 규격 전문역량 (CSRD·ESRS·Taxonomy·CBAM·BREEAM·LCA)",
+          "short": "유럽ESG",
+          "org": "유럽연합 집행위원회(EFRAG) · EU 이사회 · EU 세관당국 · BRE Global · CEN/TC 350",
+          "subjectCount": 11,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "유럽 지속가능성 공시·건축환경 규격 전문역량 (CSRD·ESRS·Taxonomy·CBAM·BREEAM·LCA)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:CSRD · 지침 구조·적용범위·단계적 시행",
+          "exam": "ex1",
+          "name": "CSRD · 지침 구조·적용범위·단계적 시행",
+          "short": "CSRD",
+          "no": 1,
+          "q": 203
+        },
+        {
+          "key": "ex1:ESRS 1 · 일반요구사항·이중중요성·보고경계",
+          "exam": "ex1",
+          "name": "ESRS 1 · 일반요구사항·이중중요성·보고경계",
+          "short": "ESRS 1",
+          "no": 2,
+          "q": 203
+        },
+        {
+          "key": "ex1:ESRS 2 · 일반공시·거버넌스·IRO 관리",
+          "exam": "ex1",
+          "name": "ESRS 2 · 일반공시·거버넌스·IRO 관리",
+          "short": "ESRS 2",
+          "no": 3,
+          "q": 189
+        },
+        {
+          "key": "ex1:ESRS E1~E5 · 기후·오염·수자원·생물다양성·순환경제",
+          "exam": "ex1",
+          "name": "ESRS E1~E5 · 기후·오염·수자원·생물다양성·순환경제",
+          "short": "ESRS 환경",
+          "no": 4,
+          "q": 203
+        },
+        {
+          "key": "ex1:ESRS S1~S4·G1 · 근로자·지역사회·소비자·기업행위",
+          "exam": "ex1",
+          "name": "ESRS S1~S4·G1 · 근로자·지역사회·소비자·기업행위",
+          "short": "ESRS 사회",
+          "no": 5,
+          "q": 203
+        },
+        {
+          "key": "ex1:EU Taxonomy · 6대 목표·정합요건·KPI",
+          "exam": "ex1",
+          "name": "EU Taxonomy · 6대 목표·정합요건·KPI",
+          "short": "Taxonomy",
+          "no": 6,
+          "q": 203
+        },
+        {
+          "key": "ex1:EU Taxonomy 건물 · 신축·개보수·취득·LCA",
+          "exam": "ex1",
+          "name": "EU Taxonomy 건물 · 신축·개보수·취득·LCA",
+          "short": "Taxonomy건물",
+          "no": 7,
+          "q": 203
+        },
+        {
+          "key": "ex1:CBAM · 적용범위·신고·증서·검증",
+          "exam": "ex1",
+          "name": "CBAM · 적용범위·신고·증서·검증",
+          "short": "CBAM",
+          "no": 8,
+          "q": 203
+        },
+        {
+          "key": "ex1:BREEAM · 평가체계·등급·가중치·인증",
+          "exam": "ex1",
+          "name": "BREEAM · 평가체계·등급·가중치·인증",
+          "short": "BREEAM",
+          "no": 9,
+          "q": 196
+        },
+        {
+          "key": "ex1:EN 15978 · 건축물 LCA 모듈·EPD·GWP",
+          "exam": "ex1",
+          "name": "EN 15978 · 건축물 LCA 모듈·EPD·GWP",
+          "short": "EN 15978",
+          "no": 10,
+          "q": 203
+        },
+        {
+          "key": "ex1:유럽 ESG·건축환경 · 계산(적용판정·배출·정합비율·증서·점수·LCA)",
+          "exam": "ex1",
+          "name": "유럽 ESG·건축환경 · 계산(적용판정·배출·정합비율·증서·점수·LCA)",
+          "short": "유럽ESG계산",
+          "no": 11,
+          "q": 225
+        }
+      ],
+      "subjectCount": 11,
+      "questionCount": 2234,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 559,
+        "2": 559,
+        "3": 558,
+        "4": 558
+      },
+      "file": "packs/euro-csrd-esrs-breeam-lca-2026_pack.json.gz",
+      "bytes": 211812,
+      "sha256": "f3bd69eb9786df63b472b8f4edc817a99e8c02c353246231f0880413207e1221",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T11:00:01+09:00",
+      "source": {
+        "folder": "local:../../products/superapp-packs/_staging/v3100",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-csrd-esrs-breeam-lca-2026-pack.json",
+        "sha256": "f3bd69eb9786df63b472b8f4edc817a99e8c02c353246231f0880413207e1221",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3320369,
+      "sha256Gz": "169fa9be8e7b021403e05f6ebc7849df0e41c04bb750ff97d45e5b91f84d6468"
     },
     {
       "appSlug": "euro-mdr-ivdr-ema-gmp-2026",
@@ -1842,6 +2274,1270 @@
       "sha256Gz": "7958996cbb4c972d15c9a8917b366202b388d25bab7deb98c949781c4e2b6834"
     },
     {
+      "appSlug": "euro-defence-dualuse-edf-procure-2026",
+      "appId": "euro-defence-dualuse-edf-procure-2026",
+      "packageId": "kr.workinvision.euro-defence-dualuse-edf-procure-2026",
+      "title": "EuroCert Master · 유럽 국방조달·이중용도·방위산업 규제 마스터 (EU Dual-Use 2021/821 · Defence Procurement 2009/81/EC · EDF · EDIP · ICT 보안)",
+      "subtitle": "EU 국방조달 2009/81/EC · 역내이전 2009/43/EC · 이중용도 2021/821 · catch-all·중개·기술지원 · EDF 2021/697 · EDIP·EDIRPA·ASAP·SAFE · EUCI·산업보안 · 13과목 2,120문항",
+      "tagline": "유럽 국방·이중용도 규제 13과목 2,120문항 · 국방조달 2009/81 임계금액·절차·보안·공급보장·하도급 · 이중용도 2021/821 카테고리 0~9·EU001~EU008·Annex IV · 역내이전 허가·인증 · EDF 적격성·지원율 100%/20~80%·보너스 35%p · EDIP 15억 유로·SAFE 65% 원산지 · EUCI 4등급·PSC/FSC · 계산문항 200건 파이썬 재검산",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "유럽 국방조달·이중용도·방위산업 규제 전문역량 (EU Defence Procurement · Dual-Use · EDF/EDIP)",
+          "short": "유럽 국방조달·이중용도",
+          "org": "EU 규정·이사회 결정·집행위 공개 안내문 (DG DEFIS·TRADE·EDA·EU 관보)",
+          "subjectCount": 13,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "유럽 국방조달·이중용도·방위산업 규제 전문역량 (EU Defence Procurement · Dual-Use · EDF/EDIP)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:EU 국방·보안 조달 법체계와 적용범위 (2009/81/EC · TFEU 346)",
+          "exam": "ex1",
+          "name": "EU 국방·보안 조달 법체계와 적용범위 (2009/81/EC · TFEU 346)",
+          "short": "EU 국방조달 법체계",
+          "no": 1,
+          "q": 160
+        },
+        {
+          "key": "ex1:국방조달 절차·공고·기간·낙찰 (제한입찰·협상·경쟁적 대화)",
+          "exam": "ex1",
+          "name": "국방조달 절차·공고·기간·낙찰 (제한입찰·협상·경쟁적 대화)",
+          "short": "조달 절차·기간",
+          "no": 2,
+          "q": 160
+        },
+        {
+          "key": "ex1:국방계약 보안·공급보장·하도급·상쇄 조항",
+          "exam": "ex1",
+          "name": "국방계약 보안·공급보장·하도급·상쇄 조항",
+          "short": "보안·공급·하도급",
+          "no": 3,
+          "q": 160
+        },
+        {
+          "key": "ex1:EU 이중용도 규정 2021/821 구조·통제목록·허가 체계",
+          "exam": "ex1",
+          "name": "EU 이중용도 규정 2021/821 구조·통제목록·허가 체계",
+          "short": "이중용도 규정 구조",
+          "no": 4,
+          "q": 160
+        },
+        {
+          "key": "ex1:이중용도 catch-all·중개·기술지원·집행 실무 (Art 4~8)",
+          "exam": "ex1",
+          "name": "이중용도 catch-all·중개·기술지원·집행 실무 (Art 4~8)",
+          "short": "catch-all·집행",
+          "no": 5,
+          "q": 160
+        },
+        {
+          "key": "ex1:국방제품 역내이전 지침 2009/43/EC (이전허가·인증)",
+          "exam": "ex1",
+          "name": "국방제품 역내이전 지침 2009/43/EC (이전허가·인증)",
+          "short": "역내이전 지침",
+          "no": 6,
+          "q": 160
+        },
+        {
+          "key": "ex1:유럽방위기금(EDF) 2021/697 — 사업·적격성·지원율",
+          "exam": "ex1",
+          "name": "유럽방위기금(EDF) 2021/697 — 사업·적격성·지원율",
+          "short": "EDF 유럽방위기금",
+          "no": 7,
+          "q": 160
+        },
+        {
+          "key": "ex1:EU 방위산업 프로그램 — EDIP·EDIRPA·ASAP·SAFE",
+          "exam": "ex1",
+          "name": "EU 방위산업 프로그램 — EDIP·EDIRPA·ASAP·SAFE",
+          "short": "EDIP·방위산업 프로그램",
+          "no": 8,
+          "q": 160
+        },
+        {
+          "key": "ex1:EU 비밀정보 보호·산업보안·정보통신(ICT) 보안",
+          "exam": "ex1",
+          "name": "EU 비밀정보 보호·산업보안·정보통신(ICT) 보안",
+          "short": "EUCI·산업보안",
+          "no": 9,
+          "q": 160
+        },
+        {
+          "key": "ex1:유럽 방위산업 기관·협력체계 (EDA·OCCAR·NSPA·PESCO)",
+          "exam": "ex1",
+          "name": "유럽 방위산업 기관·협력체계 (EDA·OCCAR·NSPA·PESCO)",
+          "short": "방위산업 기관",
+          "no": 10,
+          "q": 160
+        },
+        {
+          "key": "ex1:국방조달 컴플라이언스·계약관리·구제 절차",
+          "exam": "ex1",
+          "name": "국방조달 컴플라이언스·계약관리·구제 절차",
+          "short": "컴플라이언스·구제",
+          "no": 11,
+          "q": 160
+        },
+        {
+          "key": "ex1:방위 공급망·외국인투자심사·수출통제 실무",
+          "exam": "ex1",
+          "name": "방위 공급망·외국인투자심사·수출통제 실무",
+          "short": "공급망·투자심사",
+          "no": 12,
+          "q": 160
+        },
+        {
+          "key": "ex1:국방조달·EDF 계산·판정(임계금액·기간·지원율·한도)",
+          "exam": "ex1",
+          "name": "국방조달·EDF 계산·판정(임계금액·기간·지원율·한도)",
+          "short": "조달 계산",
+          "no": 13,
+          "q": 200
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 2120,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2027
+      ],
+      "roundCount": 9,
+      "answerDistribution": {
+        "1": 530,
+        "2": 530,
+        "3": 530,
+        "4": 530
+      },
+      "file": "packs/euro-defence-dualuse-edf-procure-2026_pack.json.gz",
+      "bytes": 213419,
+      "sha256": "7c0775789a2a685bc69d76b601410ed2e876e156499575389a75833425e42823",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-14T04:36:53+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming52_c0",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-defence-dualuse-edf-procure-2026-pack.json",
+        "sha256": "7c0775789a2a685bc69d76b601410ed2e876e156499575389a75833425e42823",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4361638,
+      "sha256Gz": "f5a8fef347e9ef45ba43738c8ca5479d31afd2c8e107a4847105d96fe00043b0"
+    },
+    {
+      "appSlug": "euro-nzia-netzero-industry-2026",
+      "appId": "euro-nzia-netzero-industry-2026",
+      "packageId": "kr.workinvision.euro-nzia-netzero-industry-2026",
+      "title": "EuroCert Master · 유럽 넷제로산업법(NZIA)·전략프로젝트·산업탈탄소 마스터 — EU 2024/1735 · 조달·경매 · CO2 저장 · 2,132문항",
+      "subtitle": "NZIA 법제 5과목, 시장접근·CO2·인력 4과목, 산업탈탄소·감독 4과목 13과목 65단원 2,132문항 · 4지선다",
+      "tagline": "넷제로 기술 19종과 40퍼센트 배치 벤치마크, 전략프로젝트 지정 기준과 9·12개월 인허가 기한, 공공조달·경매의 지속가능성과 회복력 가중치, 50메가톤 CO2 주입역량과 석유·가스 생산자 분담, ETS·CBAM과 부문별 감축기술까지 한국어 해설로 정리했습니다",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "nzia",
+          "name": "EU 넷제로산업법 법제·벤치마크·인허가 (NZIA 본문)",
+          "short": "NZIA 법제",
+          "org": "Regulation (EU) 2024/1735 · EUR-Lex · 집행위 NZIA 지침",
+          "subjectCount": 5,
+          "minutes": 150,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "market",
+          "name": "EU NZIA 시장접근·CO2 저장·인력 (조달·경매·CO2·아카데미)",
+          "short": "시장·CO2",
+          "org": "Regulation (EU) 2024/1735 제4장~제6장 · Directive 2009/31/EU · Directive 2014/24/EU",
+          "subjectCount": 4,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        },
+        {
+          "key": "decarb",
+          "name": "EU 산업탈탄소·이행 감독 (ETS·CBAM·부문 기술·거버넌스)",
+          "short": "탈탄소·감독",
+          "org": "Directive 2003/87/EC · Regulation (EU) 2023/956 · NZIA 제7~8장 · 집행위 공개 자료",
+          "subjectCount": 4,
+          "minutes": 120,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "EU 넷제로산업법 법제·벤치마크·인허가 (NZIA 본문)",
+        "EU NZIA 시장접근·CO2 저장·인력 (조달·경매·CO2·아카데미)",
+        "EU 산업탈탄소·이행 감독 (ETS·CBAM·부문 기술·거버넌스)"
+      ],
+      "subjects": [
+        {
+          "key": "nzia:NZIA 목적·적용범위·핵심 개념",
+          "exam": "nzia",
+          "name": "NZIA 목적·적용범위·핵심 개념",
+          "short": "목적·범위",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "nzia:넷제로 기술 19종과 가치사슬 범위",
+          "exam": "nzia",
+          "name": "넷제로 기술 19종과 가치사슬 범위",
+          "short": "기술목록",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "nzia:제조역량 벤치마크와 공급망 진단",
+          "exam": "nzia",
+          "name": "제조역량 벤치마크와 공급망 진단",
+          "short": "벤치마크",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "nzia:전략 프로젝트 지정과 평가 기준",
+          "exam": "nzia",
+          "name": "전략 프로젝트 지정과 평가 기준",
+          "short": "전략프로젝트",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "nzia:인허가 기한·단일창구·가속화 계곡",
+          "exam": "nzia",
+          "name": "인허가 기한·단일창구·가속화 계곡",
+          "short": "인허가",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "market:공공조달 지속가능성·회복력 기준",
+          "exam": "market",
+          "name": "공공조달 지속가능성·회복력 기준",
+          "short": "공공조달",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "market:재생에너지 경매 비가격 기준",
+          "exam": "market",
+          "name": "재생에너지 경매 비가격 기준",
+          "short": "경매",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "market:CO2 주입역량·수송·시장 규제",
+          "exam": "market",
+          "name": "CO2 주입역량·수송·시장 규제",
+          "short": "CO2저장",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "market:넷제로 아카데미·샌드박스·중소기업",
+          "exam": "market",
+          "name": "넷제로 아카데미·샌드박스·중소기업",
+          "short": "인력·혁신",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "decarb:EU 산업탈탄소 정책 수단 (ETS·CBAM·기금)",
+          "exam": "decarb",
+          "name": "EU 산업탈탄소 정책 수단 (ETS·CBAM·기금)",
+          "short": "정책수단",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "decarb:에너지집약 산업별 감축 기술",
+          "exam": "decarb",
+          "name": "에너지집약 산업별 감축 기술",
+          "short": "부문기술",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "decarb:NZIA 연계 법령과 산업 자금",
+          "exam": "decarb",
+          "name": "NZIA 연계 법령과 산업 자금",
+          "short": "연계법령",
+          "no": 1,
+          "q": 164
+        },
+        {
+          "key": "decarb:이행 거버넌스·모니터링·평가",
+          "exam": "decarb",
+          "name": "이행 거버넌스·모니터링·평가",
+          "short": "거버넌스",
+          "no": 1,
+          "q": 164
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 2132,
+      "choiceCount": 4,
+      "years": [
+        2022,
+        2027
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 533,
+        "2": 533,
+        "3": 533,
+        "4": 533
+      },
+      "file": "packs/euro-nzia-netzero-industry-2026_pack.json.gz",
+      "bytes": 283955,
+      "sha256": "e523127ccc09ed510d4516f78e8c03016ba382052cf0717af6339214126949b1",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-14T04:36:54+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming52_c0",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-nzia-netzero-industry-2026-pack.json",
+        "sha256": "e523127ccc09ed510d4516f78e8c03016ba382052cf0717af6339214126949b1",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3854321,
+      "sha256Gz": "e31722baab4e00fd91955f2a496f1582b4b590b1ba55ef618cb5bd93286bb52c"
+    },
+    {
+      "appSlug": "euro-eudr-csddd-fsc-gi-2026",
+      "appId": "euro-eudr-csddd-fsc-gi-2026",
+      "packageId": "kr.workinvision.euro-eudr-csddd-fsc-gi-2026",
+      "title": "EuroCert Master · 유럽 산림·공급망 실사·농식품 지리적표시 마스터 — EU EUDR · CSDDD · FSC/PEFC · EU PDO/PGI/TSG · CBAM/ESPR 2,112문항",
+      "subtitle": "EUDR 적용범위·실사·성명서, CBAM 확정기간, CSDDD 공급망 실사, FSC·PEFC Chain of Custody, PDO/PGI/TSG 등록·보호까지 8과목 64단원 2,112문항 4지선다",
+      "tagline": "2026년 12월 30일 EUDR 시행과 CBAM 확정기간, 2029년 CSDDD 적용을 앞두고 산림·공급망·지리적표시 규제를 한 번에 정리했습니다.",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "eusc",
+          "name": "유럽 산림·공급망 실사·지리적표시 전문가 과정 (EUDR · CBAM · CSDDD · FSC/PEFC · EU GI)",
+          "short": "유럽 산림·실사·GI",
+          "org": "European Commission · FSC · PEFC",
+          "subjectCount": 8,
+          "minutes": 90,
+          "pass": {
+            "score": 70
+          }
+        }
+      ],
+      "examNames": [
+        "유럽 산림·공급망 실사·지리적표시 전문가 과정 (EUDR · CBAM · CSDDD · FSC/PEFC · EU GI)"
+      ],
+      "subjects": [
+        {
+          "key": "eusc:EU EUDR 적용범위·원자재·역할",
+          "exam": "eusc",
+          "name": "EU EUDR 적용범위·원자재·역할",
+          "short": "EUDR 적용",
+          "no": 1,
+          "q": 264
+        },
+        {
+          "key": "eusc:EUDR 실사·성명서·감독·제재",
+          "exam": "eusc",
+          "name": "EUDR 실사·성명서·감독·제재",
+          "short": "EUDR 실사",
+          "no": 2,
+          "q": 264
+        },
+        {
+          "key": "eusc:CBAM 탄소국경조정제도",
+          "exam": "eusc",
+          "name": "CBAM 탄소국경조정제도",
+          "short": "CBAM",
+          "no": 3,
+          "q": 264
+        },
+        {
+          "key": "eusc:CSDDD 공급망 실사",
+          "exam": "eusc",
+          "name": "CSDDD 공급망 실사",
+          "short": "CSDDD",
+          "no": 4,
+          "q": 264
+        },
+        {
+          "key": "eusc:FSC 산림인증·CoC",
+          "exam": "eusc",
+          "name": "FSC 산림인증·CoC",
+          "short": "FSC CoC",
+          "no": 5,
+          "q": 264
+        },
+        {
+          "key": "eusc:FSC 통제목재·규제모듈·PEFC 연계",
+          "exam": "eusc",
+          "name": "FSC 통제목재·규제모듈·PEFC 연계",
+          "short": "통제목재·연계",
+          "no": 6,
+          "q": 264
+        },
+        {
+          "key": "eusc:PEFC 산림인증·CoC",
+          "exam": "eusc",
+          "name": "PEFC 산림인증·CoC",
+          "short": "PEFC CoC",
+          "no": 7,
+          "q": 264
+        },
+        {
+          "key": "eusc:EU PDO·PGI·TSG 지리적표시",
+          "exam": "eusc",
+          "name": "EU PDO·PGI·TSG 지리적표시",
+          "short": "EU GI",
+          "no": 8,
+          "q": 264
+        }
+      ],
+      "subjectCount": 8,
+      "questionCount": 2112,
+      "choiceCount": 4,
+      "years": [
+        2019,
+        2026
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 528,
+        "4": 528
+      },
+      "file": "packs/euro-eudr-csddd-fsc-gi-2026_pack.json.gz",
+      "bytes": 304230,
+      "sha256": "05cbd8b43787ba50d8ecf6183f1ba4ddb6f47620cd4571cda885a48d8ae0d05c",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T13:57:13+09:00",
+      "source": {
+        "folder": "local:downloads/incoming45_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-eudr-csddd-fsc-gi-2026-pack.json",
+        "sha256": "05cbd8b43787ba50d8ecf6183f1ba4ddb6f47620cd4571cda885a48d8ae0d05c",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3471100,
+      "sha256Gz": "014a295a29bea9ebb3148481543bbacb487d08041037bdec8ec28897a43c7c23"
+    },
+    {
+      "appSlug": "euro-eqe-epc-upc-ip-2026",
+      "appId": "euro-eqe-epc-upc-ip-2026",
+      "packageId": "kr.workinvision.euro-eqe-epc-upc-ip-2026",
+      "title": "EuroCert Master · 유럽 특허변리사 마스터 (EPC·EQE·UPC·EUIPO)",
+      "subtitle": "EPC·특허성·보정·이의·통합특허·UPC·EQE·EU 상표·디자인·PCT 10과목 2,328문항",
+      "tagline": "유럽 특허변리사(EQE) 기초부터 UPC·EUIPO 실무까지 10과목 2,328문항 · EPC 출원·심사·이의·심판 · G 1/24·G 1/25 청구범위 해석과 명세서 적응 · 통합특허 18개국과 통합특허법원 관할·opt-out · EQE 2026 개편 M1·M2와 과목별 답안 전략 · EU 상표 절대적·상대적 거절이유와 이의·무효 · 2026 EU 디자인 개편(단일 수수료·50개 다출원) · PCT와 유로-PCT 31개월 · SPC·영업비밀·집행 · 기한·수수료 계산문항 전수 교차검산",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "유럽 특허·상표·디자인 실무역량 (EPC·EQE·UPC·EUIPO)",
+          "short": "유럽IP",
+          "org": "유럽특허청(EPO) · 유럽특허기구 · 통합특허법원(UPC) · 유럽연합 지식재산청(EUIPO)",
+          "subjectCount": 11,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "유럽 특허·상표·디자인 실무역량 (EPC·EQE·UPC·EUIPO)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:EPC · 유럽특허기구·출원·심사·등록 절차",
+          "exam": "ex1",
+          "name": "EPC · 유럽특허기구·출원·심사·등록 절차",
+          "short": "EPC절차",
+          "no": 1,
+          "q": 210
+        },
+        {
+          "key": "ex1:특허성 요건 · 신규성·진보성·특허적격·개시·우선권",
+          "exam": "ex1",
+          "name": "특허성 요건 · 신규성·진보성·특허적격·개시·우선권",
+          "short": "특허성",
+          "no": 2,
+          "q": 210
+        },
+        {
+          "key": "ex1:보정·청구항 실무 · 분할출원·한정·오류 정정",
+          "exam": "ex1",
+          "name": "보정·청구항 실무 · 분할출원·한정·오류 정정",
+          "short": "보정실무",
+          "no": 3,
+          "q": 210
+        },
+        {
+          "key": "ex1:이의신청·심판 · 확대심판부와 재심",
+          "exam": "ex1",
+          "name": "이의신청·심판 · 확대심판부와 재심",
+          "short": "이의심판",
+          "no": 4,
+          "q": 210
+        },
+        {
+          "key": "ex1:통합특허·통합특허법원 · 단일효·UPC 관할·opt-out",
+          "exam": "ex1",
+          "name": "통합특허·통합특허법원 · 단일효·UPC 관할·opt-out",
+          "short": "통합특허",
+          "no": 5,
+          "q": 224
+        },
+        {
+          "key": "ex1:유럽변리사 자격 · EQE 구조·과목·답안 전략",
+          "exam": "ex1",
+          "name": "유럽변리사 자격 · EQE 구조·과목·답안 전략",
+          "short": "EQE자격",
+          "no": 6,
+          "q": 224
+        },
+        {
+          "key": "ex1:EU 상표 · EUTM 출원·이의·무효·권리 행사",
+          "exam": "ex1",
+          "name": "EU 상표 · EUTM 출원·이의·무효·권리 행사",
+          "short": "EU상표",
+          "no": 7,
+          "q": 210
+        },
+        {
+          "key": "ex1:EU 디자인 · EUDR 2026 개편·등록·무효·미등록 디자인",
+          "exam": "ex1",
+          "name": "EU 디자인 · EUDR 2026 개편·등록·무효·미등록 디자인",
+          "short": "EU디자인",
+          "no": 8,
+          "q": 210
+        },
+        {
+          "key": "ex1:PCT·유로-PCT · 국제출원·국제조사·유럽단계 진입",
+          "exam": "ex1",
+          "name": "PCT·유로-PCT · 국제출원·국제조사·유럽단계 진입",
+          "short": "PCT",
+          "no": 9,
+          "q": 210
+        },
+        {
+          "key": "ex1:특허 집행·라이선스 · SPC·영업비밀·국경조치",
+          "exam": "ex1",
+          "name": "특허 집행·라이선스 · SPC·영업비밀·국경조치",
+          "short": "IP집행",
+          "no": 10,
+          "q": 203
+        },
+        {
+          "key": "ex1:유럽 IP 실무 계산 · 기한·수수료·보호기간·관할 판정",
+          "exam": "ex1",
+          "name": "유럽 IP 실무 계산 · 기한·수수료·보호기간·관할 판정",
+          "short": "유럽IP계산",
+          "no": 11,
+          "q": 207
+        }
+      ],
+      "subjectCount": 11,
+      "questionCount": 2328,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 582,
+        "2": 582,
+        "3": 582,
+        "4": 582
+      },
+      "file": "packs/euro-eqe-epc-upc-ip-2026_pack.json.gz",
+      "bytes": 226748,
+      "sha256": "8a93bd9a12b15f5828441588331ef4a489711afe913b1ea28e87b43f1c507542",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T12:39:36+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v3120",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-eqe-epc-upc-ip-2026-pack.json",
+        "sha256": "8a93bd9a12b15f5828441588331ef4a489711afe913b1ea28e87b43f1c507542",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3546314,
+      "sha256Gz": "88bcd1073da7d0650750aa0723278d107c1d5b8c3f2659d1eb72adddda52aee8"
+    },
+    {
+      "appSlug": "euro-fidic-nec4-bim-iso19650-2026",
+      "appId": "euro-fidic-nec4-bim-iso19650-2026",
+      "packageId": "kr.workinvision.euro-fidic-nec4-bim-iso19650-2026",
+      "title": "EuroCert Master · 유럽·국제 건설계약·BIM·프로젝트관리 마스터 — FIDIC 2017 · NEC4 ECC · ISO 19650 · JCT",
+      "subtitle": "FIDIC Red/Yellow/Silver 2017 · NEC4 ECC · ISO 19650 BIM 정보관리 · 영국 JCT · 클레임·분쟁·원가관리 6과목 2,184문항 · 4지선다 · 한국어 해설",
+      "tagline": "엔지니어의 결정과 28일 통지, 8주 보상이벤트, CDE 4상태와 정보 컨테이너, JCT 기한 연장과 유보금, 지연분석과 분쟁해결까지 계약의 시간축을 따라 훈련하는 통합 팩",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "FIDIC 2017 Red Book · 공사 표준계약조건과 계약관리",
+          "short": "FIDIC Red",
+          "org": "국제컨설팅엔지니어연맹(FIDIC) Conditions of Contract for Construction 2017",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "FIDIC 2017 Yellow·Silver Book · 설계시공·EPC 턴키 계약",
+          "short": "FIDIC Yellow/Silver",
+          "org": "FIDIC Conditions of Contract for Plant and Design-Build · EPC/Turnkey 2017",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "NEC4 ECC · 공사계약의 핵심조항·보상이벤트·분쟁",
+          "short": "NEC4 ECC",
+          "org": "NEC(Thomas Telford) Engineering and Construction Contract 4th edition",
+          "subjectCount": 1,
+          "minutes": 110,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "ISO 19650 BIM 정보관리 · CDE·정보 요구사항·납품 단계",
+          "short": "ISO 19650",
+          "org": "ISO 19650-1·-2·-3·-5 · ISO 7817 · UK National Annex",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "영국 JCT 건설계약 · SBC·DB·기한 연장·지급",
+          "short": "JCT",
+          "org": "Joint Contracts Tribunal(JCT) 2016 edition 계약군",
+          "subjectCount": 1,
+          "minutes": 100,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex6",
+          "name": "국제 건설계약 클레임·분쟁해결·프로젝트관리 실무",
+          "short": "클레임·분쟁·PM",
+          "org": "FIDIC·NEC·JCT 공통 실무 · ICC 중재 · EVM 원가관리",
+          "subjectCount": 1,
+          "minutes": 110,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        }
+      ],
+      "examNames": [
+        "FIDIC 2017 Red Book · 공사 표준계약조건과 계약관리",
+        "FIDIC 2017 Yellow·Silver Book · 설계시공·EPC 턴키 계약",
+        "NEC4 ECC · 공사계약의 핵심조항·보상이벤트·분쟁",
+        "ISO 19650 BIM 정보관리 · CDE·정보 요구사항·납품 단계",
+        "영국 JCT 건설계약 · SBC·DB·기한 연장·지급",
+        "국제 건설계약 클레임·분쟁해결·프로젝트관리 실무"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:FIDIC 2017 Red Book · 공사 표준계약조건과 계약관리",
+          "exam": "ex1",
+          "name": "FIDIC 2017 Red Book · 공사 표준계약조건과 계약관리",
+          "short": "FIDIC Red",
+          "no": 1,
+          "q": 364
+        },
+        {
+          "key": "ex2:FIDIC 2017 Yellow·Silver Book · 설계시공·EPC 턴키 계약",
+          "exam": "ex2",
+          "name": "FIDIC 2017 Yellow·Silver Book · 설계시공·EPC 턴키 계약",
+          "short": "FIDIC Yellow/Silver",
+          "no": 1,
+          "q": 364
+        },
+        {
+          "key": "ex3:NEC4 ECC · 공사계약의 핵심조항·보상이벤트·분쟁",
+          "exam": "ex3",
+          "name": "NEC4 ECC · 공사계약의 핵심조항·보상이벤트·분쟁",
+          "short": "NEC4 ECC",
+          "no": 1,
+          "q": 376
+        },
+        {
+          "key": "ex4:ISO 19650 BIM 정보관리 · CDE·정보 요구사항·납품 단계",
+          "exam": "ex4",
+          "name": "ISO 19650 BIM 정보관리 · CDE·정보 요구사항·납품 단계",
+          "short": "ISO 19650",
+          "no": 1,
+          "q": 364
+        },
+        {
+          "key": "ex5:영국 JCT 건설계약 · SBC·DB·기한 연장·지급",
+          "exam": "ex5",
+          "name": "영국 JCT 건설계약 · SBC·DB·기한 연장·지급",
+          "short": "JCT",
+          "no": 1,
+          "q": 364
+        },
+        {
+          "key": "ex6:국제 건설계약 클레임·분쟁해결·프로젝트관리 실무",
+          "exam": "ex6",
+          "name": "국제 건설계약 클레임·분쟁해결·프로젝트관리 실무",
+          "short": "클레임·분쟁·PM",
+          "no": 1,
+          "q": 364
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2196,
+      "choiceCount": 4,
+      "years": [
+        2023,
+        2027
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 549,
+        "2": 549,
+        "3": 549,
+        "4": 549
+      },
+      "file": "packs/euro-fidic-nec4-bim-iso19650-2026_pack.json.gz",
+      "bytes": 478925,
+      "sha256": "c25a65300cca6632fb7a922d069e70617673255774603318cf62a826c35c588e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T15:44:54+09:00",
+      "source": {
+        "folder": "local:downloads/incoming46_late_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-fidic-nec4-bim-iso19650-2026-pack.json",
+        "sha256": "c25a65300cca6632fb7a922d069e70617673255774603318cf62a826c35c588e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4619321,
+      "sha256Gz": "bd505c6de7ea9c5c5b193bb8d5c5c4b7c2a7e0413a8628a40f99271cd9948b85"
+    },
+    {
+      "appSlug": "euro-competition-procurement-fsr-2026",
+      "appId": "euro-competition-procurement-fsr-2026",
+      "packageId": "kr.workinvision.euro-competition-procurement-fsr-2026",
+      "title": "EuroCert Master · 유럽·영국 경쟁법·공공조달·보조금·통상규제 마스터 (TFEU 101·102 · EUMR · Procurement Act 2023 · FSR)",
+      "subtitle": "TFEU 101·102 · EUMR · 2014/24/EU · Procurement Act 2023 · SCA 2022 · FSR · 반덤핑 12과목 2,348문항",
+      "tagline": "유럽·영국 경쟁법·공공조달·보조금·통상규제 12과목 2,348문항 · TFEU 101 협약·카르텔·101(3) 면제 · VBER 2022·TTBER 2026·수평지침 2023 · TFEU 102 남용·리베이트·약탈가격·필수설비 · EUMR 역치·SIEC·2026 합병지침 · 과징금 2006 지침·관대제도·손해배상 지침 · 2014/24/EU 절차·선정·낙찰·비정상 저가 · 인하우스·계약변경·양허·구제 · 영국 CA 1998·DMCC 2024·CMA · Procurement Act 2023 · SCA 2022·EU 국가보조 · FSR 신고·균형심사·시정조치 · 반덤핑·상계관세·IPI · 계산문항 전수 Python 교차검산",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "유럽·영국 경쟁법·공공조달·보조금·통상규제 전문역량 (EU Competition · Procurement · FSR · TDI)",
+          "short": "유럽경쟁조달",
+          "org": "유럽연합 집행위원회(DG COMP·DG GROW·DG TRADE) · EU 일반법원·사법법원 · 유럽경쟁네트워크(ECN) · 영국 경쟁시장청(CMA) · 영국 내각사무처",
+          "subjectCount": 13,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "유럽·영국 경쟁법·공공조달·보조금·통상규제 전문역량 (EU Competition · Procurement · FSR · TDI)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:EU 경쟁법 기초 · TFEU 101 협약·카르텔·면제",
+          "exam": "ex1",
+          "name": "EU 경쟁법 기초 · TFEU 101 협약·카르텔·면제",
+          "short": "TFEU 101",
+          "no": 1,
+          "q": 196
+        },
+        {
+          "key": "ex1:TFEU 101 블록면제 · 수직협정·기술이전·연구개발",
+          "exam": "ex1",
+          "name": "TFEU 101 블록면제 · 수직협정·기술이전·연구개발",
+          "short": "블록면제",
+          "no": 2,
+          "q": 196
+        },
+        {
+          "key": "ex1:TFEU 102 지배적 지위 남용 · 디지털 시장",
+          "exam": "ex1",
+          "name": "TFEU 102 지배적 지위 남용 · 디지털 시장",
+          "short": "TFEU 102",
+          "no": 3,
+          "q": 196
+        },
+        {
+          "key": "ex1:EU 기업결합규정(EUMR) · 시장획정·SIEC·구제",
+          "exam": "ex1",
+          "name": "EU 기업결합규정(EUMR) · 시장획정·SIEC·구제",
+          "short": "EUMR",
+          "no": 4,
+          "q": 203
+        },
+        {
+          "key": "ex1:EU 경쟁법 집행 · 과징금·관대제도·손해배상",
+          "exam": "ex1",
+          "name": "EU 경쟁법 집행 · 과징금·관대제도·손해배상",
+          "short": "EU집행",
+          "no": 5,
+          "q": 196
+        },
+        {
+          "key": "ex1:EU 공공조달 2014/24/EU · 절차·선정·낙찰",
+          "exam": "ex1",
+          "name": "EU 공공조달 2014/24/EU · 절차·선정·낙찰",
+          "short": "EU조달",
+          "no": 6,
+          "q": 196
+        },
+        {
+          "key": "ex1:EU 공공조달 예외 · 계약변경·양허·구제",
+          "exam": "ex1",
+          "name": "EU 공공조달 예외 · 계약변경·양허·구제",
+          "short": "EU조달심화",
+          "no": 7,
+          "q": 193
+        },
+        {
+          "key": "ex1:영국 경쟁법 · CA 1998·EA 2002·DMCC 2024·CMA",
+          "exam": "ex1",
+          "name": "영국 경쟁법 · CA 1998·EA 2002·DMCC 2024·CMA",
+          "short": "UK경쟁법",
+          "no": 8,
+          "q": 186
+        },
+        {
+          "key": "ex1:영국 공공조달법(Procurement Act 2023)",
+          "exam": "ex1",
+          "name": "영국 공공조달법(Procurement Act 2023)",
+          "short": "UK조달",
+          "no": 9,
+          "q": 186
+        },
+        {
+          "key": "ex1:EU 국가보조 · 영국 보조금 통제(SCA 2022)",
+          "exam": "ex1",
+          "name": "EU 국가보조 · 영국 보조금 통제(SCA 2022)",
+          "short": "보조금",
+          "no": 10,
+          "q": 186
+        },
+        {
+          "key": "ex1:EU 외국보조금규정(FSR) · 신고·심사·시정조치",
+          "exam": "ex1",
+          "name": "EU 외국보조금규정(FSR) · 신고·심사·시정조치",
+          "short": "FSR",
+          "no": 11,
+          "q": 189
+        },
+        {
+          "key": "ex1:반덤핑·상계관세 · 통상규제(TDI·IPI)",
+          "exam": "ex1",
+          "name": "반덤핑·상계관세 · 통상규제(TDI·IPI)",
+          "short": "통상규제",
+          "no": 12,
+          "q": 187
+        },
+        {
+          "key": "ex1:유럽 경쟁·조달·보조금 · 계산(역치·기간·과징금·집중도·마진)",
+          "exam": "ex1",
+          "name": "유럽 경쟁·조달·보조금 · 계산(역치·기간·과징금·집중도·마진)",
+          "short": "유럽규제계산",
+          "no": 13,
+          "q": 38
+        }
+      ],
+      "subjectCount": 13,
+      "questionCount": 2348,
+      "choiceCount": 4,
+      "years": [
+        2016,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 587,
+        "2": 587,
+        "3": 587,
+        "4": 587
+      },
+      "file": "packs/euro-competition-procurement-fsr-2026_pack.json.gz",
+      "bytes": 310083,
+      "sha256": "8663205fbec4de73922005597b1e8e27968b7e3f402ad612802ce39b9e615bb7",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T14:22:27+09:00",
+      "source": {
+        "folder": "local:downloads/incoming45_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-competition-procurement-fsr-2026-pack.json",
+        "sha256": "e35713e5bbc1647de301de11905f3390347f33931f8cfd6619b98910db993088",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 5593913,
+      "sha256Gz": "f895e5103d1f59607fb1721011cff7a2de6c4c90780a8d9de6960e59374a2133"
+    },
+    {
+      "appSlug": "euro-functional-safety-rams-2026",
+      "appId": "euro-functional-safety-rams-2026",
+      "packageId": "kr.workinvision.euro-functional-safety-rams-2026",
+      "title": "EuroCert Master · 유럽·영국 항공우주·철도·기능안전 엔지니어링 규격 마스터 (EN 9100 · EN 5012x RAMS · IEC 61508 SIL · ISO 26262 ASIL · DO-178C/254)",
+      "subtitle": "IEC 61508 SIL · ISO 26262 ASIL · EN 50126/50128/50129 RAMS · EN 9100 항공우주 품질 · DO-178C/DO-254 개발보증 · 기계안전·CE 6과목 2,100문항 · 4지선다 · 한국어 해설",
+      "tagline": "SIL 4의 PFD 10⁻⁵~10⁻⁴, ASIL D의 PMHF 10 FIT, DO-178C DAL A의 71개 목표, EN ISO 13849 PL e의 PFHd 10⁻⁸~10⁻⁷까지 2,100제로 훈련하는 유럽 기능안전 규격 통합 팩",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "efs-iec61508",
+          "name": "IEC 61508 기능안전 기반 자격 (TÜV FS Engineer·CFSE 공통 이론)",
+          "short": "IEC 61508·SIL",
+          "org": "International Electrotechnical Commission (IEC TC 65) · TÜV·exida 인증기관",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "efs-iso26262",
+          "name": "ISO 26262 자동차 기능안전 엔지니어 (AFSP 공통 이론)",
+          "short": "ISO 26262·ASIL",
+          "org": "ISO TC 22/SC 32 · 독일 VDA·자동차 기능안전 인증기관",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "efs-rail5012x",
+          "name": "CENELEC 철도 RAMS·기능안전 실무 (EN 50126/50128/50129)",
+          "short": "EN 5012x·RAMS",
+          "org": "CENELEC TC 9X · 독립 안전 평가자(ISA) · 철도 안전 당국",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "efs-en9100",
+          "name": "EN 9100/AS9100 항공우주 품질경영시스템 (IAQG 인증 실무)",
+          "short": "EN 9100·QMS",
+          "org": "IAQG · 인증기관(ICOP) · PRI(NADCAP)",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        },
+        {
+          "key": "efs-do178",
+          "name": "항공기 소프트웨어·전자하드웨어 개발보증 (DO-178C/DO-254 실무)",
+          "short": "DO-178C·DO-254",
+          "org": "RTCA · EUROCAE · FAA/EASA 인증 당국 · DER",
+          "subjectCount": 1,
+          "minutes": 150,
+          "pass": null
+        },
+        {
+          "key": "efs-machinery",
+          "name": "EU 기계안전 및 CE 적합성 실무 (Machinery Regulation · EN ISO 13849)",
+          "short": "기계안전·CE",
+          "org": "European Commission · CEN/CENELEC · 지정기관(Notified Body)",
+          "subjectCount": 1,
+          "minutes": 120,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "IEC 61508 기능안전 기반 자격 (TÜV FS Engineer·CFSE 공통 이론)",
+        "ISO 26262 자동차 기능안전 엔지니어 (AFSP 공통 이론)",
+        "CENELEC 철도 RAMS·기능안전 실무 (EN 50126/50128/50129)",
+        "EN 9100/AS9100 항공우주 품질경영시스템 (IAQG 인증 실무)",
+        "항공기 소프트웨어·전자하드웨어 개발보증 (DO-178C/DO-254 실무)",
+        "EU 기계안전 및 CE 적합성 실무 (Machinery Regulation · EN ISO 13849)"
+      ],
+      "subjects": [
+        {
+          "key": "efs-iec61508:IEC 61508 기능안전(SIL) — 안전생애주기·SIL 결정·하드웨어 무결성·소프트웨어·운용",
+          "exam": "efs-iec61508",
+          "name": "IEC 61508 기능안전(SIL) — 안전생애주기·SIL 결정·하드웨어 무결성·소프트웨어·운용",
+          "short": "IEC 61508·SIL",
+          "no": 1,
+          "q": 350
+        },
+        {
+          "key": "efs-iso26262:ISO 26262 자동차 기능안전(ASIL) — HARA·안전 지표·SW/HW 개발·확인조치·SOTIF",
+          "exam": "efs-iso26262",
+          "name": "ISO 26262 자동차 기능안전(ASIL) — HARA·안전 지표·SW/HW 개발·확인조치·SOTIF",
+          "short": "ISO 26262·ASIL",
+          "no": 2,
+          "q": 350
+        },
+        {
+          "key": "efs-rail5012x:EN 50126/50128/50129 철도 RAMS·기능안전 — 생애주기·THR·SW SIL·안전사례·통신",
+          "exam": "efs-rail5012x",
+          "name": "EN 50126/50128/50129 철도 RAMS·기능안전 — 생애주기·THR·SW SIL·안전사례·통신",
+          "short": "EN 5012x·RAMS",
+          "no": 3,
+          "q": 350
+        },
+        {
+          "key": "efs-en9100:EN 9100 항공우주 품질경영 — 특수요건·AS9102 FAI·AS9145 APQP·인증·MRO",
+          "exam": "efs-en9100",
+          "name": "EN 9100 항공우주 품질경영 — 특수요건·AS9102 FAI·AS9145 APQP·인증·MRO",
+          "short": "EN 9100·QMS",
+          "no": 4,
+          "q": 350
+        },
+        {
+          "key": "efs-do178:항공기 시스템·SW·HW 개발보증 — ARP4754A·DO-178C·DO-254·DO-330",
+          "exam": "efs-do178",
+          "name": "항공기 시스템·SW·HW 개발보증 — ARP4754A·DO-178C·DO-254·DO-330",
+          "short": "DO-178C·DO-254",
+          "no": 5,
+          "q": 350
+        },
+        {
+          "key": "efs-machinery:유럽 기계안전·CE 인증 — 기계규정 2023/1230·EN ISO 12100·13849 PL·62061·13855",
+          "exam": "efs-machinery",
+          "name": "유럽 기계안전·CE 인증 — 기계규정 2023/1230·EN ISO 12100·13849 PL·62061·13855",
+          "short": "기계안전·CE",
+          "no": 6,
+          "q": 350
+        }
+      ],
+      "subjectCount": 6,
+      "questionCount": 2100,
+      "choiceCount": 4,
+      "years": [
+        2018,
+        2026
+      ],
+      "roundCount": 5,
+      "answerDistribution": {
+        "1": 528,
+        "2": 528,
+        "3": 522,
+        "4": 522
+      },
+      "file": "packs/euro-functional-safety-rams-2026_pack.json.gz",
+      "bytes": 202004,
+      "sha256": "6560cdfecef16b2af385b4860a5fbddea6cedc2f6fbf30fbb324123ebc9b201e",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T09:47:15+09:00",
+      "source": {
+        "folder": "local:../../tmp/v390_stage",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-functional-safety-rams-2026-pack.json",
+        "sha256": "6560cdfecef16b2af385b4860a5fbddea6cedc2f6fbf30fbb324123ebc9b201e",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3534556,
+      "sha256Gz": "166a8b235fcfdc86ec4015c8b1b76e334c91b486ffd022610eff632b63190b88"
+    },
+    {
+      "appSlug": "euro-offshore-wind-atex-dnv-2026",
+      "appId": "euro-offshore-wind-atex-dnv-2026",
+      "packageId": "kr.workinvision.euro-offshore-wind-atex-dnv-2026",
+      "title": "EuroCert Master · 유럽·영국 해상풍력·해양플랜트·수소 안전 규격 마스터 (GWO·DNV·IMCA·ATEX/IECEx)",
+      "subtitle": "GWO BST/BTT·ART, DNV-ST-0126/0437, 해상작업·IMCA, ATEX·IECEx·IEC 60079, 수소 안전 10과목 2,281문항 · 4지선다",
+      "tagline": "유럽·영국 해상풍력·해양 안전 규격 10과목 2,281문항 · GWO 5모듈 BST와 24개월 재인증·WINDA 기록 · BTT 7모듈과 ART·EFA · DNV-ST-0126 한계상태·부식·피로·그라우트·세굴 · DNV-ST-0437 풍력등급·하중사례·해상 부지조건 · DNV-ST-N001·IMCA 인양·DP·잭업 · ISO 19900·SCR 2015 안전사례·SECE · ATEX 2014/34/EU·1999/92/EC·DSEAR·UKCA · IEC 60079 방폭형식·표시·검사·수리 · 수소 LFL·구역·ISO 19880/22734 · 계산문항 전수 Python 교차검산",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "유럽·영국 해상풍력·해양플랜트·수소 안전 규격 전문역량 (GWO·DNV·IMCA·ATEX/IECEx)",
+          "short": "해상안전",
+          "org": "Global Wind Organisation(GWO) · DNV · IMCA · 유럽연합 집행위원회 · 영국 HSE · IECEx · ISO/IEC",
+          "subjectCount": 11,
+          "minutes": 180,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "유럽·영국 해상풍력·해양플랜트·수소 안전 규격 전문역량 (GWO·DNV·IMCA·ATEX/IECEx)"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:GWO 기본안전훈련(BST) · 5모듈·재인증·WINDA 기록",
+          "exam": "ex1",
+          "name": "GWO 기본안전훈련(BST) · 5모듈·재인증·WINDA 기록",
+          "short": "GWO BST",
+          "no": 1,
+          "q": 210
+        },
+        {
+          "key": "ex1:GWO 기본기술훈련(BTT)·고급구조(ART)·리프팅 인원 자격",
+          "exam": "ex1",
+          "name": "GWO 기본기술훈련(BTT)·고급구조(ART)·리프팅 인원 자격",
+          "short": "GWO BTT",
+          "no": 2,
+          "q": 210
+        },
+        {
+          "key": "ex1:DNV-ST-0126 지지구조물 설계 · 한계상태·부식·피로·그라우트·세굴",
+          "exam": "ex1",
+          "name": "DNV-ST-0126 지지구조물 설계 · 한계상태·부식·피로·그라우트·세굴",
+          "short": "지지구조 설계",
+          "no": 3,
+          "q": 210
+        },
+        {
+          "key": "ex1:DNV-ST-0437 하중·부지조건 · 풍력등급·하중사례·해상 조건",
+          "exam": "ex1",
+          "name": "DNV-ST-0437 하중·부지조건 · 풍력등급·하중사례·해상 조건",
+          "short": "하중·부지조건",
+          "no": 4,
+          "q": 210
+        },
+        {
+          "key": "ex1:해상 설치·운송·중량물 인양 · DNV-ST-N001·IMCA·DP·잭업",
+          "exam": "ex1",
+          "name": "해상 설치·운송·중량물 인양 · DNV-ST-N001·IMCA·DP·잭업",
+          "short": "해상작업",
+          "no": 5,
+          "q": 210
+        },
+        {
+          "key": "ex1:해양플랜트·해상구조 안전 · ISO 19900·NORSOK·영국 SCR 2015",
+          "exam": "ex1",
+          "name": "해양플랜트·해상구조 안전 · ISO 19900·NORSOK·영국 SCR 2015",
+          "short": "해양구조 안전",
+          "no": 6,
+          "q": 210
+        },
+        {
+          "key": "ex1:ATEX 2014/34/EU 장비 지침 · 범주·적합성평가·CE/UKCA",
+          "exam": "ex1",
+          "name": "ATEX 2014/34/EU 장비 지침 · 범주·적합성평가·CE/UKCA",
+          "short": "ATEX 장비",
+          "no": 7,
+          "q": 210
+        },
+        {
+          "key": "ex1:ATEX 1999/92/EC·DSEAR 2002 · 폭발위험구역·폭발방지문서",
+          "exam": "ex1",
+          "name": "ATEX 1999/92/EC·DSEAR 2002 · 폭발위험구역·폭발방지문서",
+          "short": "폭발위험 관리",
+          "no": 8,
+          "q": 210
+        },
+        {
+          "key": "ex1:IECEx·IEC 60079 · 방폭 형식·표시·설치·검사·수리",
+          "exam": "ex1",
+          "name": "IECEx·IEC 60079 · 방폭 형식·표시·설치·검사·수리",
+          "short": "IECEx 방폭",
+          "no": 9,
+          "q": 210
+        },
+        {
+          "key": "ex1:수소 안전·해상 수소 연계 · 물성·전해조·구역·벤트·재료",
+          "exam": "ex1",
+          "name": "수소 안전·해상 수소 연계 · 물성·전해조·구역·벤트·재료",
+          "short": "수소 안전",
+          "no": 10,
+          "q": 210
+        },
+        {
+          "key": "ex1:해상풍력·ATEX·수소 · 계산(재인증·발전량·구조·인양·구역·수소)",
+          "exam": "ex1",
+          "name": "해상풍력·ATEX·수소 · 계산(재인증·발전량·구조·인양·구역·수소)",
+          "short": "해상안전계산",
+          "no": 11,
+          "q": 181
+        }
+      ],
+      "subjectCount": 11,
+      "questionCount": 2281,
+      "choiceCount": 4,
+      "years": [
+        2014,
+        2026
+      ],
+      "roundCount": 3,
+      "answerDistribution": {
+        "1": 571,
+        "2": 570,
+        "3": 570,
+        "4": 570
+      },
+      "file": "packs/euro-offshore-wind-atex-dnv-2026_pack.json.gz",
+      "bytes": 236833,
+      "sha256": "319f64b2224ab7bf75c17277f37d6477ed3194df263bc8c5f3c1baffa7e5f9e2",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T11:46:21+09:00",
+      "source": {
+        "folder": "local:products/superapp-packs/_staging/v3110",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-offshore-wind-atex-dnv-2026-pack.json",
+        "sha256": "319f64b2224ab7bf75c17277f37d6477ed3194df263bc8c5f3c1baffa7e5f9e2",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 3597319,
+      "sha256Gz": "8926639f45721b419059377ddadc01065ce32c56ecd9bb6bbaddc87b177d5d38"
+    },
+    {
       "appSlug": "euro-eurocode-structural-2026",
       "appId": "euro-eurocode-structural-2026",
       "packageId": "kr.workinvision.euro-eurocode-structural-2026",
@@ -1968,10 +3664,10 @@
         "4": 566
       },
       "file": "packs/euro-eurocode-structural-2026_pack.json.gz",
-      "bytes": 220683,
-      "sha256": "2df4e6eb6c71397c6022f9092dce8c3b5138641778f9d52612b2d670bd2bdf38",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T06:18:29+09:00",
+      "bytes": 222523,
+      "sha256": "7ca6db546b5475a245e1f5a5c1f7bc5b7a9550597bf326bcc16653e97b9f8587",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:30+09:00",
       "source": {
         "folder": "local:../../downloads/incoming40_stage",
         "fileId": null,
@@ -1984,8 +3680,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 3425720,
-      "sha256Gz": "ff908256dc6685319a4ca2c8c438a5418adc38c0bcbf9f02d2ae05d2a3bcf937"
+      "bytesRaw": 3493730,
+      "sha256Gz": "173da01ecf1320becd3c59b1fbbaf147cb140a6f814164ac132aaeb45883161f"
     },
     {
       "appSlug": "euro-sqe-crfpa-staatsexamen-2026",
@@ -2132,6 +3828,164 @@
       "encoding": "gzip",
       "bytesRaw": 2844126,
       "sha256Gz": "5dbb80e6120e6e9c741b1d55f0485bd913845e3904a3f87f8db73243d222c89c"
+    },
+    {
+      "appSlug": "euro-espr-dpp-ppwr-circular-2026",
+      "appId": "euro-espr-dpp-ppwr-circular-2026",
+      "packageId": "kr.workinvision.euro-espr-dpp-ppwr-circular-2026",
+      "title": "EuroCert · 유럽 순환경제·에코디자인·디지털제품여권·포장재 규제 마스터 — ESPR 2024/1781 · DPP · PPWR 2025/40 · WEEE/RoHS",
+      "subtitle": "ESPR 규제체계 · 디지털제품여권(DPP) · PPWR 포장재 규정 · WEEE·RoHS·SCIP 폐전자 규제 · 순환경제·LCA·그린클레임 5과목 40단원 2,280문항 · 4지선다",
+      "tagline": "제품 설계부터 여권 정보, 포장재 등급과 재생원료, 폐전자 회수와 국경 이동, 그리고 그 근거가 되는 전과정평가까지 — 유럽 순환경제 규제를 한 팩으로 정리했습니다",
+      "category": "6. EuroCert Master",
+      "exams": [
+        {
+          "key": "ex1",
+          "name": "ESPR 지속가능제품 규제 — 법체계·에코디자인 요구·적합성·시장감시",
+          "short": "ESPR 규제체계",
+          "org": "Regulation (EU) 2024/1781 지속가능제품 에코디자인 규제의 구조와 실무 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex2",
+          "name": "디지털제품여권(DPP) — 식별자·데이터 캐리어·권한·표준·운영",
+          "short": "디지털제품여권",
+          "org": "ESPR 디지털제품여권 요구와 국제 표준화 동향 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex3",
+          "name": "PPWR 포장재 규정 — 최소화·재활용 등급·재생원료·EPR·보증금",
+          "short": "PPWR 포장재",
+          "org": "Regulation (EU) 2025/40 포장 및 포장재폐기물 규정 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex4",
+          "name": "전기전자 폐기물 규제 — WEEE·RoHS·SCIP·국경 이동·재생 금속",
+          "short": "WEEE·RoHS·SCIP",
+          "org": "Directive 2012/19/EU·2011/65/EU, 폐기물 기본 지침, SCIP 신고 제도 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "key": "ex5",
+          "name": "순환경제·LCA·재생원료·그린클레임 — 지표·전과정평가·검증",
+          "short": "순환경제·LCA",
+          "org": "순환경제 지표·전과정평가·환경 주장 검증 실무 — 자체 모의평가",
+          "subjectCount": 1,
+          "minutes": 90,
+          "pass": {
+            "score": 60,
+            "min": 0,
+            "max": 100
+          }
+        }
+      ],
+      "examNames": [
+        "ESPR 지속가능제품 규제 — 법체계·에코디자인 요구·적합성·시장감시",
+        "디지털제품여권(DPP) — 식별자·데이터 캐리어·권한·표준·운영",
+        "PPWR 포장재 규정 — 최소화·재활용 등급·재생원료·EPR·보증금",
+        "전기전자 폐기물 규제 — WEEE·RoHS·SCIP·국경 이동·재생 금속",
+        "순환경제·LCA·재생원료·그린클레임 — 지표·전과정평가·검증"
+      ],
+      "subjects": [
+        {
+          "key": "ex1:ESPR 지속가능제품 규제 — 법체계·에코디자인 요구·적합성·시장감시",
+          "exam": "ex1",
+          "name": "ESPR 지속가능제품 규제 — 법체계·에코디자인 요구·적합성·시장감시",
+          "short": "ESPR 규제체계",
+          "no": 1,
+          "q": 456
+        },
+        {
+          "key": "ex2:디지털제품여권(DPP) — 식별자·데이터 캐리어·권한·표준·운영",
+          "exam": "ex2",
+          "name": "디지털제품여권(DPP) — 식별자·데이터 캐리어·권한·표준·운영",
+          "short": "디지털제품여권",
+          "no": 1,
+          "q": 456
+        },
+        {
+          "key": "ex3:PPWR 포장재 규정 — 최소화·재활용 등급·재생원료·EPR·보증금",
+          "exam": "ex3",
+          "name": "PPWR 포장재 규정 — 최소화·재활용 등급·재생원료·EPR·보증금",
+          "short": "PPWR 포장재",
+          "no": 1,
+          "q": 456
+        },
+        {
+          "key": "ex4:전기전자 폐기물 규제 — WEEE·RoHS·SCIP·국경 이동·재생 금속",
+          "exam": "ex4",
+          "name": "전기전자 폐기물 규제 — WEEE·RoHS·SCIP·국경 이동·재생 금속",
+          "short": "WEEE·RoHS·SCIP",
+          "no": 1,
+          "q": 456
+        },
+        {
+          "key": "ex5:순환경제·LCA·재생원료·그린클레임 — 지표·전과정평가·검증",
+          "exam": "ex5",
+          "name": "순환경제·LCA·재생원료·그린클레임 — 지표·전과정평가·검증",
+          "short": "순환경제·LCA",
+          "no": 1,
+          "q": 456
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 2280,
+      "choiceCount": 4,
+      "years": [
+        2022,
+        2027
+      ],
+      "roundCount": 8,
+      "answerDistribution": {
+        "1": 570,
+        "2": 570,
+        "3": 570,
+        "4": 570
+      },
+      "file": "packs/euro-espr-dpp-ppwr-circular-2026_pack.json.gz",
+      "bytes": 421122,
+      "sha256": "b7b2e414834b31d9a9a29867f39d9f66722d8a20d8d0fcba994293238288147a",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-14T04:36:53+09:00",
+      "source": {
+        "folder": "local:../../downloads/incoming52_c0",
+        "fileId": null,
+        "modifiedTime": null,
+        "fileName": "euro-espr-dpp-ppwr-circular-2026-pack.json",
+        "sha256": "b7b2e414834b31d9a9a29867f39d9f66722d8a20d8d0fcba994293238288147a",
+        "normalized": false,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 4383716,
+      "sha256Gz": "4135304e02b8bd25f877c3de77ccc3d12702d753a28b5ca205435960c1608a59"
     },
     {
       "appSlug": "euro-bac-abitur-ucat-2026",
@@ -4320,10 +6174,10 @@
         "4": 524
       },
       "file": "packs/de-angelschein-2026_pack.json.gz",
-      "bytes": 273456,
-      "sha256": "4c7b8cb55351c8ac31f69c9bc281d624dda785127e7efea52dd2520d40e20ed8",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T17:04:54+09:00",
+      "bytes": 274106,
+      "sha256": "cae57ca3b46e6b1f93d40e4ab362710175b9206e6cc30382bf1c5e67f0fcba6b",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:29+09:00",
       "source": {
         "folder": "local:/workspace/downloads/incoming12",
         "fileId": null,
@@ -4363,8 +6217,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 3391900,
-      "sha256Gz": "864ff626324db613086db402d1abb9e9b432eb51adb96415176c1e665c68698e"
+      "bytesRaw": 3433840,
+      "sha256Gz": "1008f53c910296b12558adf2a0e7a6d18a945c0c20ee805ccf57af5a74f94511"
     },
     {
       "appSlug": "eu-de-tax-wp-ihk-pro",
@@ -4588,17 +6442,17 @@
         "4": 629
       },
       "file": "packs/eu-de-tax-wp-ihk-pro_pack.json.gz",
-      "bytes": 237336,
-      "sha256": "77ef51dc3d9d045066e4d585d0698c1ffeb464ffe2c438d853a5be5961bdf8c7",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "bytes": 239270,
+      "sha256": "8e3d0f53be3b1405d01d3f2415a448a9dfba45d98a1d8f278a68bc868e6f32d6",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:30+09:00",
       "source": {
         "folder": "local:consolidation-v1.0",
         "fileName": "eu-de-tax-wp-ihk-pro_pack.json"
       },
       "encoding": "gzip",
-      "bytesRaw": 2454560,
-      "sha256Gz": "6bf0d0563b0d5189798f5929f45b98145043065f923b9dedc28534fcfae05ec4"
+      "bytesRaw": 2507270,
+      "sha256Gz": "ee1964f5f50bf17899fe1ef4cc7929d8f6576fee2d64b39b472cf779e41dba13"
     },
     {
       "appSlug": "de-jagdschein-2026",
@@ -4679,10 +6533,10 @@
         "4": 742
       },
       "file": "packs/de-jagdschein-2026_pack.json.gz",
-      "bytes": 390444,
-      "sha256": "a52f19e88bbe3576f99ca990655c73ea50c0472d59da3feca39d9a7a4ac36c51",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T17:04:55+09:00",
+      "bytes": 391204,
+      "sha256": "e7185df0ed114194fe5b6fea914f7e7136993c958e81baf514f8e9bd6fe85092",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:29+09:00",
       "source": {
         "folder": "local:/workspace/downloads/incoming12",
         "fileId": null,
@@ -4722,8 +6576,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 5002471,
-      "sha256Gz": "3e443931eaea6cea40025af452b9d821a07b98e0e37781b24d96bb7c7acf20b7"
+      "bytesRaw": 5058863,
+      "sha256Gz": "27c2d56289e03a4f56a7bd12126dc6a06dc8b1c42ad0940880397ee684555d30"
     },
     {
       "appSlug": "20-ttalki-de-fuehrerschein",
@@ -4782,17 +6636,17 @@
         "4": 533
       },
       "file": "packs/20-ttalki-de-fuehrerschein_pack.json.gz",
-      "bytes": 145881,
-      "sha256": "e14221875e87562ea581f8009af191e095b495989dbaf52cf4a6201b2e0ba1ba",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "bytes": 146815,
+      "sha256": "ebe5a64589fee1258b39bdf3ffd6468bf1795eb0e50393075b070476581f9f70",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:28+09:00",
       "source": {
         "folder": "local:consolidation-v1.0",
         "fileName": "20-ttalki-de-fuehrerschein_pack.json"
       },
       "encoding": "gzip",
-      "bytesRaw": 1102922,
-      "sha256Gz": "8b23ca01ad3812eb09b812de8a722a6189ebe77b0db52fd2b62759618134d0c1"
+      "bytesRaw": 1159622,
+      "sha256Gz": "4249e297cccdd3846067c3ac1ce3632f3154cf30a77d4eae151c13e80ff318c7"
     },
     {
       "appSlug": "euro-baltics-adriatic-driving-2026",
@@ -5013,10 +6867,10 @@
         "4": 528
       },
       "file": "packs/nordic-no-dk-fi-driving-2026_pack.json.gz",
-      "bytes": 163455,
-      "sha256": "be2a174f2799f4de59ddac7b3daac3b8cba41c426f89510c9bbdd944e57476c4",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T11:09:34+09:00",
+      "bytes": 164611,
+      "sha256": "764a9893a4d06478d21b242bbed5bb7b884389669b0844f011f95301ee4f0efb",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:32+09:00",
       "source": {
         "folder": "local:../../downloads/incoming17_full",
         "fileId": null,
@@ -5029,8 +6883,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 1445587,
-      "sha256Gz": "a2e12f0dc9c52208623b9099de4c15be7022e0dad1c72eec22f27c2cc1f1ace4"
+      "bytesRaw": 1506922,
+      "sha256Gz": "c4d13ed04c4b0eb2e6df86e2d5a486873a5fb8f869fa1b0653cb4441a6beef2b"
     },
     {
       "appSlug": "se-korkort-2026",
@@ -5562,17 +7416,17 @@
         "4": 508
       },
       "file": "packs/citb-hse-2026_pack.json.gz",
-      "bytes": 192096,
-      "sha256": "cad9994b896f72494c438b081fe0690f79263d057cd1ba4a2bdbfd334b55a0d7",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "bytes": 192844,
+      "sha256": "375f836fba279af78709b05dc6b42c8f391cdb7f459d6f39d3ee52ba0968abcb",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:29+09:00",
       "source": {
         "folder": "local:consolidation-v1.0",
         "fileName": "citb-hse-2026_pack.json"
       },
       "encoding": "gzip",
-      "bytesRaw": 1435147,
-      "sha256Gz": "9c3f4665c00c122dea2ea7bb19955cbd363d6f51cf110d7d840928f6efbfe909"
+      "bytesRaw": 1463343,
+      "sha256Gz": "48aaaf9d20dda88f25be3e22f1f06d86af2bcf782e0760e7ba0b1f2d6aa6693b"
     },
     {
       "appSlug": "uk-lifeinuk-2026",
@@ -6318,10 +8172,10 @@
         "4": 517
       },
       "file": "packs/uk-driving-theory-2026_pack.json.gz",
-      "bytes": 399717,
-      "sha256": "721bc3ef3bca9e6d865ac9ae97ad237915a97aff8d74fd270afde73ebca6c6ac",
-      "version": "1.0.1",
-      "updatedAt": "2026-12-10T17:05:02+09:00",
+      "bytes": 400916,
+      "sha256": "357031a323d077dbc8cb6b7a959faac9b868f437af1d1693a1eac1e75b9a60e3",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-13T17:52:33+09:00",
       "source": {
         "folder": "local:/workspace/downloads/incoming12",
         "fileId": null,
@@ -6361,8 +8215,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 3205806,
-      "sha256Gz": "cf0b9852004085c76a04e790c88f45713a0c413bbab6d4ede778252615956d2a"
+      "bytesRaw": 3254382,
+      "sha256Gz": "3f3fe604ff8ac524f380f64efd777ade60d3b493aaabda7e60281e17bd950012"
     },
     {
       "appSlug": "nmtpass",
@@ -6987,10 +8841,10 @@
         "4": 598
       },
       "file": "packs/euro-dora-nis2-cyber-2026_pack.json.gz",
-      "bytes": 161102,
-      "sha256": "aa9aac95a64e7fe502b88b94d6dd7a2eaf2c3f2395d7e1855bc715de7ae322fb",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T07:17:30+09:00",
+      "bytes": 162016,
+      "sha256": "26b91f9e284a9d317e3bca4d0d448e4e32ee0ec49f13fa2df806d893668d6781",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:30+09:00",
       "source": {
         "folder": "local:downloads/incoming25_stage",
         "fileId": null,
@@ -7003,8 +8857,8 @@
         "quarantined": 0
       },
       "encoding": "gzip",
-      "bytesRaw": 2305275,
-      "sha256Gz": "d142f2da7e2635693b257a5fd6841685fed93d68af103c9731d02b00b0d05ced"
+      "bytesRaw": 2367467,
+      "sha256Gz": "f6f649192ec7aa2d14444251adc368ca536c9576233c55b503267d172f3162e5"
     },
     {
       "appSlug": "part66pass",
@@ -7467,24 +9321,24 @@
         "4": 500
       },
       "file": "packs/19-ttalki-fr-codedelaroute_pack.json.gz",
-      "bytes": 144987,
-      "sha256": "e8db30d7d36909840c24fc829ffc6fb90b977fad834ff48ebe18ca127fb139cd",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:19+09:00",
+      "bytes": 146220,
+      "sha256": "0b3a51c7ddf2fd6039a58095b6d52b63f813190544e4343154ab1bd09030da1f",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-13T17:52:28+09:00",
       "source": {
         "folder": "local:consolidation-v1.0",
         "fileName": "19-ttalki-fr-codedelaroute_pack.json"
       },
       "encoding": "gzip",
-      "bytesRaw": 1002913,
-      "sha256Gz": "63216f097050be003835c73fb8ca250ef9e0545927357829f7e4cc2497e58457"
+      "bytesRaw": 1056913,
+      "sha256Gz": "3a418d8069af01933b98726fa603ad9259738fba86647e0609ce1693516185ab"
     }
   ],
-  "updatedAt": "2026-12-13T08:12:28+09:00",
+  "updatedAt": "2026-12-14T06:05:11+09:00",
   "categoryNo": 6,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 309,
-  "bundleVersion": "3.8.0",
+  "roundCount": 379,
+  "bundleVersion": "3.16.0",
   "cdnProfile": "gzip"
 }
