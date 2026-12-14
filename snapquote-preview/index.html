@@ -1,0 +1,1717 @@
+<!doctype html>
+<html lang="en" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>SnapQuote Pro</title>
+<style>
+/* ============================================================
+   SnapQuote Pro — design tokens
+   Graphite instrument panel: one accent, hairline structure,
+   tabular numbers, generous air.
+   ============================================================ */
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+:root{
+  --bg:#0b0d10;
+  --bg2:#0e1116;
+  --card:#12161b;
+  --card2:#171c22;
+  --card3:#1c222a;
+  --hair:#1e242c;
+  --hair2:#2a323c;
+  --hair3:#3a434f;
+  --ink:#eceff3;
+  --ink2:#b6bfca;
+  --mut:#7f8a97;
+  --dim:#5b6572;
+  --acc:#ff6b1a;
+  --acc2:#ff8a3d;
+  --acc-soft:rgba(255,107,26,.12);
+  --acc-line:rgba(255,107,26,.30);
+  --ok:#2fbf87;
+  --ok-soft:rgba(47,191,135,.12);
+  --ok-line:rgba(47,191,135,.32);
+  --info:#5aa9ff;
+  --info-soft:rgba(90,169,255,.12);
+  --warn:#ffb020;
+  --danger:#ff6b63;
+  --paper:#f8f5ee;
+  --pink:#171a1e;
+  --pline:#e2dbcb;
+  --pmut:#6f6b62;
+  --r-lg:22px;
+  --r-md:16px;
+  --r-sm:11px;
+  --sh:0 1px 0 rgba(255,255,255,.035) inset, 0 10px 30px -18px rgba(0,0,0,.9);
+  --sh-pop:0 24px 60px -24px rgba(0,0,0,.9);
+  --fd:'Barlow Condensed','Pretendard',system-ui,-apple-system,sans-serif;
+  --fm:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --fr:'Pretendard',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --sp:16px;
+}
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#f2f3f5;
+    --bg2:#eceef1;
+    --card:#ffffff;
+    --card2:#f7f8fa;
+    --card3:#eef0f4;
+    --hair:#e3e7ec;
+    --hair2:#d3d9e1;
+    --hair3:#bcc4ce;
+    --ink:#0e1116;
+    --ink2:#38414c;
+    --mut:#657180;
+    --dim:#8d97a3;
+    --acc:#e2560b;
+    --acc2:#c94a06;
+    --acc-soft:rgba(226,86,11,.09);
+    --acc-line:rgba(226,86,11,.26);
+    --ok:#0f8a5e;
+    --ok-soft:rgba(15,138,94,.09);
+    --ok-line:rgba(15,138,94,.28);
+    --info:#1f6fd0;
+    --info-soft:rgba(31,111,208,.09);
+    --sh:0 1px 2px rgba(16,24,32,.04), 0 12px 28px -20px rgba(16,24,32,.35);
+    --sh-pop:0 24px 50px -24px rgba(16,24,32,.35);
+  }
+}
+body{
+  background:var(--bg); color:var(--ink); font-family:var(--fr);
+  font-size:15px; line-height:1.5; overscroll-behavior-y:none;
+  padding-bottom:calc(74px + env(safe-area-inset-bottom));
+  -webkit-font-smoothing:antialiased;
+}
+.hidden{display:none!important}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;display:inline-block;vertical-align:-3.5px;flex:0 0 auto}
+.i.sm{width:15px;height:15px;stroke-width:2;vertical-align:-2.5px}
+.i.lg{width:22px;height:22px;vertical-align:-5px}
+
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+input,textarea{font-family:inherit;font-size:15px;color:var(--ink);background:var(--card2);border:1px solid var(--hair);border-radius:var(--r-sm);padding:12px 13px;width:100%;outline:none;-webkit-appearance:none;appearance:none;transition:border-color .15s,background .15s}
+input:focus,textarea:focus{border-color:var(--acc-line);background:var(--card3)}
+textarea{resize:vertical;min-height:70px}
+::placeholder{color:var(--dim)}
+a{color:var(--acc);text-decoration:none}
+
+/* ---------- shell ---------- */
+.wrap{max-width:640px;margin:0 auto;padding:0 18px}
+.pad{padding:20px 0 8px}
+
+#topbar{
+  position:sticky;top:0;z-index:40;
+  background:rgba(11,13,16,.86);
+  backdrop-filter:saturate(140%) blur(18px);
+  -webkit-backdrop-filter:saturate(140%) blur(18px);
+  padding:calc(10px + env(safe-area-inset-top)) 18px 10px;
+  display:flex;align-items:center;gap:10px;
+  border-bottom:1px solid var(--hair);
+}
+@media (prefers-color-scheme: light){
+  #topbar{background:rgba(255,255,255,.86)}
+}
+.logo{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(155deg,var(--acc2),var(--acc));
+  color:#120c07;display:grid;place-items:center;
+  font-family:var(--fd);font-size:14px;font-weight:700;letter-spacing:.02em;
+  box-shadow:0 6px 16px -8px rgba(255,107,26,.9);
+}
+.brandmark{display:flex;align-items:center;gap:9px;line-height:1}
+.brandmark .bt{display:flex;flex-direction:column;gap:2px}
+.brandmark .bt b{font-family:var(--fd);font-size:16px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.brandmark .bt span{font-family:var(--fm);font-size:8.5px;letter-spacing:.22em;color:var(--dim);text-transform:uppercase}
+#topbar .spacer{flex:1}
+.chip-live{
+  display:flex;align-items:center;gap:6px;font-family:var(--fm);font-size:9px;
+  letter-spacing:.13em;color:var(--mut);border:1px solid var(--hair2);
+  border-radius:99px;padding:5px 9px 5px 8px;text-transform:uppercase;background:var(--card);
+}
+.dot{width:5px;height:5px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px var(--ok-soft)}
+.avatar{
+  width:32px;height:32px;border-radius:50%;flex:0 0 auto;
+  background:var(--card2);border:1px solid var(--hair2);color:var(--ink2);
+  font-family:var(--fm);font-size:10.5px;font-weight:600;letter-spacing:.04em;
+  display:grid;place-items:center;
+}
+
+/* ---------- type ---------- */
+.lbl{font-family:var(--fm);font-size:9.5px;letter-spacing:.19em;text-transform:uppercase;color:var(--dim);font-weight:500}
+.sec-h{display:flex;align-items:center;gap:10px;margin:26px 0 12px}
+.sec-h .n{
+  width:22px;height:22px;border-radius:7px;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--card2);border:1px solid var(--hair2);color:var(--mut);
+  font-family:var(--fm);font-size:10px;font-weight:600;
+}
+.sec-h h2{font-family:var(--fd);font-size:15px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;margin:0;color:var(--ink)}
+.sec-h .hint{font-family:var(--fm);font-size:9px;letter-spacing:.06em;color:var(--dim);margin-left:auto;text-align:right}
+
+/* ---------- hero ---------- */
+.hero{
+  margin-top:18px;border:1px solid var(--hair);border-radius:var(--r-lg);
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(255,107,26,.10), transparent 58%),
+    linear-gradient(180deg,var(--card),var(--bg2));
+  box-shadow:var(--sh);overflow:hidden;
+}
+.hero .hi{padding:18px 18px 0}
+.hero .amt{font-family:var(--fm);font-size:38px;font-weight:700;letter-spacing:-.035em;line-height:1.05;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+.hero .amt em{font-style:normal;color:var(--acc);font-size:20px;vertical-align:9px;margin-right:1px;font-weight:600}
+.hero .sub{display:flex;align-items:center;gap:6px;font-family:var(--fm);font-size:10px;color:var(--mut);letter-spacing:.02em}
+.hero .stats{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--hair);margin-top:16px}
+.hero .stats div{padding:13px 12px 15px;border-right:1px solid var(--hair)}
+.hero .stats div:last-child{border-right:0}
+.hero .stats .v{font-family:var(--fm);font-size:15px;font-weight:600;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.hero .stats .k{font-family:var(--fm);font-size:8px;letter-spacing:.16em;color:var(--dim);text-transform:uppercase;margin-top:3px}
+
+/* ---------- segmented ---------- */
+.seg{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:3px;
+  background:var(--card2);border:1px solid var(--hair);border-radius:12px;padding:3px;margin:20px 0 14px;
+}
+.seg button{
+  height:34px;border-radius:9px;font-family:var(--fm);font-size:9.5px;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--mut);display:flex;align-items:center;justify-content:center;gap:5px;
+  transition:background .16s,color .16s;
+}
+.seg button .n{opacity:.55;font-size:9px}
+.seg button.on{background:var(--card3);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.25)}
+
+/* ---------- job cards ---------- */
+#jobsList{display:flex;flex-direction:column;gap:10px;padding-bottom:8px}
+.job{
+  display:block;width:100%;text-align:left;background:var(--card);
+  border:1px solid var(--hair);border-radius:var(--r-md);padding:13px 14px 11px;
+  box-shadow:var(--sh);transition:border-color .16s,transform .08s,background .16s;
+}
+.job:active{transform:scale(.995);background:var(--card2)}
+.job-top{display:flex;gap:11px;align-items:flex-start}
+.ttile{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;display:grid;place-items:center;
+  background:rgba(255,255,255,.05);
+  background:color-mix(in srgb, var(--tc) 14%, transparent);
+  border:1px solid rgba(255,255,255,.08);
+  border-color:color-mix(in srgb, var(--tc) 26%, transparent);
+  color:var(--tc);
+}
+.job-main{flex:1;min-width:0}
+.job-title{display:block;font-size:15px;font-weight:600;letter-spacing:-.005em;line-height:1.3;margin-bottom:3px;
+  overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.job-sub{display:block;font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.job-right{text-align:right;flex:0 0 auto;padding-left:6px}
+.job-amt{display:block;font-family:var(--fm);font-size:16.5px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.badge{
+  display:inline-flex;align-items:center;gap:4px;margin-top:5px;
+  font-family:var(--fm);font-size:8px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;
+  padding:3px 6px 3px 5px;border-radius:5px;border:1px solid transparent;white-space:nowrap;
+}
+.badge i{width:4px;height:4px;border-radius:50%;background:currentColor;flex:0 0 auto}
+.badge.draft{background:var(--card2);color:var(--mut);border-color:var(--hair2)}
+.badge.sent{background:var(--info-soft);color:var(--info);border-color:rgba(90,169,255,.22)}
+.badge.paid{background:var(--ok-soft);color:var(--ok);border-color:var(--ok-line)}
+.job-foot{display:flex;align-items:center;gap:8px;margin-top:11px;padding-top:9px;border-top:1px solid var(--hair)}
+.job-meta{font-family:var(--fm);font-size:9.5px;letter-spacing:.06em;color:var(--dim)}
+.job-meta.sep{color:var(--hair3)}
+.job-chev{margin-left:auto;color:var(--dim);display:flex}
+.empty{
+  text-align:center;padding:36px 20px;border:1px dashed var(--hair2);border-radius:var(--r-md);
+  color:var(--mut);font-size:13px;background:var(--card);
+}
+.empty .i{width:26px;height:26px;color:var(--dim);margin-bottom:8px}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:0 18px;
+  border-radius:13px;font-family:var(--fr);font-size:14.5px;font-weight:600;letter-spacing:-.005em;
+  border:1px solid transparent;transition:filter .15s,transform .07s;
+}
+.btn:active{transform:scale(.985)}
+.btn.pri{background:linear-gradient(180deg,var(--acc2),var(--acc));color:#160d06;box-shadow:0 8px 20px -12px rgba(255,107,26,.9)}
+.btn.dark{background:var(--card2);border-color:var(--hair2);color:var(--ink)}
+.btn.ghost{background:transparent;border-color:var(--hair2);color:var(--mut)}
+.btn.ok{background:linear-gradient(180deg,#37cc92,var(--ok));color:#04150e}
+.btn.block{width:100%}
+.btn:disabled{opacity:.45}
+.btnrow{display:flex;gap:9px}
+.btnrow .btn{flex:1}
+
+/* ---------- cards / rows ---------- */
+.card{background:var(--card);border:1px solid var(--hair);border-radius:var(--r-md);padding:2px 14px;box-shadow:var(--sh)}
+.row{display:flex;align-items:center;gap:11px;padding:12px 0;border-bottom:1px solid var(--hair)}
+.row:last-child{border-bottom:0}
+.row .ric{width:30px;height:30px;border-radius:9px;background:var(--card2);border:1px solid var(--hair);display:grid;place-items:center;color:var(--mut);flex:0 0 auto}
+.row .rk{font-family:var(--fm);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);flex:0 0 auto;min-width:64px}
+.row .rv{margin-left:auto;text-align:right;font-size:13.5px;color:var(--ink2);overflow-wrap:anywhere;min-width:0}
+.row .rv.strong{font-family:var(--fm);font-size:15px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* ---------- editor ---------- */
+.trades{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.trade{
+  display:flex;align-items:center;gap:10px;text-align:left;padding:11px;border-radius:12px;
+  border:1px solid var(--hair);background:var(--card);transition:border-color .16s,background .16s;
+}
+.trade.on{border-color:var(--acc-line);background:var(--acc-soft)}
+.trade .tic{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;flex:0 0 auto;
+  background:rgba(255,255,255,.05);background:color-mix(in srgb, var(--tc) 14%, transparent);
+  border:1px solid rgba(255,255,255,.08);border-color:color-mix(in srgb, var(--tc) 26%, transparent);color:var(--tc)}
+.trade .nm{display:block;font-size:13.5px;font-weight:600;line-height:1.15}
+.trade .rt{display:block;font-family:var(--fm);font-size:8.5px;color:var(--dim);letter-spacing:.04em;margin-top:2px}
+.field{margin-bottom:11px}
+.field .lab{font-family:var(--fm);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:6px;display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.symchips{display:flex;flex-wrap:wrap;gap:7px}
+.sym{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.5px;padding:8px 11px 8px 9px;border-radius:99px;
+  border:1px solid var(--hair2);color:var(--ink2);background:transparent;min-height:38px;
+}
+.sym .i{width:13px;height:13px;color:var(--dim)}
+.sym.added{border-color:var(--acc-line);color:var(--acc);background:var(--acc-soft)}
+.sym.added .i{color:var(--acc)}
+.items{display:flex;flex-direction:column;gap:8px}
+.item{background:var(--card);border:1px solid var(--hair);border-radius:12px;padding:10px 11px}
+.item .r1{display:flex;gap:6px;align-items:center}
+.item .r1 input{background:transparent;border:0;padding:1px 0;font-size:14px;font-weight:500}
+.item .r2{display:flex;gap:6px;align-items:center;margin-top:7px}
+.item .r2 input{background:var(--card2);border:1px solid var(--hair);padding:7px 8px;font-family:var(--fm);font-size:12.5px;border-radius:8px;font-variant-numeric:tabular-nums}
+.qty{flex:0 0 56px;text-align:center}
+.price{flex:0 0 88px;text-align:right}
+.mode{
+  flex:0 0 auto;font-family:var(--fm);font-size:8px;letter-spacing:.1em;font-weight:600;
+  padding:7px 7px;border-radius:7px;border:1px solid transparent;
+}
+.mode.material{background:var(--info-soft);color:var(--info);border-color:rgba(90,169,255,.2)}
+.mode.labor{background:var(--acc-soft);color:var(--acc);border-color:var(--acc-line)}
+.mode.fee{background:var(--card3);color:var(--mut);border-color:var(--hair2)}
+.del{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;color:var(--dim);flex:0 0 auto}
+.item .amt{font-family:var(--fm);font-size:12px;color:var(--mut);flex:1;text-align:right;font-variant-numeric:tabular-nums}
+.photostrip{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.photostrip::-webkit-scrollbar{display:none}
+.phototile{position:relative;flex:0 0 94px;height:94px;border-radius:12px;overflow:hidden;border:1px solid var(--hair);background:var(--card2)}
+.phototile img{width:100%;height:100%;object-fit:cover;display:block}
+.phototile .x{position:absolute;top:4px;right:4px;width:22px;height:22px;border-radius:50%;background:rgba(8,10,12,.72);color:#fff;display:grid;place-items:center;border:0}
+.addphoto{
+  flex:0 0 94px;height:94px;border-radius:12px;border:1px dashed var(--hair3);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  color:var(--dim);font-family:var(--fm);font-size:8px;letter-spacing:.1em;text-transform:uppercase;
+}
+.totals{margin-top:16px;border:1px solid var(--hair);border-radius:var(--r-md);background:var(--card);padding:4px 14px}
+.trow{display:flex;justify-content:space-between;align-items:center;font-family:var(--fm);font-size:12.5px;color:var(--mut);padding:9px 0;border-bottom:1px solid var(--hair);font-variant-numeric:tabular-nums}
+.trow:last-child{border-bottom:0}
+.trow b{color:var(--ink2);font-weight:500}
+.trow.total{font-size:13px;color:var(--ink);border-top:1px solid var(--hair2);border-bottom:0;margin-top:-1px}
+.trow.total b{font-size:19px;font-weight:600;color:var(--ink);letter-spacing:-.02em}
+.totalbar{position:fixed;left:0;right:0;bottom:calc(66px + env(safe-area-inset-bottom));z-index:35;padding:12px 18px 10px;
+  background:linear-gradient(180deg,transparent,var(--bg) 42%)}
+.totalbar .in{
+  max-width:640px;margin:0 auto;display:flex;gap:10px;align-items:center;
+  background:var(--card);border:1px solid var(--hair2);border-radius:16px;padding:9px 10px 9px 14px;
+  box-shadow:var(--sh-pop);
+}
+.totalbar .tv{flex:1;min-width:0}
+.totalbar .tv .k{font-family:var(--fm);font-size:8px;letter-spacing:.17em;color:var(--dim);text-transform:uppercase}
+.totalbar .tv .v{font-family:var(--fm);font-size:21px;font-weight:700;letter-spacing:-.025em;line-height:1.15;font-variant-numeric:tabular-nums}
+.totalbar .btn{min-height:44px!important;padding:0 16px!important;font-size:14px!important;border-radius:11px}
+
+/* ---------- tabs ---------- */
+#tabs{
+  position:fixed;left:0;right:0;bottom:0;z-index:36;display:flex;
+  background:rgba(11,13,16,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border-top:1px solid var(--hair);padding-bottom:env(safe-area-inset-bottom);
+}
+@media (prefers-color-scheme: light){#tabs{background:rgba(255,255,255,.93)}}
+#tabs button{
+  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  height:66px;color:var(--dim);font-family:var(--fm);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;
+  position:relative;
+}
+#tabs button.on{color:var(--acc)}
+#tabs button.on::before{
+  content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:26px;height:2px;border-radius:0 0 2px 2px;background:var(--acc);
+}
+#tabs button .i{width:20px;height:20px}
+
+/* ---------- overlay screens ---------- */
+.ov{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column}
+.ovbar{
+  display:flex;align-items:center;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;
+  border-bottom:1px solid var(--hair);background:rgba(11,13,16,.9);backdrop-filter:blur(16px);flex:0 0 auto;
+}
+@media (prefers-color-scheme: light){.ovbar{background:rgba(255,255,255,.9)}}
+.ovbar .t{flex:1;min-width:0;font-family:var(--fm);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.iconbtn{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;border:1px solid var(--hair);background:var(--card);color:var(--ink2);flex:0 0 auto}
+.ovbody{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.ovfoot{
+  flex:0 0 auto;padding:10px 18px calc(12px + env(safe-area-inset-bottom));
+  border-top:1px solid var(--hair);background:rgba(11,13,16,.92);backdrop-filter:blur(16px);
+}
+@media (prefers-color-scheme: light){.ovfoot{background:rgba(255,255,255,.93)}}
+.ovfoot .in{max-width:640px;margin:0 auto}
+
+/* detail */
+.dhero{padding:22px 0 16px}
+.dhero .damt{font-family:var(--fm);font-size:34px;font-weight:700;letter-spacing:-.035em;line-height:1.1;margin:10px 0 4px;font-variant-numeric:tabular-nums}
+.dhero .dt{font-family:var(--fd);font-size:22px;font-weight:600;letter-spacing:.005em;line-height:1.15;margin-bottom:6px}
+.dhero .dc{font-size:13px;color:var(--mut);line-height:1.5}
+.linetab{width:100%;border-collapse:collapse}
+.linetab td{padding:10px 0;border-bottom:1px solid var(--hair);vertical-align:top;font-size:13px}
+.linetab tr:last-child td{border-bottom:0}
+.linetab td.r{text-align:right;font-family:var(--fm);white-space:nowrap;font-variant-numeric:tabular-nums}
+.linetab .k{display:block;font-family:var(--fm);font-size:8px;letter-spacing:.1em;color:var(--dim);margin-top:3px;text-transform:uppercase}
+.linetab tr.sum td{color:var(--mut);font-family:var(--fm);font-size:12px;padding:7px 0}
+.linetab tr.grand td{font-weight:600;color:var(--ink);font-size:15px;padding-top:12px}
+
+/* follow-up */
+.fu{background:var(--card);border:1px solid var(--hair);border-radius:var(--r-md);overflow:hidden;margin-top:16px}
+.fu .h{display:flex;align-items:center;gap:9px;padding:13px 14px}
+.fu .h .t{font-family:var(--fd);font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;flex:1}
+.fu .tabs2{display:flex;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.fu .tabs2 button{flex:1;padding:10px 4px;font-family:var(--fm);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);border-bottom:2px solid transparent;margin-bottom:-1px}
+.fu .tabs2 button.on{color:var(--acc);border-bottom-color:var(--acc)}
+.fu .body{padding:13px 14px}
+.fu .msg{background:var(--card2);border:1px solid var(--hair);border-radius:11px;padding:12px 13px;font-size:13.5px;line-height:1.6;white-space:pre-wrap;color:var(--ink2);user-select:text;-webkit-user-select:text}
+
+/* ---------- invoice paper ---------- */
+.paperwrap{padding:16px 14px 8px}
+.paper{
+  background:var(--paper);color:var(--pink);border-radius:5px;box-shadow:var(--sh-pop);
+  overflow:hidden;max-width:680px;margin:0 auto;position:relative;
+  background-image:radial-gradient(rgba(0,0,0,.022) 1px, transparent 1px);background-size:4px 4px;
+}
+.paper .pstrip{height:6px;background:repeating-linear-gradient(135deg,#ffb020 0 9px,#171a1e 9px 18px)}
+.paper .pbody{padding:22px 22px 20px}
+.phead{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.pbiz .nm{font-family:var(--fd);font-size:26px;font-weight:700;letter-spacing:.015em;text-transform:uppercase;line-height:.95}
+.pbiz .tag{font-size:10.5px;color:var(--pmut);margin-top:5px;letter-spacing:.01em}
+.pbiz .lic{
+  font-family:var(--fm);font-size:8.5px;letter-spacing:.12em;color:#3c3a35;margin-top:8px;
+  text-transform:uppercase;background:#efeade;border:1px solid var(--pline);display:inline-block;padding:3px 7px;border-radius:3px;
+}
+.pdoc{text-align:right;flex:0 0 auto}
+.pdoc .t{font-family:var(--fm);font-size:8.5px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--pmut)}
+.pdoc .no{font-family:var(--fm);font-size:16px;font-weight:700;letter-spacing:-.01em;margin-top:2px;font-variant-numeric:tabular-nums}
+.pdoc .dt{font-family:var(--fm);font-size:9px;color:var(--pmut);margin-top:6px;line-height:1.65}
+.stamp{display:inline-block;margin-top:9px;transform:rotate(-6deg);border:2.5px double #0f8a5e;color:#0f8a5e;border-radius:4px;padding:3px 9px 2px;font-family:var(--fd);font-size:20px;font-weight:700;letter-spacing:.18em;opacity:.95;line-height:1}
+.stamp small{display:block;font-family:var(--fm);font-size:6.5px;letter-spacing:.12em;font-weight:400;margin-top:1px;opacity:.85}
+.prule{height:1px;background:var(--pink);margin:16px 0 14px;opacity:.85}
+.psec{font-family:var(--fm);font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:var(--pmut);margin-bottom:4px}
+.ptwo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.ptwo .n{font-family:var(--fd);font-size:15.5px;font-weight:700;letter-spacing:.01em;line-height:1.2}
+.ptwo .a{font-size:11.5px;color:#46443f;line-height:1.5;margin-top:3px}
+.pphotos{display:flex;gap:6px;margin:0 0 16px}
+.pphotos img{width:100%;height:92px;object-fit:cover;border-radius:3px;border:1px solid var(--pline);flex:1;min-width:0}
+.ptab{width:100%;border-collapse:collapse;margin-bottom:2px}
+.ptab th{font-family:var(--fm);font-size:7.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--pmut);text-align:right;padding:0 0 7px;border-bottom:1px solid var(--pink);font-weight:500}
+.ptab th.d{text-align:left}
+.ptab td{padding:9px 0;border-bottom:1px solid #e9e3d4;vertical-align:top;font-size:12px;text-align:right;font-family:var(--fm);font-variant-numeric:tabular-nums}
+.ptab td.d{text-align:left;font-family:var(--fr)}
+.ptab td.d .dn{font-weight:500;line-height:1.35;color:#26282c}
+.ptab td.d .dm{font-family:var(--fm);font-size:7px;letter-spacing:.14em;text-transform:uppercase;color:#928d82;margin-top:3px}
+.ptot{display:flex;justify-content:flex-end;margin-top:14px}
+.ptot .box{width:min(310px,100%)}
+.ptot .row2{display:flex;justify-content:space-between;font-family:var(--fm);font-size:11px;color:#46443f;padding:3.5px 0;font-variant-numeric:tabular-nums}
+.pgrand{margin-top:10px;background:var(--pink);color:var(--paper);border-radius:3px;padding:10px 12px;display:flex;justify-content:space-between;align-items:baseline}
+.pgrand .k{font-family:var(--fm);font-size:9px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.pgrand .v{font-family:var(--fm);font-size:19px;font-weight:700;letter-spacing:-.02em}
+.pnotes{margin-top:16px;border-top:1px dashed var(--pline);padding-top:11px;font-size:10px;color:#5c5a54;line-height:1.6}
+.pnotes b{font-family:var(--fm);font-size:7.5px;letter-spacing:.18em;text-transform:uppercase;display:block;color:var(--pmut);margin-bottom:4px}
+.psig{display:grid;grid-template-columns:1fr 104px;gap:16px;margin-top:18px;align-items:end}
+.sigbox{border-bottom:1px solid var(--pink);height:86px;position:relative}
+#sigpad{width:100%;height:86px;display:block;touch-action:none}
+.sigbox img{width:100%;height:100%;object-fit:contain;object-position:left bottom;display:block}
+.sigbox .hint{position:absolute;left:2px;bottom:7px;font-family:var(--fm);font-size:8.5px;color:#aaa49a;letter-spacing:.06em;pointer-events:none}
+.typedsig{position:absolute;left:2px;bottom:6px;font-family:var(--fd);font-style:italic;font-size:23px;color:#26282c;line-height:1}
+.plabel{font-family:var(--fm);font-size:7px;letter-spacing:.2em;text-transform:uppercase;color:var(--pmut);margin-top:5px}
+.pfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;padding-top:10px;border-top:1px solid #e9e3d4;font-family:var(--fm);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:#aaa49a}
+
+/* quote tools + pay bar */
+.qtools{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:12px 14px 0;max-width:708px;margin:0 auto}
+.qtools .tool{
+  display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 4px;border-radius:12px;
+  border:1px solid var(--hair);background:var(--card);font-family:var(--fm);font-size:8px;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--mut);
+}
+.paybar{position:sticky;bottom:0;padding:12px 14px calc(14px + env(safe-area-inset-bottom));max-width:708px;margin:0 auto;
+  background:linear-gradient(180deg,transparent,var(--bg) 46%)}
+.paybar .note{font-family:var(--fm);font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);text-align:center;margin-bottom:8px}
+
+/* sheet */
+#sheet{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center;background:rgba(5,7,9,.66);backdrop-filter:blur(4px)}
+.card2s{
+  width:100%;max-width:520px;background:var(--card);border-radius:24px 24px 0 0;
+  border:1px solid var(--hair2);border-bottom:0;padding:8px 18px calc(18px + env(safe-area-inset-bottom));
+  max-height:90vh;overflow-y:auto;box-shadow:var(--sh-pop);
+}
+.grab{width:38px;height:4px;border-radius:99px;background:var(--hair3);margin:6px auto 14px}
+@media (min-width:640px){#sheet{align-items:center}.card2s{border-radius:22px;border-bottom:1px solid var(--hair2);margin:0 18px}}
+.sh-title{font-family:var(--fd);font-size:21px;letter-spacing:.09em;text-transform:uppercase;font-weight:600;margin:0 0 4px}
+.sh-sub{font-size:12.5px;color:var(--mut);margin-bottom:16px;line-height:1.5}
+.paybox{background:var(--card2);border:1px solid var(--hair);border-radius:14px;overflow:hidden;margin-bottom:12px}
+.paybox .r{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid var(--hair);font-size:13px;color:var(--ink2)}
+.paybox .r:last-child{border-bottom:0}
+.paybox .r .m{font-family:var(--fm);font-size:11.5px}
+.paybox .amt{font-family:var(--fm);font-size:30px;font-weight:700;letter-spacing:-.03em;padding:18px 14px 16px;text-align:center;border-bottom:1px solid var(--hair);font-variant-numeric:tabular-nums}
+.flagnote{background:var(--acc-soft);border:1px solid var(--acc-line);border-radius:11px;padding:10px 12px;font-size:11.5px;color:var(--acc);line-height:1.55;margin-bottom:14px}
+.copytxt{background:var(--card2);border:1px solid var(--hair);border-radius:11px;padding:13px;font-size:13.5px;line-height:1.6;white-space:pre-wrap;user-select:text;-webkit-user-select:text;max-height:42vh;overflow-y:auto;margin-bottom:10px;color:var(--ink2)}
+
+/* money */
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+.kpi{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:13px 14px;box-shadow:var(--sh)}
+.kpi .k{display:flex;align-items:center;gap:5px;font-family:var(--fm);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.kpi .v{font-family:var(--fm);font-size:23px;font-weight:700;letter-spacing:-.03em;margin-top:6px;line-height:1.05;font-variant-numeric:tabular-nums}
+.kpi .s{font-family:var(--fm);font-size:9px;color:var(--dim);margin-top:3px}
+.mix{height:8px;border-radius:99px;background:var(--card3);overflow:hidden;display:flex;margin:14px 0 10px}
+.mix i{display:block;height:100%}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-family:var(--fm);font-size:9.5px;color:var(--mut)}
+.legend span{display:flex;align-items:center;gap:5px}
+.legend i{width:7px;height:7px;border-radius:2px;display:block}
+
+#toast{
+  position:fixed;left:50%;transform:translateX(-50%) translateY(16px);bottom:calc(92px + env(safe-area-inset-bottom));
+  z-index:120;background:var(--ink);color:var(--bg);font-family:var(--fr);font-size:12.5px;font-weight:600;
+  padding:10px 16px;border-radius:99px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
+  max-width:88vw;text-align:center;box-shadow:0 16px 40px -16px rgba(0,0,0,.8);
+}
+#toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* wide */
+@media (min-width:860px){
+  .wrap{max-width:1060px}
+  #jobsList{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .hero .hi{padding:22px 22px 0}
+  .edgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start}
+  .totalbar .in{max-width:1060px}
+  .kpis{grid-template-columns:repeat(4,1fr)}
+  .trades{grid-template-columns:1fr 1fr 1fr}
+  .paperwrap{padding:20px}
+  .paper .pbody{padding:26px 28px 24px}
+}
+@media (max-width:390px){
+  .ptwo{grid-template-columns:1fr;gap:10px}
+  .ptab td{font-size:11px;padding:8px 0}
+  .paper .pbody{padding:18px 16px}
+  .psig{grid-template-columns:1fr 72px;gap:10px}
+  .item .amt{display:none}
+  .hero .amt{font-size:34px}
+}
+@media print{
+  body>*{display:none!important}
+  body{background:#fff;padding:0}
+  .paper{box-shadow:none;border-radius:0;max-width:none}
+  #printarea{display:block!important}
+}
+#printarea{display:none}
+</style>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></symbol>
+<symbol id="i-badge-check" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="m16 9-5.5 5.5L8 12" /></symbol>
+<symbol id="i-banknote" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2" /> <circle cx="12" cy="12" r="2" /> <path d="M6 12h.01M18 12h.01" /></symbol>
+<symbol id="i-calendar-days" viewBox="0 0 24 24"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /> <path d="M8 13h.01" /> <path d="M12 13h.01" /> <path d="M16 13h.01" /> <path d="M8 17h.01" /> <path d="M12 17h.01" /> <path d="M16 17h.01" /></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" /> <circle cx="12" cy="13" r="3" /></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol>
+<symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></symbol>
+<symbol id="i-circle-dollar-sign" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" /> <path d="M12 18V6" /></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 6v6l4 2" /></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol>
+<symbol id="i-credit-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2" /> <line x1="2" x2="22" y1="10" y2="10" /> <path d="M6 14h2" /></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /></symbol>
+<symbol id="i-droplets" viewBox="0 0 24 24"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05" /> <path d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" /></symbol>
+<symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol>
+<symbol id="i-message-square" viewBox="0 0 24 24"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /></symbol>
+<symbol id="i-pen-line" viewBox="0 0 24 24"><path d="M13 21h8" /> <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="M12 5v14" /></symbol>
+<symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" /> <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6" /> <rect x="6" y="14" width="12" height="8" rx="1" /></symbol>
+<symbol id="i-receipt" viewBox="0 0 24 24"><path d="M12 17V7" /> <path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8" /> <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" /></symbol>
+<symbol id="i-refrigerator" viewBox="0 0 24 24"><path d="M5 6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" /> <path d="M5 10h14" /> <path d="M15 7v6" /></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></symbol>
+<symbol id="i-settings-2" viewBox="0 0 24 24"><path d="M14 17H5" /> <path d="M19 7h-9" /> <circle cx="17" cy="17" r="3" /> <circle cx="7" cy="7" r="3" /></symbol>
+<symbol id="i-share-2" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" /> <circle cx="6" cy="12" r="3" /> <circle cx="18" cy="19" r="3" /> <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" /> <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></symbol>
+<symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></symbol>
+<symbol id="i-thermometer-snowflake" viewBox="0 0 24 24"><path d="m10 20-1.25-2.5L6 18" /> <path d="M10 4 8.75 6.5 6 6" /> <path d="M10.585 15H10" /> <path d="M2 12h6.5L10 9" /> <path d="M20 14.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z" /> <path d="m4 10 1.5 2L4 14" /> <path d="m7 21 3-6-1.5-3" /> <path d="m7 3 3 6h2" /></symbol>
+<symbol id="i-trending-up" viewBox="0 0 24 24"><path d="M16 7h6v6" /> <path d="m22 7-8.5 8.5-5-5L2 17" /></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /> <circle cx="12" cy="7" r="4" /></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></symbol></svg>
+
+<header id="topbar">
+  <div class="brandmark">
+    <span class="logo">SQ</span>
+    <span class="bt"><b>SnapQuote</b><span>Pro</span></span>
+  </div>
+  <div class="spacer"></div>
+  <div class="chip-live"><i class="dot"></i>On device</div>
+  <button class="avatar" id="avBtn" aria-label="Business profile">NG</button>
+</header>
+
+<!-- ================= JOBS ================= -->
+<section id="scr-jobs" class="scr">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hi">
+        <div class="lbl" id="heroLbl">Collected · December</div>
+        <div class="amt" id="heroBig"><em>$</em>0</div>
+        <div class="sub"><svg class="i sm"><use href="#i-trending-up"/></svg><span id="heroNote">paid this month</span></div>
+        <div class="stats">
+          <div><div class="v" id="heroPipe">$0</div><div class="k">Open pipeline</div></div>
+          <div><div class="v" id="heroWin">0%</div><div class="k">Close rate</div></div>
+          <div><div class="v" id="heroAvg">—</div><div class="k">Avg ticket</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="seg" id="filterChips">
+      <button class="on" data-f="all">All <span class="n" id="cAll"></span></button>
+      <button data-f="draft">Draft <span class="n" id="cDraft"></span></button>
+      <button data-f="sent">Sent <span class="n" id="cSent"></span></button>
+      <button data-f="paid">Paid <span class="n" id="cPaid"></span></button>
+    </div>
+
+    <div id="jobsList"></div>
+  </div>
+</section>
+
+<!-- ================= EDITOR ================= -->
+<section id="scr-editor" class="scr hidden">
+  <div class="wrap pad">
+    <div class="edgrid">
+      <div>
+        <div class="sec-h"><span class="n">1</span><h2>Trade</h2><span class="hint">sets rate &amp; trip</span></div>
+        <div class="trades" id="tradePicks"></div>
+        <div class="field" style="margin-top:12px">
+          <label class="lab">Job title</label>
+          <input id="fTitle" placeholder="Water heater replacement — 50 gal gas">
+        </div>
+
+        <div class="sec-h"><span class="n">2</span><h2>Customer</h2></div>
+        <div class="field"><label class="lab">Name</label><input id="fName" placeholder="Marisol Vega"></div>
+        <div class="two">
+          <div class="field"><label class="lab">Phone</label><input id="fPhone" inputmode="tel" placeholder="(512) 555-0182"></div>
+          <div class="field"><label class="lab">Email</label><input id="fEmail" inputmode="email" placeholder="name@email.com"></div>
+        </div>
+        <div class="field"><label class="lab">Job site</label><input id="fAddr" placeholder="4412 Cedar Bend Dr"></div>
+        <div class="field"><label class="lab">City · State · ZIP</label><input id="fCity" placeholder="Austin, TX 78723"></div>
+
+        <div class="sec-h"><span class="n">3</span><h2>What&rsquo;s the call?</h2><span class="hint">tap once</span></div>
+        <div class="symchips" id="symChips"></div>
+
+        <div class="sec-h"><span class="n">4</span><h2>Line items</h2><span class="hint">tap tag to switch</span></div>
+        <div class="items" id="itemsList"></div>
+        <button class="btn ghost block" style="margin-top:9px;min-height:44px;font-size:13.5px;border-radius:12px;border-style:dashed" id="addItem">
+          <svg class="i sm"><use href="#i-plus"/></svg>Add line
+        </button>
+
+        <div class="two" style="margin-top:14px">
+          <div class="field"><label class="lab">Trip / dispatch</label><input id="fTrip" inputmode="decimal" style="font-family:var(--fm);font-variant-numeric:tabular-nums"></div>
+          <div class="field"><label class="lab">Sales tax %</label><input id="fTax" inputmode="decimal" style="font-family:var(--fm);font-variant-numeric:tabular-nums"></div>
+        </div>
+
+        <div class="sec-h"><span class="n">5</span><h2>Site photo</h2><span class="hint">up to 3</span></div>
+        <div class="photostrip" id="photoStrip"></div>
+        <input type="file" id="photoInput" accept="image/*" capture="environment" multiple class="hidden">
+
+        <div class="field" style="margin-top:16px">
+          <label class="lab">Notes for the customer</label>
+          <textarea id="fNotes" placeholder="Scope, warranty, exclusions…"></textarea>
+        </div>
+
+        <div class="totals" id="totalsBox"></div>
+        <div style="height:88px"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="totalbar">
+    <div class="in">
+      <div class="tv"><div class="k">Quote total</div><div class="v" id="barTotal">$0.00</div></div>
+      <button class="btn ghost" id="clearDraft" style="min-height:44px;padding:0 13px;font-size:13.5px;border-radius:11px">Clear</button>
+      <button class="btn pri" id="saveDraft" style="min-height:44px;font-size:14px;border-radius:11px">Save quote</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MONEY ================= -->
+<section id="scr-money" class="scr hidden">
+  <div class="wrap">
+    <div class="pad">
+      <div class="lbl" id="moneyMonth"></div>
+      <div class="dhero" style="padding:6px 0 0">
+        <div class="dt" style="font-size:26px">This month</div>
+      </div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+
+    <div class="card" style="margin-top:10px;padding:15px 14px">
+      <div class="lbl">Pipeline mix</div>
+      <div class="mix" id="mixBar"></div>
+      <div class="legend" id="mixLeg"></div>
+    </div>
+
+    <div class="sec-h"><span class="n"><svg class="i sm"><use href="#i-settings-2"/></svg></span><h2>Business profile</h2></div>
+    <div class="card" style="padding:14px">
+      <div class="field"><label class="lab">Business name</label><input id="bName"></div>
+      <div class="two">
+        <div class="field"><label class="lab">License #</label><input id="bLic" style="font-family:var(--fm);font-size:13px"></div>
+        <div class="field"><label class="lab">Default tax %</label><input id="bTax" style="font-family:var(--fm);font-size:13px" inputmode="decimal"></div>
+      </div>
+      <div class="two">
+        <div class="field"><label class="lab">Phone</label><input id="bPhone" style="font-family:var(--fm);font-size:13px"></div>
+        <div class="field"><label class="lab">Email</label><input id="bEmail" style="font-size:13px"></div>
+      </div>
+      <div class="field"><label class="lab">Home city · State</label><input id="bCity" style="font-size:13px"></div>
+      <button class="btn dark block" id="saveBiz" style="min-height:44px;font-size:13.5px;border-radius:11px">Save profile</button>
+    </div>
+
+    <div class="card" style="margin-top:12px;padding:15px 14px">
+      <div class="lbl" style="display:flex;align-items:center;gap:5px"><svg class="i sm"><use href="#i-shield-check"/></svg>How this demo works</div>
+      <p style="font-size:12.5px;color:var(--mut);line-height:1.65;margin:9px 0 0">
+        Quotes, photos and signatures stay on this device — no account, no cloud.
+        The Stripe charge is simulated and nothing is texted or emailed.
+        In the production build every quote syncs to the crew, the customer gets a real
+        payment link, and invoices push to QuickBooks.
+      </p>
+    </div>
+    <div style="height:24px"></div>
+  </div>
+</section>
+
+<nav id="tabs">
+  <button data-tab="jobs" class="on"><svg class="i"><use href="#i-receipt"/></svg>Jobs</button>
+  <button data-tab="editor"><svg class="i"><use href="#i-plus"/></svg>New</button>
+  <button data-tab="money"><svg class="i"><use href="#i-banknote"/></svg>Money</button>
+</nav>
+
+<div id="overlay" class="ov hidden"></div>
+<div id="sheet" class="hidden"></div>
+<div id="toast"></div>
+<div id="printarea"></div>
+
+<script>
+"use strict";
+
+/* ================= constants ================= */
+const TRADES = {
+  plumbing:{label:'Plumbing', code:'PLB', icon:'wrench', hex:'#5aa9ff', labor:92, trip:89, symptoms:[
+    {t:'No hot water', items:[['50 gal gas water heater (6-yr)','material',1,690],['Expansion tank + flex connectors','material',1,90],['Labor — drain, remove & set heater','labor',4.75,92],['Permit fee','fee',1,65]]},
+    {t:'Leak under sink', items:[['P-trap & supply lines','material',1,38],['Cabinet dry-out','material',1,25],['Labor — locate & repair','labor',1.5,92]]},
+    {t:'Main line clog', items:[['Main line cabling (100 ft)','labor',1,285],['Camera inspection','fee',1,145]]},
+    {t:'Low water pressure', items:[['PRV replacement 3/4"','material',1,145],['Labor — PRV swap','labor',1.5,92]]},
+    {t:'Toilet running', items:[['Fill & flush valve kit','material',1,42],['Labor — rebuild tank','labor',1,92]]}
+  ]},
+  hvac:{label:'HVAC', code:'HVC', icon:'thermometer-snowflake', hex:'#ff7a1a', labor:105, trip:89, symptoms:[
+    {t:'No cooling', items:[['R-410A charge (3 lb)','material',3,48],['Dual run capacitor','material',1,38],['Diagnostic — cooling','fee',1,129],['Labor — system service','labor',1.5,105]]},
+    {t:"Furnace won't ignite", items:[['Hot surface igniter','material',1,78],['Flame sensor','material',1,34],['Diagnostic — heating','fee',1,129],['Labor — furnace repair','labor',1.5,105]]},
+    {t:'Annual tune-up', items:[['Filter 20×25×1 (MERV 11)','material',2,22],['Coil cleaning','labor',1,105],['Maintenance — tune-up','fee',1,89]]},
+    {t:'Thermostat upgrade', items:[['Smart thermostat','material',1,210],['Labor — wire & configure','labor',1,105]]}
+  ]},
+  waterproofing:{label:'Waterproofing', code:'WPR', icon:'droplets', hex:'#2fbf87', labor:95, trip:75, symptoms:[
+    {t:'Crawlspace encapsulation', items:[['20-mil vapor barrier (1,000 sq ft)','material',2,385],['Drain tile + gravel bed (60 ft)','material',1,840],['Sump pump 1/2 HP','material',1,320],['Labor — encapsulation crew','labor',6,95],['Shop supplies','material',1,45]]},
+    {t:'Foundation crack injection', items:[['Polyurethane injection kit','material',1,120],['Labor — crack injection','labor',2,95]]},
+    {t:'Basement seepage', items:[['Interior drain channel (40 ft)','material',1,720],['Hydraulic cement + sealer','material',1,95],['Labor — channel & seal','labor',4,95]]},
+    {t:'Downspout divert', items:[['Buried 4" PVC (50 ft)','material',1,180],['Labor — trench & run','labor',3,95]]}
+  ]},
+  appliance:{label:'Appliance', code:'APL', icon:'refrigerator', hex:'#ffb020', labor:95, trip:85, symptoms:[
+    {t:'Ice machine down', items:[['Diagnostic — refrigeration','fee',1,145],['Compressor contactor','material',1,88],['Condenser fan motor','material',1,215],['Refrigerant R-404A (2 lb)','material',1,95],['Labor — diagnose & repair','labor',2.5,95],['Shop supplies','material',1,25]]},
+    {t:'Walk-in cooler warm', items:[['Defrost timer','material',1,96],['Refrigerant charge (2 lb)','material',2,42],['Labor — cooler service','labor',2,95]]},
+    {t:'Combi oven error', items:[['Control board','material',1,385],['Labor — board swap','labor',1.5,95]]},
+    {t:'Dish machine not heating', items:[['Booster heater element','material',1,165],['Labor — element swap','labor',2,95]]}
+  ]},
+  electrical:{label:'Electrical', code:'ELC', icon:'zap', hex:'#b48bff', labor:110, trip:95, symptoms:[
+    {t:"Panel won't hold load", items:[['200A panel + breakers','material',1,680],['Permit fee','fee',1,120],['Labor — panel change','labor',7,110]]},
+    {t:'Dead circuit', items:[['Diagnostic — circuit trace','fee',1,135],['GFCI receptacles','material',2,24],['Labor — trace & repair','labor',1.5,110]]},
+    {t:'EV charger install', items:[['Level 2 EV charger (48A)','material',1,520],['6/3 NM-B (40 ft)','material',1,180],['Labor — install & commission','labor',4,110]]},
+    {t:'Shop lighting retrofit', items:[['LED high-bay fixture','material',6,74],['Labor — fixture retrofit','labor',5,110]]}
+  ]}
+};
+const TRADE_ORDER = ['plumbing','hvac','waterproofing','appliance','electrical'];
+const MODES = ['material','labor','fee'];
+const MODE_LABEL = {material:'MAT', labor:'LAB', fee:'FEE'};
+
+const DEFAULT_BIZ = {
+  name:'Northgate Plumbing & HVAC', lic:'TX M-40817', phone:'(512) 555-0182',
+  email:'quotes@northgatefield.com', city:'Austin, TX', tax:8.25
+};
+
+/* ================= utils ================= */
+const $ = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> Array.from((r||document).querySelectorAll(s));
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const r2 = n => Math.round((Number(n)||0)*100)/100;
+const money = n => '$'+r2(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const money0 = n => '$'+Math.round(Number(n)||0).toLocaleString('en-US');
+const uid = () => 'j'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const icon = (name, cls) => '<svg class="i '+(cls||'')+'"><use href="#i-'+name+'"/></svg>';
+
+function fmtDate(iso){
+  if(!iso) return '—';
+  const d = new Date(iso); if(isNaN(d)) return '—';
+  return d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+}
+function daysSince(iso){
+  if(!iso) return null;
+  const d = new Date(iso); if(isNaN(d)) return null;
+  return Math.floor((Date.now()-d.getTime())/86400000);
+}
+function ago(iso){
+  const d = daysSince(iso); if(d===null) return '';
+  if(d<=0) return 'today'; if(d===1) return '1d ago';
+  return d+'d ago';
+}
+function toast(msg){
+  const t = $('#toast'); t.textContent = msg; t.classList.add('on');
+  clearTimeout(t._h); t._h = setTimeout(()=>t.classList.remove('on'), 2200);
+}
+
+/* ================= totals ================= */
+function calc(job){
+  const items = job.items||[];
+  let sub=0, mat=0, lab=0, fee=0;
+  items.forEach(it=>{
+    const amt = r2((Number(it.q)||0)*(Number(it.p)||0));
+    sub += amt;
+    if(it.m==='labor') lab+=amt; else if(it.m==='fee') fee+=amt; else mat+=amt;
+  });
+  sub = r2(sub);
+  const trip = r2(job.trip||0);
+  const base = r2(sub+trip);
+  const rate = Number(job.tax)||0;
+  const taxAmt = r2(base*rate/100);
+  return {sub, trip, base, rate, taxAmt, total:r2(base+taxAmt), mat:r2(mat), lab:r2(lab), fee:r2(fee)};
+}
+
+/* ================= storage ================= */
+const LS = {
+  PREFIX:'sq.job.',
+  list(){
+    const out=[];
+    try{
+      for(let i=0;i<localStorage.length;i++){
+        const k = localStorage.key(i);
+        if(!k || k.indexOf(LS.PREFIX)!==0) continue;
+        try{ const j = JSON.parse(localStorage.getItem(k)); if(j && j.id) out.push(j); }catch(e){}
+      }
+    }catch(e){}
+    return out.sort((a,b)=> String(b.created||'').localeCompare(String(a.created||'')));
+  },
+  get(id){
+    try{ return JSON.parse(localStorage.getItem(LS.PREFIX+id)); }catch(e){ return null; }
+  },
+  save(j){
+    try{ localStorage.setItem(LS.PREFIX+j.id, JSON.stringify(j)); return true; }
+    catch(e){ toast('Storage full — remove a photo and retry'); return false; }
+  },
+  remove(id){ try{ localStorage.removeItem(LS.PREFIX+id); }catch(e){} },
+  biz(){
+    try{ const b = JSON.parse(localStorage.getItem('sq.biz')); return Object.assign({}, DEFAULT_BIZ, b||{}); }
+    catch(e){ return Object.assign({}, DEFAULT_BIZ); }
+  },
+  setBiz(b){ try{ localStorage.setItem('sq.biz', JSON.stringify(b)); }catch(e){} }
+};
+function nextNo(){
+  let max = 1040;
+  LS.list().forEach(j=>{ const n = parseInt(String(j.no||'0').replace(/\D/g,''),10); if(!isNaN(n) && n>max) max=n; });
+  return String(max+1);
+}
+
+/* ================= seed ================= */
+function seed(){
+  try{ if(localStorage.getItem('sq.seed.v1')) return; }catch(e){ return; }
+  const jobs = [
+    { id:'seed-1042', no:'1042', trade:'plumbing', status:'paid',
+      title:'Water heater replacement — 50 gal gas',
+      customer:{name:'Marisol Vega', phone:'(512) 555-0182', email:'m.vega@fastmail.com', addr:'4412 Cedar Bend Dr', city:'Austin, TX 78723'},
+      symptoms:['No hot water'],
+      items:[
+        {d:'50 gal gas water heater (6-yr)', m:'material', q:1, p:690},
+        {d:'Expansion tank + flex connectors', m:'material', q:1, p:90},
+        {d:'Labor — drain, remove & set heater', m:'labor', q:4.75, p:92},
+        {d:'Permit fee', m:'fee', q:1, p:65}
+      ],
+      trip:89, tax:8.25,
+      notes:'Old unit hauled off and recycled. Gas line leak-tested, T&P relief piped to exterior. 1-year labor warranty, 6-year tank warranty.',
+      photos:[], sig:null, signName:'Marisol Vega', method:'VISA •••• 4242',
+      created:'2026-12-02T16:40:00.000Z', sent:'2026-12-03T14:02:00.000Z', paid:'2026-12-05T17:41:00.000Z'
+    },
+    { id:'seed-1043', no:'1043', trade:'waterproofing', status:'sent',
+      title:'Crawlspace encapsulation — 1,800 sq ft',
+      customer:{name:'Dale Whitaker', phone:'(303) 555-0114', email:'dwhitaker88@gmail.com', addr:'1187 S Cherokee St', city:'Denver, CO 80223'},
+      symptoms:['Crawlspace encapsulation'],
+      items:[
+        {d:'20-mil vapor barrier (1,000 sq ft)', m:'material', q:2, p:385},
+        {d:'Drain tile + gravel bed (60 ft)', m:'material', q:1, p:840},
+        {d:'Sump pump 1/2 HP', m:'material', q:1, p:320},
+        {d:'Labor — encapsulation crew', m:'labor', q:6, p:95},
+        {d:'Shop supplies', m:'material', q:1, p:45}
+      ],
+      trip:75, tax:8.81,
+      notes:'Includes vapor barrier on walls and floor, sealed vents, new sump with check valve and discharge line to grade. Two-day crew. Excludes structural repair.',
+      photos:[], sig:null, signName:'', method:'',
+      created:'2026-12-11T15:20:00.000Z', sent:'2026-12-11T18:05:00.000Z', paid:null
+    },
+    { id:'seed-1044', no:'1044', trade:'appliance', status:'draft',
+      title:'Commercial ice machine — no ice, warm bin',
+      customer:{name:'Omar Haddad', company:"Bella's Kitchen", phone:'(214) 555-0197', email:'omar@bellaskitchen.com', addr:'2200 Ross Ave, Ste 120', city:'Dallas, TX 75201'},
+      symptoms:['Ice machine down'],
+      items:[
+        {d:'Diagnostic — refrigeration', m:'fee', q:1, p:145},
+        {d:'Compressor contactor', m:'material', q:1, p:88},
+        {d:'Condenser fan motor', m:'material', q:1, p:215},
+        {d:'Refrigerant R-404A (2 lb)', m:'material', q:1, p:95},
+        {d:'Labor — diagnose & repair', m:'labor', q:2.5, p:95},
+        {d:'Shop supplies', m:'material', q:1, p:25}
+      ],
+      trip:85, tax:8.25,
+      notes:'Condenser coil cleaned, fan motor and contactor replaced, system recharged and leak-checked. Ice production back to spec within 24 hrs.',
+      photos:[], sig:null, signName:'', method:'',
+      created:'2026-12-13T20:15:00.000Z', sent:null, paid:null
+    }
+  ];
+  jobs.forEach(j=>{ try{ localStorage.setItem(LS.PREFIX+j.id, JSON.stringify(j)); }catch(e){} });
+  try{ localStorage.setItem('sq.seed.v1','1'); }catch(e){}
+}
+
+/* ================= navigation ================= */
+let activeTab = 'jobs';
+let activeFilter = 'all';
+
+function showTab(t){
+  activeTab = t;
+  ['jobs','editor','money'].forEach(x=>{
+    const el = document.getElementById('scr-'+x);
+    if(el) el.classList.toggle('hidden', x!==t);
+  });
+  $$('#tabs button').forEach(b=> b.classList.toggle('on', b.dataset.tab===t));
+  const bar = $('.totalbar');
+  if(bar) bar.style.display = (t==='editor') ? 'block' : 'none';
+  window.scrollTo(0,0);
+  if(t==='jobs') renderJobs();
+  if(t==='money') renderMoney();
+  if(t==='editor') renderEditor();
+}
+
+/* ================= jobs list ================= */
+function renderJobs(){
+  const all = LS.list();
+  const counts = {all:all.length, draft:0, sent:0, paid:0};
+  all.forEach(j=>{ if(counts[j.status]!=null) counts[j.status]++; });
+  $('#cAll').textContent = counts.all;
+  $('#cDraft').textContent = counts.draft;
+  $('#cSent').textContent = counts.sent;
+  $('#cPaid').textContent = counts.paid;
+
+  const now = new Date();
+  const mk = now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
+  const monthName = now.toLocaleDateString('en-US',{month:'long'});
+  let collected=0, pipe=0, paidN=0, sentN=0, paidAll=0;
+  all.forEach(j=>{
+    const t = calc(j).total;
+    if(j.status==='paid'){ paidN++; paidAll+=t; const d=new Date(j.paid); if(!isNaN(d) && (d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'))===mk){ collected+=t; } }
+    else if(j.status==='sent'){ pipe+=t; sentN++; }
+  });
+  const win = (paidN+sentN)>0 ? Math.round(paidN/(paidN+sentN)*100) : 0;
+  const avg = paidN>0 ? paidAll/paidN : 0;
+  $('#heroLbl').textContent = 'Collected · '+monthName;
+  $('#heroBig').innerHTML = '<em>$</em>'+Math.round(collected).toLocaleString('en-US');
+  $('#heroNote').textContent = paidN+' paid · '+sentN+' waiting';
+  $('#heroPipe').textContent = money0(pipe);
+  $('#heroWin').textContent = win+'%';
+  $('#heroAvg').textContent = avg? money0(avg) : '—';
+
+  const list = all.filter(j=> activeFilter==='all' || j.status===activeFilter);
+  const box = $('#jobsList');
+  if(!list.length){
+    box.innerHTML = '<div class="empty">'+icon('receipt','lg')+'<div>No quotes here yet.</div>'+
+      '<div style="margin-top:4px">Tap <b style="color:var(--acc)">New</b> — a priced quote takes 30 seconds.</div></div>';
+    return;
+  }
+  box.innerHTML = list.map(j=>{
+    const tr = TRADES[j.trade]||TRADES.plumbing;
+    const t = calc(j).total;
+    const who = (j.customer&&(j.customer.company||j.customer.name))||'No customer';
+    const where = (j.customer&&j.customer.city)||'';
+    const right = j.status==='paid' ? ('Paid '+ago(j.paid)) : j.status==='sent' ? ('Sent '+ago(j.sent)) : ('Created '+ago(j.created));
+    const label = j.status==='paid' ? 'Paid' : j.status==='sent' ? 'Sent' : 'Draft';
+    return '<button class="job" data-s="'+j.status+'" data-id="'+esc(j.id)+'">'+
+      '<span class="job-top">'+
+        '<span class="ttile" style="--tc:'+tr.hex+'">'+icon(tr.icon)+'</span>'+
+        '<span class="job-main">'+
+          '<span class="job-title">'+esc(j.title)+'</span>'+
+          '<span class="job-sub">'+esc(who)+(where?(' · '+esc(where)):'')+'</span>'+
+        '</span>'+
+        '<span class="job-right">'+
+          '<span class="job-amt">'+money(t)+'</span>'+
+          '<span class="badge '+j.status+'"><i></i>'+label+'</span>'+
+        '</span>'+
+      '</span>'+
+      '<span class="job-foot">'+
+        '<span class="job-meta">SQ-'+esc(j.no)+'</span>'+
+        '<span class="job-meta sep">·</span>'+
+        '<span class="job-meta">'+esc(right)+'</span>'+
+        '<span class="job-chev">'+icon('chevron-right','sm')+'</span>'+
+      '</span>'+
+    '</button>';
+  }).join('');
+}
+
+/* ================= overlay helpers ================= */
+function openOverlay(html){
+  const ov = $('#overlay');
+  ov.innerHTML = html;
+  ov.classList.remove('hidden');
+  const b = $('.ovbody', ov); if(b) b.scrollTop = 0;
+}
+function closeOverlay(){ $('#overlay').classList.add('hidden'); $('#overlay').innerHTML=''; }
+
+function openSheet(html){
+  const s = $('#sheet');
+  s.innerHTML = '<div class="card2s"><div class="grab"></div>'+html+'</div>';
+  s.classList.remove('hidden');
+}
+function closeSheet(){ $('#sheet').classList.add('hidden'); $('#sheet').innerHTML=''; }
+
+/* ================= job detail ================= */
+function initials(name){
+  return String(name||'').trim().split(/\s+/).slice(0,2).map(w=>w[0]||'').join('').toUpperCase()||'—';
+}
+function openJob(id){
+  const j = LS.get(id); if(!j){ toast('Quote not found'); return; }
+  const tr = TRADES[j.trade]||TRADES.plumbing;
+  const c = calc(j);
+  const c0 = j.customer||{};
+  const statusLabel = j.status==='paid'?'Approved &amp; Paid':(j.status==='sent'?'Sent to customer':'Draft');
+
+  let foot = '';
+  if(j.status==='draft'){
+    foot = '<div class="btnrow"><button class="btn dark" id="markSent">Mark sent</button><button class="btn pri" id="openQuote">Open quote</button></div>';
+  } else if(j.status==='sent'){
+    foot = '<div class="btnrow"><button class="btn dark" id="backDraft">Back to draft</button><button class="btn pri" id="openQuote">Open quote</button></div>';
+  } else {
+    foot = '<button class="btn pri block" id="openQuote">View receipt</button>';
+  }
+
+  const fuBlock = (j.status==='sent') ? followupCard(j) : '';
+  const photos = (j.photos||[]).length
+    ? '<div class="photostrip" style="margin-top:4px">'+j.photos.map(p=>'<div class="phototile"><img src="'+p+'" alt="site photo"></div>').join('')+'</div>'
+    : '';
+
+  openOverlay(
+    '<div class="ovbar">'+
+      '<button class="iconbtn" id="ovBack" aria-label="Back">'+icon('chevron-left')+'</button>'+
+      '<div class="t">SQ-'+esc(j.no)+'</div>'+
+      '<button class="iconbtn" id="ovEdit" aria-label="Edit">'+icon('pen-line')+'</button>'+
+    '</div>'+
+    '<div class="ovbody"><div class="wrap">'+
+      '<div class="dhero">'+
+        '<div class="badge '+j.status+'"><i></i>'+statusLabel+'</div>'+
+        '<div class="damt">'+money(c.total)+'</div>'+
+        '<div class="dt">'+esc(j.title)+'</div>'+
+        '<div class="dc">'+esc(c0.company||c0.name||'No customer')+(c0.company&&c0.name?(' · '+esc(c0.name)):'')+
+          (c0.addr?('<br>'+esc(c0.addr)):'')+(c0.city?(', '+esc(c0.city)):'')+'</div>'+
+      '</div>'+
+
+      '<div class="card">'+
+        '<div class="row"><span class="ric">'+icon('wrench','sm')+'</span><span class="rk">Trade</span><span class="rv">'+esc(tr.label)+'</span></div>'+
+        '<div class="row"><span class="ric">'+icon('phone','sm')+'</span><span class="rk">Phone</span><span class="rv">'+esc(c0.phone||'—')+'</span></div>'+
+        '<div class="row"><span class="ric">'+icon('mail','sm')+'</span><span class="rk">Email</span><span class="rv">'+esc(c0.email||'—')+'</span></div>'+
+        '<div class="row"><span class="ric">'+icon('calendar-days','sm')+'</span><span class="rk">Created</span><span class="rv">'+fmtDate(j.created)+'</span></div>'+
+        (j.sent?'<div class="row"><span class="ric">'+icon('share-2','sm')+'</span><span class="rk">Sent</span><span class="rv">'+fmtDate(j.sent)+' · '+ago(j.sent)+'</span></div>':'')+
+        (j.paid?'<div class="row"><span class="ric">'+icon('circle-check','sm')+'</span><span class="rk">Paid</span><span class="rv strong">'+fmtDate(j.paid)+'</span></div>':'')+
+      '</div>'+
+
+      photos+
+
+      '<div class="sec-h"><span class="n">'+icon('file-text','sm')+'</span><h2>Line items</h2></div>'+
+      '<div class="card" style="padding:2px 14px">'+
+        '<table class="linetab"><tbody>'+
+          (j.items||[]).map(it=>
+            '<tr><td>'+esc(it.d)+'<span class="k">'+(MODE_LABEL[it.m]||'MAT')+' · '+(Number(it.q)||0)+' × '+money(it.p)+'</span></td>'+
+            '<td class="r">'+money((Number(it.q)||0)*(Number(it.p)||0))+'</td></tr>').join('')+
+          '<tr class="sum"><td>Subtotal</td><td class="r">'+money(c.sub)+'</td></tr>'+
+          '<tr class="sum"><td>Trip / dispatch</td><td class="r">'+money(c.trip)+'</td></tr>'+
+          '<tr class="sum"><td>Sales tax ('+c.rate+'%)</td><td class="r">'+money(c.taxAmt)+'</td></tr>'+
+          '<tr class="grand"><td>Total</td><td class="r">'+money(c.total)+'</td></tr>'+
+        '</tbody></table>'+
+      '</div>'+
+      fuBlock+
+      '<div style="height:24px"></div>'+
+    '</div></div>'+
+    '<div class="ovfoot"><div class="in">'+foot+'</div></div>'
+  );
+
+  $('#ovBack').onclick = ()=> closeOverlay();
+  $('#ovEdit').onclick = ()=>{ closeOverlay(); openEditor(id); };
+  const ms = $('#markSent'); if(ms) ms.onclick = ()=>{ j.sent = new Date().toISOString(); j.status='sent'; LS.save(j); openJob(id); toast('Marked sent'); };
+  const bd = $('#backDraft'); if(bd) bd.onclick = ()=>{ j.status='draft'; j.sent=null; LS.save(j); openJob(id); };
+  const oq = $('#openQuote'); if(oq) oq.onclick = ()=> openQuote(id);
+  const fx = $('#fuCopy'); if(fx) fx.onclick = ()=>{ fuMode='sms'; setFollowupTouch(j, curTouch()); showFollowup(j); };
+  const fm = $('#fuMail'); if(fm) fm.onclick = ()=>{ fuMode='mail'; setFollowupTouch(j, curTouch()); showFollowup(j); };
+  $$('#fuKey button').forEach(b=> b.onclick = ()=>{ setFollowupTouch(j, b.dataset.k); });
+}
+
+/* ================= follow-up ================= */
+const TOUCHES = {
+  day2:{label:'Day 2', sms:'Hi {first} — {biz} here. Your {title} estimate ({total}) is ready and good for 30 days. I can get you on the schedule {slot} — want me to lock it in?', mailSub:'Your {title} estimate — {total}', mail:"Hi {first},\n\nThanks for having me out to {addr}. Here is the estimate we talked through:\n\n{title} — {total} all in, including parts, labor, trip and tax.\n\nIt holds for 30 days. If you want to move forward, reply here or call {phone} and I will get you scheduled {slot}.\n\n{biz}\n{lic}"},
+  day5:{label:'Day 5', sms:'{first}, checking in on the {title} quote — {total} out the door. I have {slot} open. If the number is the sticking point, say so and I will tell you straight what can come out. — {biz}', mailSub:'Still thinking on the {title}?', mail:"Hi {first},\n\nWanted to check in on the {title} estimate ({total}). I keep {slot} open but the schedule is filling.\n\nIf budget is the issue, tell me and I will walk you through what can come out without breaking the job.\n\n{biz} · {phone}"},
+  close:{label:'Close out', sms:'{first} — I am closing the file on your {title} quote ({total}) so it stops cluttering my board. If you still need it done, say the word and I will reopen it at the same number. No hard feelings either way. — {biz}', mailSub:'Closing out your {title} estimate', mail:"Hi {first},\n\nI am closing the books on your {title} estimate ({total}) so I stop chasing you.\n\nIf you still want the work done, just reply and I will reopen it at the same number. If you went another direction, no hard feelings — happy to be your backup next time.\n\n{biz} · {phone}"}
+};
+function fillTpl(str, j){
+  const biz = LS.biz();
+  const c = j.customer||{};
+  const d = new Date(); d.setDate(d.getDate()+2);
+  const slot = d.toLocaleDateString('en-US',{weekday:'long'});
+  return String(str)
+    .replace(/\{first\}/g, (c.name||'there').split(' ')[0])
+    .replace(/\{title\}/g, j.title)
+    .replace(/\{total\}/g, money(calc(j).total))
+    .replace(/\{addr\}/g, c.addr||'your place')
+    .replace(/\{slot\}/g, slot)
+    .replace(/\{biz\}/g, biz.name||'')
+    .replace(/\{lic\}/g, biz.lic||'')
+    .replace(/\{phone\}/g, biz.phone||'');
+}
+function followupCard(j){
+  return '<div class="fu">'+
+    '<div class="h"><span class="ric" style="width:30px;height:30px;border-radius:9px;background:var(--card2);border:1px solid var(--hair);display:grid;place-items:center;color:var(--mut)">'+icon('message-square','sm')+'</span>'+
+    '<div class="t">Follow up</div>'+
+    '<span class="badge sent"><i></i>'+(daysSince(j.sent)||0)+'d waiting</span></div>'+
+    '<div class="tabs2" id="fuKey">'+
+      Object.keys(TOUCHES).map((k,i)=>'<button data-k="'+k+'" class="'+(i===0?'on':'')+'">'+TOUCHES[k].label+'</button>').join('')+
+    '</div>'+
+    '<div class="body"><div class="msg" id="fuMsg" data-k="day2">'+esc(fillTpl(TOUCHES.day2.sms, j))+'</div>'+
+    '<div class="btnrow" style="margin-top:9px">'+
+      '<button class="btn dark" id="fuCopy" style="min-height:42px;font-size:13.5px;border-radius:11px">'+icon('message-square','sm')+'Copy SMS</button>'+
+      '<button class="btn ghost" id="fuMail" style="min-height:42px;font-size:13.5px;border-radius:11px">'+icon('mail','sm')+'Copy email</button>'+
+    '</div></div></div>';
+}
+let fuMode = 'sms';
+function curTouch(){ const m = $('#fuMsg'); return (m && m.dataset.k) || 'day2'; }
+function setFollowupTouch(j, k){
+  $$('#fuKey button').forEach(b=> b.classList.toggle('on', b.dataset.k===k));
+  const box = $('#fuMsg'); if(!box) return;
+  box.textContent = fillTpl(fuMode==='sms'? TOUCHES[k].sms : TOUCHES[k].mail, j);
+  box.dataset.k = k;
+}
+function showFollowup(j){
+  const k = curTouch();
+  const txt = fillTpl(fuMode==='sms'? TOUCHES[k].sms : TOUCHES[k].mail, j);
+  copyWithSheet(txt, fuMode==='sms'?'Text message':'Email');
+}
+
+/* ================= clipboard ================= */
+function copyText(t){
+  try{
+    const ta = document.createElement('textarea');
+    ta.value = t; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.opacity='0'; ta.style.top='0';
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,t.length);
+    const ok = document.execCommand('copy'); ta.remove(); return !!ok;
+  }catch(e){ return false; }
+}
+function copyWithSheet(text, label){
+  const ok = copyText(text);
+  openSheet(
+    '<div class="sh-title">'+(ok?'Copied':'Ready to copy')+'</div>'+
+    '<div class="sh-sub">'+(ok? label+' copied — paste it into Messages, WhatsApp or email.' : 'Your phone may not let a button copy it. Press and hold the text below, select all, then copy.')+'</div>'+
+    '<div class="copytxt">'+esc(text)+'</div>'+
+    '<div class="lbl" style="margin-bottom:12px">Press and hold the text above to copy</div>'+
+    '<div class="btnrow"><button class="btn ghost" id="shClose">Close</button><button class="btn pri" id="shAgain">Try copy</button></div>'
+  );
+  $('#shClose').onclick = closeSheet;
+  $('#shAgain').onclick = ()=>{ const r = copyText(text); toast(r?'Copied':'Select the text above'); };
+}
+
+/* ================= quote / invoice ================= */
+function openQuote(id){
+  const j = LS.get(id); if(!j){ toast('Quote not found'); return; }
+  const biz = LS.biz();
+  const c = calc(j);
+  const valid = new Date(j.sent||j.created); valid.setDate(valid.getDate()+30);
+  const paid = j.status==='paid';
+
+  openOverlay(
+    '<div class="ovbar">'+
+      '<button class="iconbtn" id="qvBack" aria-label="Back">'+icon('chevron-left')+'</button>'+
+      '<div class="t">'+(paid?'Receipt':'Estimate')+' · SQ-'+esc(j.no)+'</div>'+
+      '<button class="iconbtn" id="qvHTML" aria-label="Download">'+icon('download')+'</button>'+
+    '</div>'+
+    '<div class="ovbody">'+
+      '<div class="qtools">'+
+        '<button class="tool" id="qvCopySummary">'+icon('copy')+'Summary</button>'+
+        '<button class="tool" id="qvCopyLink">'+icon('share-2')+'Pay text</button>'+
+        '<button class="tool" id="qvPrint">'+icon('printer')+'Print</button>'+
+        '<button class="tool" id="qvPdf">'+icon('file-text')+'HTML</button>'+
+      '</div>'+
+      '<div class="paperwrap"><div class="paper" id="paper">'+
+        '<div class="pstrip"></div>'+
+        '<div class="pbody">'+ paperInner(j, biz, c, valid, paid) +'</div>'+
+      '</div></div>'+
+      (paid
+        ? '<div class="paybar"><div class="note">Paid in full · '+fmtDate(j.paid)+'</div><button class="btn dark block" id="qvMailReceipt" style="min-height:46px;font-size:14px">'+icon('receipt','sm')+'Copy receipt text</button></div>'
+        : '<div class="paybar"><div class="note">Hand the phone to the customer</div><button class="btn pri block" id="qvPay">'+icon('credit-card','sm')+'Approve &amp; Pay '+money(c.total)+'</button></div>')+
+    '</div>'
+  );
+
+  $('#qvBack').onclick = closeOverlay;
+  $('#qvHTML').onclick = ()=> downloadHTML(j);
+  $('#qvPdf').onclick = ()=> downloadHTML(j);
+  $('#qvPrint').onclick = ()=> printQuote(j);
+  $('#qvCopySummary').onclick = ()=> copyWithSheet(quoteText(j), 'Quote summary');
+  $('#qvCopyLink').onclick = ()=> copyWithSheet(payText(j), 'Payment text');
+  if(paid){
+    $('#qvMailReceipt').onclick = ()=> copyWithSheet(receiptText(j), 'Receipt');
+  } else {
+    $('#qvPay').onclick = ()=> openPaySheet(j);
+    initSigPad(j);
+  }
+}
+
+function paperInner(j, biz, c, valid, paid){
+  const c0 = j.customer||{};
+  const photos = (j.photos||[]).length ? '<div class="pphotos">'+j.photos.map(p=>'<img src="'+p+'" alt="">').join('')+'</div>' : '';
+  const sigHTML = paid
+    ? '<div class="sigbox">'+(j.sig? '<img src="'+j.sig+'" alt="signature">' : '<div class="typedsig">'+esc(j.signName||c0.name||'')+'</div>')+'</div><div class="plabel">Authorized signature'+(j.sig?'':' · e-signed')+'</div>'
+    : '<div class="sigbox"><canvas id="sigpad"></canvas><div class="hint" id="sighint">Sign here</div></div><div class="plabel">Authorized signature</div>';
+
+  return ''+
+  '<div class="phead">'+
+    '<div class="pbiz">'+
+      '<div class="nm">'+esc(biz.name)+'</div>'+
+      '<div class="tag">Licensed &amp; insured · '+esc(biz.city)+'</div>'+
+      '<div class="lic">LIC '+esc(biz.lic)+'</div>'+
+    '</div>'+
+    '<div class="pdoc">'+
+      '<div class="t">'+(paid?'Invoice':'Estimate')+'</div>'+
+      '<div class="no">SQ-'+esc(j.no)+'</div>'+
+      '<div class="dt">Issued '+fmtDate(j.created)+'<br>Valid to '+fmtDate(valid)+'</div>'+
+      (paid?'<div class="stamp">PAID<small>'+fmtDate(j.paid)+'</small></div>':'')+
+    '</div>'+
+  '</div>'+
+  '<div class="prule"></div>'+
+  '<div class="ptwo">'+
+    '<div><div class="psec">Bill to</div><div class="n">'+esc(c0.company||c0.name||'—')+'</div><div class="a">'+
+      (c0.company&&c0.name?esc(c0.name)+'<br>':'')+esc(c0.phone||'')+(c0.email?('<br>'+esc(c0.email)):'')+
+    '</div></div>'+
+    '<div><div class="psec">Job site</div><div class="n">'+esc(c0.addr||'—')+'</div><div class="a">'+esc(c0.city||'')+'<br>'+esc((TRADES[j.trade]||{}).label||'')+'</div></div>'+
+  '</div>'+
+  photos+
+  '<div class="psec" style="margin-bottom:6px">Scope of work</div>'+
+  '<div style="font-family:var(--fr);font-size:16px;font-weight:600;margin-bottom:10px;letter-spacing:-.005em;line-height:1.3">'+esc(j.title)+'</div>'+
+  '<table class="ptab">'+
+    '<thead><tr><th class="d">Description</th><th style="width:36px">Qty</th><th style="width:62px">Rate</th><th style="width:74px">Amount</th></tr></thead>'+
+    '<tbody>'+(j.items||[]).map(it=>
+      '<tr><td class="d"><div class="dn">'+esc(it.d)+'</div><div class="dm">'+(MODE_LABEL[it.m]||'MAT')+'</div></td>'+
+      '<td>'+ (Number(it.q)||0) +'</td><td>'+ money(it.p) +'</td><td>'+ money((Number(it.q)||0)*(Number(it.p)||0)) +'</td></tr>').join('')+
+    '</tbody>'+
+  '</table>'+
+  '<div class="ptot"><div class="box">'+
+    '<div class="row2"><span>Subtotal</span><b>'+money(c.sub)+'</b></div>'+
+    '<div class="row2"><span>Trip / dispatch</span><b>'+money(c.trip)+'</b></div>'+
+    '<div class="row2"><span>Sales tax ('+c.rate+'%)</span><b>'+money(c.taxAmt)+'</b></div>'+
+    '<div class="pgrand"><span class="k">'+(paid?'Paid':'Total due')+'</span><span class="v">'+money(c.total)+'</span></div>'+
+  '</div></div>'+
+  '<div class="pnotes"><b>Notes &amp; terms</b>'+esc(j.notes||'Estimate valid 30 days. Parts and labor as listed; concealed conditions or code upgrades quoted separately before work begins.')+
+    '<br><br>Payment: card, ACH or check on completion. 50% deposit on jobs over $2,500. 1-year workmanship warranty.</div>'+
+  '<div class="psig">'+sigHTML+'<div><div style="height:86px;border-bottom:1px solid var(--pink);display:flex;align-items:flex-end;padding-bottom:4px;font-family:var(--fm);font-size:9.5px;color:#46443f">'+esc(paid? fmtDate(j.paid) : '')+'</div><div class="plabel">Date</div></div></div>'+
+  '<div class="pfoot"><span>'+esc(biz.phone)+' · '+esc(biz.email)+'</span><span>SnapQuote Pro</span></div>';
+}
+
+/* signature */
+function initSigPad(j){
+  const c = $('#sigpad'); if(!c) return;
+  const dpr = Math.min(2, window.devicePixelRatio||1);
+  const rect = c.getBoundingClientRect();
+  const w = rect.width||280, h = rect.height||86;
+  c.width = Math.round(w*dpr); c.height = Math.round(h*dpr);
+  const ctx = c.getContext('2d');
+  if(!ctx) return;
+  ctx.scale(dpr,dpr);
+  ctx.lineWidth = 2.2; ctx.lineCap='round'; ctx.lineJoin='round'; ctx.strokeStyle='#171a1e';
+  let drawing=false, dirty=false, last=null;
+  const pt = e =>{
+    const b = c.getBoundingClientRect();
+    const t = (e.touches && e.touches[0]) ? e.touches[0] : e;
+    return {x:t.clientX-b.left, y:t.clientY-b.top};
+  };
+  const start = e=>{ e.preventDefault(); drawing=true; last=pt(e); };
+  const move = e=>{
+    if(!drawing) return; e.preventDefault();
+    const p = pt(e);
+    ctx.beginPath(); ctx.moveTo(last.x,last.y); ctx.lineTo(p.x,p.y); ctx.stroke();
+    last=p; dirty=true;
+    const hint = $('#sighint'); if(hint) hint.style.display='none';
+  };
+  const end = ()=>{
+    if(!drawing) return; drawing=false;
+    if(dirty){ j.sig = c.toDataURL('image/png'); LS.save(j); }
+  };
+  c.addEventListener('pointerdown', start);
+  c.addEventListener('pointermove', move);
+  c.addEventListener('pointerup', end);
+  c.addEventListener('pointercancel', end);
+  c.addEventListener('pointerleave', end);
+}
+
+/* payment simulation */
+function openPaySheet(j){
+  const c = calc(j);
+  const signed = !!(j.sig);
+  openSheet(
+    '<div class="sh-title">Customer payment</div>'+
+    '<div class="sh-sub">'+esc(j.title)+' · SQ-'+esc(j.no)+'</div>'+
+    '<div class="paybox">'+
+      '<div class="amt">'+money(c.total)+'</div>'+
+      '<div class="r"><span>Card</span><span class="m">'+icon('credit-card','sm')+' VISA •••• 4242</span></div>'+
+      '<div class="r"><span>Processing</span><span class="m">Stripe (demo)</span></div>'+
+      '<div class="r"><span>Signature</span><span class="m" style="color:'+(signed?'var(--ok)':'var(--danger)')+'">'+(signed?'Captured':'Missing')+'</span></div>'+
+    '</div>'+
+    '<div class="flagnote">Demo only — no card is charged and no money moves. In production this opens a Stripe Checkout link sent to the customer, and the webhook flips the quote to Paid.</div>'+
+    '<div class="btnrow"><button class="btn ghost" id="payCancel">Cancel</button><button class="btn ok" id="payGo" '+(signed?'':'disabled')+'>Charge '+money(c.total)+'</button></div>'
+  );
+  $('#payCancel').onclick = closeSheet;
+  $('#payGo').onclick = ()=>{
+    if(!j.sig){ toast('Customer must sign first'); return; }
+    j.status='paid'; j.paid = new Date().toISOString(); j.method='VISA •••• 4242 (demo)';
+    if(!j.signName && j.customer && j.customer.name) j.signName = j.customer.name;
+    LS.save(j);
+    closeSheet(); closeOverlay();
+    toast('Payment captured · demo');
+    renderJobs();
+    openQuote(j.id);
+  };
+}
+
+/* share texts */
+function quoteText(j){
+  const c = calc(j); const c0=j.customer||{};
+  return 'ESTIMATE SQ-'+j.no+' — '+(LS.biz().name||'')+'\n'+
+    j.title+'\n'+
+    (c0.company||c0.name||'')+', '+(c0.addr||'')+(c0.city?(', '+c0.city):'')+'\n\n'+
+    (j.items||[]).map(it=>'· '+it.d+' — '+(Number(it.q)||0)+' × '+money(it.p)).join('\n')+'\n\n'+
+    'Subtotal '+money(c.sub)+'\nTrip '+money(c.trip)+'\nTax ('+c.rate+'%) '+money(c.taxAmt)+'\nTOTAL '+money(c.total)+'\n\n'+
+    'Valid 30 days. — '+(LS.biz().phone||'');
+}
+function payText(j){
+  const c = calc(j); const c0=j.customer||{};
+  return 'Hi '+(c0.name||'').split(' ')[0]+' — your estimate for '+j.title+' is '+money(c.total)+' all in (parts, labor, trip, tax).\n\n'+
+    'Approve and pay here (demo link — the live build sends a Stripe Checkout page):\nhttps://snapquote.pro/p/SQ-'+j.no+'\n\n'+
+    (LS.biz().name||'')+' · '+(LS.biz().phone||'');
+}
+function receiptText(j){
+  const c = calc(j);
+  return 'PAID — SQ-'+j.no+'\n'+j.title+'\n'+money(c.total)+' received '+fmtDate(j.paid)+'\n'+
+    'Card: '+(j.method||'card')+'\n\nThanks for the business.\n'+(LS.biz().name||'')+' · '+(LS.biz().phone||'');
+}
+
+/* export */
+function buildExportHTML(j){
+  const biz = LS.biz();
+  const valid = new Date(j.sent||j.created); valid.setDate(valid.getDate()+30);
+  const paid = j.status==='paid';
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
+    '<title>'+esc((paid?'Invoice':'Estimate')+' SQ-'+j.no+' — '+biz.name)+'</title>'+
+    '<style>'+PAPER_CSS+'</style></head><body class="doc">'+
+    '<div class="paper">'+paperInner(j,biz,calc(j),valid,paid)+'</div></body></html>';
+}
+function downloadHTML(j){
+  try{
+    const html = buildExportHTML(j);
+    if(window.SnapNative && SnapNative.exportFile){
+      SnapNative.exportFile('SnapQuote-SQ-'+j.no+'.html', html, 'text/html');
+      toast('Quote ready — choose where to send it');
+      return;
+    }
+    const blob = new Blob([html], {type:'text/html'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = 'SnapQuote-SQ-'+j.no+'.html';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url), 5000);
+    toast('Saved to your files');
+  }catch(e){ toast('Could not export'); }
+}
+function printQuote(j){
+  try{
+    const area = $('#printarea');
+    area.innerHTML = '<div class="paper" style="max-width:none">'+paperInner(j, LS.biz(), calc(j), new Date(), j.status==='paid')+'</div>';
+    window.print();
+  }catch(e){ toast('Print not available here'); }
+}
+
+/* ================= editor ================= */
+let draft = null;
+
+function blankDraft(){
+  const biz = LS.biz();
+  return {
+    id:null, no:null, trade:'plumbing', status:'draft',
+    title:'', customer:{name:'',company:'',phone:'',email:'',addr:'',city:''},
+    symptoms:[], items:[], trip:TRADES.plumbing.trip, tax:Number(biz.tax)||8.25,
+    notes:'', photos:[], sig:null, signName:'', method:'',
+    created:null, sent:null, paid:null
+  };
+}
+function openEditor(id){
+  if(id){
+    const j = LS.get(id);
+    if(j){ draft = JSON.parse(JSON.stringify(j)); }
+  } else if(!draft){
+    draft = blankDraft();
+  }
+  showTab('editor');
+}
+function renderEditor(){
+  if(!draft) draft = blankDraft();
+  $('#tradePicks').innerHTML = TRADE_ORDER.map(k=>{
+    const t = TRADES[k];
+    return '<button class="trade '+(draft.trade===k?'on':'')+'" data-t="'+k+'">'+
+      '<span class="tic" style="--tc:'+t.hex+'">'+icon(t.icon)+'</span>'+
+      '<span><span class="nm">'+esc(t.label)+'</span><span class="rt">$'+t.labor+'/hr · trip $'+t.trip+'</span></span></button>';
+  }).join('');
+  $$('#tradePicks .trade').forEach(b=> b.onclick = ()=>{
+    draft.trade = b.dataset.t;
+    draft.trip = TRADES[draft.trade].trip;
+    $('#fTrip').value = draft.trip;
+    renderEditor();
+  });
+
+  $('#fTitle').value = draft.title||'';
+  $('#fName').value = draft.customer.name||'';
+  $('#fPhone').value = draft.customer.phone||'';
+  $('#fEmail').value = draft.customer.email||'';
+  $('#fAddr').value = draft.customer.addr||'';
+  $('#fCity').value = draft.customer.city||'';
+  $('#fTrip').value = draft.trip;
+  $('#fTax').value = draft.tax;
+  $('#fNotes').value = draft.notes||'';
+
+  bindText('fTitle', v=> draft.title=v);
+  bindText('fName', v=> draft.customer.name=v);
+  bindText('fPhone', v=> draft.customer.phone=v);
+  bindText('fEmail', v=> draft.customer.email=v);
+  bindText('fAddr', v=> draft.customer.addr=v);
+  bindText('fCity', v=> draft.customer.city=v);
+  bindText('fTrip', v=>{ draft.trip = parseFloat(v)||0; refreshTotals(); });
+  bindText('fTax', v=>{ draft.tax = parseFloat(v)||0; refreshTotals(); });
+  bindText('fNotes', v=> draft.notes=v);
+
+  renderSyms();
+  renderItems();
+  renderPhotos();
+  refreshTotals();
+}
+function bindText(id, fn){
+  const el = document.getElementById(id); if(!el) return;
+  el.oninput = ()=> fn(el.value);
+}
+function renderSyms(){
+  const t = TRADES[draft.trade];
+  $('#symChips').innerHTML = t.symptoms.map((s,i)=>{
+    const added = draft.symptoms.indexOf(s.t)>=0;
+    return '<button class="sym '+(added?'added':'')+'" data-i="'+i+'">'+icon(added?'check':'plus')+esc(s.t)+'</button>';
+  }).join('');
+  $$('#symChips .sym').forEach(b=> b.onclick = ()=>{
+    const s = TRADES[draft.trade].symptoms[Number(b.dataset.i)];
+    if(draft.symptoms.indexOf(s.t)>=0){ toast('Already on the quote'); return; }
+    draft.symptoms.push(s.t);
+    s.items.forEach(it=> draft.items.push({d:it[0], m:it[1], q:it[2], p:it[3]}));
+    if(!draft.title){
+      const city = String(draft.customer.city||'').split(',')[0].trim();
+      draft.title = city ? (s.t+' — '+city) : s.t;
+    }
+    $('#fTitle').value = draft.title;
+    renderSyms(); renderItems(); refreshTotals();
+  });
+}
+function renderItems(){
+  const box = $('#itemsList');
+  if(!draft.items.length){
+    box.innerHTML = '<div class="empty" style="padding:26px 16px">'+icon('wrench','lg')+
+      '<div>Tap a symptom above.</div><div style="margin-top:3px;font-size:12px">Parts, labor, trip and tax fill in.</div></div>';
+    return;
+  }
+  box.innerHTML = draft.items.map((it,i)=>
+    '<div class="item" data-i="'+i+'">'+
+      '<div class="r1">'+
+        '<input class="idesc" value="'+esc(it.d)+'" placeholder="Description">'+
+        '<button class="del" data-del="'+i+'" aria-label="Remove">'+icon('x','sm')+'</button>'+
+      '</div>'+
+      '<div class="r2">'+
+        '<button class="mode '+it.m+'" data-mode="'+i+'">'+MODE_LABEL[it.m]+'</button>'+
+        '<input class="qty iq" inputmode="decimal" value="'+(Number(it.q)||0)+'">'+
+        '<input class="price ip" inputmode="decimal" value="'+(Number(it.p)||0)+'">'+
+        '<span class="amt" data-amt="'+i+'">'+money((Number(it.q)||0)*(Number(it.p)||0))+'</span>'+
+      '</div>'+
+    '</div>'
+  ).join('');
+  $$('#itemsList .idesc').forEach((el,i)=> el.oninput = ()=>{ draft.items[i].d = el.value; });
+  $$('#itemsList .iq').forEach((el,i)=> el.oninput = ()=>{
+    draft.items[i].q = parseFloat(el.value)||0;
+    const a = box.querySelector('[data-amt="'+i+'"]'); if(a) a.textContent = money((draft.items[i].q||0)*(draft.items[i].p||0));
+    refreshTotals();
+  });
+  $$('#itemsList .ip').forEach((el,i)=> el.oninput = ()=>{
+    draft.items[i].p = parseFloat(el.value)||0;
+    const a = box.querySelector('[data-amt="'+i+'"]'); if(a) a.textContent = money((draft.items[i].q||0)*(draft.items[i].p||0));
+    refreshTotals();
+  });
+  $$('#itemsList [data-mode]').forEach(b=> b.onclick = ()=>{
+    const i = Number(b.dataset.mode);
+    const cur = MODES.indexOf(draft.items[i].m);
+    draft.items[i].m = MODES[(cur+1)%MODES.length];
+    renderItems(); refreshTotals();
+  });
+  $$('#itemsList [data-del]').forEach(b=> b.onclick = ()=>{
+    draft.items.splice(Number(b.dataset.del),1);
+    renderItems(); refreshTotals();
+  });
+}
+function renderPhotos(){
+  const strip = $('#photoStrip');
+  const max = 3;
+  strip.innerHTML = (draft.photos||[]).map((p,i)=>
+    '<div class="phototile"><img src="'+p+'" alt="site photo"><button class="x" data-pdel="'+i+'">'+icon('x','sm')+'</button></div>'
+  ).join('') + ((draft.photos||[]).length < max
+    ? '<button class="addphoto" id="addPhotoBtn">'+icon('camera')+'Photo</button>'
+    : '');
+  $$('#photoStrip [data-pdel]').forEach(b=> b.onclick = ()=>{
+    draft.photos.splice(Number(b.dataset.pdel),1); renderPhotos();
+  });
+  const add = $('#addPhotoBtn'); if(add) add.onclick = ()=> $('#photoInput').click();
+}
+function refreshTotals(){
+  const c = calc(draft);
+  $('#barTotal').textContent = money(c.total);
+  $('#totalsBox').innerHTML =
+    '<div class="trow"><span>Subtotal</span><b>'+money(c.sub)+'</b></div>'+
+    '<div class="trow"><span>Trip / dispatch</span><b>'+money(c.trip)+'</b></div>'+
+    '<div class="trow"><span>Sales tax ('+c.rate+'%)</span><b>'+money(c.taxAmt)+'</b></div>'+
+    '<div class="trow"><span style="color:var(--dim);font-size:10px;letter-spacing:.1em;text-transform:uppercase">Parts '+money0(c.mat)+' · Labor '+money0(c.lab)+'</span><span></span></div>'+
+    '<div class="trow total"><span>Total</span><b>'+money(c.total)+'</b></div>';
+}
+
+/* photo intake */
+function handlePhotos(files){
+  const list = Array.from(files||[]).slice(0, 3 - ((draft.photos||[]).length));
+  if(!list.length) return;
+  list.forEach(file=>{
+    if(!/^image\//.test(file.type)) return;
+    const reader = new FileReader();
+    reader.onload = ()=>{
+      const img = new Image();
+      img.onload = ()=>{
+        try{
+          const maxW = 760;
+          const sc = Math.min(1, maxW/img.width);
+          const cv = document.createElement('canvas');
+          cv.width = Math.round(img.width*sc); cv.height = Math.round(img.height*sc);
+          const cx = cv.getContext('2d');
+          cx.drawImage(img,0,0,cv.width,cv.height);
+          draft.photos.push(cv.toDataURL('image/jpeg', 0.62));
+          renderPhotos();
+        }catch(e){ toast('Could not read photo'); }
+      };
+      img.onerror = ()=> toast('Could not read photo');
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+/* save */
+function saveDraft(){
+  if(!draft.items.length){ toast('Add at least one line item'); return; }
+  if(!draft.customer.name && !draft.customer.company){ toast('Customer name required'); return; }
+  if(!draft.title) draft.title = (draft.symptoms[0]||'Service call');
+  if(!draft.id){
+    draft.id = uid(); draft.no = nextNo(); draft.created = new Date().toISOString();
+  }
+  if(LS.save(draft)){
+    toast('Quote saved · '+money(calc(draft).total));
+    const id = draft.id;
+    draft = null;
+    showTab('jobs');
+    openJob(id);
+  }
+}
+
+/* ================= money screen ================= */
+function renderMoney(){
+  const all = LS.list();
+  const now = new Date();
+  const mk = now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
+  $('#moneyMonth').textContent = now.toLocaleDateString('en-US',{month:'long',year:'numeric'});
+  let collected=0, pipe=0, draftv=0, paidN=0, sentN=0, draftN=0, paidAll=0;
+  all.forEach(j=>{
+    const t = calc(j).total;
+    if(j.status==='paid'){ paidN++; paidAll+=t; const d=new Date(j.paid); if(!isNaN(d) && (d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'))===mk) collected+=t; }
+    else if(j.status==='sent'){ sentN++; pipe+=t; }
+    else { draftN++; draftv+=t; }
+  });
+  const win = (paidN+sentN)>0?Math.round(paidN/(paidN+sentN)*100):0;
+  const avg = paidN? paidAll/paidN : 0;
+  $('#kpis').innerHTML =
+    '<div class="kpi"><div class="k">'+icon('circle-dollar-sign','sm')+'Collected</div><div class="v" style="color:var(--ok)">'+money0(collected)+'</div><div class="s">'+paidN+' paid</div></div>'+
+    '<div class="kpi"><div class="k">'+icon('share-2','sm')+'Open quotes</div><div class="v">'+money0(pipe)+'</div><div class="s">'+sentN+' waiting</div></div>'+
+    '<div class="kpi"><div class="k">'+icon('badge-check','sm')+'Close rate</div><div class="v">'+win+'%</div><div class="s">paid vs sent</div></div>'+
+    '<div class="kpi"><div class="k">'+icon('receipt','sm')+'Avg ticket</div><div class="v">'+(avg?money0(avg):'—')+'</div><div class="s">paid jobs</div></div>';
+
+  const tot = collected+pipe+draftv || 1;
+  $('#mixBar').innerHTML =
+    '<i style="width:'+(collected/tot*100)+'%;background:var(--ok)"></i>'+
+    '<i style="width:'+(pipe/tot*100)+'%;background:var(--info)"></i>'+
+    '<i style="width:'+(draftv/tot*100)+'%;background:var(--hair3)"></i>';
+  $('#mixLeg').innerHTML =
+    '<span><i style="background:var(--ok)"></i>Paid '+money0(collected)+'</span>'+
+    '<span><i style="background:var(--info)"></i>Sent '+money0(pipe)+'</span>'+
+    '<span><i style="background:var(--hair3)"></i>Draft '+money0(draftv)+'</span>';
+
+  const b = LS.biz();
+  $('#bName').value = b.name||''; $('#bLic').value = b.lic||'';
+  $('#bTax').value = b.tax||8.25; $('#bPhone').value = b.phone||'';
+  $('#bEmail').value = b.email||''; $('#bCity').value = b.city||'';
+}
+
+/* ================= init ================= */
+function init(){
+  seed();
+  const inject = document.createElement('style');
+  inject.textContent = PAPER_CSS;
+  document.head.appendChild(inject);
+
+  $$('#tabs button').forEach(b=> b.onclick = ()=>{
+    if(b.dataset.tab==='editor' && activeTab!=='editor'){
+      const busy = draft && ((draft.items&&draft.items.length) || (draft.customer&&(draft.customer.name||draft.customer.addr)));
+      if(busy && !draft.id){
+        openSheet('<div class="sh-title">Start a new quote?</div><div class="sh-sub">The draft you were building has not been saved.</div>'+
+          '<div class="btnrow"><button class="btn ghost" id="nbKeep">Keep draft</button><button class="btn pri" id="nbNew">Start new</button></div>');
+        $('#nbKeep').onclick = ()=>{ closeSheet(); showTab('editor'); };
+        $('#nbNew').onclick = ()=>{ closeSheet(); draft = blankDraft(); showTab('editor'); };
+        return;
+      }
+      if(!busy || draft.id) draft = blankDraft();
+    }
+    showTab(b.dataset.tab);
+  });
+
+  const av = $('#avBtn');
+  if(av) av.onclick = ()=> showTab('money');
+
+  $$('#filterChips button').forEach(b=> b.onclick = ()=>{
+    activeFilter = b.dataset.f;
+    $$('#filterChips button').forEach(x=> x.classList.toggle('on', x===b));
+    renderJobs();
+  });
+
+  $('#jobsList').addEventListener('click', e=>{
+    const card = e.target.closest('.job');
+    if(card) openJob(card.dataset.id);
+  });
+
+  $('#addItem').onclick = ()=>{
+    draft.items.push({d:'', m:'material', q:1, p:0});
+    renderItems(); refreshTotals();
+  };
+  $('#photoInput').onchange = e=>{ handlePhotos(e.target.files); e.target.value=''; };
+  $('#saveDraft').onclick = saveDraft;
+  $('#clearDraft').onclick = ()=>{
+    openSheet('<div class="sh-title">Clear this quote?</div><div class="sh-sub">Line items, photos and customer details on this draft go away. Saved quotes are not touched.</div>'+
+      '<div class="btnrow"><button class="btn ghost" id="clNo">Keep</button><button class="btn pri" id="clYes">Clear</button></div>');
+    $('#clNo').onclick = closeSheet;
+    $('#clYes').onclick = ()=>{ closeSheet(); draft = blankDraft(); renderEditor(); toast('Cleared'); };
+  };
+
+  $('#saveBiz').onclick = ()=>{
+    LS.setBiz({
+      name:$('#bName').value.trim()||DEFAULT_BIZ.name,
+      lic:$('#bLic').value.trim(),
+      tax:parseFloat($('#bTax').value)||8.25,
+      phone:$('#bPhone').value.trim(),
+      email:$('#bEmail').value.trim(),
+      city:$('#bCity').value.trim()
+    });
+    toast('Profile saved');
+    updateAvatar();
+  };
+
+  $('#sheet').addEventListener('click', e=>{ if(e.target.id==='sheet') closeSheet(); });
+
+  showTab('jobs');
+  $('.totalbar').style.display = 'none';
+  updateAvatar();
+}
+function updateAvatar(){
+  const b = LS.biz();
+  const el = $('#avBtn');
+  if(el) el.textContent = initials(b.name||'NG');
+}
+
+const PAPER_CSS = `.paper{--pink:#171a1e;--paper:#f8f5ee;--pline:#e2dbcb;--pmut:#6f6b62;--fr:'Pretendard',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--fd:'Barlow Condensed','Pretendard',system-ui,sans-serif;--fm:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+body.doc{margin:0;background:#e9ecef;padding:14px;-webkit-font-smoothing:antialiased}
+.paper *{box-sizing:border-box}
+.paperwrap{padding:16px 14px 8px}
+.paper{
+  background:var(--paper);color:var(--pink);border-radius:5px;box-shadow:var(--sh-pop);
+  overflow:hidden;max-width:680px;margin:0 auto;position:relative;
+  background-image:radial-gradient(rgba(0,0,0,.022) 1px, transparent 1px);background-size:4px 4px;
+}
+.paper .pstrip{height:6px;background:repeating-linear-gradient(135deg,#ffb020 0 9px,#171a1e 9px 18px)}
+.paper .pbody{padding:22px 22px 20px}
+.phead{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.pbiz .nm{font-family:var(--fd);font-size:26px;font-weight:700;letter-spacing:.015em;text-transform:uppercase;line-height:.95}
+.pbiz .tag{font-size:10.5px;color:var(--pmut);margin-top:5px;letter-spacing:.01em}
+.pbiz .lic{
+  font-family:var(--fm);font-size:8.5px;letter-spacing:.12em;color:#3c3a35;margin-top:8px;
+  text-transform:uppercase;background:#efeade;border:1px solid var(--pline);display:inline-block;padding:3px 7px;border-radius:3px;
+}
+.pdoc{text-align:right;flex:0 0 auto}
+.pdoc .t{font-family:var(--fm);font-size:8.5px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--pmut)}
+.pdoc .no{font-family:var(--fm);font-size:16px;font-weight:700;letter-spacing:-.01em;margin-top:2px;font-variant-numeric:tabular-nums}
+.pdoc .dt{font-family:var(--fm);font-size:9px;color:var(--pmut);margin-top:6px;line-height:1.65}
+.stamp{display:inline-block;margin-top:9px;transform:rotate(-6deg);border:2.5px double #0f8a5e;color:#0f8a5e;border-radius:4px;padding:3px 9px 2px;font-family:var(--fd);font-size:20px;font-weight:700;letter-spacing:.18em;opacity:.95;line-height:1}
+.stamp small{display:block;font-family:var(--fm);font-size:6.5px;letter-spacing:.12em;font-weight:400;margin-top:1px;opacity:.85}
+.prule{height:1px;background:var(--pink);margin:16px 0 14px;opacity:.85}
+.psec{font-family:var(--fm);font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:var(--pmut);margin-bottom:4px}
+.ptwo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.ptwo .n{font-family:var(--fd);font-size:15.5px;font-weight:700;letter-spacing:.01em;line-height:1.2}
+.ptwo .a{font-size:11.5px;color:#46443f;line-height:1.5;margin-top:3px}
+.pphotos{display:flex;gap:6px;margin:0 0 16px}
+.pphotos img{width:100%;height:92px;object-fit:cover;border-radius:3px;border:1px solid var(--pline);flex:1;min-width:0}
+.ptab{width:100%;border-collapse:collapse;margin-bottom:2px}
+.ptab th{font-family:var(--fm);font-size:7.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--pmut);text-align:right;padding:0 0 7px;border-bottom:1px solid var(--pink);font-weight:500}
+.ptab th.d{text-align:left}
+.ptab td{padding:9px 0;border-bottom:1px solid #e9e3d4;vertical-align:top;font-size:12px;text-align:right;font-family:var(--fm);font-variant-numeric:tabular-nums}
+.ptab td.d{text-align:left;font-family:var(--fr)}
+.ptab td.d .dn{font-weight:500;line-height:1.35;color:#26282c}
+.ptab td.d .dm{font-family:var(--fm);font-size:7px;letter-spacing:.14em;text-transform:uppercase;color:#928d82;margin-top:3px}
+.ptot{display:flex;justify-content:flex-end;margin-top:14px}
+.ptot .box{width:min(310px,100%)}
+.ptot .row2{display:flex;justify-content:space-between;font-family:var(--fm);font-size:11px;color:#46443f;padding:3.5px 0;font-variant-numeric:tabular-nums}
+.pgrand{margin-top:10px;background:var(--pink);color:var(--paper);border-radius:3px;padding:10px 12px;display:flex;justify-content:space-between;align-items:baseline}
+.pgrand .k{font-family:var(--fm);font-size:9px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.pgrand .v{font-family:var(--fm);font-size:19px;font-weight:700;letter-spacing:-.02em}
+.pnotes{margin-top:16px;border-top:1px dashed var(--pline);padding-top:11px;font-size:10px;color:#5c5a54;line-height:1.6}
+.pnotes b{font-family:var(--fm);font-size:7.5px;letter-spacing:.18em;text-transform:uppercase;display:block;color:var(--pmut);margin-bottom:4px}
+.psig{display:grid;grid-template-columns:1fr 104px;gap:16px;margin-top:18px;align-items:end}
+.sigbox{border-bottom:1px solid var(--pink);height:86px;position:relative}
+#sigpad{width:100%;height:86px;display:block;touch-action:none}
+.sigbox img{width:100%;height:100%;object-fit:contain;object-position:left bottom;display:block}
+.sigbox .hint{position:absolute;left:2px;bottom:7px;font-family:var(--fm);font-size:8.5px;color:#aaa49a;letter-spacing:.06em;pointer-events:none}
+.typedsig{position:absolute;left:2px;bottom:6px;font-family:var(--fd);font-style:italic;font-size:23px;color:#26282c;line-height:1}
+.plabel{font-family:var(--fm);font-size:7px;letter-spacing:.2em;text-transform:uppercase;color:var(--pmut);margin-top:5px}
+.pfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;padding-top:10px;border-top:1px solid #e9e3d4;font-family:var(--fm);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:#aaa49a}`;
+
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
