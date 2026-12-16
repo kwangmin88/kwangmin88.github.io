@@ -1,5 +1,6 @@
 {
-  "generatedAt": "2026-12-16T05:26:54+09:00",
+  "generatedAt": "2026-12-17T04:57:05+09:00",
+  "bundleVersion": "3.25.0",
   "files": {
     "01_자격의정석/02-oa실무인기3종-cbt_pack.json": {
       "gzBytes": 215006,
@@ -218,6 +219,13 @@
       "sha256Gz": "fc3e4db8f063919c4b082cf257ba80a10cd264632e7da2487beb1bf98b208328",
       "gz": "aircraftmechanicspass_pack.json.gz"
     },
+    "01_자격의정석/airenginemaintpass_pack.json": {
+      "gzBytes": 417799,
+      "rawBytes": 4364281,
+      "sha256": "946374d6b4fe00ea2d63685ab42a954f05f08d2f166d081e145ce5ba5de3659d",
+      "sha256Gz": "c27c1b89d1c30fbb0d7a33742586ace8a0da4f0b5d775d533204163862bb872f",
+      "gz": "airenginemaintpass_pack.json.gz"
+    },
     "01_자격의정석/airenv2026_pack.json": {
       "gzBytes": 707459,
       "rawBytes": 6138742,
@@ -231,6 +239,13 @@
       "sha256": "7319591417c5159a6b81ef765bd53dd9a573bc550346298ba05961ce6f6d11c7",
       "sha256Gz": "d3f25d67ae001e11e665a8788efcc8839e3156438e38a894a173701224295b0c",
       "gz": "airenvindpass_pack.json.gz"
+    },
+    "01_자격의정석/airframemaintpass_pack.json": {
+      "gzBytes": 411356,
+      "rawBytes": 4201094,
+      "sha256": "116eeb295d161df5ff0ad0c4f49840ad37e40fa5dbfbe8f87200578f76170abb",
+      "sha256Gz": "7a43d5d910dd4828534b0801d5e1e5086081463ff27a289892bf0bfd2ba0dc07",
+      "gz": "airframemaintpass_pack.json.gz"
     },
     "01_자격의정석/airframepepass_pack.json": {
       "gzBytes": 692681,
@@ -534,10 +549,10 @@
       "gz": "autodiag_pack.json.gz"
     },
     "01_자격의정석/autoequippass_pack.json": {
-      "gzBytes": 356914,
-      "rawBytes": 4174690,
-      "sha256": "7c07b3a2faf4d1448019835355c73feaea9949024cf0b5f332e072c778e0a380",
-      "sha256Gz": "9b18cc96ef1fdae8ce27d1d7ab5841ba53019a2100d523475df6897fc1b86b81",
+      "gzBytes": 356931,
+      "rawBytes": 4174802,
+      "sha256": "2d0aa43226056a8e392d60b51049a01f1d8af7c8f8c274cc20a6d22c9225521a",
+      "sha256Gz": "20712a35ee60e30c2879b132020694c113909f42e7a91ff30c19587940bb0cfd",
       "gz": "autoequippass_pack.json.gz"
     },
     "01_자격의정석/automainpass_pack.json": {
@@ -723,10 +738,10 @@
       "gz": "biomedeng54pass_pack.json.gz"
     },
     "01_자격의정석/biomedindpass_pack.json": {
-      "gzBytes": 415764,
-      "rawBytes": 4924882,
-      "sha256": "44622bcaea3838d55539eaec50ae203b54dacaba9c550f95879ca6eed62e2d0e",
-      "sha256Gz": "053d80dee52a67e6c8bf2a0e6b9ff36cfd908533578a9d4eeb9f33000e923738",
+      "gzBytes": 415763,
+      "rawBytes": 4924978,
+      "sha256": "c34315e29e3c937a4c42add92562e40c0b5eedf8bcfba7be7b5c5770e1600e12",
+      "sha256Gz": "25f4afed374bf827bd471f3fd16de439965c6601fc84b029ca766f0f203461da",
       "gz": "biomedindpass_pack.json.gz"
     },
     "01_자격의정석/bioprocesscraftpass_pack.json": {
@@ -800,10 +815,10 @@
       "gz": "boardgame_pack.json.gz"
     },
     "01_자격의정석/bondedgoodspass_pack.json": {
-      "gzBytes": 524687,
-      "rawBytes": 6758814,
-      "sha256": "5c562c8e98454835399c56a75d5f6960a8dd2fc5306f8b98f5df1e8b0a750e23",
-      "sha256Gz": "2d538cc4c46ab526ba45de959ac8f167103fcdf8527fa3f45b998f809bce05b3",
+      "gzBytes": 524754,
+      "rawBytes": 6759090,
+      "sha256": "9a26290bdf3fc9442eb71a64cf67c00bc72dd07639d4ea09ce5ba1efa8ee3057",
+      "sha256Gz": "699f6d8af1244f148411f91db173d602ed0533991f493056b2ed83d0f8801b85",
       "gz": "bondedgoodspass_pack.json.gz"
     },
     "01_자격의정석/boringgrouting_pack.json": {
@@ -1115,10 +1130,10 @@
       "gz": "clinicalpsych1pass_pack.json.gz"
     },
     "01_자격의정석/clinicalpsych2pass_pack.json": {
-      "gzBytes": 488635,
-      "rawBytes": 6146880,
-      "sha256": "f1d08c04c468347e4716f3fd4bc3de10aae44534a32b41bdb335adc22e90d09b",
-      "sha256Gz": "51b91f49ff1527e80d369948e9fdf9abf25f701e4d9e29b704487d4b99052743",
+      "gzBytes": 488768,
+      "rawBytes": 6147387,
+      "sha256": "44f238f4c9a3196d82b4fd053c40125feefd729d9fd6acfbd126978a25a41bb0",
+      "sha256Gz": "e533be557878b319aa37e645eb85bd2e742ebff46b07538b7bede2c357dbb17d",
       "gz": "clinicalpsych2pass_pack.json.gz"
     },
     "01_자격의정석/clinnursepass_pack.json": {
@@ -1290,10 +1305,10 @@
       "gz": "concreteindpass_pack.json.gz"
     },
     "01_자격의정석/concretepass_pack.json": {
-      "gzBytes": 373603,
-      "rawBytes": 4461007,
-      "sha256": "ec37357696302bc045eba5a243ae108a9392a5b30d807db2b23802941fd57dd9",
-      "sha256Gz": "a1dbbfa7db01ef97f35feccbdba02d5d8d6738ef6033d611611cc2036cdcdea2",
+      "gzBytes": 398700,
+      "rawBytes": 4681985,
+      "sha256": "4bae9aa78d1ab317304465ceea406814af0b19585eef2db412f90114f9c812b4",
+      "sha256Gz": "02161cbb86f877c09727f5948f104afc5afbad799501dc6417a860b789a0cba2",
       "gz": "concretepass_pack.json.gz"
     },
     "01_자격의정석/confectionpass_pack.json": {
@@ -1309,6 +1324,13 @@
       "sha256": "b7290cea7e6ccee790020a49c040d403f49ca928a2ee3eacd9ccb2f76f57a511",
       "sha256Gz": "6efc01fc6e782cc2e593d45e5b1b0bc2ca4a27ff8f48d1bb09c83fa0f66898f6",
       "gz": "consafetypass_pack.json.gz"
+    },
+    "01_자격의정석/constmachequippass_pack.json": {
+      "gzBytes": 406196,
+      "rawBytes": 4593571,
+      "sha256": "f394fa40dc5ab142b453a838bf3f5be5420072061760b884ebdfeb8312a6d79f",
+      "sha256Gz": "23d5b07e9c43b08f612e4c0238fcf233b4c869dc77cca633e2030a8cad2bba29",
+      "gz": "constmachequippass_pack.json.gz"
     },
     "01_자격의정석/constmachmaintpass_pack.json": {
       "gzBytes": 516809,
@@ -1332,10 +1354,10 @@
       "gz": "constmattestindpass_pack.json.gz"
     },
     "01_자격의정석/constmattestpass_pack.json": {
-      "gzBytes": 339558,
-      "rawBytes": 4006675,
-      "sha256": "2e9166e5797ec9cd70ba3c5c78fed02010e6e276ddd234a298e7a303c699488a",
-      "sha256Gz": "ce4561e4443b3ae7be0e47af4297a402b1547fe0ab9d2b2b5707f725984a4668",
+      "gzBytes": 339473,
+      "rawBytes": 3994914,
+      "sha256": "780c8555caada2d56fc16cc94aa019d9ce5a17aa927c67996310f7b0d1f97d4c",
+      "sha256Gz": "1728ace6bcca67cbda26b6ed723c395211b72883ace35634f19b2e6d4290581f",
       "gz": "constmattestpass_pack.json.gz"
     },
     "01_자격의정석/constmechmaintindpass_pack.json": {
@@ -1423,10 +1445,10 @@
       "gz": "cplpass_pack.json.gz"
     },
     "01_자격의정석/cppgpass_pack.json": {
-      "gzBytes": 499550,
-      "rawBytes": 6368426,
-      "sha256": "84acb8472dbdfb8e561a1eef8f46c1fa54095495c302ebe4ef5d89a5c1c1d71b",
-      "sha256Gz": "8b53c7ad1758bab1e3abcb5156d43edfb10c0e9077d1299f9ac1e1fb35465875",
+      "gzBytes": 499721,
+      "rawBytes": 6368923,
+      "sha256": "94d4866ddcc0f1a95af58ade3ecddcdaf2c7cceb6bbd32931b366caa88bd446e",
+      "sha256Gz": "e4e6d81a7a0ca08a585530c9ff48ea595e81b44b4d24016314fc21af7141076f",
       "gz": "cppgpass_pack.json.gz"
     },
     "01_자격의정석/craneheavyopspass_pack.json": {
@@ -1997,10 +2019,10 @@
       "gz": "erpprod1pass_pack.json.gz"
     },
     "01_자격의정석/etndtpass_pack.json": {
-      "gzBytes": 346497,
-      "rawBytes": 4247620,
-      "sha256": "b4d21e998276a1c1e481133d071d2b3103437d8ca66a656d728fac98461df78d",
-      "sha256Gz": "0c7031c230f0bbf65bfd88855a1b169d11826a3586e7b7071bfb563001e26fd6",
+      "gzBytes": 346679,
+      "rawBytes": 4248172,
+      "sha256": "3801e0ae5b30fa702e4b93ba1c852d231a63eec8d91b82f35598cfc0cffbb2d7",
+      "sha256Gz": "9220f6258d7461cf19a86a59b90da7caa9a7af1f7de96a14f1cb67f2ce4b726e",
       "gz": "etndtpass_pack.json.gz"
     },
     "01_자격의정석/etopass_pack.json": {
@@ -2039,10 +2061,10 @@
       "gz": "explosivesmfgindpass_pack.json.gz"
     },
     "01_자격의정석/explosivesmfgpass_pack.json": {
-      "gzBytes": 353314,
-      "rawBytes": 4307101,
-      "sha256": "ea8acf10c50be3981b555f90a96d9c1f2c1baf42df000eead803e0c47414a0db",
-      "sha256Gz": "7c12f2046859bf6ec7f817b8bbf0a7f0a21a9fc65a3276ea938fb4dd31ffa579",
+      "gzBytes": 353452,
+      "rawBytes": 4294565,
+      "sha256": "2d5c12bc4d1ad048be8221d4f03964a78abff655a32d435da0110d1674be0901",
+      "sha256Gz": "f8423801ac4d76b5dff44b1b6293e068dfe36b18c06ff8837ddbfaf5881f8ce7",
       "gz": "explosivesmfgpass_pack.json.gz"
     },
     "01_자격의정석/explosivesmgpass_pack.json": {
@@ -2060,10 +2082,10 @@
       "gz": "explosivespepass_pack.json.gz"
     },
     "01_자격의정석/explosivestreatpass_pack.json": {
-      "gzBytes": 332894,
-      "rawBytes": 4077057,
-      "sha256": "f950cc90214f31253f1b1eae620a7530733a423a7571ef3e830d00e5de9a7c13",
-      "sha256Gz": "dc8cc320302a892732a8836ccf4f1da25c4a3714ea64f5f3069de1daf67ddd36",
+      "gzBytes": 332786,
+      "rawBytes": 4066603,
+      "sha256": "7e08388c5254a2a3f04f5fde55b23aeef678f99d67f7c45d544bb4354cef27fe",
+      "sha256Gz": "3697265e80baf67d30d722ada9dbdefe9f21223bcf9d42e4d411c18a7da41aa2",
       "gz": "explosivestreatpass_pack.json.gz"
     },
     "01_자격의정석/fabricart_pack.json": {
@@ -2262,6 +2284,13 @@
       "sha256Gz": "b7e4475d5966d1a7e94a93242681501f29d8c744737c1105a704a544ac44404e",
       "gz": "fishingvillage_pack.json.gz"
     },
+    "01_자격의정석/fixedwinguaspass_pack.json": {
+      "gzBytes": 981849,
+      "rawBytes": 6372232,
+      "sha256": "e29d63a2bebff618781dd7d438465c152cc0214601168a78d3cdf42cb654b558",
+      "sha256Gz": "5294c1212a0b8f2985ad39f1a7a7cacb5b50d8834d1caeaf3c611faf321446e2",
+      "gz": "fixedwinguaspass_pack.json.gz"
+    },
     "01_자격의정석/flightdispatcherpass_pack.json": {
       "gzBytes": 559979,
       "rawBytes": 4356849,
@@ -2452,10 +2481,10 @@
       "gz": "foundryindpass_pack.json.gz"
     },
     "01_자격의정석/franchise1pass_pack.json": {
-      "gzBytes": 485706,
-      "rawBytes": 6119918,
-      "sha256": "717c273a60ff4361479a36e59ee25760de0366787c40919da8cc1774def726f2",
-      "sha256Gz": "fde168e09f5bf379ed36dfb1da157fe6a6323518f2b8f37c471a24b60bdc780e",
+      "gzBytes": 485946,
+      "rawBytes": 6121095,
+      "sha256": "c3a67cf6afbd38e31ce2a21fe7255ac62cb9cae56bed458c8ba872381fd86cd5",
+      "sha256Gz": "482594cc65cdaf253e68dc3e9b050eff5cb15655e0edd7b3448880f3de805ea0",
       "gz": "franchise1pass_pack.json.gz"
     },
     "01_자격의정석/freightbustaxi_pack.json": {
@@ -2662,10 +2691,10 @@
       "gz": "grindingcraft_pack.json.gz"
     },
     "01_자격의정석/gtaweldpass_pack.json": {
-      "gzBytes": 374893,
-      "rawBytes": 4815545,
-      "sha256": "b6d0caa4f8c9a63f9d97e88153084f8548b99db95c15616421346004b5a72b1d",
-      "sha256Gz": "8b0010f8be14f9cbc64926033901b5a0f117b23350f842396f3f43745f5a035b",
+      "gzBytes": 404057,
+      "rawBytes": 5066119,
+      "sha256": "39f39ff6c841150fe39fbaeccdcc4ebcc7eed9a7296fd32c0a6e2e6535ab19c9",
+      "sha256Gz": "0679a19efc9503342af73cf351dbfdc80784ddc3eef216826086201eda85f09d",
       "gz": "gtaweldpass_pack.json.gz"
     },
     "01_자격의정석/gtqpass_pack.json": {
@@ -2739,10 +2768,10 @@
       "gz": "hansikcookpass_pack.json.gz"
     },
     "01_자격의정석/hansikindpass_pack.json": {
-      "gzBytes": 317708,
-      "rawBytes": 3826577,
-      "sha256": "5e7e9d92dbdd9fa319570e203826e0ac50fc562fcd4f91f29cd20520c113bca3",
-      "sha256Gz": "56f2c7540cc55c4fffd0686adcd0668e6980202796587c3df2b91b4b471d5a5c",
+      "gzBytes": 317821,
+      "rawBytes": 3826827,
+      "sha256": "cb91effce1d4020ef101f883e9ecdd20ed91a5ec6ee77b288604c24d694032b1",
+      "sha256Gz": "36dbf34c8428392a969a3ccbf8387f87990d8bd96ab4bfa51208b7da92b3da80",
       "gz": "hansikindpass_pack.json.gz"
     },
     "01_자격의정석/harborcoastalpepass_pack.json": {
@@ -2753,10 +2782,10 @@
       "gz": "harborcoastalpepass_pack.json.gz"
     },
     "01_자격의정석/harborpilot_pack.json": {
-      "gzBytes": 926560,
-      "rawBytes": 8414347,
-      "sha256": "bdf53a55711f3f0a1fd9f643697c1a3c8b39e2ffddbfeb112b6dda52e5f9de14",
-      "sha256Gz": "6d2575fd93abc9f91466a9ab9a3afe6930465a599ac9ab5f3a7cea81557b188f",
+      "gzBytes": 644288,
+      "rawBytes": 5607947,
+      "sha256": "e8395469c09ae3fed905a015b631ef252c93b5d3f6eac81e5a885cbbc966183f",
+      "sha256Gz": "ca8a6ad36bf025e9d06553ebcce423c9c4fb95aabef9b8911b5c447610c9311d",
       "gz": "harborpilot_pack.json.gz"
     },
     "01_자격의정석/hazmatcraftpass_pack.json": {
@@ -2814,6 +2843,13 @@
       "sha256": "bb9d0a112d89493936d4e6fcb0356da7dcf3c25d651e460f0c647cd7aa23f9ec",
       "sha256Gz": "f20381f18a9f66cf0cefbb6503aa44d67663a2641f05fdd0a5190ee8192e5fa5",
       "gz": "heavy-equip-pro_pack.json.gz"
+    },
+    "01_자격의정석/heliuaspass_pack.json": {
+      "gzBytes": 1031511,
+      "rawBytes": 6549597,
+      "sha256": "16eaecae021caa69ec31fdc6c5392dc7a0975e69adf3964584eb8592a25eba27",
+      "sha256Gz": "f444417a5d1c8f5f22fa7b23e6bb70038a84f2c9e759feefa85925c2c5886a30",
+      "gz": "heliuaspass_pack.json.gz"
     },
     "01_자격의정석/herbalpharmacistpass_pack.json": {
       "gzBytes": 673153,
@@ -3082,10 +3118,10 @@
       "gz": "infectioncontrolnursepass_pack.json.gz"
     },
     "01_자격의정석/infocommcraftpass_pack.json": {
-      "gzBytes": 387825,
-      "rawBytes": 4746875,
-      "sha256": "ceb04d50d76ebc90abc54eda8adfc44b53f97b95332b96276b120a1ce50c73be",
-      "sha256Gz": "c837811112bc2d6625d5a2d2212f6a97c6bcef30e6788f2905f64604db6df958",
+      "gzBytes": 387785,
+      "rawBytes": 4746891,
+      "sha256": "e3445739c13f4eea8d0d7e26706743dea7f1cf2d9f214469f70982b56cbca10c",
+      "sha256Gz": "eae318b0d4c18cdb34949a898ec0fe79c516cc32995fd8e59282f53874229c78",
       "gz": "infocommcraftpass_pack.json.gz"
     },
     "01_자격의정석/infocommengpass_pack.json": {
@@ -3117,10 +3153,10 @@
       "gz": "infomgmtpepass_pack.json.gz"
     },
     "01_자격의정석/infoproccraft80pass_pack.json": {
-      "gzBytes": 361054,
-      "rawBytes": 4466031,
-      "sha256": "3420f4b786f92f827b652cb81aba96e89ec476f485dc9896ec382af7f75514ad",
-      "sha256Gz": "efffe3c0373ed53bd19cdf4df94b72661695e8a71678563a835cca5f70f13e49",
+      "gzBytes": 361134,
+      "rawBytes": 4466269,
+      "sha256": "44676b8c6d33f971086ad8bc2e181be9ce9db8a68f1829e5f998ccf987ce84f7",
+      "sha256Gz": "a2fb5b2484a7f7a99efb367a6856f7fe613243f871128e37446311c9e8d89534",
       "gz": "infoproccraft80pass_pack.json.gz"
     },
     "01_자격의정석/infoprocessingind_pack.json": {
@@ -3215,10 +3251,10 @@
       "gz": "ipatpass_pack.json.gz"
     },
     "01_자격의정석/ironmakingpass_pack.json": {
-      "gzBytes": 545157,
-      "rawBytes": 6060712,
-      "sha256": "c55dec560982f37a9ba37114b7bf4dc0f26ebb61d9f5abb38ae1ea35161a404c",
-      "sha256Gz": "ca6244521d1ec8b8d52fa58f1944eaaee8f6e49d10276637bfda317454c076c8",
+      "gzBytes": 545160,
+      "rawBytes": 6060736,
+      "sha256": "584c0eb68d10c9dca8be569e94c2edfc96a3d7cf61dbe676df6eba1b324fcb14",
+      "sha256Gz": "ee2c5a9e73ac6ab910be27b5778270644a1abbdcc2f77d1354336bb20c020709",
       "gz": "ironmakingpass_pack.json.gz"
     },
     "01_자격의정석/isauditpass_pack.json": {
@@ -3417,6 +3453,13 @@
       "sha256Gz": "25da1de4b9a7916e46ee6191451d3f6b047dc5430959b2b179ef87881f91ab94",
       "gz": "kractuary_pack.json.gz"
     },
+    "01_자격의정석/kraddictionpsych_pack.json": {
+      "gzBytes": 535229,
+      "rawBytes": 11143344,
+      "sha256": "e531723d80824a02792bfbc2074220c1c97e682211a512efb171c37b0006d0fd",
+      "sha256Gz": "5fbe64f6a71cc6629d518a7e5c948ac96af4b638723bf4559a29552b4e470c4c",
+      "gz": "kraddictionpsych_pack.json.gz"
+    },
     "01_자격의정석/krafpk_pack.json": {
       "gzBytes": 342141,
       "rawBytes": 8972711,
@@ -3508,6 +3551,13 @@
       "sha256Gz": "e9c9b423fdc6727fd7f7c46691f01ff3dd180721f64d4e103bcc7b00f1747acf",
       "gz": "krbarista_pack.json.gz"
     },
+    "01_자격의정석/krbeersommelier_pack.json": {
+      "gzBytes": 442130,
+      "rawBytes": 9781608,
+      "sha256": "b404f34b20ed85a70b1dc5d2a501fbacc09593ac18e0461a862ecbfa33f792ac",
+      "sha256Gz": "8cf3ae262b8256da1a6581b452267e48c7140ae42940f2e8bb7436760ef810e1",
+      "gz": "krbeersommelier_pack.json.gz"
+    },
     "01_자격의정석/krbiotech_pack.json": {
       "gzBytes": 347799,
       "rawBytes": 7660377,
@@ -3521,6 +3571,13 @@
       "sha256": "4da0bac4e99e5a7acd323ff739889ba8e154767ca84d3254ad07343228347a52",
       "sha256Gz": "8a97d7df3d9cd4f0fbd4edec4037d62d35e237bbbc1225e285dc5be22ae47ce5",
       "gz": "krboardgame_pack.json.gz"
+    },
+    "01_자격의정석/krbodyshape_pack.json": {
+      "gzBytes": 522260,
+      "rawBytes": 10466481,
+      "sha256": "013c465bb0bfe4e9d8ff914f45b42a61564cdf5ea8c2bd27293406e266738a5c",
+      "sha256Gz": "9164d50e12449ca9f2798a02ec1473760efeb16bc7a57dd84f8de8a4e13a00b3",
+      "gz": "krbodyshape_pack.json.gz"
     },
     "01_자격의정석/krcalligraphy_pack.json": {
       "gzBytes": 370325,
@@ -3550,6 +3607,13 @@
       "sha256Gz": "2f51fcbee69d2ea7c0efa1fead55d0e8dc9e63b7c5be1a447ed118b9f8b52b6c",
       "gz": "krcaregiver_pack.json.gz"
     },
+    "01_자격의정석/krcatcare_pack.json": {
+      "gzBytes": 478885,
+      "rawBytes": 9710497,
+      "sha256": "2ed039dc5f1c49488aa4c1fd4cfac9da8dea5e3cbdb55f6d9311eba2150a0447",
+      "sha256Gz": "19ed1d75c7982232f12d76653b162f5931e7edb4f97626c255b25d809cbb182c",
+      "gz": "krcatcare_pack.json.gz"
+    },
     "01_자격의정석/krcbtcounsel_pack.json": {
       "gzBytes": 391560,
       "rawBytes": 8415705,
@@ -3577,6 +3641,13 @@
       "sha256": "2d695bb48d60cb714e172104055fdf691bf0de736196650bee2fd86c42a5d9d4",
       "sha256Gz": "db2ae080b8db34821e23df78ce37bde08cdc7ad1f92f24255e802046745550bd",
       "gz": "krchemsafetype_pack.json.gz"
+    },
+    "01_자격의정석/krchildabuse_pack.json": {
+      "gzBytes": 442851,
+      "rawBytes": 9080530,
+      "sha256": "b8866243fc1790b4b1dc4e31610c360ed29aec078eb051f37476c97dd46e241a",
+      "sha256Gz": "3665c6fc40fb05e7b9ab6bbeb7e6f7151cb6af5c39b699bae3f89d7f8084509f",
+      "gz": "krchildabuse_pack.json.gz"
     },
     "01_자격의정석/krchildart_pack.json": {
       "gzBytes": 399556,
@@ -3655,6 +3726,13 @@
       "sha256Gz": "2252fb0346ecc2615df84ca3c9916759e6399667d625a12217c345c2077effb7",
       "gz": "krcorpacct_pack.json.gz"
     },
+    "01_자격의정석/krcouplepsych_pack.json": {
+      "gzBytes": 521073,
+      "rawBytes": 10540558,
+      "sha256": "37034d6f8182ab41cbf1ef34ede39a6efa3e7a857a0876426c0c3fcfc63d21f7",
+      "sha256Gz": "a7812d90b550b1b916d403773cab45d9b3347efe2e40c4a617c10e835333e8c5",
+      "gz": "krcouplepsych_pack.json.gz"
+    },
     "01_자격의정석/krcreditanalyst_pack.json": {
       "gzBytes": 366064,
       "rawBytes": 9425966,
@@ -3696,6 +3774,20 @@
       "sha256": "a9c833547dd55bfe80cb1d91970533c4e77aadad1658929e3c26e4584b10f652",
       "sha256Gz": "01aeb65a7fc696d5f5d5108f79302ed0c7e3e666c9eb3544b08af0130ea4f0f4",
       "gz": "krcustoms_pack.json.gz"
+    },
+    "01_자격의정석/krcybercounsel_pack.json": {
+      "gzBytes": 441320,
+      "rawBytes": 8759316,
+      "sha256": "bbe903a126cb1ac1a9b9c5be002289da62d417341100df419103f4f6957b280b",
+      "sha256Gz": "8830ccce6ed1ba9d105c45cccd1e0188e4c1889c9abfdc814b7729cbfecffdfd",
+      "gz": "krcybercounsel_pack.json.gz"
+    },
+    "01_자격의정석/krdancepsych_pack.json": {
+      "gzBytes": 517767,
+      "rawBytes": 10795986,
+      "sha256": "0580c78256276de55f3741ea984bc5a2b96773983740cb62842d139ca0745b9d",
+      "sha256Gz": "85afec654a6b6d8038964d589906d88602cece0a9848d9a7ade332e08d9d9061",
+      "gz": "krdancepsych_pack.json.gz"
     },
     "01_자격의정석/krdap_pack.json": {
       "gzBytes": 340046,
@@ -3745,6 +3837,27 @@
       "sha256": "36fc50013dbc55766463a94d942922e711f651f585c2ee47e15b5e10dca23533",
       "sha256Gz": "758da290d606df9d4ff1de11371f4d695c37fc079c0390a55f8c54affbc2f7c5",
       "gz": "krdigitallit_pack.json.gz"
+    },
+    "01_자격의정석/krdivorcecounsel_pack.json": {
+      "gzBytes": 495483,
+      "rawBytes": 10312396,
+      "sha256": "c29721ac1d722c3db6fccff6c4462c7179e383d40b05d332fdfdf9485649e7f6",
+      "sha256Gz": "6110104012d3a7eda82ab3faba587ddad498b2d3e9f656609b65a188272fa222",
+      "gz": "krdivorcecounsel_pack.json.gz"
+    },
+    "01_자격의정석/krdomesticviolence_pack.json": {
+      "gzBytes": 519718,
+      "rawBytes": 11133127,
+      "sha256": "53c68f83332c8a0550a027d51da0814177cbcc5f2102af27f3330167f7a65ab6",
+      "sha256Gz": "8a7cd6475c14b8a9f922291c164e279ed575172919903fe72cb2a7241a5724d9",
+      "gz": "krdomesticviolence_pack.json.gz"
+    },
+    "01_자격의정석/krdramapsych_pack.json": {
+      "gzBytes": 533834,
+      "rawBytes": 11174075,
+      "sha256": "8ceb0ad80f3b99e2f82058806e554361a925eea7af28c8712d45bf7c255b8915",
+      "sha256Gz": "24da88a2608a0e5e26e265a8a457a354711781a7361ae179e25314f2cf15e8cb",
+      "gz": "krdramapsych_pack.json.gz"
     },
     "01_자격의정석/krecoguide_pack.json": {
       "gzBytes": 505955,
@@ -3830,6 +3943,13 @@
       "sha256Gz": "244cd0a0fbd45dc2d62ba0fcb42835154febe3b591d810b2c29cd46840b5d968",
       "gz": "krfiremech_pack.json.gz"
     },
+    "01_자격의정석/krflorist_pack.json": {
+      "gzBytes": 519099,
+      "rawBytes": 10335025,
+      "sha256": "01fe946dd9d7633f2c313a07d5b53695a5d666dd28a890837b40d38996d22150",
+      "sha256Gz": "3ba0b564b598d251c4ba60b0d146a790261b2c18bceb3e80b1f38c292f1dfbd1",
+      "gz": "krflorist_pack.json.gz"
+    },
     "01_자격의정석/krfoodart_pack.json": {
       "gzBytes": 384687,
       "rawBytes": 7505374,
@@ -3879,12 +3999,33 @@
       "sha256Gz": "3230d7616e2bc11150cacf8614c137c0946b0c9af95f362f35810ac3198c769c",
       "gz": "krgenmach_pack.json.gz"
     },
+    "01_자격의정석/krgestaltpsych_pack.json": {
+      "gzBytes": 552895,
+      "rawBytes": 11837231,
+      "sha256": "67c9d8df5f40407d5cd9c5f554f6636a643275573f2311ad7cf82f549cf48de2",
+      "sha256Gz": "87e76f2e7c5f25cf573b008b92e7651bdf6a721471bc306b43c51ee70afa083a",
+      "gz": "krgestaltpsych_pack.json.gz"
+    },
     "01_자격의정석/krghgmgmt_pack.json": {
       "gzBytes": 637060,
       "rawBytes": 5482277,
       "sha256": "30fb3c49f3c38ca2e0236202091e5e83283a997e6f2edef09c947cd38eff17b4",
       "sha256Gz": "b93dbda440c2452ff49da8d57cf9dd29242fb633b0955f1fe6ad12b670df7463",
       "gz": "krghgmgmt_pack.json.gz"
+    },
+    "01_자격의정석/krgriefcounsel_pack.json": {
+      "gzBytes": 586293,
+      "rawBytes": 12446412,
+      "sha256": "d94a792bea7840ac541182049bf4796e4389307076f2db1ab35e6ed75bd893a3",
+      "sha256Gz": "5d62d25c9d8fab25aa524dc433ec97ca724a83b81aed84b2339b6073011350d2",
+      "gz": "krgriefcounsel_pack.json.gz"
+    },
+    "01_자격의정석/krgroupcounsel_pack.json": {
+      "gzBytes": 390154,
+      "rawBytes": 8620751,
+      "sha256": "550df59a3a69fff17bc8565e29c26d50c56b618d1bf1bb47780d4845f2ae8040",
+      "sha256Gz": "bd205151f7a974cde5a393a64a8e5b658bb6607a30520ebecb5246f2204ad396",
+      "gz": "krgroupcounsel_pack.json.gz"
     },
     "01_자격의정석/krhaengjeongsa_pack.json": {
       "gzBytes": 332431,
@@ -3907,6 +4048,13 @@
       "sha256Gz": "1ec49f543005c490be2dbb8f50f8aa16ffae6ac4e069c1f2a2e6a4b4d41cd791",
       "gz": "krhospital_pack.json.gz"
     },
+    "01_자격의정석/krhospitaladmin_pack.json": {
+      "gzBytes": 416286,
+      "rawBytes": 8793224,
+      "sha256": "cd0e71cfa4a6bfcec3649759130bbb1acdef05ed5e6b574e1e4a442d4b06552b",
+      "sha256Gz": "35479872a600fc78a51e1af3bfe11b3aca500b7f080b365c44b8bbb27fc8c21c",
+      "gz": "krhospitaladmin_pack.json.gz"
+    },
     "01_자격의정석/krhospitalcoord_pack.json": {
       "gzBytes": 439817,
       "rawBytes": 9566156,
@@ -3920,6 +4068,13 @@
       "sha256": "afdd41067c294cd974a6720a4cb6ea9a4a1f0e723fa1394ee56272c6e2270d93",
       "sha256Gz": "6c06af7def6b7f3b095854d51635266869770336b46bd78261c3dff1fbded172",
       "gz": "krhvac_pack.json.gz"
+    },
+    "01_자격의정석/krhypnopsych_pack.json": {
+      "gzBytes": 356894,
+      "rawBytes": 7461824,
+      "sha256": "5f1cc260558e944d335f2f683dd44522082da5007e6b9a063f4648e60af1e955",
+      "sha256Gz": "6e15a84b907d0d779130c56012e048b7b21e78e8ae9f820601ee4b737a94afde",
+      "gz": "krhypnopsych_pack.json.gz"
     },
     "01_자격의정석/krimagemaking_pack.json": {
       "gzBytes": 377295,
@@ -3948,6 +4103,13 @@
       "sha256": "07ea128a1f3d64f632d84371a71aa7ba557b72155dd548c10a887d5c97ebdf7d",
       "sha256Gz": "b8eb92a9cd873f4c04bd909379d4ad58fa0dafce7eb97ce1368ad976f47e38d7",
       "gz": "krinvassetmgr_pack.json.gz"
+    },
+    "01_자격의정석/krjobstress_pack.json": {
+      "gzBytes": 382378,
+      "rawBytes": 8792771,
+      "sha256": "dea20f3c8be9aea220b5984fbc267b7425d40cbe2a333cc2c00c348d5f050d68",
+      "sha256Gz": "970b1b15600ecb01654eaf213562401d1d8b6044d3e55e76177d775aebc86335",
+      "gz": "krjobstress_pack.json.gz"
     },
     "01_자격의정석/krkbskorean_pack.json": {
       "gzBytes": 299525,
@@ -4005,6 +4167,13 @@
       "sha256Gz": "cd943ee581a16d17f948d269371b3fc75054506392cc42bee98a1339e2fede95",
       "gz": "krlifelongedu_pack.json.gz"
     },
+    "01_자격의정석/krlifesafety_pack.json": {
+      "gzBytes": 412163,
+      "rawBytes": 8975301,
+      "sha256": "0473d6cbdb74a9424d06fd3976a75ae4cd13bf6fba1353e99f923391a5c89258",
+      "sha256Gz": "5aef7587da322d4c65721fa4a9d06b02add0157f79ed929c062ac1122aa6b5b0",
+      "gz": "krlifesafety_pack.json.gz"
+    },
     "01_자격의정석/krlivestock_pack.json": {
       "gzBytes": 380224,
       "rawBytes": 8353656,
@@ -4047,6 +4216,13 @@
       "sha256Gz": "a68ea076de6085ca0da91bab0dd78fde914da9a4e392e00d5ce06c6e460d6cfe",
       "gz": "krmechmaintind_pack.json.gz"
     },
+    "01_자격의정석/krmeditationpsych_pack.json": {
+      "gzBytes": 537207,
+      "rawBytes": 11084188,
+      "sha256": "9960c29987590348fe3569096a6911e429c2b201df6cf586a229a1958073d08f",
+      "sha256Gz": "6f4b8826ccd914620c46e9beb1ddbc522bf5e05c2eab38b58dcfaab1ada6f300",
+      "gz": "krmeditationpsych_pack.json.gz"
+    },
     "01_자격의정석/krmentalhealthsw_pack.json": {
       "gzBytes": 409746,
       "rawBytes": 11109990,
@@ -4074,6 +4250,13 @@
       "sha256": "5009ac7f0a6cda120b8cc012b6ea6630f78adf2b7547eb0cdc2f40b19200c91d",
       "sha256Gz": "2e3251fc5bcf4a7ce6b0dbe66e53557844978bb1be36dce6b1fdc2076692c302",
       "gz": "krmyeongri_pack.json.gz"
+    },
+    "01_자격의정석/krnarrativepsych_pack.json": {
+      "gzBytes": 380125,
+      "rawBytes": 7644667,
+      "sha256": "f9a609d230cb95837728300f0c043d3882bed417d045dc64c4976f58c97a7e35",
+      "sha256Gz": "3f6c25e13db0a62c8d105059d145d1d2f3ca151a08082cef112c6e6fffdcb806",
+      "gz": "krnarrativepsych_pack.json.gz"
     },
     "01_자격의정석/krndtleak_pack.json": {
       "gzBytes": 321970,
@@ -4110,6 +4293,13 @@
       "sha256Gz": "6f3752b56b98b55f036de8e61d5e59d7f17277157f28355d51feca4b30bc4838",
       "gz": "krndtut_pack.json.gz"
     },
+    "01_자격의정석/krneurofeedback_pack.json": {
+      "gzBytes": 543923,
+      "rawBytes": 11250576,
+      "sha256": "de2571193d129780c6655b746f5eb7323ddb2b251adf7fa34d627cb3ac77e5bc",
+      "sha256Gz": "c70d1155aa05dff3a195ba88b5ea1b4d993b541e41b2a42e5bd0852a7bfdf0f5",
+      "gz": "krneurofeedback_pack.json.gz"
+    },
     "01_자격의정석/krnurselicense_pack.json": {
       "gzBytes": 695561,
       "rawBytes": 13293536,
@@ -4138,6 +4328,13 @@
       "sha256Gz": "efdc09ea009965e59f0000b5bfcf6de21a917e96714f052c5826d74f2d0929a5",
       "gz": "krparentedu_pack.json.gz"
     },
+    "01_자격의정석/krperfumer_pack.json": {
+      "gzBytes": 501505,
+      "rawBytes": 10764538,
+      "sha256": "8c19973d21fbd5801ac341f787a2cd96de3ba55084472e834eafb6544af7719d",
+      "sha256Gz": "8d4858dc5a36282c24b14e8e3fa9ae404f2d2bb6c46ae565c5b0e15933a5587f",
+      "gz": "krperfumer_pack.json.gz"
+    },
     "01_자격의정석/krpersonalcolor_pack.json": {
       "gzBytes": 381997,
       "rawBytes": 8803912,
@@ -4159,12 +4356,47 @@
       "sha256Gz": "9386dd78363c2001ade0afe44a3a08be7ed9a1ae36f67ee8dc7dc3a7e89c04ca",
       "gz": "krpetcare_pack.json.gz"
     },
+    "01_자격의정석/krpetfood_pack.json": {
+      "gzBytes": 436725,
+      "rawBytes": 9241129,
+      "sha256": "519f91af162adb93a96717989abfa15c793840d195f43d3e0db881cc52d49a95",
+      "sha256Gz": "bd169e1c907db5e6f41011db700ab00e0a1be26304c7bccfad7c748c585153fa",
+      "gz": "krpetfood_pack.json.gz"
+    },
+    "01_자격의정석/krpetfuneral_pack.json": {
+      "gzBytes": 485185,
+      "rawBytes": 10064215,
+      "sha256": "67a2ec4311e8f7a91e9db86dc8fbea14a23a30ac8bb11808ce4612e52458749a",
+      "sha256Gz": "abdc43905749666a18d8bc94b3ac762e260ae4ba8c217f16da173a299ba9ace2",
+      "gz": "krpetfuneral_pack.json.gz"
+    },
+    "01_자격의정석/krpetgrooming_pack.json": {
+      "gzBytes": 449905,
+      "rawBytes": 9678670,
+      "sha256": "a5ef01d1cfc3e1e73dd6d492d7db79260d836cf7439bb830f7e153a0c222a7d8",
+      "sha256Gz": "b47f498b63621df4adac3e43555dd20d7a41b1b616a898c9b89fa8d82b89414b",
+      "gz": "krpetgrooming_pack.json.gz"
+    },
     "01_자격의정석/krpetnutri_pack.json": {
       "gzBytes": 483402,
       "rawBytes": 11088427,
       "sha256": "9242471ec89822174ef49cd8f46eef457bd2468276aa00d45a7dc7f66bd4ad36",
       "sha256Gz": "9508c9a897c6641379bcc75c29cb0e44761976a019891ad4514e4ec999c2d720",
       "gz": "krpetnutri_pack.json.gz"
+    },
+    "01_자격의정석/krpetsitter_pack.json": {
+      "gzBytes": 433967,
+      "rawBytes": 9575998,
+      "sha256": "06de03de334f11ceb46ed3d743b8cc8baf3b2872bcac4274ba4b68c5af6c8cd0",
+      "sha256Gz": "33a16f2fac32635d19d8d6b5c5af8020697fdc215af0bd9f9fb965795b0e37e5",
+      "gz": "krpetsitter_pack.json.gz"
+    },
+    "01_자격의정석/krphotopsych_pack.json": {
+      "gzBytes": 547745,
+      "rawBytes": 11800661,
+      "sha256": "a9a6117f213351340a1a25a9c34b173019e977814f5a7cf1689b22c4b4ab49e5",
+      "sha256Gz": "5bb634c6c946a6233f5619d0342258412bb8558494843e047a381b94f1dc892f",
+      "gz": "krphotopsych_pack.json.gz"
     },
     "01_자격의정석/krpilates_pack.json": {
       "gzBytes": 502699,
@@ -4257,12 +4489,26 @@
       "sha256Gz": "ef0a9505f36664546b1eb5a8cf7d0d7a73550829a62f5a468c5ffc83abd9692f",
       "gz": "krrealtyrights_pack.json.gz"
     },
+    "01_자격의정석/krrehabpsych_pack.json": {
+      "gzBytes": 534966,
+      "rawBytes": 11063262,
+      "sha256": "fe808e100217f4b1cb76469edebfbc332cd60303d8bdad78479278654ff8addc",
+      "sha256Gz": "5f463423b8468e00290bee233069c55390a273b8f531c6f5721514dd5c9c83db",
+      "gz": "krrehabpsych_pack.json.gz"
+    },
     "01_자격의정석/krsandplaypsych_pack.json": {
       "gzBytes": 418914,
       "rawBytes": 9010723,
       "sha256": "9f40c7b9f3c75a23431faf220930240bf0f160f093193e0c9deb59d2fba605df",
       "sha256Gz": "cb233ce747890149a319b6fb975706a3c02c6309edc6a0cbfbb8cde8f0207744",
       "gz": "krsandplaypsych_pack.json.gz"
+    },
+    "01_자격의정석/krschoolsafety_pack.json": {
+      "gzBytes": 482922,
+      "rawBytes": 10985094,
+      "sha256": "7aee78afedf205197bec2076043d2844b196922b6409990c001df834fa5e9c12",
+      "sha256Gz": "60a6fc1b9b05ea56ee59fb8d78aaa06ad1b1e8df53a0aeb1638afa4ff7ace77b",
+      "gz": "krschoolsafety_pack.json.gz"
     },
     "01_자격의정석/krschoolviolence_pack.json": {
       "gzBytes": 406758,
@@ -4320,6 +4566,20 @@
       "sha256Gz": "aaf1cf056dc4758b4fe3025221c358fcd291d19613110e3c5309da4a2d4ace4d",
       "gz": "krseniorpsych_pack.json.gz"
     },
+    "01_자격의정석/krsensorypsych_pack.json": {
+      "gzBytes": 479515,
+      "rawBytes": 10072624,
+      "sha256": "826aadfde0dc7f53878f25cdb92b361fc075d6279c029ddfefd898f6adae98ce",
+      "sha256Gz": "99710874b6ec914e2ebd86a0111dac473ba8618a90e5954f715bb83295064dd8",
+      "gz": "krsensorypsych_pack.json.gz"
+    },
+    "01_자격의정석/krsexualviolence_pack.json": {
+      "gzBytes": 530551,
+      "rawBytes": 10970377,
+      "sha256": "a3e104c7f38fb1b032d9be9ef212252a1306c4fd7a271297e989aeb71f9c9c2e",
+      "sha256Gz": "50c1bcfc38dec643df723d0abe52679cbe1260994720994af1748aec313e1266",
+      "gz": "krsexualviolence_pack.json.gz"
+    },
     "01_자격의정석/krshipsafety_pack.json": {
       "gzBytes": 343700,
       "rawBytes": 7955069,
@@ -4348,6 +4608,13 @@
       "sha256Gz": "7beaeb701f41eca635a457f184a992c1f6fa060517837ff33447742a6d54f773",
       "gz": "krsleephealth_pack.json.gz"
     },
+    "01_자격의정석/krsolutioncounsel_pack.json": {
+      "gzBytes": 375290,
+      "rawBytes": 8244289,
+      "sha256": "bc17ae7ec179ae97e2dea159226859d3828f68db834d186f330082e483de1482",
+      "sha256Gz": "2d882b50a5202eaebc83ae6decd9c752ea46b7c4d794b0bb3ea0f664c43b56ed",
+      "gz": "krsolutioncounsel_pack.json.gz"
+    },
     "01_자격의정석/krspeechcoach_pack.json": {
       "gzBytes": 411796,
       "rawBytes": 9086607,
@@ -4368,6 +4635,13 @@
       "sha256": "a7bd5eeb846eb3cbbac95c8da583a71f94b6fd790291405b9a43b7452f27230f",
       "sha256Gz": "581eeb41734337e9eff3a9520c74e00ff633056965f1645f7c00489602bde67c",
       "gz": "krsportsinst_pack.json.gz"
+    },
+    "01_자격의정석/krsportstaping_pack.json": {
+      "gzBytes": 542425,
+      "rawBytes": 11291607,
+      "sha256": "9945b191845b83e72e832f6114d3bb17ef4e2bdd6c44e13abc70523b0e6ae211",
+      "sha256Gz": "e4618613fda121b9b958dbf19db465bfcb0509bb734c8d5889b4a2327e712c17",
+      "gz": "krsportstaping_pack.json.gz"
     },
     "01_자격의정석/krsqld_pack.json": {
       "gzBytes": 295362,
@@ -4418,6 +4692,20 @@
       "sha256Gz": "b5569502c31fa81bd11179a674e011582c35cf117a79cd86e88ef2ed237d8ffa",
       "gz": "krtaxacct_pack.json.gz"
     },
+    "01_자격의정석/krteasommelier_pack.json": {
+      "gzBytes": 439908,
+      "rawBytes": 9338981,
+      "sha256": "fabe87473c9f10251589b4f4c8e6d4a63ea5da519fd05a9adc8a383124919c2b",
+      "sha256Gz": "a830845c25e1197b8d8e775ad83dbb0afcf0b960947c2bb529c334705018ac9e",
+      "gz": "krteasommelier_pack.json.gz"
+    },
+    "01_자격의정석/krtraumapsych_pack.json": {
+      "gzBytes": 398177,
+      "rawBytes": 8837590,
+      "sha256": "123fa16df4397b8da26254ee302afc31b07e48a4f162ddc5c39088b978a99d0e",
+      "sha256Gz": "957df07d2dbf44f026c5a1950c955221a58e8c4eefa14eac9fa966b74f76e6ef",
+      "gz": "krtraumapsych_pack.json.gz"
+    },
     "01_자격의정석/krtreedoctor_pack.json": {
       "gzBytes": 359505,
       "rawBytes": 8951285,
@@ -4453,12 +4741,26 @@
       "sha256Gz": "b8b8798a4970c2a210ca50a1462a98bb62f4c0f51e77cc026a9d9d907a1b6c5c",
       "gz": "krwasteenv_pack.json.gz"
     },
+    "01_자격의정석/krwaterrescue_pack.json": {
+      "gzBytes": 540867,
+      "rawBytes": 11574257,
+      "sha256": "03c31e90cec81d81fa28c3545ac1930ebc7025f114425df57f79c0a1573e742d",
+      "sha256Gz": "2f1a7b9c1496efc5de45234ab3f7ddd4f9ac99886c122c27598a4973326dbbab",
+      "gz": "krwaterrescue_pack.json.gz"
+    },
     "01_자격의정석/krweathereng_pack.json": {
       "gzBytes": 338247,
       "rawBytes": 7893354,
       "sha256": "168bd269999f531051987d3260562e594e358dc0e0fa155a312e85084e8ceea4",
       "sha256Gz": "2785aff05297627b4a871c4772c619cae1bf6081aa978f5ea40136023b1e9954",
       "gz": "krweathereng_pack.json.gz"
+    },
+    "01_자격의정석/krwelldying_pack.json": {
+      "gzBytes": 422644,
+      "rawBytes": 8945488,
+      "sha256": "fa042d371ba66e0e0e405c20696ded30de9e96bd7c24d8accf940c9c9a2f5e41",
+      "sha256Gz": "87cc0c18e2328ef65e73c828e676e95fa1faa64d027c39a64aaf1d06b281bd42",
+      "gz": "krwelldying_pack.json.gz"
     },
     "01_자격의정석/krwesterncookind_pack.json": {
       "gzBytes": 310882,
@@ -4545,10 +4847,10 @@
       "gz": "leathercraft_pack.json.gz"
     },
     "01_자격의정석/lifeguardpass_pack.json": {
-      "gzBytes": 594876,
-      "rawBytes": 8428120,
-      "sha256": "81fd76574987c9b210330658a954a100eb79f9df3517e3acbb7cafbbb76c6909",
-      "sha256Gz": "ccf3aaf0f5e1809836a3e7aa58bd5c83fa7e03c6c7e06cce3b624548d3667b50",
+      "gzBytes": 698777,
+      "rawBytes": 9296326,
+      "sha256": "bf0be0613fde038804ea70a9fe61f8a6d6efbd28d855375d60b6b22d4b215c5d",
+      "sha256Gz": "c8e8b090c3a350aa6d2bab45b16fccd00af3fbc591cc282a3c1302b7697afe3f",
       "gz": "lifeguardpass_pack.json.gz"
     },
     "01_자격의정석/lifeinsurpass_pack.json": {
@@ -4636,24 +4938,24 @@
       "gz": "localfood_pack.json.gz"
     },
     "01_자격의정석/logisticsmgmtpass_pack.json": {
-      "gzBytes": 490974,
-      "rawBytes": 6016111,
-      "sha256": "777ced6c3492dca04e9cf01dee64a8c1a70ce3a5100de87e3a0e02a1b63cba05",
-      "sha256Gz": "546a4b9b5045cfe131df0a45a3cbc3a372c3204429f75246809391fde9d84298",
+      "gzBytes": 489583,
+      "rawBytes": 5986690,
+      "sha256": "07f2819bdc36783b8788b110e7615a1fd6e1067ab6167b126c39d33ef7efe9c7",
+      "sha256Gz": "99475ec5433f893b96fd0e223d694f3cd7faf90e8a9d832e541d896d8f2b9d29",
       "gz": "logisticsmgmtpass_pack.json.gz"
     },
     "01_자격의정석/ltndtpass_pack.json": {
-      "gzBytes": 317248,
-      "rawBytes": 3725858,
-      "sha256": "a93fc2d6d5805e5d20af18d0010421ef3a63d32deb73d7e25f1dc09646e6d019",
-      "sha256Gz": "1f864392bcd32ac69ddd5aa776d7b2646e3be9ddcb35ba9d8797e03796e6adac",
+      "gzBytes": 317398,
+      "rawBytes": 3726361,
+      "sha256": "7dc0def737858f63a4f1b6a723ca6a8529031c4efcc4d193694404b437075e71",
+      "sha256Gz": "cf2798809aeccd38e8e0f574389339016b604407a0401be3d5ca0ccb365da332",
       "gz": "ltndtpass_pack.json.gz"
     },
     "01_자격의정석/machineassemblyindpass_pack.json": {
-      "gzBytes": 382888,
-      "rawBytes": 4590634,
-      "sha256": "a5f47b3e61945735992db6e7bca9987e8be387d0af001413928946ddd8550d4b",
-      "sha256Gz": "db5e15ddb60241be872b86691053b26a57a08a335962157489f8c61c35e2342f",
+      "gzBytes": 382961,
+      "rawBytes": 4590888,
+      "sha256": "d9a5078cc15e272da5711444cb8d83ebe51aedb362ebcf65edcde6523dd4da0a",
+      "sha256Gz": "e14e92fb547de7f6dd4f90ecfd2fe7ed0096e9c8300d7439660dab5b9a1acad6",
       "gz": "machineassemblyindpass_pack.json.gz"
     },
     "01_자격의정석/machinefitind_pack.json": {
@@ -4704,6 +5006,13 @@
       "sha256": "2f6c05fc09ab8603bd03baea0e8360e1fababd720d1ea60a0f7243db8b6d1482",
       "sha256Gz": "1ff82299e5bfb6e36d0ba64f1edebdccc4a5c646c908c62c4c5ecd21a6d616ca",
       "gz": "marblingart_pack.json.gz"
+    },
+    "01_자격의정석/marineengineerpass_pack.json": {
+      "gzBytes": 741182,
+      "rawBytes": 4971355,
+      "sha256": "05d7706d7c9e3b6c67da2428e8e2e833ecf0d0ad3b0f65385c9530aab1bf5ca2",
+      "sha256Gz": "21cab21bc8ead90e732720dd1dec163b954c38e6e4b016d5c057a2f05227c212",
+      "gz": "marineengineerpass_pack.json.gz"
     },
     "01_자격의정석/marineenginepass_pack.json": {
       "gzBytes": 461876,
@@ -4790,10 +5099,10 @@
       "gz": "masterbeautypass_pack.json.gz"
     },
     "01_자격의정석/masterceqpass_pack.json": {
-      "gzBytes": 343533,
-      "rawBytes": 4361384,
-      "sha256": "76bfeddb33c5dc32d8a4bb4ba50dc734c32392ec5894dd24a4ce62bbc5166dd5",
-      "sha256Gz": "e0e545ca96369a463a546aed3e2ff9c11f16429cecd1f03e04361a189f4f2486",
+      "gzBytes": 343679,
+      "rawBytes": 4361706,
+      "sha256": "c124e007ce7008f4b2eaab0841ac44dc1e1c62d3ad90802b4132bc87966c2cb7",
+      "sha256Gz": "050c5172a9fa51d971ca841ceed64fab674ef91e39546cefa9b1f5b5837f5e0a",
       "gz": "masterceqpass_pack.json.gz"
     },
     "01_자격의정석/mastercommpass_pack.json": {
@@ -4811,17 +5120,17 @@
       "gz": "mastercookingpass_pack.json.gz"
     },
     "01_자격의정석/masterdivingpass_pack.json": {
-      "gzBytes": 330894,
-      "rawBytes": 3943130,
-      "sha256": "bbd6880f4db28aba52f68d86cfe9831301a70e8e5f50ff70f35556d87657e82b",
-      "sha256Gz": "4e45ec8708bfdf0b3a0530734f9d8c3aa6b5970ae4f404ea10b84fc75e764849",
+      "gzBytes": 331006,
+      "rawBytes": 3943390,
+      "sha256": "84fba2a7f021a0bf3ee400abc2dd2a008f7d6414337c99d3504cefb0ae40d086",
+      "sha256Gz": "b2727ce59e8c255291278b7487528b585a2a7df437062205507cf8087884d20b",
       "gz": "masterdivingpass_pack.json.gz"
     },
     "01_자격의정석/masterelectricpass_pack.json": {
       "gzBytes": 455175,
       "rawBytes": 5644253,
-      "sha256": "5f741cab9a6a3361dae781efce2e0b22b536c82c9b12f6bb646738e686302a19",
-      "sha256Gz": "0ed160695b6cb196b7bbe18b86df75d144746273be1a01562cb0a50f950d71da",
+      "sha256": "ce3c42c404573946f62024e149c9283f4645b849d77a3046a9bd05bb6576a3af",
+      "sha256Gz": "c9673c7a72df83fe1205d354a0c051fba3ece3626a77a539b880868684b7a61f",
       "gz": "masterelectricpass_pack.json.gz"
     },
     "01_자격의정석/masterelectronicspass_pack.json": {
@@ -4860,10 +5169,10 @@
       "gz": "masterhazmatpass_pack.json.gz"
     },
     "01_자격의정석/masterironmakingpass_pack.json": {
-      "gzBytes": 412500,
-      "rawBytes": 5185391,
-      "sha256": "6445dbe11b890a6bcd1d5e995242415d8dd0a71f8c83825d440a246c08b67ff1",
-      "sha256Gz": "75f6affc8e3b4b2e202c5bb2c36c6c3f35f8a12e0d5d18434a156445a1c813ed",
+      "gzBytes": 412547,
+      "rawBytes": 5185722,
+      "sha256": "2963a5f7b0d97748ded6983b8c01d1a4066284fe735c879746191175c9c4897e",
+      "sha256Gz": "e0a18ab63e73b6dee99a89ed4007d65903c8e9164209efc0bc5f36440128a485",
       "gz": "masterironmakingpass_pack.json.gz"
     },
     "01_자격의정석/masterjewelrypass_pack.json": {
@@ -4874,10 +5183,10 @@
       "gz": "masterjewelrypass_pack.json.gz"
     },
     "01_자격의정석/mastermachiningpass_pack.json": {
-      "gzBytes": 377933,
-      "rawBytes": 5031641,
-      "sha256": "017c1ee12bafa5a4611f4cf0043634d5b01176bc706cd130ba6d72a062b98f4e",
-      "sha256Gz": "509b1de33a0f0d3133d20990d40970eee594483195feaf5bebbca57962e760c3",
+      "gzBytes": 407852,
+      "rawBytes": 5273998,
+      "sha256": "a50728254eb164325f2a883ed333f044638a3f78cabce51019a2f6cab39cb2f4",
+      "sha256Gz": "6fd3287c26ed48a47460e21550656a546fbd70a1b45f3cb84ceab2b6db91a1a7",
       "gz": "mastermachiningpass_pack.json.gz"
     },
     "01_자격의정석/mastermetalpass_pack.json": {
@@ -4888,24 +5197,24 @@
       "gz": "mastermetalpass_pack.json.gz"
     },
     "01_자격의정석/masterplumbingpass_pack.json": {
-      "gzBytes": 338538,
-      "rawBytes": 4550339,
-      "sha256": "195c6ffd8bf12a6abf4648b7406582352013476381d55bdf34e310b885234f7b",
-      "sha256Gz": "d65a6279175ad1be8e604188041033fb52a4b470529f0894551676fad4ae17cf",
+      "gzBytes": 370639,
+      "rawBytes": 4790428,
+      "sha256": "530895bfe526fc48869f56c21b833c6b6286fac4cae66d968af7e0fdd1634fa5",
+      "sha256Gz": "1d997d2750bbe4a2f8b06bee606b517610a8bdb74742292a22782224f1c96548",
       "gz": "masterplumbingpass_pack.json.gz"
     },
     "01_자격의정석/masterrollmillpass_pack.json": {
-      "gzBytes": 412366,
-      "rawBytes": 5128921,
-      "sha256": "33152fdd73f3ca6d7a735e21fba8aeaaf4f9e8c0c58659e4c5849d26680fb867",
-      "sha256Gz": "aec30f6b40ecc7624551764cc9a58118570d752af03208cc493719a430447e8a",
+      "gzBytes": 412410,
+      "rawBytes": 5129233,
+      "sha256": "ee50b6e8c4d4d6cd137e4c486a67aa8bde709f17d8b1fd9812f8259353a89c22",
+      "sha256Gz": "d955e12b5cbb6c45949fed036fcad7fbd21e0ea48270d6eff663bb94203e1796",
       "gz": "masterrollmillpass_pack.json.gz"
     },
     "01_자격의정석/mastersteelmakingpass_pack.json": {
-      "gzBytes": 429535,
-      "rawBytes": 5331209,
-      "sha256": "944ff5fc53e3c210e256d7b419c86295ddaf0fe5a890e11c1021fde018ff6649",
-      "sha256Gz": "af4e166e2be1572f68df6b33db291340f13291dd9ac2b1b938c30c1cdd7baadd",
+      "gzBytes": 429588,
+      "rawBytes": 5331585,
+      "sha256": "a9da211a412d248672ee733acab3de7c8448df21f85932e6a4c3d9a410686863",
+      "sha256Gz": "adeadc610fb305168bba1cba14deedd107a2ca19987fd39d3aa43d11ddf43de8",
       "gz": "mastersteelmakingpass_pack.json.gz"
     },
     "01_자격의정석/masterweldingpass_pack.json": {
@@ -5028,10 +5337,10 @@
       "gz": "metalsmeltpepass_pack.json.gz"
     },
     "01_자격의정석/metaltestcraftpass_pack.json": {
-      "gzBytes": 369614,
-      "rawBytes": 4452987,
-      "sha256": "ca8df880499ecc6b33dc3bbcd996bee6a885a2fc32cdd519cd529d868f0a5c05",
-      "sha256Gz": "51b9881e952036a70636ed200e688d0581970e2ce879ab021846a63a65af17cd",
+      "gzBytes": 369714,
+      "rawBytes": 4453266,
+      "sha256": "220c52a4f5c8a32a71f4a43311984bb5097ee14e004c96022612e0186d63be3a",
+      "sha256Gz": "bfc420c3c1b8bafedb0e6cd89f1c4e6047ce4371db513104ae4e94a5990f0cb3",
       "gz": "metaltestcraftpass_pack.json.gz"
     },
     "01_자격의정석/metaltestpass_pack.json": {
@@ -5049,10 +5358,10 @@
       "gz": "metalwindow_pack.json.gz"
     },
     "01_자격의정석/mgmtconsultant1pass_pack.json": {
-      "gzBytes": 543663,
-      "rawBytes": 6902069,
-      "sha256": "3dd3a1dc25035cbc18c7bb03ddc9af1ce833a5169db8fef06cc7d97633acc55e",
-      "sha256Gz": "14a17794085274adb7bdeb7f5ee319afea7f50dd0ddfb5ccb83fb8a4c9f237d0",
+      "gzBytes": 543779,
+      "rawBytes": 6902497,
+      "sha256": "ae906f7779d6e2cb3f047d79fbe3c226bf880f93d31cfec87300094d213526ad",
+      "sha256Gz": "48f3f621cd784a17a092e414c3fa1d3d424911edb344ae3b03bfd9e9ce6043b3",
       "gz": "mgmtconsultant1pass_pack.json.gz"
     },
     "01_자격의정석/midwifepass_pack.json": {
@@ -5147,24 +5456,24 @@
       "gz": "mountingcraft_pack.json.gz"
     },
     "01_자격의정석/mtndtcraftpass_pack.json": {
-      "gzBytes": 381857,
-      "rawBytes": 4830514,
-      "sha256": "b86a2ba35f08d8a06e5b58de2ace70e0e7191cb80f4c5655e0c0d30b916015e9",
-      "sha256Gz": "6c1258e1eccaebb1317242d592574ec8a85e1775c2d3ddee77015ec2705dd5c6",
+      "gzBytes": 381950,
+      "rawBytes": 4830809,
+      "sha256": "0c4c0ec771a4a504adae6351519d94f2093cd4a31a56dd1df02e75246b0fc68c",
+      "sha256Gz": "32e534ef5c2cc119d8fd26d70de5fa0612a68ed9749c220d1f345a6ba496336e",
       "gz": "mtndtcraftpass_pack.json.gz"
     },
     "01_자격의정석/mtndtindpass_pack.json": {
       "gzBytes": 444938,
-      "rawBytes": 5732667,
-      "sha256": "6d45ecd3f77b6910e3e3ba727615d36826307c0c3c3e97df12d7abf6d10d57d6",
-      "sha256Gz": "401fa8d29b92745b95b12187fbad64dffabdbc40db53c9cc2d1e58374e8b4bd3",
+      "rawBytes": 5732699,
+      "sha256": "41bafe019d63640d2d2d5257006602c89162f3f637433f1f63530aaa00675856",
+      "sha256Gz": "8918a37c2b228aee6bc34fc90eaa49ca6a1f1645b8cd40e90b861b65c45afa00",
       "gz": "mtndtindpass_pack.json.gz"
     },
     "01_자격의정석/mtndtpass_pack.json": {
-      "gzBytes": 313795,
-      "rawBytes": 3685845,
-      "sha256": "3dbc0cc124674e3ed8c44d54f6a5ab09f90bb354a1477c3dfd7d0eddbf57defc",
-      "sha256Gz": "93c106d243851d7d12afeee37261a5db888625c759321713862bcca3db9bf9ac",
+      "gzBytes": 313961,
+      "rawBytes": 3686273,
+      "sha256": "52039ab8201b74e00eb78dca62b5d81067e0338ced02b731d4c2afb5b887098f",
+      "sha256Gz": "d0ff35042d127e961c75d1ef8269835119fef7bb5960b6b533f9948b30580b3e",
       "gz": "mtndtpass_pack.json.gz"
     },
     "01_자격의정석/mtogpass_pack.json": {
@@ -5173,6 +5482,13 @@
       "sha256": "f6e60fb9d487b7b73bdbe1d0e69b88e4b7ece242e2b237ac535e0b433285888f",
       "sha256Gz": "4f04e6e16c07a8233233dda54229ea8653571cbd739588ac2051a5d1735f7d05",
       "gz": "mtogpass_pack.json.gz"
+    },
+    "01_자격의정석/multicopterpass_pack.json": {
+      "gzBytes": 959777,
+      "rawBytes": 6222133,
+      "sha256": "160895afa3482ca478d4d710fbf4ea617049d008d253297a8ecf4b48d844e84b",
+      "sha256Gz": "41047a31caf81077ca9f4744a63cec23bede00e78c522ee09ac5f0d56bf5d167",
+      "gz": "multicopterpass_pack.json.gz"
     },
     "01_자격의정석/multimediacontentpass_pack.json": {
       "gzBytes": 380986,
@@ -5243,6 +5559,13 @@
       "sha256": "04cc8f75597736166adeed1d8933a02ce1681e9d1fee04a60d560a84b23a5924",
       "sha256Gz": "42c694ea25919504a21ee63393c45eac1ca9e856cdd61bde763aa0606bf23960",
       "gz": "naturalenvpe_pack.json.gz"
+    },
+    "01_자격의정석/navigatorlicensepass_pack.json": {
+      "gzBytes": 812769,
+      "rawBytes": 5301404,
+      "sha256": "ce3ff004688d84164909b98ef3756946f6fe1902470ea26e11a55e01116b6dec",
+      "sha256Gz": "9fffa4715d5c0f6a33bad558fc9297e29485314d168bf51b313b3873c66793bb",
+      "gz": "navigatorlicensepass_pack.json.gz"
     },
     "01_자격의정석/ndtpepass_pack.json": {
       "gzBytes": 648401,
@@ -5357,10 +5680,10 @@
       "gz": "occtherapypass_pack.json.gz"
     },
     "01_자격의정석/oceanengpass_pack.json": {
-      "gzBytes": 352195,
-      "rawBytes": 4190566,
-      "sha256": "581841b518f9841a730f94b0ef6784634a55bb9e99df501a56ac8f8f165a6cbb",
-      "sha256Gz": "ef7137cac70ed9ffda173a3a13249d48e2dde709a1e8ec6d252167764d6a461a",
+      "gzBytes": 352283,
+      "rawBytes": 4190986,
+      "sha256": "a376211e258f84e2af16435c2922c809cdc9caa5612d65cd8a5efe6ad61969b8",
+      "sha256Gz": "f27bd4dbd94522fba4b646fccb2b7075ca74c7bc4761c382cddea9009a634da0",
       "gz": "oceanengpass_pack.json.gz"
     },
     "01_자격의정석/oceanpepass_pack.json": {
@@ -5378,10 +5701,10 @@
       "gz": "oceanresourcespass_pack.json.gz"
     },
     "01_자격의정석/oceansurveypass_pack.json": {
-      "gzBytes": 402595,
-      "rawBytes": 4691423,
-      "sha256": "9b4a22da005b413904c996544e0b519dc8ecf11ffb712777ea8c562824b3218d",
-      "sha256Gz": "caa6b6cb511a455b8d301bc4415bbc78dd75244fdc0ba92b1c5b3801e43f2449",
+      "gzBytes": 402626,
+      "rawBytes": 4691574,
+      "sha256": "0e7835413be44bc555789ab8bb446348e65f5c73bc8a47df80a5f4fa3381b30b",
+      "sha256Gz": "f0a1bf523f8d98e72f99aac0f8a41154b2a37be714d94f1fb133bb779aa017a8",
       "gz": "oceansurveypass_pack.json.gz"
     },
     "01_자격의정석/officeautocad_pack.json": {
@@ -5413,17 +5736,17 @@
       "gz": "opicenglishpass_pack.json.gz"
     },
     "01_자격의정석/opticalengpass_pack.json": {
-      "gzBytes": 461865,
-      "rawBytes": 5432040,
-      "sha256": "2dd15c60dcb50716d00fa371cc9005385ff9c25b8115f972cd420996702d0ac3",
-      "sha256Gz": "32275819e1e09a5d989f1078031770af5fc08c528f3cfbf21ca5045c903844c6",
+      "gzBytes": 461880,
+      "rawBytes": 5432100,
+      "sha256": "bae2b27888b784db770c4b159edf0ab5b973f3d7b36d372809847ef98bd162f0",
+      "sha256Gz": "725e5f0e7a14acd9902969fd4a2b0377509cff4ff67e7b1a33e921fcf5273a86",
       "gz": "opticalengpass_pack.json.gz"
     },
     "01_자격의정석/opticalindpass_pack.json": {
-      "gzBytes": 315617,
-      "rawBytes": 4011738,
-      "sha256": "542847d561ab507be390979f0e5ce1101ea309512dcc25fa2544e694618a8ed3",
-      "sha256Gz": "33ffb9634a49fe7ed75d2c3a3ad0b5cded82773d09f846c9318a23d9686dc011",
+      "gzBytes": 346896,
+      "rawBytes": 4316063,
+      "sha256": "9ce0771a43286416e954f831222821ad399205da98816ac461f4d9450b430748",
+      "sha256Gz": "3e353c0fb1f9eeb726a05e617339e16f74ce86649c3f9052af474a50969b60ad",
       "gz": "opticalindpass_pack.json.gz"
     },
     "01_자격의정석/opticianpass_pack.json": {
@@ -5469,10 +5792,10 @@
       "gz": "origamicraft_pack.json.gz"
     },
     "01_자격의정석/originmgmtpass_pack.json": {
-      "gzBytes": 437939,
-      "rawBytes": 5570818,
-      "sha256": "7d50de9b064ec1ecb246e2198ef6e9392237a3d067020ee832e45ff9eec49168",
-      "sha256Gz": "76ee93780dd26bf7aa42a81734c773250cb1185b0adfc16618ddd71c05e0dbfc",
+      "gzBytes": 437985,
+      "rawBytes": 5571032,
+      "sha256": "f931cc433690f7fd0e031ec4a28dfb0ed81b5860819245d1c8d70032455f0b4f",
+      "sha256Gz": "ee2e8f7ceba9401a4f32bf48e5ce71ef56ce67e8acc953046177c155da02bfe9",
       "gz": "originmgmtpass_pack.json.gz"
     },
     "01_자격의정석/overheadcranecraftpass_pack.json": {
@@ -5700,10 +6023,10 @@
       "gz": "portcoastalpe_pack.json.gz"
     },
     "01_자격의정석/porttrafficpass_pack.json": {
-      "gzBytes": 337427,
-      "rawBytes": 4358312,
-      "sha256": "50a77199508387e505935162336bd091d30a917296e292b7320142d0571d3953",
-      "sha256Gz": "6737eca76060323af8dabd3ff25f8b6fca7ccf7f59169a2685b6da8ee5872376",
+      "gzBytes": 382034,
+      "rawBytes": 4871512,
+      "sha256": "95529391befff01410e8d45657ff12d1b84fad19d1c3b598c50abc43f82d9e60",
+      "sha256Gz": "7b1075a53a113139c556e8244378dde4f990513efa350d83f14dc2dc93f604ee",
       "gz": "porttrafficpass_pack.json.gz"
     },
     "01_자격의정석/potterycraftpass_pack.json": {
@@ -5749,10 +6072,10 @@
       "gz": "precisionmeasurecraftpass_pack.json.gz"
     },
     "01_자격의정석/precisionmeasureindpass_pack.json": {
-      "gzBytes": 379340,
-      "rawBytes": 4587755,
-      "sha256": "5f7c1e0da2c0a24c16d7f9339e3a34ec0a1c3cbf2aedb073360ae8a87ffc4b27",
-      "sha256Gz": "1942c73608cc8dbb9ac7df0084a193ec2dcf9ef42474e8b86e110413988b8e77",
+      "gzBytes": 379441,
+      "rawBytes": 4588077,
+      "sha256": "5a378fc15b4916a14945ec2a68d747f81f2a4b075a0e3ac856a1f15984cf45ba",
+      "sha256Gz": "6fa764995f86ebad612de5186cddaaa61d6aa1dc0b7b69ee52ed0f6c3cc6c6f0",
       "gz": "precisionmeasureindpass_pack.json.gz"
     },
     "01_자격의정석/preservedflower_pack.json": {
@@ -5896,24 +6219,24 @@
       "gz": "psychnursepass_pack.json.gz"
     },
     "01_자격의정석/ptndtcraftpass_pack.json": {
-      "gzBytes": 407750,
-      "rawBytes": 5267320,
-      "sha256": "f2d9576385a34f443226e5fadb9165afaa251feb4fa6ef3190fb73bf43ff31e7",
-      "sha256Gz": "7694a14f12a8a52f62dd64671d3758486f42a2d7e0bcb0c794f9b4514a5052d8",
+      "gzBytes": 438688,
+      "rawBytes": 5528887,
+      "sha256": "24a9bff0ab95d9ae64ef4bcf9074769cd2540bddf6e132d7399b51c364c277c8",
+      "sha256Gz": "48f49f19d8eb1126ae2532653aac5a267584d74cadcf68721800384c394d969f",
       "gz": "ptndtcraftpass_pack.json.gz"
     },
     "01_자격의정석/ptndtindpass_pack.json": {
-      "gzBytes": 439005,
-      "rawBytes": 5552626,
-      "sha256": "4071fe3abe5631bb7a40e5e9a1bd3af836849dfb4d337aaf13c708dae684b858",
-      "sha256Gz": "f8f947ff09e4ddfe3fcddeb8e24ba9a7718e231ae5e67f2de5f2220b54b9813f",
+      "gzBytes": 439002,
+      "rawBytes": 5552665,
+      "sha256": "5a97c19a82564bf4d1dce42f3140f885474d112e76cf540962d84c1016951b7c",
+      "sha256Gz": "ea31631f4f72c383eb04f4ab88cfa27735cbe1b3a2b757f8033c69e2fe08fa02",
       "gz": "ptndtindpass_pack.json.gz"
     },
     "01_자격의정석/ptndtpass_pack.json": {
-      "gzBytes": 308735,
-      "rawBytes": 3663392,
-      "sha256": "de45cbfbb91dd097691188a3e096559dbcd0f5ee27c29e39749dca532b4dc992",
-      "sha256Gz": "7ea23899cb0dd419ddf35b852939c302a9e346788281b3b76034555dfa1044dc",
+      "gzBytes": 308905,
+      "rawBytes": 3663843,
+      "sha256": "c16ba87558370506a6d8ac620063d7aa666ce3afd94ff61e7ef0d51fde190826",
+      "sha256Gz": "aa8e716fe61205543518de61dd38c6eca840ab12fb2cebc2d853062e168606fe",
       "gz": "ptndtpass_pack.json.gz"
     },
     "01_자격의정석/publicprocurepass_pack.json": {
@@ -6050,10 +6373,10 @@
       "gz": "railsafetymgrpass_pack.json.gz"
     },
     "01_자격의정석/railsignalindpass_pack.json": {
-      "gzBytes": 443745,
-      "rawBytes": 5639179,
-      "sha256": "83e084bd2d4e0b5b62ce78fd3a15f016d27b043e88539bbe68c219e8b6aef801",
-      "sha256Gz": "3308490954532dddcc41fe51e2d923cbe9f35a82bf40ff337b653286ffa74a2a",
+      "gzBytes": 480561,
+      "rawBytes": 5962626,
+      "sha256": "5f2a209aeb23b761a6bc9a74898cdb0ca769dda7e8203eb8c2a503b01818a425",
+      "sha256Gz": "95f33d688770b847b1d9e3f8babede760aae0d9ec74e89254477f36a44117c57",
       "gz": "railsignalindpass_pack.json.gz"
     },
     "01_자격의정석/railsignalpe_pack.json": {
@@ -6078,10 +6401,10 @@
       "gz": "railtrackgisa_pack.json.gz"
     },
     "01_자격의정석/railtrackpass_pack.json": {
-      "gzBytes": 466159,
-      "rawBytes": 6065311,
-      "sha256": "5c9307621b3cb20f375872eab0d5e6f7c1133c6111c565b6cdffe1d4808e169d",
-      "sha256Gz": "e313c43d09696994a842eee01c0e65fc18c2a04c366e46eb340089d917bd2d94",
+      "gzBytes": 496559,
+      "rawBytes": 6318541,
+      "sha256": "3c48a96e1db8d8339202ffd17039f326bac12e0085f777f3dd2aae139e04689d",
+      "sha256Gz": "305da5ad7b4150be8abc13fdba4c846afefe3c789615086b26ff5b1e1af4d620",
       "gz": "railtrackpass_pack.json.gz"
     },
     "01_자격의정석/railtransportindpass_pack.json": {
@@ -6260,31 +6583,31 @@
       "gz": "roadpavingpass_pack.json.gz"
     },
     "01_자격의정석/roadtrafficpass_pack.json": {
-      "gzBytes": 371541,
-      "rawBytes": 5002721,
-      "sha256": "ff1bed73d646acb5b07abc630b0008fbed910e5fc3afd5a4f5783743abda607e",
-      "sha256Gz": "8eb3d4459907ecfb8eca6d1eed07031fe34afba055d28fc09d23556081781c24",
+      "gzBytes": 421686,
+      "rawBytes": 5570854,
+      "sha256": "e9cc9171408b7e5055b6f86f09dfd27584ae8a920db1eb126a14facd044dd6bb",
+      "sha256Gz": "3486846a9668ddb2f75f8ebc72dec78bd0d2534a1f00dcb589975df8103aefcc",
       "gz": "roadtrafficpass_pack.json.gz"
     },
     "01_자격의정석/robothardwarepass_pack.json": {
-      "gzBytes": 293616,
-      "rawBytes": 3604807,
-      "sha256": "034a6603583066f0aa32e1b04b88aad92e1272d432c06413db4e232866905b38",
-      "sha256Gz": "170e999395abcac84544e1aabd5a8b62701a9347777fe0f0e2a2cf34387a86c8",
+      "gzBytes": 293763,
+      "rawBytes": 3605185,
+      "sha256": "82573b0129b479d3eee292050e8c3911f6cc2fb048769cb59f094e85426f2c3e",
+      "sha256Gz": "b3987b683188da2653c0f6924905ad64c3a6008e153d6b01dd491860e9fc49f1",
       "gz": "robothardwarepass_pack.json.gz"
     },
     "01_자격의정석/robotmechpass_pack.json": {
-      "gzBytes": 290150,
-      "rawBytes": 3554173,
-      "sha256": "59bab705c094e2c96c387267163e123275cf94e202edd5ffbd8ccf476a4058c7",
-      "sha256Gz": "170efdbd7733661557987936501221a95d6eb8739865916a7d0bc55ff384b9fe",
+      "gzBytes": 290369,
+      "rawBytes": 3554670,
+      "sha256": "6f388f1c1218e3c0e4b59743da7c0529b6252e24a32d9b7211587bc667b838f8",
+      "sha256Gz": "9a128a0f76dbe9713e7e946784b812a717c238ddee5f3912d0ba7c2a88eb73bf",
       "gz": "robotmechpass_pack.json.gz"
     },
     "01_자격의정석/robotsoftwarepass_pack.json": {
-      "gzBytes": 289479,
-      "rawBytes": 3571143,
-      "sha256": "652b1e2d80616126581ceb69df7d68628ba1a7705e0d8f1f7aa407ee86e5e7b5",
-      "sha256Gz": "d589d1afc7c81d53b4aac1819ace96a4e810dc5fd4065787dd8870e6732d6df8",
+      "gzBytes": 289670,
+      "rawBytes": 3571543,
+      "sha256": "05a41a740ed7ddad3a3ff3d063c0327748351dd5ca2c6e58d00f9df5a06d9db4",
+      "sha256Gz": "9b812a2b0bec3a8fe703c552677bc4ce045ccb9ac20f4feac6498189bea5d1e0",
       "gz": "robotsoftwarepass_pack.json.gz"
     },
     "01_자격의정석/ropewaysafetypass_pack.json": {
@@ -6295,24 +6618,24 @@
       "gz": "ropewaysafetypass_pack.json.gz"
     },
     "01_자격의정석/rtndtcraftpass_pack.json": {
-      "gzBytes": 407949,
-      "rawBytes": 5170113,
-      "sha256": "236690e64783547a79f7f20db9350cfbb24c82ec7fab743ccfc4bb96829d098e",
-      "sha256Gz": "83a766e9974e6e5e88af9ddc66af00e5763af4ecf6f16ac63f091c7dd05b78e3",
+      "gzBytes": 408022,
+      "rawBytes": 5170410,
+      "sha256": "99faf6883b689bad7228ecff4344e95938687b1aa3b27ce8ee78393ac8ba1401",
+      "sha256Gz": "75c95f4b4368182758e79cb2be6385c61ade94ba62863523d2b4df0b31247d08",
       "gz": "rtndtcraftpass_pack.json.gz"
     },
     "01_자격의정석/rtndtindpass_pack.json": {
       "gzBytes": 427040,
-      "rawBytes": 5501633,
-      "sha256": "dd155fc14f161a3b0cd527af503426b57ff95e5ee1e3efcd45f0531463789a51",
-      "sha256Gz": "833a0e5103a5f3b780b6fd026ff3871abe655f510f5f2e3e1362621b57dc6cf0",
+      "rawBytes": 5501663,
+      "sha256": "52234272163a13226aed4cf34e88d81fe0746ce10dad19ca6215a014d177efb7",
+      "sha256Gz": "0e9cbb3e8b5a6d0df699123f61c7f5eed992008e2925d6223436c8cf0423ae77",
       "gz": "rtndtindpass_pack.json.gz"
     },
     "01_자격의정석/rtndtpass_pack.json": {
-      "gzBytes": 319705,
-      "rawBytes": 3756715,
-      "sha256": "2acf8510f72bad3c93d16a80481b4a46a62c2974a82b080d1e401d0225fb1806",
-      "sha256Gz": "214fc1f3590ff6cb769ad376398b9637a56d69cb5ef3a5e705d3b0b04c0fbe6c",
+      "gzBytes": 319890,
+      "rawBytes": 3757179,
+      "sha256": "2c9f839850ddc45dd845d1be83db68b155ff34bae52119643e4e5e9e7b00b73f",
+      "sha256Gz": "e1dc143bff4d1fe03b478d521c84133aa390413779f4fa56c9c8bdc9a8100821",
       "gz": "rtndtpass_pack.json.gz"
     },
     "01_자격의정석/ruraltourguide_pack.json": {
@@ -6442,10 +6765,10 @@
       "gz": "seedpepass_pack.json.gz"
     },
     "01_자격의정석/semicustomlayoutindpass_pack.json": {
-      "gzBytes": 446747,
-      "rawBytes": 5065093,
-      "sha256": "cfd6d57fea9a83957c8bf79fd362b9fa404de5530a9ff9dbf38af68d77039f7d",
-      "sha256Gz": "34616b734361f888b9f607d3cf78ec7c946d6c80608697a1f6e3a319ec3c340d",
+      "gzBytes": 446799,
+      "rawBytes": 5065314,
+      "sha256": "3246e0738bbda651a171b46c516863c49d310a8c7177abf13d23eac1961f752c",
+      "sha256Gz": "0fa57e80550f65ea5bfe85ff30bf71bf082d942fa4143509b08badd71304ac50",
       "gz": "semicustomlayoutindpass_pack.json.gz"
     },
     "01_자격의정석/semidesignengpass_pack.json": {
@@ -6456,10 +6779,10 @@
       "gz": "semidesignengpass_pack.json.gz"
     },
     "01_자격의정석/semiequipmaintcraftpass_pack.json": {
-      "gzBytes": 416922,
-      "rawBytes": 4460253,
-      "sha256": "750bdba17962b598eed2bbb476c5b1bc162e516b43741485661738889f0dafba",
-      "sha256Gz": "51eea0b57c59de312d34f3fb28e40b4b181e26d88f45a0adedf4ab92085ebf53",
+      "gzBytes": 417020,
+      "rawBytes": 4460517,
+      "sha256": "2acc4bd17e10a8efcd43ab1130801ceb571269ad6771b8ddec2fdb220a558bef",
+      "sha256Gz": "0a6d4be0c34660f4fc75a1fcbc1d77777504a61abe88fb860720de23bdf224c3",
       "gz": "semiequipmaintcraftpass_pack.json.gz"
     },
     "01_자격의정석/semiequippass_pack.json": {
@@ -6650,6 +6973,13 @@
       "sha256": "626944ef26a2ae766fe5c34c3f8441955aa5639c13468e352be6e71be370c9bd",
       "sha256Gz": "3fa3805eafe1c787250ed79286ffe4bac231ec3fcc471c1ad256b163b44ad77d",
       "gz": "smtequippass_pack.json.gz"
+    },
+    "01_자격의정석/smtsemipass_pack.json": {
+      "gzBytes": 419845,
+      "rawBytes": 4371620,
+      "sha256": "3532755b7a43299acc8baf6cc6578f7410c136273eeb5dab8b99b5e2a8924252",
+      "sha256Gz": "a552c3ee5e253e063038ac2e8af43358860fb5f54974cfca69ded22e1768dec4",
+      "gz": "smtsemipass_pack.json.gz"
     },
     "01_자격의정석/socialsurvey1pass_pack.json": {
       "gzBytes": 609751,
@@ -6869,10 +7199,10 @@
       "gz": "stainedglass_pack.json.gz"
     },
     "01_자격의정석/steelmakingcraftpass_pack.json": {
-      "gzBytes": 405579,
-      "rawBytes": 5205903,
-      "sha256": "2a3b9e9f84f22f17a0f6c1d69c94366c4e86a1784e76f2e2138942d66b792196",
-      "sha256Gz": "de93a51361f2042e8221379c12d257247be27c1cfd53e560239702585c3bbb40",
+      "gzBytes": 437484,
+      "rawBytes": 5463967,
+      "sha256": "ba4c3a851e0ecd70f2be10c037a1f3429c9a149819fdea4bec21061470aa7381",
+      "sha256Gz": "8fe4c412e3a6ace2867fa7e7ecb2560d0a6821af48dbc2ac18027c23693e2158",
       "gz": "steelmakingcraftpass_pack.json.gz"
     },
     "01_자격의정석/steelmakingpass_pack.json": {
@@ -6932,17 +7262,17 @@
       "gz": "surfacetreatindpass_pack.json.gz"
     },
     "01_자격의정석/surftreatcraftpass_pack.json": {
-      "gzBytes": 345926,
-      "rawBytes": 4481644,
-      "sha256": "5bb98ce7bc3bea79a5d48b0380cab157ecaadbdffbcf678badee434e7bf044b1",
-      "sha256Gz": "f670128d4e7fe88f75cdaa44a3190f7f5b76b161baac30c9c59a0b981d91e7bb",
+      "gzBytes": 373070,
+      "rawBytes": 4720793,
+      "sha256": "5b28129bda28a5687dd67ea34242ea680e09b76bad608222d3ea0b34fe8c24b0",
+      "sha256Gz": "ea2465fc2e1f92b053ef84a6470706348f082214853277e6cb93d61b38905382",
       "gz": "surftreatcraftpass_pack.json.gz"
     },
     "01_자격의정석/surftreatindpass_pack.json": {
-      "gzBytes": 383112,
-      "rawBytes": 4652547,
-      "sha256": "49955b1cba419d5d4bcd258a16fc62122b0e2050c16dc8e2cd8ce9804e39087e",
-      "sha256Gz": "8a80164c567ae04627b27d319e03f9269ec9093042bd0278c50cc501a6731091",
+      "gzBytes": 383284,
+      "rawBytes": 4653040,
+      "sha256": "3b581f00a39cc7c015c5b33af4ee0ae695e0cd4f86655cd2363f85bd98ef616f",
+      "sha256Gz": "18f53f086369bd7757f53b5931ff1000e09eab87623e847a37ea13fbaf037335",
       "gz": "surftreatindpass_pack.json.gz"
     },
     "01_자격의정석/surftreatpepass_pack.json": {
@@ -7142,24 +7472,24 @@
       "gz": "towercraneerectpass_pack.json.gz"
     },
     "01_자격의정석/trackedequipcraftpass_pack.json": {
-      "gzBytes": 456179,
-      "rawBytes": 5592024,
-      "sha256": "3a5c893adfd20ac695b24b1081d5615b4b5d475ac01a4e94cfc98e1ad473f23d",
-      "sha256Gz": "47ec9ed052e9bf001d624ec74dac2a62d650eb36946b92715d6af5d039a8e596",
+      "gzBytes": 456186,
+      "rawBytes": 5592108,
+      "sha256": "c69b651146410c3909fd76d3ab88845ec48ba2a1990946ebfb9f1635dd8e7961",
+      "sha256Gz": "b278a84e72836708e2e40d080af11ee152963aaf3d78d24139808857341bba47",
       "gz": "trackedequipcraftpass_pack.json.gz"
     },
     "01_자격의정석/trackedequipengpass_pack.json": {
-      "gzBytes": 437011,
-      "rawBytes": 5349660,
-      "sha256": "c425c8083575c5c8c87c04146fab0ae03d3a209ee96ff5ddbd0d4f79bf009105",
-      "sha256Gz": "bdce3322323f286816e6754841e8c2f482c6f20f4ee32a2062fd489f3b215477",
+      "gzBytes": 436691,
+      "rawBytes": 5331725,
+      "sha256": "312a809e92686e055518ad1ed9b4e4aab5f6129e75098f22ba9dd449ad7a3074",
+      "sha256Gz": "9daa2d650695e71651f426da3bcdc1e143ec157c83f4d8daea2918150aa00fa4",
       "gz": "trackedequipengpass_pack.json.gz"
     },
     "01_자격의정석/trackedequipindpass_pack.json": {
-      "gzBytes": 422832,
-      "rawBytes": 5078725,
-      "sha256": "8b5d7bb2f3612c00a87f61d582309d931c104c8d9377eb19103c4d652012cca9",
-      "sha256Gz": "32699ad9ab2b8309ed84c051e0952f041c2f5f33340215701410d6d80cb5b4f3",
+      "gzBytes": 422860,
+      "rawBytes": 5078809,
+      "sha256": "297fabd2365e3413bb38b81b581a28494accfe4046f2e5617c4f59c8c74909d1",
+      "sha256Gz": "0d499dd59d3718e8a307fefe95b02644153aedaa723cfb07c61209b623f03d2f",
       "gz": "trackedequipindpass_pack.json.gz"
     },
     "01_자격의정석/trackedvehiclepass_pack.json": {
@@ -7289,24 +7619,24 @@
       "gz": "urbansketch_pack.json.gz"
     },
     "01_자격의정석/utndtcraftpass_pack.json": {
-      "gzBytes": 387452,
-      "rawBytes": 4943553,
-      "sha256": "63af8d9332a3bd465a72d39f3b8244a75bc946216c1a54c95d133662271dbe04",
-      "sha256Gz": "077947400341669a793883c4303531bd5b40746cff6be55fc7c2c15eebdeac30",
+      "gzBytes": 415018,
+      "rawBytes": 5187601,
+      "sha256": "e686bbdc6b7b3c3629c9f0387270ea4a1bdbf82a891d6831171d4c16c271a96e",
+      "sha256Gz": "e5aa844658e16411aa68db690d4d06131daaf280a581d99715338ebcf2666077",
       "gz": "utndtcraftpass_pack.json.gz"
     },
     "01_자격의정석/utndtindpass_pack.json": {
-      "gzBytes": 437996,
-      "rawBytes": 5691519,
-      "sha256": "ae19b72b92ac2f04dcc3208eaca28b18b15a742085e605ae830e6fd9f807cb4c",
-      "sha256Gz": "c3d7fa57f6a6e3d51f051e718380cf9ae97ba40b3c69deb03576c8ada0c9c9cd",
+      "gzBytes": 437999,
+      "rawBytes": 5691525,
+      "sha256": "6400837041927897b6c24e21c90e12a29c970c5445ff4a7788d4547e5b0f79b0",
+      "sha256Gz": "555b80753d9e967642965de46f09e8d1f1d441003fe0581604851fe2ffb07421",
       "gz": "utndtindpass_pack.json.gz"
     },
     "01_자격의정석/utndtpass_pack.json": {
-      "gzBytes": 313260,
-      "rawBytes": 3706764,
-      "sha256": "c1f8f409dcd3aa00fa25cdc20cbd340881385c040d8a0fc238929a313238e13d",
-      "sha256Gz": "a5726387acdb2e1c4762a71cb72ef6967ac8e6b3cb2b9a1dbb3922cee0f4c8fb",
+      "gzBytes": 313452,
+      "rawBytes": 3707252,
+      "sha256": "973ac8c4efbf8b44ca6fe8bd0595341639045a1835d7aa21969bb36a18e090af",
+      "sha256Gz": "ff16cb5465fb5f2194ac5cc660ab16150c1469dbd144d053f4ba79e1ede12c3c",
       "gz": "utndtpass_pack.json.gz"
     },
     "01_자격의정석/variableins_pack.json": {
@@ -7350,6 +7680,13 @@
       "sha256": "38cbb007eae5bf36fee98637d8deb17a191f44255378a88fda8b1e413cd8d11b",
       "sha256Gz": "3a9441aa3553f460944c389b2cd21a5b2d88045a4337a22272f4c9d4eb4de92f",
       "gz": "vocational-counselor-2026_pack.json.gz"
+    },
+    "01_자격의정석/vtoluaspass_pack.json": {
+      "gzBytes": 833903,
+      "rawBytes": 5704325,
+      "sha256": "1851259a84aec566ff21b57f81f3b2652762b0d34fdcf5e05ef7a5bf12b6ede2",
+      "sha256Gz": "1abdbc6a59f3ddbead98da18afa2f8755cb1777e0d1dd9e3994dcf9554c67c1d",
+      "gz": "vtoluaspass_pack.json.gz"
     },
     "01_자격의정석/wallpapering_pack.json": {
       "gzBytes": 791521,
@@ -7597,10 +7934,10 @@
       "gz": "woolfelt_pack.json.gz"
     },
     "01_자격의정석/wordprocessorpass_pack.json": {
-      "gzBytes": 471398,
-      "rawBytes": 5757878,
-      "sha256": "58ff84f48c4ba3a5e2c572f8125ab0167a681a796077954f2569e74fb8e66a23",
-      "sha256Gz": "1d5f64abc2182d5d67fa7a9fd0d49294df83c3eaf6281139b5db2d21fc59e314",
+      "gzBytes": 471475,
+      "rawBytes": 5758174,
+      "sha256": "d80704fbfc787698b63fde7d07dc21d407cfd38ed6e0f55ddd537f3abbf82069",
+      "sha256Gz": "bb604517bde2f397f64828116c0a0e7bf976857aaf0dc4740f50b05afed9e082",
       "gz": "wordprocessorpass_pack.json.gz"
     },
     "01_자격의정석/yachtlicensepass_pack.json": {
@@ -7616,6 +7953,13 @@
       "sha256": "0d2983acd3d0ee554c2aea524119db96b20b46ff6426d697506bddaf528c744b",
       "sha256Gz": "d7966201b92be2a829d2d7b87c0446496d81b8cce4b73afed75d7fa1674dd446",
       "gz": "yaksun_pack.json.gz"
+    },
+    "01_자격의정석/youthcounsel2pass_pack.json": {
+      "gzBytes": 432276,
+      "rawBytes": 5731230,
+      "sha256": "3420b8e06c1c1b0a355c339b994c8bfd68e91bdf330ead3af81d687c547e2cce",
+      "sha256Gz": "22984809caac515c9fb4de75abb95d807806ae81d929e6bb39736dfffe22e229",
+      "gz": "youthcounsel2pass_pack.json.gz"
     },
     "01_자격의정석/youthcounselor1pass_pack.json": {
       "gzBytes": 515239,

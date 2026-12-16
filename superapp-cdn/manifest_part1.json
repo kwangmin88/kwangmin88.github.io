@@ -10,18 +10,18 @@
     "onAccent": "#FFFFFF"
   },
   "generatedBy": "tools/superapp-ingest",
-  "bundleVersion": "3.24.0",
+  "bundleVersion": "3.25.0",
   "categoryCount": 1,
-  "packCount": 1091,
-  "questionCount": 3654941,
-  "updatedAt": "2026-12-16T08:52:06+09:00",
-  "note": "3.24.0 3분할 배포 part1/3 — 01_자격의정석. gz 589.4MB / 한도 여유 410.6MB. 팩 URL = cdnBase + <카테고리>/ + file(packs/<파일>.json.gz).",
+  "packCount": 1140,
+  "questionCount": 3837463,
+  "updatedAt": "2026-12-17T04:57:13+09:00",
+  "note": "3.25.0 3분할 배포 part1/3 — 01_자격의정석. gz 615.2MB / 한도 여유 384.8MB. 팩 URL = cdnBase + <카테고리>/ + file(packs/<파일>.json.gz).",
   "cdnProfile": "gzip",
   "sitePart": 1,
   "partOf": 3,
   "cdnBase": "https://kwangmin88.github.io/superapp-cdn/",
-  "splitOrigin": "manifest.json (3.24.0 3분할 배포)",
-  "gzBytes": 589409541,
+  "splitOrigin": "manifest.json (3.25.0 3분할 배포)",
+  "gzBytes": 615239169,
   "categories": [
     {
       "category": "01_자격의정석",
@@ -29,13 +29,13 @@
       "displayName": "자격의 정석",
       "manifest": "01_자격의정석/manifest-gz.json",
       "basePath": "01_자격의정석/",
-      "bundleVersion": "3.24.0",
-      "packCount": 1091,
-      "questionCount": 3654941,
-      "subjectCount": 5320,
-      "updatedAt": "2026-12-16T05:21:56+09:00",
+      "bundleVersion": "3.25.0",
+      "packCount": 1140,
+      "questionCount": 3837463,
+      "subjectCount": 5514,
+      "updatedAt": "2026-12-17T04:52:10+09:00",
       "cdnBase": "https://kwangmin88.github.io/superapp-cdn/",
-      "gzBytes": 589409541
+      "gzBytes": 615239169
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "bundleVersion": "3.24.0",
-  "generatedAt": "2026-12-16T08:52:06+09:00",
+  "bundleVersion": "3.25.0",
+  "generatedAt": "2026-12-17T04:57:13+09:00",
   "partCount": 3,
   "defaultCdnBase": "https://kwangmin88.github.io/superapp-cdn/",
   "defaultManifest": "manifest_part1.json",
@@ -55,9 +55,9 @@
       "categories": [
         "01_자격의정석"
       ],
-      "packs": 1091,
-      "gzBytes": 589409541,
-      "gzMB": 589.4,
+      "packs": 1140,
+      "gzBytes": 615239169,
+      "gzMB": 615.2,
       "fits": true
     },
     {
@@ -70,9 +70,9 @@
         "04_CertAtlas_US",
         "05_ExamPass_Asia"
       ],
-      "packs": 482,
-      "gzBytes": 351354443,
-      "gzMB": 351.4,
+      "packs": 563,
+      "gzBytes": 460580396,
+      "gzMB": 460.6,
       "fits": true
     },
     {
@@ -85,9 +85,9 @@
         "08_TechCert_Pro",
         "09_LinguaPass_Global"
       ],
-      "packs": 380,
-      "gzBytes": 159517559,
-      "gzMB": 159.5,
+      "packs": 405,
+      "gzBytes": 174061006,
+      "gzMB": 174.1,
       "fits": true
     }
   ]

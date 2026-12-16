@@ -1,35 +1,32 @@
 {
-  "generatedAt": "2026-12-16T05:26:54+09:00",
-  "bundleVersion": "3.24.0",
-  "packsRoot": "products/superapp-packs",
-  "stage": "products/superapp-cdn-stage",
-  "packCount": 1091,
-  "questionCount": 3654941,
-  "plainStagedQuestionCount": 0,
-  "jsonTotalBytes": 13282966427,
-  "jsonTotalMB": 13283.0,
-  "gzipTotalBytes": 589409541,
-  "gzipTotalMB": 589.4,
-  "gzipRatio": 0.0828,
-  "plainStagedBytes": 0,
-  "plainStagedMB": 0.0,
-  "plainStagedPacks": [],
-  "deployTotalBytes": 589409541,
-  "deployTotalMB": 589.4,
-  "githubPagesLimitBytes": 1000000000,
-  "fitsJson": false,
-  "fitsGzip": true,
-  "headroomBytesGB": 410.6,
-  "perCategory": {
-    "01_자격의정석": {
-      "packs": 1091,
-      "jsonMB": 6554.1,
-      "gzipMB": 589.4
-    }
-  },
-  "uncompressedLimitIEC": 1073741824,
+  "generatedAt": "2026-12-17T04:57:05+09:00",
+  "bundleVersion": "3.25.0",
   "part": 1,
   "partOf": 3,
   "site": "https://kwangmin88.github.io/superapp-cdn/",
-  "fits": true
+  "manifest": "manifest_part1.json",
+  "categories": [
+    "01_자격의정석"
+  ],
+  "packCount": 1140,
+  "questionCount": 3837463,
+  "subjectCount": 5514,
+  "jsonTotalMB": 6997.0,
+  "gzipTotalBytes": 615239169,
+  "gzipTotalMB": 615.2,
+  "deployTotalBytes": 615239169,
+  "deployTotalMB": 615.2,
+  "githubPagesLimitBytes": 1000000000,
+  "headroomBytes": 384760831,
+  "headroomMB": 384.8,
+  "usagePercent": 61.5,
+  "fitsGzip": true,
+  "fits": true,
+  "perCategory": {
+    "01_자격의정석": {
+      "packs": 1140,
+      "jsonMB": 6997.0,
+      "gzipMB": 615.2
+    }
+  }
 }
