@@ -1,0 +1,114 @@
+{
+  "bundleVersion": "3.24.0",
+  "generatedAt": "2026-12-16T18:04:21+09:00",
+  "limitBytes": 1000000000,
+  "total": {
+    "gzipBytes": 1100281543,
+    "gzipMB": 1100.3,
+    "overLimitBytes": 100281543,
+    "fits": false
+  },
+  "parts": {
+    "part1": {
+      "categories": [
+        "01_자격의정석"
+      ],
+      "packs": 1091,
+      "questionCount": 3654941,
+      "gzipBytes": 589409541,
+      "gzipMB": 589.4,
+      "headroomMB": 410.6,
+      "fits": true,
+      "site": "https://kwangmin88.github.io/superapp-cdn/",
+      "manifest": "manifest_part1.json"
+    },
+    "part2": {
+      "categories": [
+        "02_공시의정석",
+        "03_수능논술의정석",
+        "04_CertAtlas_US",
+        "05_ExamPass_Asia"
+      ],
+      "packs": 482,
+      "questionCount": 1444664,
+      "gzipBytes": 351354443,
+      "gzipMB": 351.4,
+      "headroomMB": 648.6,
+      "fits": true,
+      "site": "https://kwangmin88.github.io/superapp-cdn-b/",
+      "manifest": "manifest_part2.json"
+    },
+    "part3": {
+      "categories": [
+        "06_EuroCert_Master",
+        "07_GlobalPass",
+        "08_TechCert_Pro",
+        "09_LinguaPass_Global"
+      ],
+      "packs": 380,
+      "questionCount": 975065,
+      "gzipBytes": 159517559,
+      "gzipMB": 159.5,
+      "headroomMB": 840.5,
+      "fits": true,
+      "site": "https://kwangmin88.github.io/superapp-cdn-c/",
+      "manifest": "manifest_part3.json"
+    }
+  },
+  "perCategory": {
+    "01_자격의정석": {
+      "packs": 1091,
+      "gzipBytes": 589409541,
+      "gzipMB": 589.4,
+      "part": 1
+    },
+    "02_공시의정석": {
+      "packs": 38,
+      "gzipBytes": 7960811,
+      "gzipMB": 8.0,
+      "part": 2
+    },
+    "03_수능논술의정석": {
+      "packs": 34,
+      "gzipBytes": 9579027,
+      "gzipMB": 9.6,
+      "part": 2
+    },
+    "04_CertAtlas_US": {
+      "packs": 318,
+      "gzipBytes": 286515954,
+      "gzipMB": 286.5,
+      "part": 2
+    },
+    "05_ExamPass_Asia": {
+      "packs": 92,
+      "gzipBytes": 47298651,
+      "gzipMB": 47.3,
+      "part": 2
+    },
+    "06_EuroCert_Master": {
+      "packs": 90,
+      "gzipBytes": 32466181,
+      "gzipMB": 32.5,
+      "part": 3
+    },
+    "07_GlobalPass": {
+      "packs": 116,
+      "gzipBytes": 48800847,
+      "gzipMB": 48.8,
+      "part": 3
+    },
+    "08_TechCert_Pro": {
+      "packs": 118,
+      "gzipBytes": 61123114,
+      "gzipMB": 61.1,
+      "part": 3
+    },
+    "09_LinguaPass_Global": {
+      "packs": 56,
+      "gzipBytes": 17127417,
+      "gzipMB": 17.1,
+      "part": 3
+    }
+  }
+}

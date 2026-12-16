@@ -1,71 +1,35 @@
 {
-  "generatedAt": "2026-12-14T06:33:19+09:00",
-  "bundleVersion": "3.16.0",
+  "generatedAt": "2026-12-16T05:26:54+09:00",
+  "bundleVersion": "3.24.0",
   "packsRoot": "products/superapp-packs",
   "stage": "products/superapp-cdn-stage",
-  "packCount": 1526,
-  "questionCount": 4723252,
+  "packCount": 1091,
+  "questionCount": 3654941,
   "plainStagedQuestionCount": 0,
-  "jsonTotalBytes": 8803488886,
-  "jsonTotalMB": 8803.5,
-  "gzipTotalBytes": 795917170,
-  "gzipTotalMB": 795.9,
-  "gzipRatio": 0.0904,
+  "jsonTotalBytes": 13282966427,
+  "jsonTotalMB": 13283.0,
+  "gzipTotalBytes": 589409541,
+  "gzipTotalMB": 589.4,
+  "gzipRatio": 0.0828,
   "plainStagedBytes": 0,
   "plainStagedMB": 0.0,
   "plainStagedPacks": [],
-  "deployTotalBytes": 795917170,
-  "deployTotalMB": 795.9,
+  "deployTotalBytes": 589409541,
+  "deployTotalMB": 589.4,
   "githubPagesLimitBytes": 1000000000,
   "fitsJson": false,
   "fitsGzip": true,
-  "headroomBytesGB": 204.1,
+  "headroomBytesGB": 410.6,
   "perCategory": {
     "01_자격의정석": {
-      "packs": 912,
-      "jsonMB": 5023.6,
-      "gzipMB": 479.9
-    },
-    "02_공시의정석": {
-      "packs": 38,
-      "jsonMB": 80.2,
-      "gzipMB": 6.5
-    },
-    "03_수능논술의정석": {
-      "packs": 34,
-      "jsonMB": 89.0,
-      "gzipMB": 7.7
-    },
-    "04_CertAtlas_US": {
-      "packs": 196,
-      "jsonMB": 2056.9,
-      "gzipMB": 157.8
-    },
-    "05_ExamPass_Asia": {
-      "packs": 72,
-      "jsonMB": 333.7,
-      "gzipMB": 35.0
-    },
-    "06_EuroCert_Master": {
-      "packs": 66,
-      "jsonMB": 228.7,
-      "gzipMB": 20.7
-    },
-    "07_GlobalPass": {
-      "packs": 64,
-      "jsonMB": 240.2,
-      "gzipMB": 24.4
-    },
-    "08_TechCert_Pro": {
-      "packs": 93,
-      "jsonMB": 605.4,
-      "gzipMB": 49.8
-    },
-    "09_LinguaPass_Global": {
-      "packs": 51,
-      "jsonMB": 145.8,
-      "gzipMB": 14.1
+      "packs": 1091,
+      "jsonMB": 6554.1,
+      "gzipMB": 589.4
     }
   },
-  "uncompressedLimitIEC": 1073741824
+  "uncompressedLimitIEC": 1073741824,
+  "part": 1,
+  "partOf": 3,
+  "site": "https://kwangmin88.github.io/superapp-cdn/",
+  "fits": true
 }

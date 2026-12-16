@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1.0.0",
+  "bundleVersion": "3.24.0",
+  "generatedAt": "2026-12-16T08:52:06+09:00",
+  "partCount": 3,
+  "defaultCdnBase": "https://kwangmin88.github.io/superapp-cdn/",
+  "defaultManifest": "manifest_part1.json",
+  "fallbackManifests": [
+    "manifest_part2.json",
+    "manifest_part3.json"
+  ],
+  "manifestBases": {
+    "manifest_part1.json": "https://kwangmin88.github.io/superapp-cdn/",
+    "manifest_part2.json": "https://kwangmin88.github.io/superapp-cdn-b/",
+    "manifest_part3.json": "https://kwangmin88.github.io/superapp-cdn-c/"
+  },
+  "byCategory": {
+    "01_자격의정석": "https://kwangmin88.github.io/superapp-cdn/",
+    "02_공시의정석": "https://kwangmin88.github.io/superapp-cdn-b/",
+    "03_수능논술의정석": "https://kwangmin88.github.io/superapp-cdn-b/",
+    "04_CertAtlas_US": "https://kwangmin88.github.io/superapp-cdn-b/",
+    "05_ExamPass_Asia": "https://kwangmin88.github.io/superapp-cdn-b/",
+    "06_EuroCert_Master": "https://kwangmin88.github.io/superapp-cdn-c/",
+    "07_GlobalPass": "https://kwangmin88.github.io/superapp-cdn-c/",
+    "08_TechCert_Pro": "https://kwangmin88.github.io/superapp-cdn-c/",
+    "09_LinguaPass_Global": "https://kwangmin88.github.io/superapp-cdn-c/"
+  },
+  "manifests": {
+    "01_자격의정석": "manifest_part1.json",
+    "02_공시의정석": "manifest_part2.json",
+    "03_수능논술의정석": "manifest_part2.json",
+    "04_CertAtlas_US": "manifest_part2.json",
+    "05_ExamPass_Asia": "manifest_part2.json",
+    "06_EuroCert_Master": "manifest_part3.json",
+    "07_GlobalPass": "manifest_part3.json",
+    "08_TechCert_Pro": "manifest_part3.json",
+    "09_LinguaPass_Global": "manifest_part3.json"
+  },
+  "categoryPart": {
+    "01_자격의정석": 1,
+    "02_공시의정석": 2,
+    "03_수능논술의정석": 2,
+    "04_CertAtlas_US": 2,
+    "05_ExamPass_Asia": 2,
+    "06_EuroCert_Master": 3,
+    "07_GlobalPass": 3,
+    "08_TechCert_Pro": 3,
+    "09_LinguaPass_Global": 3
+  },
+  "parts": [
+    {
+      "part": 1,
+      "site": "https://kwangmin88.github.io/superapp-cdn/",
+      "manifest": "manifest_part1.json",
+      "categories": [
+        "01_자격의정석"
+      ],
+      "packs": 1091,
+      "gzBytes": 589409541,
+      "gzMB": 589.4,
+      "fits": true
+    },
+    {
+      "part": 2,
+      "site": "https://kwangmin88.github.io/superapp-cdn-b/",
+      "manifest": "manifest_part2.json",
+      "categories": [
+        "02_공시의정석",
+        "03_수능논술의정석",
+        "04_CertAtlas_US",
+        "05_ExamPass_Asia"
+      ],
+      "packs": 482,
+      "gzBytes": 351354443,
+      "gzMB": 351.4,
+      "fits": true
+    },
+    {
+      "part": 3,
+      "site": "https://kwangmin88.github.io/superapp-cdn-c/",
+      "manifest": "manifest_part3.json",
+      "categories": [
+        "06_EuroCert_Master",
+        "07_GlobalPass",
+        "08_TechCert_Pro",
+        "09_LinguaPass_Global"
+      ],
+      "packs": 380,
+      "gzBytes": 159517559,
+      "gzMB": 159.5,
+      "fits": true
+    }
+  ]
+}
