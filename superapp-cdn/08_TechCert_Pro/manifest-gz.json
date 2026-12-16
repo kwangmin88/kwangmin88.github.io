@@ -3,28 +3,22 @@
   "manifestType": "category_manifest",
   "category": "08_TechCert_Pro",
   "displayName": "TechCert Pro",
-  "designSystem": "SEED Design V3",
-  "accent": {
-    "main": "#1D4ED8",
-    "dark": "#1E40AF",
-    "soft": "#DBE6FE",
-    "tint": "#F2F6FF",
-    "onAccent": "#FFFFFF"
-  },
-  "bundleVersion": "3.24.0",
+  "bundleVersion": "3.25.0",
   "cdnProfile": "gzip",
-  "packCount": 118,
-  "questionCount": 311062,
-  "subjectCount": 1407,
-  "updatedAt": "2026-12-16T05:21:56+09:00",
+  "packCount": 126,
+  "questionCount": 334649,
+  "subjectCount": 1476,
+  "basePath": "packs/",
+  "updatedAt": "2026-12-17T04:52:10+09:00",
   "movedTo": "https://kwangmin88.github.io/superapp-cdn-c/manifest_part3.json",
   "movedCategoryManifest": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/manifest-gz.json",
   "stub": true,
-  "note": "v3.24.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.25.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "aws-pro-specialty-master",
       "appId": "aws-pro-specialty-master",
+      "packageId": "kr.workinvision.superapp.awsprospecialtymaster",
       "title": "AWS Professional · Specialty",
       "subtitle": "일반",
       "tagline": "TechCert Pro · 2,445문항 통합 팩",
@@ -40,11 +34,13 @@
       "bytesRaw": 5110898,
       "encoding": "gzip",
       "sha256Gz": "49b8f2229436a771b06149e81301ece512c303dceb4c7c050ff65c6576a594ed",
+      "sha256": "92eac48b537378ceb3eee28808daebcff46e4c46ae9cc9ee2e0cae98b4c53ff3",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/aws-pro-specialty-master_pack.json.gz"
     },
     {
       "appSlug": "adobecppass",
       "appId": "adobecppass",
+      "packageId": "kr.workinvision.adobecppass",
       "title": "Adobe Certified Professional 마스터 — Visual Design Using Adobe Photoshop",
       "subtitle": "Working in the Design Industry · Project Setup and Interface · Layers, Masks, and Adjustments · Adding Content to a Document · Modifying Visual Elements · Publishing Digital Media — 6개 공식 영역 · 4지선다 3,300문항",
       "tagline": "Adobe Certified Professional 2025 시험 목표 6개 영역을 그대로 옮긴 3,300문항 — 30문항·50분·700/1,000 합격 기준의 선택형 지식을 집중 훈련",
@@ -60,11 +56,13 @@
       "bytesRaw": 5001626,
       "encoding": "gzip",
       "sha256Gz": "bd87972aefed009a52618d63d2a8e681818f3c854aa03c7f9f54ce6b677f0756",
+      "sha256": "37aa2e05c9637e90423801b7433e1210a2f1bf2b4dd403dba88f442fa9f64c2b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/adobecppass_pack.json.gz"
     },
     {
       "appSlug": "global-ccsp-2027",
       "appId": "global-ccsp-2027",
+      "packageId": "kr.workinvision.global-ccsp-2027",
       "title": "CCSP 마스터 — ISC2 Certified Cloud Security Professional 4지선다 6도메인 (Cloud Concepts, Architecture and Design·Cloud Data Security·Cloud Platform and Infrastructure Security·Cloud Application Security·Cloud Security Operations·Legal, Risk and Compliance)",
       "subtitle": "Cloud Concepts, Architecture and Design · Cloud Data Security · Cloud Platform and Infrastructure Security · Cloud Application Security · Cloud Security Operations · Legal, Risk and Compliance",
       "tagline": "ISC2 공식 안내 그대로 — 125문항·3시간, 문항마다 네 개 선택지 중 정답 하나, 1,000점 만점에 700점 이상이면 합격, 도메인 비중 17·20·17·17·16·13%",
@@ -80,11 +78,13 @@
       "bytesRaw": 5903932,
       "encoding": "gzip",
       "sha256Gz": "8ad7079425b32c40e36aa8db28256504c6c04dd920dfa7c3310b8e23b15fb3fe",
+      "sha256": "479d41ef74af88fea530a9ffa88eebcde69b974735c99a8c4ab615b42d295e0f",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-ccsp-2027_pack.json.gz"
     },
     {
       "appSlug": "global-cdpse-2027",
       "appId": "global-cdpse-2027",
+      "packageId": "kr.workinvision.global-cdpse-2027",
       "title": "CDPSE 마스터 — ISACA Certified Data Privacy Solutions Engineer 4지선다 4도메인 (Privacy Governance·Privacy Risk Management and Compliance·Data Life Cycle Management·Privacy Engineering) 3,300문항",
       "subtitle": "Privacy Governance · Privacy Risk Management and Compliance · Data Life Cycle Management · Privacy Engineering",
       "tagline": "ISACA 2025 개정 출제기준 그대로 — 120문항·3시간 30분, 문항마다 네 개 선택지 중 정답 하나, 오답 감점 없음, 200~800점 척도에 450점 합격, 도메인 비중 20·18·23·39%. 도메인 단독 모의고사와 3,300문항 문제은행",
@@ -100,11 +100,13 @@
       "bytesRaw": 5483837,
       "encoding": "gzip",
       "sha256Gz": "121b5a7d63dada805d54bff9a11e626167524dba19a860226564d1706223f01f",
+      "sha256": "465e6bd59c12fa794557c26d6b31443c76487ba7a26c049526f26f70b16d1199",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-cdpse-2027_pack.json.gz"
     },
     {
       "appSlug": "cehpass",
       "appId": "cehpass",
+      "packageId": "kr.workinvision.cehpass",
       "title": "CEH 마스터 — EC-Council 공인 윤리적 해커",
       "subtitle": "9개 도메인 · 125문항·4시간 4지선다 대비",
       "tagline": "CEH v13 블루프린트 9개 도메인을 2,100문항으로 — 정찰부터 클라우드 공격까지",
@@ -120,11 +122,13 @@
       "bytesRaw": 2560079,
       "encoding": "gzip",
       "sha256Gz": "d9badf28b0b992d44a1a44843ade10600afda77548fbfe1e940ba907b9ac5d09",
+      "sha256": "cf8e5fae0ce33aa69f9fd10c2bd9ed98372a73ba91225464e5732b2ef2c5c608",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/cehpass_pack.json.gz"
     },
     {
       "appSlug": "global-cgeit-2027",
       "appId": "global-cgeit-2027",
+      "packageId": "kr.workinvision.global-cgeit-2027",
       "title": "CGEIT 마스터 — ISACA Certified in the Governance of Enterprise IT 4지선다 4도메인 (Governance of Enterprise IT·IT Resources·Benefits Realization·Risk Optimization) 3,300문항",
       "subtitle": "Governance of Enterprise IT · IT Resources · Benefits Realization · Risk Optimization",
       "tagline": "ISACA 공식 지침 그대로 — 150문항·4시간, 문항마다 네 개 선택지 중 가장 적절한 답 하나, 오답 감점 없음, 200~800점 척도에 450점 합격, 4개 도메인 비중 40·15·26·19%. 도메인 단독 모의고사와 3,300문항 문제은행",
@@ -140,11 +144,13 @@
       "bytesRaw": 5273247,
       "encoding": "gzip",
       "sha256Gz": "d4a62158fa7af4390d05ac83e5f0a15e587063c673e25ad437ae20c8e8116f7a",
+      "sha256": "e7624281c6ee5fe36334ee0ecdb06662ff3a7e5e4f0bab9d22c03f895a11b05a",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-cgeit-2027_pack.json.gz"
     },
     {
       "appSlug": "criscpass",
       "appId": "criscpass",
+      "packageId": "kr.workinvision.criscpass",
       "title": "CRISC 마스터 — ISACA IT리스크",
       "subtitle": "4도메인 2,100문항 · 4지선다 · 150문항 240분 대비",
       "tagline": "거버넌스·리스크 평가·대응·기술보안을 ISACA ECO 2025 구조 그대로",
@@ -160,11 +166,35 @@
       "bytesRaw": 3101861,
       "encoding": "gzip",
       "sha256Gz": "4861a1b3a01ac6de4d1e6dca4f3bf37fa1246049e4d86fa3724f597d64ba0650",
+      "sha256": "024548c53421dc5be6bf31a15c2f697f77d02fddfdf4361b3820d6b5c56c1e02",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/criscpass_pack.json.gz"
+    },
+    {
+      "appSlug": "global-isc2-csslp-2027",
+      "appId": "global-isc2-csslp-2027",
+      "packageId": "kr.workinvision.global-isc2-csslp-2027",
+      "title": "CSSLP 마스터 — ISC2 Certified Secure Software Lifecycle Professional 4지선다 8도메인 (Secure Software Concepts·Secure Software Lifecycle Management·Secure Software Requirements·Secure Software Architecture and Design·Secure Software Implementation·Secure Software Testing·Secure Software Deployment, Operations, Maintenance·Secure Software Supply Chain)",
+      "subtitle": "Secure Software Concepts · Secure Software Lifecycle Management · Secure Software Requirements · Secure Software Architecture and Design · Secure Software Implementation · Secure Software Testing · Secure Software Deployment, Operations, Maintenance · Secure Software Supply Chain",
+      "tagline": "ISC2 공식 안내 그대로 — 125문항·3시간, 문항마다 네 개 선택지 중 정답 하나, 1,000점 만점에 700점 이상이면 합격, 도메인 가중치 12·11·13·15·14·14·11·10%",
+      "category": "08_TechCert_Pro",
+      "examNames": [
+        "Certified Secure Software Lifecycle Professional (CSSLP) — ISC2"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:10+09:00",
+      "bytes": 389650,
+      "bytesRaw": 6096830,
+      "encoding": "gzip",
+      "sha256Gz": "47ae70df41c8aaf9be10ad89e88d1d59d1cfcc67cfa4e08bf46b7a2e9ae6b3b7",
+      "sha256": "1fb5b6201a392f76c6f557ebf7afd8b777afd0baab54233d7ca6a0c0bc9da84e",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-isc2-csslp-2027_pack.json.gz"
     },
     {
       "appSlug": "cwnapass",
       "appId": "cwnapass",
+      "packageId": "kr.workinvision.cwnapass",
       "title": "CWNA 마스터 — 무선 네트워크 관리자 국제자격 (CWNA-110)",
       "subtitle": "Radio Frequency (RF) Technologies · WLAN Regulations and Standards · WLAN Protocols and Devices · WLAN Network Architecture and Design Concepts · WLAN Network Security · RF Validation and Remediation — 6개 공식 지식 영역 · 4지선다 3,300문항",
       "tagline": "CWNP CWNA-110 Objectives 6개 지식 영역 가중치 그대로 3,300문항 — RF 15% · 규정·표준 20% · 프로토콜·장비 20% · 아키텍처·설계 15% · 보안 10% · RF 검증·교정 20%",
@@ -180,11 +210,13 @@
       "bytesRaw": 4398954,
       "encoding": "gzip",
       "sha256Gz": "a3924eff87f47e4bd0a5ab6728de0eacd97502a971787b9dfb32bf002cd1b224",
+      "sha256": "1c2015c936a6b00ba2270ff18db9cc60556ebb882d9eed6f0bd4c523b06b2a88",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/cwnapass_pack.json.gz"
     },
     {
       "appSlug": "cisco-net-pro",
       "appId": "cisco-net-pro",
+      "packageId": "kr.workinvision.superapp.cisconetpro",
       "title": "Cisco CCNA · CCNP",
       "subtitle": "auto · ipc · ips",
       "tagline": "TechCert Pro · 2,900문항 통합 팩",
@@ -200,11 +232,13 @@
       "bytesRaw": 4287845,
       "encoding": "gzip",
       "sha256Gz": "376ca91f7e9f04bd25853df22c8184dd32e34c5116528d0e9547e131d2877671",
+      "sha256": "e360cfc2838b4ed887bf910a1f4c662516b4818b3cea68c0815d77775ba13ff3",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/cisco-net-pro_pack.json.gz"
     },
     {
       "appSlug": "comptiaappass",
       "appId": "comptiaappass",
+      "packageId": "kr.workinvision.comptiaappass",
       "title": "CompTIA A+ V15 마스터 — CompTIA A+ Certification (Core 1 220-1201 · Core 2 220-1202)",
       "subtitle": "Core 1·Core 2 9개 공식 영역 — 4지선다 3,300문항 · 실제 비중 그대로의 실전 모의고사",
       "tagline": "CompTIA A+ V15(2025년 3월 출시) Core 1·Core 2 9개 영역 3,300문항 — 90문항·90분 실전 모의고사와 영역 단독 모의고사",
@@ -220,11 +254,13 @@
       "bytesRaw": 6319086,
       "encoding": "gzip",
       "sha256Gz": "f494b762b850bb95a8c18d3f68da999d9be0839733ecf033d5ead80a0466704b",
+      "sha256": "7724ce9b6b3b1fc3ef579892c5edeba1c26e85080ce6e9530faecc5c2da66e9c",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/comptiaappass_pack.json.gz"
     },
     {
       "appSlug": "comptia-adv-cyber-pro",
       "appId": "comptia-adv-cyber-pro",
+      "packageId": "kr.workinvision.superapp.comptiaadvcyberpro",
       "title": "CompTIA Security+ · CySA+",
       "subtitle": "일반",
       "tagline": "TechCert Pro · 2,676문항 통합 팩",
@@ -240,11 +276,13 @@
       "bytesRaw": 4198323,
       "encoding": "gzip",
       "sha256Gz": "f2b335154c71a433df331a643d6b2a2d2e406d146fe9e75d1c3f7a3cb4018e86",
+      "sha256": "cf7da6eb613dca650a7eda41adda5df6dab212ca0679ba30379b85b37dc40dd4",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/comptia-adv-cyber-pro_pack.json.gz"
     },
     {
       "appSlug": "databricks-ai-eng-pro",
       "appId": "databricks-ai-eng-pro",
+      "packageId": "kr.workinvision.superapp.databricksaiengpro",
       "title": "Databricks AI Engineering",
       "subtitle": "일반",
       "tagline": "TechCert Pro · 2,378문항 통합 팩",
@@ -260,11 +298,13 @@
       "bytesRaw": 2221932,
       "encoding": "gzip",
       "sha256Gz": "b6c7c7606ef781068d7d47c1cec05a9cc88534c9217345d57ce5eaf51e1f9ec2",
+      "sha256": "fa23eb6b595f6899ef0474c183927d5ed078105e6f17fdd179a668f990dc68e2",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/databricks-ai-eng-pro_pack.json.gz"
     },
     {
       "appSlug": "githubcertpro",
       "appId": "githubcertpro",
+      "packageId": "com.workinvision.githubcertpro",
       "title": "GitHub Certifications 2026",
       "subtitle": "2,210 questions · 75-question mock papers · 51 code labs",
       "tagline": "GitHub Foundations, Actions and Administration with Copilot and InnerSource practice: Git and GitHub basics, workflows and runners, permissions and branch governance, security features and audit",
@@ -280,11 +320,13 @@
       "bytesRaw": 4669739,
       "encoding": "gzip",
       "sha256Gz": "025b90e9f76d27d1af649ddc3ae04235662f4811faa7d6b3e3e0df3443739020",
+      "sha256": "ade905e9bb947f83865ebd799391c9af66437c95185c93c658fa7db8f82ad455",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/githubcertpro_pack.json.gz"
     },
     {
       "appSlug": "gcpcloudpro",
       "appId": "gcpcloudpro",
+      "packageId": "com.workinvision.gcpcloudpro",
       "title": "Google Cloud ACE & PCA 2026",
       "subtitle": "2 certifications · 2,105 questions · 36 commands · 50 papers",
       "tagline": "Associate Cloud Engineer and Professional Cloud Architect, with gcloud and Terraform command drills",
@@ -301,11 +343,13 @@
       "bytesRaw": 5450832,
       "encoding": "gzip",
       "sha256Gz": "f0ef233c43976e148e5792cc92db62ef5d45f3acf4c55f6fd97492548cbdbca5",
+      "sha256": "86854a80c9467eb251a1ac1b211ec43c7dd2cadd9b84095583fc8fff75db6c50",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/gcpcloudpro_pack.json.gz"
     },
     {
       "appSlug": "jp-ipa-2027",
       "appId": "jp-ipa-2027",
+      "packageId": "kr.workinvision.jp-ipa-2027",
       "title": "IPA 마스터 — 일본 정보처리기술자시험 사지선다 3구분 (ITパスポート試験·基本情報技術者試験 科目A·応用情報技術者試験 科目A)",
       "subtitle": "ITパスポート試験 · 基本情報技術者試験 科目A · 応用情報技術者試験 科目A",
       "tagline": "IPA 情報処理技術者試験の四肢択一区分 그대로 — 전 문항 四肢択一 단일정답, ITパスポート 100문항·120분, 基本情報 科目A 60문항·90분, 応用情報 科目A 80문항·150분, 구분별 단독 모의·3구분 연속 모의·3,300문항 문제은행",
@@ -323,11 +367,79 @@
       "bytesRaw": 7102473,
       "encoding": "gzip",
       "sha256Gz": "2f8d5f98349be26a54f592a29a483eaaba2329343e3e6727fcfccee2471c73b6",
+      "sha256": "d03484e686d628219a8633ce34122d7923a76a5fa917f3988cad87522d782b03",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/jp-ipa-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "global-isaca-ccs-2027",
+      "appId": "global-isaca-ccs-2027",
+      "packageId": "kr.workinvision.global-isaca-ccs-2027",
+      "title": "ISACA CCS 마스터 — Certified Cybersecurity Specialist 4지선다 3도메인 (Cybersecurity Principles and Techniques · Secure by Design · Security Operations)",
+      "subtitle": "ISACA CCS · 120 multiple-choice questions · 3 domains",
+      "tagline": "ISACA 공식 시험 안내서 그대로 — 모든 문항이 4개 선택지 중 하나의 최선 정답(four options), 120문항·210분, 도메인 가중치 24·42·34%",
+      "category": "08_TechCert_Pro",
+      "examNames": [
+        "ISACA Certified Cybersecurity Specialist (CCS)"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:09+09:00",
+      "bytes": 573587,
+      "bytesRaw": 5320248,
+      "encoding": "gzip",
+      "sha256Gz": "c7b4f17fa87790cfa1e2db40a927af14b299106377dda15d8c57e15ef161bf59",
+      "sha256": "866c9211446cbe8ff533bda3d4063563405f39903c7887d29324bad024952ffb",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-isaca-ccs-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "global-isc2-cc-2027",
+      "appId": "global-isc2-cc-2027",
+      "packageId": "kr.workinvision.global-isc2-cc-2027",
+      "title": "ISC2 CC 마스터 — Certified in Cybersecurity 4지선다 5도메인 (Security Principles · Security Governance · Identity and Access Management Concepts · Networking and Cloud Security Concepts · Security Operations and Incident Response)",
+      "subtitle": "ISC2 CC · 100 multiple-choice questions · 4 choices · 2 hours",
+      "tagline": "ISC2 Candidate Information Bulletin 그대로 — CC는 100문항 4지선다·2시간·700/1,000 통과, 도메인 가중치는 Security Principles 24% · Security Governance 17.3% · IAM Concepts 20% · Networking and Cloud Security Concepts 21.3% · Security Operations and Incident Response 17.3%",
+      "category": "08_TechCert_Pro",
+      "examNames": [
+        "ISC2 Certified in Cybersecurity (CC)"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:09+09:00",
+      "bytes": 469114,
+      "bytesRaw": 5519044,
+      "encoding": "gzip",
+      "sha256Gz": "449358297cb3f315b96dfdb48cb50b9f3483631b8fb4e552184326af853d6ddc",
+      "sha256": "6c0d4eadd86ef4d4911e573a0e370719e80cad38b76a6083e1fec78af4206260",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-isc2-cc-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "global-isc2-cgrc-2027",
+      "appId": "global-isc2-cgrc-2027",
+      "packageId": "kr.workinvision.global-isc2-cgrc-2027",
+      "title": "ISC2 CGRC 마스터 — Certified in Governance, Risk and Compliance 4지선다 7도메인 (Security and Privacy Governance, Risk Management, and Compliance Program · Scope of the System · Selection and Approval of Framework, Security, and Privacy Controls · Implementation of Security and Privacy Controls · Assessment/Audit of Security and Privacy Controls · System Compliance · Compliance Maintenance)",
+      "subtitle": "ISC2 CGRC · 125 multiple choice, 4 choices · 3 hours · 700/1,000",
+      "tagline": "ISC2 공식 Candidate Bulletin 그대로 — CGRC는 「125 multiple choice, 4 choices」·3시간·1,000점 만점 700점 통과이며, 7개 도메인 가중치 16·10·14·17·16·14·13%를 그대로 과목 배분에 반영했다",
+      "category": "08_TechCert_Pro",
+      "examNames": [
+        "ISC2 Certified in Governance, Risk and Compliance (CGRC)"
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:09+09:00",
+      "bytes": 234571,
+      "bytesRaw": 5827621,
+      "encoding": "gzip",
+      "sha256Gz": "4a2cf9a266fadbf91e3b1ab76195d333ec1d779fb5bdc67641b3329430dbf82c",
+      "sha256": "70ae79eb76d684f6866768fab9c87075ace6dc15dd44c7cf46cd1be54119a589",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-isc2-cgrc-2027_pack.json.gz"
     },
     {
       "appSlug": "sscppass",
       "appId": "sscppass",
+      "packageId": "kr.workinvision.sscppass",
       "title": "ISC2 SSCP 마스터 — 정보보안 실무자 7도메인",
       "subtitle": "Security Concepts and Practices · Access Controls · Risk Identification, Monitoring and Analysis · Incident Response and Recovery · Cryptography · Network and Communications Security · Systems and Application Security — 7개 도메인 · 4지선다 3,300문항",
       "tagline": "ISC2 SSCP 2025 개정 — 7도메인 가중치 16/15/15/14/9/16/15, CAT 100~125문항·2시간·700/1000, 3,300문항",
@@ -343,11 +455,13 @@
       "bytesRaw": 5403785,
       "encoding": "gzip",
       "sha256Gz": "887789ee3b1d7e157b0b7056b88ee2cbade250d29606afcd91a18d80622f35e1",
+      "sha256": "8e82dfcf659fa81d7b756f63a854f7493a8dc4f0c5ba209c77a0cbaa8f613cd3",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/sscppass_pack.json.gz"
     },
     {
       "appSlug": "itil4pro",
       "appId": "itil4pro",
+      "packageId": "com.workinvision.itil4pro",
       "title": "ITIL 4 Foundation 2026",
       "subtitle": "2,175 questions · 40-question mock papers · 36 case drills",
       "tagline": "PeopleCert ITIL 4 Foundation across the seven syllabus learning outcomes, with the service value system, the six chain activities and fifteen practices in detail",
@@ -363,11 +477,13 @@
       "bytesRaw": 4946766,
       "encoding": "gzip",
       "sha256Gz": "1bed1bcfac79017758ff1f8d7209e165cedf04ec4f24245aaafc8dbaeeba3e9e",
+      "sha256": "13eb0a6b38b5fd42f85a71df3062fccf81b7c15d27319d89766bb53030da8876",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/itil4pro_pack.json.gz"
     },
     {
       "appSlug": "jnciapass",
       "appId": "jnciapass",
+      "packageId": "kr.workinvision.jnciapass",
       "title": "JNCIA-Junos 마스터 — 주니퍼 네트웍스 준회원 자격 (JN0-106)",
       "subtitle": "Networking Fundamentals · Junos OS Fundamentals · User Interfaces · Configuration Basics · Operational Monitoring and Maintenance · Routing Fundamentals · Routing Policy and Firewall Filters — 7개 공식 시험 영역 · 4지선다 3,300문항",
       "tagline": "JNCIA-Junos(JN0-106) 공개 시험 목표 7개 영역을 그대로 옮긴 3,300문항 — 65문항·90분·Junos OS 21.2 기준",
@@ -383,11 +499,13 @@
       "bytesRaw": 4888386,
       "encoding": "gzip",
       "sha256Gz": "1fe2a62ab10935ef1f969f027387ce5196c507f8b584803c243e2968966a82e6",
+      "sha256": "1dea30897b101114325c8ca3dbd205eca517c40128b16f4c578d0d845f83b14c",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/jnciapass_pack.json.gz"
     },
     {
       "appSlug": "k8s-cncf-master-2026",
       "appId": "k8s-cncf-master-2026",
+      "packageId": "com.workinvision.k8scncfmaster2026",
       "title": "Kubernetes & Cloud Native 마스터 (CKA·CKAD·CKS·KCNA)",
       "subtitle": "4개 자격 통합 2,100문항",
       "tagline": "TechCert Pro · Kubernetes CNCF 2,100문항 마스터 팩",
@@ -406,11 +524,13 @@
       "bytesRaw": 1820889,
       "encoding": "gzip",
       "sha256Gz": "6939f38b3731ff408d716613273946544b732e18c1969e103749149be08fef93",
+      "sha256": "a7924842e852506e0eb51a01991526c7a159439724d43d30e57d12974cab3b86",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/k8s-cncf-master-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-llmops-aigov-2026",
       "appId": "tech-llmops-aigov-2026",
+      "packageId": "kr.workinvision.tech-llmops-aigov-2026",
       "title": "LLMOps·엔터프라이즈 RAG·AI 거버넌스 마스터",
       "subtitle": "4개 영역 통합 2,100문항",
       "tagline": "TechCert Pro · LLMOps·RAG·ISO/IEC 42001·NIST AI RMF·EU AI Act 2,100문항",
@@ -429,11 +549,13 @@
       "bytesRaw": 2065187,
       "encoding": "gzip",
       "sha256Gz": "5aad8fc4e3105c7b8fe42965022de63dbdf67facbe3f878f31acdfa0419f2949",
+      "sha256": "116851b4964b8c612d15c5305b43354791f8dd0d17a12b53e63cfc88d56bc8d3",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-llmops-aigov-2026_pack.json.gz"
     },
     {
       "appSlug": "linux-infra-master-pro",
       "appId": "linux-infra-master-pro",
+      "packageId": "kr.workinvision.superapp.linuxinframasterpro",
       "title": "Linux · 서버 인프라(RHCE·LPIC)",
       "subtitle": "auto · sec · sys",
       "tagline": "TechCert Pro · 2,989문항 통합 팩",
@@ -449,11 +571,13 @@
       "bytesRaw": 2039949,
       "encoding": "gzip",
       "sha256Gz": "83ac50fe558a2612c9c0d438635e27c86b520dbc4f958c1db10b58a5b8ae0d2a",
+      "sha256": "7bf3dfba30985ce7b2cac10da3245fcabd528567f2f2a9b7b5235ccb3effd865",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/linux-infra-master-pro_pack.json.gz"
     },
     {
       "appSlug": "globalazure",
       "appId": "globalazure",
+      "packageId": "com.workinvision.globalazure",
       "title": "Microsoft Azure 자격증 2026",
       "subtitle": "5과목 3,150문항 + 모의고사 53세트",
       "tagline": "클라우드 기초부터 엔터프라이즈 설계까지 한 앱에",
@@ -469,11 +593,13 @@
       "bytesRaw": 7882668,
       "encoding": "gzip",
       "sha256Gz": "ff534c1f4d176dc3cddaf1a835609fc967df8eb8d8d0cd1404f250f21e2c328f",
+      "sha256": "d7f441a090d9b1fe66d35870addc8d66b8c905de7b2f9a4ebad4c58ce46e362a",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/globalazure_pack.json.gz"
     },
     {
       "appSlug": "sc300pass",
       "appId": "sc300pass",
+      "packageId": "kr.workinvision.sc300pass",
       "title": "Microsoft SC-300 마스터 — Entra ID 신원·액세스 관리자",
       "subtitle": "Implement and manage user identities · Implement authentication and access management · Plan and implement workload identities · Plan and automate identity governance — 4개 공식 영역 · 4지선다 3,300문항",
       "tagline": "Microsoft SC-300 — 40~60문항·100분·700/1000, 공식 4영역 배분 3,300문항",
@@ -489,11 +615,13 @@
       "bytesRaw": 11013620,
       "encoding": "gzip",
       "sha256Gz": "60c62119eb2c93f5dd1a07659eb2d9ab19bc0ddaf7d2b6968160b6bab517b68f",
+      "sha256": "54071471a1518496c64d01358ecece94382c05cfb2f4359cabeec44ca9fa7127",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/sc300pass_pack.json.gz"
     },
     {
       "appSlug": "mongodbadbapass",
       "appId": "mongodbadbapass",
+      "packageId": "kr.workinvision.mongodbadbapass",
       "title": "MongoDB DBA 마스터 — MongoDB Certified Associate Database Administrator",
       "subtitle": "CRUD Operations · Indexes · Security · Replication · Server Administration · Monitoring and Performance Tuning · Philosophy and Features — 7개 공식 도메인 · 4지선다 3,300문항",
       "tagline": "MongoDB 공식 Associate DBA 스터디 가이드 7개 도메인 가중치 그대로 — 75문항·90분 시험의 3,300문항",
@@ -509,11 +637,13 @@
       "bytesRaw": 8994646,
       "encoding": "gzip",
       "sha256Gz": "a790b71d52e6c337a54a66fcd1b08ee0ddf32224c9dfa6b0317a3695215ec3ea",
+      "sha256": "0c60f41ab153294e50d8ee18ba0f0754bb945eebdba906d02707015a22bf8219",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/mongodbadbapass_pack.json.gz"
     },
     {
       "appSlug": "oraclejavasql",
       "appId": "oraclejavasql",
+      "packageId": "com.workinvision.oraclejavasql",
       "title": "Oracle Java OCP & SQL 2026",
       "subtitle": "2 credentials · 2,115 questions · 36 snippets · 50 papers",
       "tagline": "OCP Java SE 17/21 and Oracle Database SQL, with code-result drills and the real pass marks",
@@ -530,11 +660,13 @@
       "bytesRaw": 4218606,
       "encoding": "gzip",
       "sha256Gz": "7dbe51636f1030beab0a15b5a0122ad6f43794f951f8eddbc195315531f90c93",
+      "sha256": "c0a5eb579392ef8b62358c2b6421f07c15668fd866bf3cbfa588ede3710b20be",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/oraclejavasql_pack.json.gz"
     },
     {
       "appSlug": "tech-pmp-agile-sre-2026",
       "appId": "tech-pmp-agile-sre-2026",
+      "packageId": "com.workinvision.techpmpagilesre2026",
       "title": "PMP·Scrum·PRINCE2·SRE 프로젝트 리더십 마스터",
       "subtitle": "4개 자격 통합 2,100문항",
       "tagline": "TechCert Pro · PMP·PSM·PRINCE2 7·SRE 2,100문항 프로젝트·신뢰성 마스터 팩",
@@ -553,11 +685,13 @@
       "bytesRaw": 1869011,
       "encoding": "gzip",
       "sha256Gz": "767ac9a2d72be0a1cd18f095c1de515bd50a4df43c1685295539a4b3c870e85f",
+      "sha256": "7d95ed129e82a7b674ade19e9368c9799a265e5f9c377dae56b05544afa47efa",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-pmp-agile-sre-2026_pack.json.gz"
     },
     {
       "appSlug": "panwsecpro",
       "appId": "panwsecpro",
+      "packageId": "com.workinvision.panwsecpro",
       "title": "Palo Alto Networks PCNSA · PCNSE 2026",
       "subtitle": "2,160 questions · PCNSA 50-item and PCNSE 75-item mock papers · 46 CLI and packet-flow labs",
       "tagline": "Palo Alto Networks PCNSA and PCNSE across six PAN-OS domains: architecture, zones and routing, policy with App-ID and Content-ID, NAT and decryption, Panorama, HA and VPN, and troubleshooting",
@@ -574,11 +708,13 @@
       "bytesRaw": 4993212,
       "encoding": "gzip",
       "sha256Gz": "8cda5321a191c71c554e1eb7fe528172a314b5da78a5ddd326eb7af31db5b53e",
+      "sha256": "2997b6896b372ad695e1ccb89cc4003a4437f6143d51b4a7775315dbd9d7449d",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/panwsecpro_pack.json.gz"
     },
     {
       "appSlug": "powerbipass",
       "appId": "powerbipass",
+      "packageId": "kr.workinvision.powerbipass",
       "title": "Power BI 데이터 분석가 마스터 — Microsoft PL-300",
       "subtitle": "Prepare · Model · Visualize and analyze · Manage and secure · 11개 기술영역 4지선다 3,300문항",
       "tagline": "월 3,000만 명이 쓰는 Power BI — PL-300 공식 기술영역 11개 3,300문항",
@@ -594,11 +730,13 @@
       "bytesRaw": 10628491,
       "encoding": "gzip",
       "sha256Gz": "33de3e998bacede017b0f5e69d62491ce7d0be84a16411cc98f73fa6e7af51c0",
+      "sha256": "f292d9fe94fd800cf94e1ac5787c7d58805f27d3ea3c2ac0479fc51bed42be70",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/powerbipass_pack.json.gz"
     },
     {
       "appSlug": "enterprise-saas-pro",
       "appId": "enterprise-saas-pro",
+      "packageId": "kr.workinvision.superapp.enterprisesaaspro",
       "title": "SaaS · 엔터프라이즈 아키텍처",
       "subtitle": "일반",
       "tagline": "TechCert Pro · 2,717문항 통합 팩",
@@ -614,11 +752,13 @@
       "bytesRaw": 1890274,
       "encoding": "gzip",
       "sha256Gz": "51dce79f12c32871c11748253356575660dc7399251bb0b459e48af9ab2da60c",
+      "sha256": "1ca5d653e714b75e31cc583bb03063f2130268866c71935c538744a3381c776f",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/enterprise-saas-pro_pack.json.gz"
     },
     {
       "appSlug": "salesforcepass",
       "appId": "salesforcepass",
+      "packageId": "kr.workinvision.salesforcepass",
       "title": "Salesforce 마스터 — 공인 관리자 자격",
       "subtitle": "Configuration and Setup · Object Manager and Lightning App Builder · Data and Analytics Management · Workflow and Process Automation · Sales Applications · Service and Support Applications · Productivity and Collaboration · Agentforce and AI · 4지선다 3,300문항",
       "tagline": "2025년 인증 686,545건 — Platform Administrator 8개 영역 3,300문항",
@@ -634,11 +774,13 @@
       "bytesRaw": 4494872,
       "encoding": "gzip",
       "sha256Gz": "c72522f796b00c5165c918fc242d34d391b31ee3f8dce21d5edc34b695e93762",
+      "sha256": "fc654df678787b51767e9ae98e8b76a3d6124dddac0c5abd7c53979b9ca882db",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/salesforcepass_pack.json.gz"
     },
     {
       "appSlug": "togafpass",
       "appId": "togafpass",
+      "packageId": "kr.workinvision.togafpass",
       "title": "TOGAF Enterprise Architecture 마스터 — The Open Group TOGAF EA Foundation (OGEA-101)",
       "subtitle": "Concepts · Introduction to the ADM · Introduction to the ADM Techniques · Introduction to Applying the ADM · Introduction to Architecture Governance · Architecture Content",
       "tagline": "OGEA-101 시험 계획이 공개한 6개 주제와 문항 배분(8/14/6/4/3/5)을 그대로 옮긴 4지선다 3,300문항 — 40문항·60분·24문항(60%) 합격 기준 반영",
@@ -654,11 +796,13 @@
       "bytesRaw": 5381642,
       "encoding": "gzip",
       "sha256Gz": "d8f5241135d6ac2fcdf48fcd3cea62885391df6fd0d701278563ba891ceb187a",
+      "sha256": "c5cdd024e032f72a84651cc3b4746b444dca918be6a11577e43e87f55455c20b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/togafpass_pack.json.gz"
     },
     {
       "appSlug": "tech-5g6g-core-ran-oran-2026",
       "appId": "tech-5g6g-core-ran-oran-2026",
+      "packageId": "kr.workinvision.tech-5g6g-core-ran-oran-2026",
       "title": "TechCert Pro · 5G/6G 코어·RAN·O-RAN 무선통신 아키텍처 마스터 (3GPP NR·5GC·슬라이싱)",
       "subtitle": "NR 프레임·PRB·빔·HARQ, 5GC 서비스 기반 구조·AMF·SMF·UPF·QoS, gNB·CU/DU·O-RAN RIC, 슬라이싱·엣지·사설망, 6G 비전·상위 대역·비지상, 링크버짓·처리율·지연·용량 6과목 2,112문항 · 4지선다",
       "tagline": "대역폭에서 PRB를 세고, 링크버짓에서 셀 반경을 뽑고, 슬롯과 터널 머리말로 지연과 처리율을 계산하는 무선 아키텍처 마스터 팩 — 288개 계산·판정 문항",
@@ -679,11 +823,13 @@
       "bytesRaw": 2566600,
       "encoding": "gzip",
       "sha256Gz": "7301ef14c648e054a4a38fd9022f0a02337f0e0175de1775c9bedcc4023e751b",
+      "sha256": "d743d58a06f97164c8253ec1561f35829944a654f7e3add075ef2b04f2b8504f",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-5g6g-core-ran-oran-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-gpu-cuda-distributed-ai-2026",
       "appId": "tech-gpu-cuda-distributed-ai-2026",
+      "packageId": "kr.workinvision.tech-gpu-cuda-distributed-ai-2026",
       "title": "TechCert Pro · GPU CUDA·분산학습·추론최적화·AI 인프라 마스터",
       "subtitle": "GPU 아키텍처·CUDA 커널, DDP·FSDP·ZeRO, vLLM·PagedAttention, TensorRT-LLM·Triton, NCCL·InfiniBand, Slurm·K8s GPU 6과목 2,100문항",
       "tagline": "TechCert Pro · CUDA 커널부터 vLLM 서빙까지 장치·통신·추론 실무 2,100문항 마스터 팩",
@@ -699,11 +845,13 @@
       "bytesRaw": 2074478,
       "encoding": "gzip",
       "sha256Gz": "7f3011070a3206157c719d8965c8fc08857648c8dbeec8de4ecf1d6f71203a12",
+      "sha256": "6d9a236dfbae23ff03b15f3c2d16c3853dc9384d0407a196e8038d17bf2b86cf",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-gpu-cuda-distributed-ai-2026_pack.json.gz"
     },
     {
       "appSlug": "isaca-cisa-it-audit-2026",
       "appId": "isaca-cisa-it-audit-2026",
+      "packageId": "kr.workinvision.isaca-cisa-it-audit-2026",
       "title": "TechCert Pro · ISACA CISA 정보시스템 감사사 마스터 — 감사 프로세스·IT 거버넌스·시스템 획득·운영 회복력·정보자산 보호",
       "subtitle": "5개 도메인 25과목 2,281문항 · 4지선다 · 감사 표본추출·적발위험·ALE·가용성·RTO/RPO·백업 용량 계산형 포함 · 한국어 해설",
       "tagline": "ISACA CISA 콘텐츠 개요 2024 개정판의 5개 도메인을 감사 프로세스·거버넌스·획득·운영 회복력·정보자산 보호로 정리하고, 계산형 문항과 표준 문서 매칭까지 담은 정보시스템 감사 마스터 팩",
@@ -723,11 +871,13 @@
       "bytesRaw": 7677117,
       "encoding": "gzip",
       "sha256Gz": "4af1a4caf2e22f6cf66bfd51b5bb0949f5ab10f9c436132627c0ff1e1ba56608",
+      "sha256": "08cf7f322efca8f3684d31e4f389d4aaaa3ffe4e9657a713ba812f14b157f692",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/isaca-cisa-it-audit-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-ot-ics-scada-iec62443-2026",
       "appId": "tech-ot-ics-scada-iec62443-2026",
+      "packageId": "kr.workinvision.tech-ot-ics-scada-iec62443-2026",
       "title": "TechCert Pro · OT/ICS·SCADA 보안·IEC 62443·ISO/SAE 21434 마스터",
       "subtitle": "Purdue·산업용 프로토콜·IEC 62443·ISO/SAE 21434·NIST SP 800-82·ATT&CK for ICS 6개 과목 2,112문항 · 4지선다",
       "tagline": "OT/ICS 아키텍처부터 Modbus·DNP3·OPC UA 프레임, IEC 62443 Zone/SL, 자동차 TARA·UNECE R155, 일방향 전송, OT 사고대응까지 계산형·판정형 문항으로 훈련하는 산업제어 보안 마스터 팩",
@@ -748,11 +898,13 @@
       "bytesRaw": 2847278,
       "encoding": "gzip",
       "sha256Gz": "8f995e406d4e70a8e3403a8152ed9120b182650e670fd88dcb19952d288ad272",
+      "sha256": "8fc79dde4dd1411bc0b10d487ac002e84dd401a4653bc88a5c8eb88116345b9f",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-ot-ics-scada-iec62443-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-observability-otel-sre-2026",
       "appId": "tech-observability-otel-sre-2026",
+      "packageId": "kr.workinvision.tech-observability-otel-sre-2026",
       "title": "TechCert Pro · OpenTelemetry·Prometheus·Chaos SRE 마스터",
       "subtitle": "OTel Collector·Trace/Metric/Log SDK·Context Propagation·Baggage·Sampling, PromQL·TSDB·Thanos/Mimir, Tempo·Jaeger·Loki LogQL, SLI/SLO·에러 버짓·번 레이트, 카오스 실험·회로 차단기·부하 차단, 관측성 비용·멀티테넌시 6개 과목 2,112문항 · 4지선다",
       "tagline": "수집기 파이프라인 한 줄과 버짓 한 분을 계산으로 확인하는 관측성·SRE 마스터 팩 — 배치 수·샘플링 건수·자기 시간·큐 초과분, 라벨 조합 시리즈·보존 용량·규칙 평가·복제 저장량, 테일 버퍼·로그 유입·LogQL 매칭·표본 역산, 에러 버짓·번 레이트·직렬 가용성, 블라스트 레디어스·재시도 증폭·지연 예산, 월 비용·압축·수집기 대수까지 288개 계산·판정 문항",
@@ -773,11 +925,13 @@
       "bytesRaw": 2498834,
       "encoding": "gzip",
       "sha256Gz": "d197a5bc055628bd7c19537f67b25daceb605876c28c2ea18300f5c2f152958b",
+      "sha256": "57af45ac80bda8925137b005a96af23313c228800c09b6b79b18913ff050df48",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-observability-otel-sre-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-pci-dss-v401-payment-security-2026",
       "appId": "tech-pci-dss-v401-payment-security-2026",
+      "packageId": "kr.workinvision.tech-pci-dss-v401-payment-security-2026",
       "title": "TechCert Pro · PCI DSS v4.0.1 결제카드 데이터 보안 마스터 (PCI SSC PCIP·ISA · 12요구사항 · CDE 범위 · SAQ/ROC · 클라우드·P2PE·전자상거래)",
       "subtitle": "PCI DSS v4.0.1 5트랙 25과목 · 체계·범위·검증 5과목 · 요구 1~4 5과목 · 요구 5~8 5과목 · 요구 9~12 5과목 · 실무 적용 5과목 · 2,350문항 · 4지선다 · 위험점수·ALE·로그용량·백업대역폭·엔트로피 계산형 포함 · 한국어 해설",
       "tagline": "75문항·90분·75퍼센트, 12개 요구사항과 51개 신규 요구 시행 — CDE 범위와 세그멘테이션부터 결제 페이지 스크립트·P2PE 키 주입까지 숫자로 판정하는 실전 팩",
@@ -797,11 +951,13 @@
       "bytesRaw": 5800970,
       "encoding": "gzip",
       "sha256Gz": "8de9d5680c3deb6662952dd4a598c21c3e8b5bd669657580b8f1a7fc03377eb9",
+      "sha256": "6346de4d9bca0b0c9357b5da3331351a31ae08b8d03e4606658a2e4ba4e607b9",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-pci-dss-v401-payment-security-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-sap-servicenow-splunk-2026",
       "appId": "tech-sap-servicenow-splunk-2026",
+      "packageId": "kr.workinvision.tech-sap-servicenow-splunk-2026",
       "title": "TechCert Pro · SAP S/4HANA · ServiceNow · Splunk 엔터프라이즈 플랫폼 마스터",
       "subtitle": "SAP FI/CO·MM/SD·ServiceNow CSA·CAD·Splunk Core/ES·FinOps 6개 자격 통합 2,100문항",
       "tagline": "TechCert Pro · SAP 2종·ServiceNow·Splunk 2종·FinOps 2,100문항 엔터프라이즈 플랫폼 마스터 팩",
@@ -822,11 +978,13 @@
       "bytesRaw": 1914919,
       "encoding": "gzip",
       "sha256Gz": "600104919082b7b2d80de2bc829c3ebe908a963ed24db8ca091af2a84cf7fa9e",
+      "sha256": "559c2600f9f8086ad410996327a88000612e22ba888acb051c84209e7b287f7e",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-sap-servicenow-splunk-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-substation-protection-61850-2026",
       "appId": "tech-substation-protection-61850-2026",
+      "packageId": "kr.workinvision.tech-substation-protection-61850-2026",
       "title": "TechCert Pro · 고압·변전설비·보호계전·IEC 61850 변전자동화 마스터 (GIS·차단기 · CT/VT · 87·21·51 정정 · SCL·GOOSE·SV · 배전자동화)",
       "subtitle": "변전소 구성·모선 방식 · SF6 차단기·GIS 부분방전 · CT/VT 정격·포화 · 보호 4요건·구역 · 과전류·방향·거리 정정 · 변압기·모선·발전기 보호 · 대칭분 고장계산·협조 · IEC 61850 데이터 모델·SCL 엔지니어링 · SAS·SCADA 원격 프로토콜 · 접지·피뢰·절연협조 · 배전자동화·DER 연계 13과목 2,120문항",
       "tagline": "변전·보호계전 실무 13과목 2,120문항 · 1.5 CB·2중모선 · SF6 밀도·부분방전 · ALF·비오차·과도포화 · 51/67/21 존 정정 · 87T 2고조파 억제 · REF·모선 저임피던스 차동 · 대칭분·영상전류 통로 · IEC 61850 ACSI·LN·GOOSE·SV·SCL 6종 파일 · PTP 1588 · IEEE 80 접촉·보폭전압 · IEC 60870-5-104·CIM · 단독운전·역송전 · 계산문항 200건 파이썬 재검산",
@@ -842,11 +1000,44 @@
       "bytesRaw": 3646470,
       "encoding": "gzip",
       "sha256Gz": "f1a4e1f745b5d50a4b455b77046f1e6e8b8dedc4519e2d4aa798403c9f03c2ea",
+      "sha256": "c84f8d6d9f3ba57fd5df8434bccf78e766f526cf7fe8905ca19f617a65ec70aa",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-substation-protection-61850-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "global-aace-tcm-ccp-psp-evp-2026",
+      "appId": "global-aace-tcm-ccp-psp-evp-2026",
+      "packageId": "kr.workinvision.global-aace-tcm-ccp-psp-evp-2026",
+      "title": "TechCert Pro · 국제 원가공학·프로젝트 통제 AACE TCM 마스터 — CCP(2026 7도메인)·PSP·EVP·CEP·CCT",
+      "subtitle": "CCP 2026년 5월 7도메인 18과목 + PSP·EVP·CEP·CCT, 총 18과목 2,427문항 · 4지선다 · EVM CPI·SPI·EAC·TCPI, CPM 부동시간, PERT, NPV·IRR·MACRS, 학습곡선 계산형 포함 · 한국어 해설",
+      "tagline": "AACE TCM(Total Cost Management) 5개 자격을 한 앱에 — CCP 7도메인(36·24·11·17·5·7퍼센트), PSP 계획 30·스케줄링 70, EVP ANSI/EIA-748, CEP 견적·경제성, CCT 기초까지 원가·공정·EVM·리스크를 계산형으로 훈련하는 프로젝트 통제 마스터 팩",
+      "category": "8. TechCert Pro",
+      "examNames": [
+        "CCP 도메인 1 · 프로젝트 원가 관리 (36퍼센트)",
+        "CCP 도메인 2 · 타 분야 인터페이스 (24퍼센트)",
+        "CCP 도메인 3 · 보고·문서화 (11퍼센트)",
+        "CCP 도메인 4 · 성과측정·분석 (17퍼센트)",
+        "CCP 도메인 5 · 공정 프로세스 지원 (5퍼센트)",
+        "CCP 도메인 6 · 리스크 관리 프로세스 (7퍼센트)",
+        "PSP 계획·스케줄링 (Planning 30퍼센트 · Scheduling 70퍼센트)",
+        "EVP 획득가치관리 (ANSI/EIA-748 32개 기준)",
+        "CEP 견적·경제성 분석",
+        "CCT 기술자 기초 (100문항 단순 4지선다·오픈북)"
+      ],
+      "subjectCount": 21,
+      "questionCount": 2427,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:09+09:00",
+      "bytes": 439368,
+      "bytesRaw": 7506469,
+      "encoding": "gzip",
+      "sha256Gz": "a532bc74a292f4f63035792b5b15819b76c452778e5cc24d0cddfb3008abe502",
+      "sha256": "081e01d2b0c040442c9cf136f236cce00747026863d731982090398c3be94433",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-aace-tcm-ccp-psp-evp-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-datacenter-tia942-uptime-2026",
       "appId": "tech-datacenter-tia942-uptime-2026",
+      "packageId": "kr.workinvision.tech-datacenter-tia942-uptime-2026",
       "title": "TechCert Pro · 글로벌 AI 데이터센터 인프라 마스터 — Uptime Tier I~IV · ANSI/TIA-942 · EN 50600 · 액침/직접수냉 DLC · PUE/WUE · ASHRAE TC 9.9",
       "subtitle": "전력 이중화·UPS · 냉각·액침 DLC · 통신 케이블·TIA-942 · EN 50600 · 효율 지표 · 운영·계약 6과목 48단원 2,736문항 · 4지선다",
       "tagline": "AI 수요가 몰아치는 데이터센터에서 전력·냉각·배선·등급·효율·운영의 한 줄씩을 계산과 판정으로 확인하는 인프라 마스터 팩입니다",
@@ -867,11 +1058,35 @@
       "bytesRaw": 4685310,
       "encoding": "gzip",
       "sha256Gz": "0afc5971bb5990406fdb8eb88e259ea3e87613bfcaee806f8e9db00415793c98",
+      "sha256": "7b310db3684a7cca358976c56801bebe303124c7131cb4f8140c745bc321bed4",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-datacenter-tia942-uptime-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "tech-bicsi-rcdd-ict-infrastructure-2026",
+      "appId": "tech-bicsi-rcdd-ict-infrastructure-2026",
+      "packageId": "kr.workinvision.tech-bicsi-rcdd-ict-infrastructure-2026",
+      "title": "TechCert Pro · 글로벌 BICSI RCDD v15 ICT 배선설계 마스터 — TDMM 15판 22장 · 시험 블루프린트 4대 영역(10·63·11·16퍼센트) · 4지선다 · 한국어 해설",
+      "subtitle": "RCDD v15 블루프린트 4대 영역 12과목 2,415문항 · 4지선다 · TDMM 15판 22장 · 광 손실·관 채움·PoE·전원 예산 계산형 포함 · 한국어 상세 해설",
+      "tagline": "BICSI RCDD v15 콘텐츠 개요의 가중치(범위 10·설계 63·입찰 11·시공 16퍼센트)에 맞춰 과목을 배분하고(이 팩 실제 비중 9.6·64.3·10.6·15.4퍼센트), TDMM 15판 22장의 표준·수치·설계 절차를 4지선다로 정리한 ICT 배선설계 전문자격 마스터 팩",
+      "category": "8. TechCert Pro",
+      "examNames": [
+        "BICSI RCDD v15 — Registered Communications Distribution Designer"
+      ],
+      "subjectCount": 12,
+      "questionCount": 2415,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:10+09:00",
+      "bytes": 493284,
+      "bytesRaw": 7381306,
+      "encoding": "gzip",
+      "sha256Gz": "d67d1d2a547da964ed28d485c7e5b304390624676a50697cad793f49649dd3af",
+      "sha256": "7d1f6ea95f01b520c288e54170ca5b4f8762ce013950aff3e8b700edfc0cc760",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-bicsi-rcdd-ict-infrastructure-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-process-safety-sis-hazop-lopa-2026",
       "appId": "tech-process-safety-sis-hazop-lopa-2026",
+      "packageId": "kr.workinvision.tech-process-safety-sis-hazop-lopa-2026",
       "title": "TechCert Pro · 글로벌 공정안전 기능안전(SIS)·HAZOP·LOPA 마스터 — IEC 61511/61508 · ISA 84 · OSHA PSM 1910.119 · IEC 61882 · IEC 60079",
       "subtitle": "위험성평가·공정안전관리 5과목 · LOPA·SIL 결정 5과목 · SIS 안전수명주기 5과목 · 하드웨어 신뢰성 5과목 · 센서·최종요소 5과목 · 25과목 2,222문항 · 4지선다 · PFD·SFF·아키텍처 계산형 포함 · 한국어 해설",
       "tagline": "IEC 61511·61508과 OSHA PSM을 기준으로 공정안전정보와 HAZOP 가이드워드, PHA 기법, LOPA와 IPL PFD, SIL 결정과 RRF, SRS와 안전수명주기, 람다·DC·SFF·HFT 아키텍처 계산, 부분행정시험과 방폭 구역분류까지 4지선다로 정리한 공정안전·기능안전 실전 마스터 팩",
@@ -891,11 +1106,13 @@
       "bytesRaw": 5573738,
       "encoding": "gzip",
       "sha256Gz": "4bf1215ebbe34c08665f97e649557e9d6cdeb438938837608d19bb1d0a01e4f5",
+      "sha256": "da61b284b917611156b01dac8a459a4bc838f2bf656d46359b8d8333c9363ec0",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-process-safety-sis-hazop-lopa-2026_pack.json.gz"
     },
     {
       "appSlug": "global-seismic-asce7-asce41-2026",
       "appId": "global-seismic-asce7-asce41-2026",
+      "packageId": "kr.workinvision.global-seismic-asce7-asce41-2026",
       "title": "TechCert Pro · 글로벌 내진공학·성능기반 내진설계·면진·제진 마스터 — ASCE 7-22 · ASCE 41-23 · FEMA P-58",
       "subtitle": "지진위험·지반운동 5과목 · ASCE 7 하중·해석 5과목 · ASCE 41 성능평가 5과목 · 면진·제진 5과목 · P-58 손실·복원력 5과목 · 25과목 2,379문항 · 4지선다 · 설계스펙트럼·밑면전단·층간변위·면진변위·취약도 계산형 포함 · 한국어 해설",
       "tagline": "SDS = (2/3)·Fa·Ss · Cs = SDS/(R/Ie) · Δ = Cd·δxe/Ie · θ = PxΔ/(Vx·hsx·Cd) · keff = Qd/D + kd · T = 2π√(R/g) · P = Φ(ln(x/θ)/β) — 기준 조문과 계산으로 정리한 성능기반 내진 실전 마스터 팩",
@@ -915,11 +1132,13 @@
       "bytesRaw": 5404335,
       "encoding": "gzip",
       "sha256Gz": "c9ee8e355fb035b6bb13602505e9eb4b0a6b9b9f2d65f3f6d3848fa22dd0c421",
+      "sha256": "a12c98a8910ccb8fa62fb6252737b2bd779c13556ff8bb6b036636865e6c05e5",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-seismic-asce7-asce41-2026_pack.json.gz"
     },
     {
       "appSlug": "global-dam-hydropower-icold-usbr-2026",
       "appId": "global-dam-hydropower-icold-usbr-2026",
+      "packageId": "kr.workinvision.global-dam-hydropower-icold-usbr-2026",
       "title": "TechCert Pro · 글로벌 댐·수력발전·수리수문 공학 마스터 — ICOLD/USBR 댐 안전 · 여수로 수리 · 설계홍수 · 계측·보강 · 하천 홍수방어",
       "subtitle": "수문·설계홍수 5과목 · 댐 계획·설계 5과목 · 댐 안전·계측 5과목 · 수력발전·수리구조물 5과목 · 하천·수자원 5과목 · 25과목 2,410문항 · 4지선다 · 계산·판정형 포함 · 한국어 해설",
       "tagline": "PMP·PMF·IDF, Manning·Darcy-Weisbach, 여수로 Q=2.2LH^1.5, 양압력·활동 안전율, 루전 시험, P=9.81QHη, Joukowsky 수격, 퇴사 수명까지 계산형으로 정리한 실전 마스터 팩",
@@ -939,11 +1158,13 @@
       "bytesRaw": 4842092,
       "encoding": "gzip",
       "sha256Gz": "f6e5646d19a2f5294a452ac2491cb090064d9015e958e40ee26e638b5c4f0abd",
+      "sha256": "5032ae80478735e516d68b7c4536d8d4f184cb47c61b49e880c3c13d909169c5",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-dam-hydropower-icold-usbr-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-display-oled-fpd-process-2026",
       "appId": "tech-display-oled-fpd-process-2026",
+      "packageId": "kr.workinvision.tech-display-oled-fpd-process-2026",
       "title": "TechCert Pro · 글로벌 디스플레이·OLED 공정·품질·검사 마스터 (SEMI D 표준 · LTPS/Oxide TFT · 증착·FMM·봉지 · LCD·백라이트 · DDIC·터치 · IEC 62341·ISO 9241-305)",
       "subtitle": "어레이·백플레인 · OLED 증착·봉지 · LCD·백라이트 · 모듈·검사 · 표준·계측 25과목 2,352문항",
       "tagline": "디스플레이 공정·품질 전공 5트랙 25과목 2,352문항 · a-Si·LTPS·산화물 TFT · 화소 보상·게이트 구동 · 포토·식각·증착 · OLED 열증착·FMM·박막 봉지·WVTR · 액정 모드·컬러필터·mini-LED 백라이트 · 편광·시야각·휘도 효율 · DDIC·감마·터치·폴더블 · Mura·SEMU·점선 결함 · IEC 62341 측정·신뢰성 · SEMI D 표준 · ISO 9241-3xx · 수율·SPC·계산 판정 전수 파이썬 검산 · 전 문항 사지선다",
@@ -963,11 +1184,13 @@
       "bytesRaw": 5129325,
       "encoding": "gzip",
       "sha256Gz": "1f2450fe912ad0de6f942927b7bf7db8c3dea2dbd62f80fa2847e2ef56d75a57",
+      "sha256": "62722fad1254f74d6a761214c8a142df8f09b84f07327f3a3c47c0294534097b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-display-oled-fpd-process-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-dfir-malware-forensics-2026",
       "appId": "tech-dfir-malware-forensics-2026",
+      "packageId": "kr.workinvision.tech-dfir-malware-forensics-2026",
       "title": "TechCert Pro · 글로벌 디지털 포렌식·악성코드 분석·DFIR 마스터 — GCFE·GCFA·GREM·GCIH·ISO/IEC 27037/27042/27043",
       "subtitle": "디스크·메모리·네트워크 포렌식 · 악성코드 정적·동적 분석 · 침해사고 대응 5과목 40단원 2,280문항 · 4지선다",
       "tagline": "사고 현장에서 증거를 뜨고, 흔적을 시간축에 올리고, 악성 코드의 의도를 읽어 복구와 재발 방지까지 이어지는 DFIR 전 과정을 한 팩으로 정리했습니다",
@@ -987,11 +1210,13 @@
       "bytesRaw": 3953189,
       "encoding": "gzip",
       "sha256Gz": "664cfd6d4fda70c26613d9ae730d4a52a8e2c6028157a97ab17f2d4d3b6c5158",
+      "sha256": "bb61f3d4660b364d7433bd08687ca3740017fa47479b202a75dec7e793b7916e",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-dfir-malware-forensics-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-laser-photonics-fiber-2026",
       "appId": "tech-laser-photonics-fiber-2026",
+      "packageId": "kr.workinvision.tech-laser-photonics-fiber-2026",
       "title": "TechCert Pro · 글로벌 레이저 안전·광섬유 통신·포토닉스 공학 마스터 — ANSI Z136.1 · IEC 60825-1/-2 · ITU-T G.65x · DWDM/OTN",
       "subtitle": "레이저 안전 5과목 · 광섬유·링크 5과목 · DWDM·전송 5과목 · 포토닉스·광부품 5과목 · 응용·산업안전 5과목 · 25과목 2,224문항 · 4지선다 · MPE·NOHD·파워버짓·OTDR 계산형 포함 · 한국어 해설",
       "tagline": "Class 2 1 mW·Class 3R 5 mW·Class 3B 0.5 W, OD = log10(노출/MPE), NOHD [√(4P/π·MPE)−a]/θ, G.652 0.35/0.20 dB/km, G.657.A2 10 mm 1회 0.1 dB, 1550 nm 100 GHz = 0.8 nm, C밴드 50 GHz 88채널, OTDR d = c·t/2n, RS(255,239) 오버헤드 6.7퍼센트, 책임도 ηλ/1.24까지 — 표준 조문과 계산으로 정리한 실전 마스터 팩",
@@ -1011,11 +1236,13 @@
       "bytesRaw": 5093600,
       "encoding": "gzip",
       "sha256Gz": "8da794be86fb1a36c4ad09aff51be1ee790f33fcde5fdf677b3eae3167cd887c",
+      "sha256": "8a37a355bff02c718f533493d0528ab3ea08375e231048e1003dba15a800ace2",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-laser-photonics-fiber-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-biopharma-cgt-mrna-cmc-2026",
       "appId": "tech-biopharma-cgt-mrna-cmc-2026",
+      "packageId": "kr.workinvision.tech-biopharma-cgt-mrna-cmc-2026",
       "title": "TechCert Pro · 글로벌 바이오의약품·CGT·mRNA·ADC CMC 공정·품질 마스터 — ICH Q5A/Q5E/Q6B · Single-Use · 바이러스 제거 · 무균충전 · PAT",
       "subtitle": "규제·ICH 품질 / 세포주·배양 / 정제·바이러스 / mRNA·LNP / CGT·ATMP / ADC·무균·PAT 6과목 66단원 2,160문항 · 4지선다",
       "tagline": "세포주에서 출하까지, 바이오의약품의 배출·정제·품질·규제를 한 흐름으로 정리한 CMC 실무 문제은행입니다",
@@ -1036,11 +1263,13 @@
       "bytesRaw": 4244384,
       "encoding": "gzip",
       "sha256Gz": "51f4803dc5d616d678468f22101317f7a4260c4ca92cbfbdb94077475565a832",
+      "sha256": "98faa4d487d5fca6c90bfd620c04e4a49cfb22f3d1c19b3cca82b4d9a848039a",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-biopharma-cgt-mrna-cmc-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-semi-s2-cleanroom-fab-ehs-2026",
       "appId": "tech-semi-s2-cleanroom-fab-ehs-2026",
+      "packageId": "kr.workinvision.tech-semi-s2-cleanroom-fab-ehs-2026",
       "title": "TechCert Pro · 글로벌 반도체 설비안전·클린룸·FAB 유틸리티 마스터 — SEMI S2/S8/S10 · ISO 14644 · NFPA 318",
       "subtitle": "SEMI S2 장비안전 5과목 · 클린룸·오염제어 5과목 · FAB 유틸리티 5과목 · FAB EHS 운영 5과목 · 설치·전력품질·에너지·문서 5과목 · 25과목 2,295문항 · 4지선다(단일 정답) · 계산·판정형 포함 · 보기별 해설",
       "tagline": "SEMI S2 28개 절과 적합성 판정 4종, SEMI S10 심각도 4등급·발생가능성 A~F, S2 인터록·EMO/ESO·LOTO, ISO 14644-1 등급 한계(Class 5 3,520개/m³)와 √A 시료 위치, HEPA H13/H14·PAO 누설스캔, SEMI F63 초순수 18.18MΩ·cm·TOC 1ppb, NFPA 318 25% LFL 경보·50% LFL 차단, SEMI F47 50%/200ms·70%/500ms·80%/1s, SEMI E10/E79 가동률·OEE까지 — FAB EHS 실무를 계산형·판정형으로 정리한 실전 마스터 팩",
@@ -1060,11 +1289,13 @@
       "bytesRaw": 5886347,
       "encoding": "gzip",
       "sha256Gz": "927586be89c7c00a8aa64cfd7952b3d122ccb5354f5b2aa64b8c1b7dfa681523",
+      "sha256": "e0526db85513a4ec637bec94b42d8b884f8cc3a715045444fbe3a45f736459f3",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-semi-s2-cleanroom-fab-ehs-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-semiconductor-fab-euv-etch-ald-2026",
       "appId": "tech-semiconductor-fab-euv-etch-ald-2026",
+      "packageId": "kr.workinvision.tech-semiconductor-fab-euv-etch-ald-2026",
       "title": "TechCert Pro · 글로벌 반도체 전공정(Fab) 마스터 (EUV/DUV 리소그래피 · 플라즈마 식각 · ALD/CVD 증착 · CMP · SPC/FDC 수율·결함관리)",
       "subtitle": "EUV/DUV 노광·레지스트·마스크 · 플라즈마·식각·HIGH-ASPECT · ALD/CVD/PVD·에피 · CMP · 확산·이온주입 · 계측·검사 · 수율·불량분석 · SPC/FDC/APC 13과목 2,120문항",
       "tagline": "반도체 Fab 전공정 13과목 2,120문항 · 해상도·초점심도·EUV 광원·멀티패터닝·오버레이 · 플라즈마 시스·선택비·종점검출 · ALD 자기제한 반응·GPC·전구체 · CVD/PVD 단차피복·응력 · CMP 프레스턴·디싱·에로전 · 도핑·RTA·Deal-Grove · CD/오버레이 계측 · 수율 모델·킬러결함 · SPC·Cpk·FDC·R2R · 계산문항 192건 파이썬 재검산",
@@ -1080,11 +1311,13 @@
       "bytesRaw": 4067623,
       "encoding": "gzip",
       "sha256Gz": "953568a1b30704961c2ab11a64162492ea1a35ac99ab323538f73bb947e44960",
+      "sha256": "53ba892f1d1d71ef13ac12148c7068c5445885ab246afb128c1be543b856c0fd",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-semiconductor-fab-euv-etch-ald-2026_pack.json.gz"
     },
     {
       "appSlug": "global-battery-safety-un383-ul2580-2026",
       "appId": "global-battery-safety-un383-ul2580-2026",
+      "packageId": "kr.workinvision.global-battery-safety-un383-ul2580-2026",
       "title": "TechCert Pro · 글로벌 배터리 안전·UN 38.3·UL 2580 마스터 — 리튬이온 운송 위험물 · 열폭주 · BMS · 팩 시험 · ESS",
       "subtitle": "운송·인증 5과목 · 화학·열폭주 5과목 · BMS·HV 5과목 · 시험·검증 5과목 · 응용·대응 5과목 · 25과목 2,462문항 · 4지선다 · 와트시·C-rate·SOC·SOH·발열·절연·수명 계산형 포함 · 한국어 해설",
       "tagline": "UN 38.3 시험 T.1~T.8과 IATA·IMDG 운송 요건에서 시작해 셀 화학과 열폭주 메커니즘, BMS 계측·상태 추정·보호와 고전압 안전, 팩 남용·환경·수명 시험, EV 팩·ESS 설치와 사고 대응까지 4지선다로 정리한 배터리 안전 마스터 팩",
@@ -1104,11 +1337,13 @@
       "bytesRaw": 7702518,
       "encoding": "gzip",
       "sha256Gz": "18b372e17c02a2bf670d0fe774895b9e89a855ef4ba6dc922dd55149b945ae50",
+      "sha256": "1e6df0ab982090d8819d111a030e121072b48d8740c25c053e94029ab4452444",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-battery-safety-un383-ul2580-2026_pack.json.gz"
     },
     {
       "appSlug": "global-commercial-diving-hyperbaric-2026",
       "appId": "global-commercial-diving-hyperbaric-2026",
+      "packageId": "kr.workinvision.global-commercial-diving-hyperbaric-2026",
       "title": "TechCert Pro · 글로벌 산업잠수·감압·하이퍼바릭 마스터 — ADCI 6.5 · IMCA D 014 · US Navy Diving Manual Rev 7 · OSHA 1910 Subpart T",
       "subtitle": "규정·자격 5과목 · 물리·생리 5과목 · 장비·가스 5과목 · 수중작업 5과목 · 감압·치료 5과목 · 25과목 2,209문항 · 4지선다 · 감압표·기체법칙·가스 소모 계산형 포함 · 한국어 해설",
       "tagline": "ADCI 6.5와 IMCA D 014의 자격·팀 구성·문서 체계에서 시작해 OSHA 상업잠수 규정, 기체법칙과 감압 이론, 표면공급 장비와 가스 순도, 수중 용접·검사·포화잠수, US Navy 감압표·치료표와 재압챔버 운용까지 4지선다로 정리한 산업잠수 마스터 팩",
@@ -1128,11 +1363,13 @@
       "bytesRaw": 6613688,
       "encoding": "gzip",
       "sha256Gz": "bcd255a4313686e224c6d9958faf21cee38a5b8b082dca568ea8739e6cd8a7d1",
+      "sha256": "5dc511f5fe2c5bc493e75a4902193d4ba3183ac6c5ca67ea1a6debd676bcc62c",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-commercial-diving-hyperbaric-2026_pack.json.gz"
     },
     {
       "appSlug": "global-oilgas-well-control-sems-2026",
       "appId": "global-oilgas-well-control-sems-2026",
+      "packageId": "kr.workinvision.global-oilgas-well-control-sems-2026",
       "title": "TechCert Pro · 글로벌 석유·가스 시추·유정제어·저류·생산공학 마스터 — IWCF/IADC WellSharp · API Std 53 BOP · BSEE SEMS/API RP 75 · 저류·완결·웰 인테그리티",
       "subtitle": "유정제어 원리 5과목 · 압력제어 장비·유체 5과목 · 시추 운전 5과목 · 미국 규제·SEMS 5과목 · 저류·생산 5과목 · 25과목 2,460문항 · 4지선다 · 정수압·MAASP·킥 톨러런스·시멘팅·매장량 계산형 포함 · 한국어 해설",
       "tagline": "0.052 정수압·MAASP·킥 무게·ICP와 FCP, 14일 BOP 압력시험과 7일 기능시험, 바라이트 포대 수와 축압기 사용 가능량, BSEE SEMS 13요소와 2년 감사, 7,758·43,560 계수 매장량과 보겔·호너 해석까지 계산·판정형으로 정리한 실전 마스터 팩",
@@ -1152,11 +1389,13 @@
       "bytesRaw": 5080621,
       "encoding": "gzip",
       "sha256Gz": "0cf969cccd86dc3766528ba679a583189c773244079eebc6dff5f2c6ecab9da6",
+      "sha256": "ff1289d5799d3875de633418769b1bf0290d69c5dd077475a3e832ad342ce7ef",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-oilgas-well-control-sems-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-subsea-rov-pipeline-cable-2026",
       "appId": "tech-subsea-rov-pipeline-cable-2026",
+      "packageId": "kr.workinvision.tech-subsea-rov-pipeline-cable-2026",
       "title": "TechCert Pro · 글로벌 수중로봇(ROV)·해저파이프라인·해저케이블·해양공학 마스터 (IMCA ROV · DNV-ST-F101 · CIGRE · API RP 17A/17N)",
       "subtitle": "ROV 클래스·LARS·TMS·툴링 · 음향 측위(USBL/LBL/DVL) · DNV-ST-F101 강도·붕괴·좌굴 · S-lay/J-lay·터치다운·트렌칭 · 수압시험·지능형 피그·보수 · CIGRE/IEC 60287 케이블 정격·아머·열저항 · 포설·매설·록덤 · TDR/OTDR 고장점 표정 · 메타오션·지반·온바텀 안정성 · 음극방식·용접·피로 · API 17A/17N·DP·안전 13과목 2,120문항 · 4지선다",
       "tagline": "수심·압력·장력·벽두께·정격전류를 숫자로 계산해 판정하는 해저 인프라 마스터 팩 — ROV 3과목, 파이프라인 3과목, 케이블 3과목, 해양공학 3과목, 규격·안전 1과목, 계산·판정 200문항 전건 파이썬 재검산",
@@ -1172,11 +1411,13 @@
       "bytesRaw": 4064459,
       "encoding": "gzip",
       "sha256Gz": "e204e0ff39d705c856e646963673ed64e6ea197cd111b731710012e3356cf8d8",
+      "sha256": "8aae17fd3779073440a044b267065c3cf99a93b328319ebfa0ae82c89848be4d",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-subsea-rov-pipeline-cable-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-quantum-pqc-nist-qkd-2026",
       "appId": "tech-quantum-pqc-nist-qkd-2026",
+      "packageId": "kr.workinvision.tech-quantum-pqc-nist-qkd-2026",
       "title": "TechCert Pro · 글로벌 양자컴퓨팅·양자내성암호(PQC)·QKD 마스터 — NIST FIPS 203/204/205 · ITU-T Y.3800 · 표면부호",
       "subtitle": "QKD·양자오류정정·양자정보·양자하드웨어·PQC 구현검증·양자 표준응용 6과목 48단원 2,160문항 · 4지선다",
       "tagline": "양자 채널에서 키를 뽑고, 오류를 부호로 견디고, 격자 기반 표준을 구현·검증하는 양자 안전 전환의 기술 전 과정을 한 팩으로 정리했습니다",
@@ -1197,11 +1438,13 @@
       "bytesRaw": 3897458,
       "encoding": "gzip",
       "sha256Gz": "fd1d4ac73b561af0333f2d8bd9069f2831c6d32934e7bd9abfba19805669d4a6",
+      "sha256": "71bf9e9aeeb88cd36dcb4b068980bf406f95677b14280e1ce8dc3bb10354abac",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-quantum-pqc-nist-qkd-2026_pack.json.gz"
     },
     {
       "appSlug": "global-acoustics-noise-control-ince-2026",
       "appId": "global-acoustics-noise-control-ince-2026",
+      "packageId": "kr.workinvision.global-acoustics-noise-control-ince-2026",
       "title": "TechCert Pro · 글로벌 음향공학·건축음향·소음진동제어·전기음향 마스터 — INCE · ISO 3382/1996 · NC/STC/IIC · 확성·실내음향 · 환경소음",
       "subtitle": "음향 기초·측정 5과목 · 건축음향·차음 5과목 · 환경소음·진동 5과목 · 전기음향·시스템 5과목 · 산업·제품 소음 5과목 · 25과목 2,460문항 · 4지선다 · 잔향시간·STC·Lden·방음벽·스피커 출력 계산형 포함 · 한국어 해설",
       "tagline": "사빈 0.161과 슈뢰더 주파수, STC·Rw와 IIC·Ln,w, NRC·αw 흡음 등급, Lden·Lnight와 ISO 9613 전파, 마에카와 회절과 방음벽 삽입손실, 70 V 분산배선과 STI 명료도, OSHA·EU 노출 기준과 NRR 보정, 진동 절연 전달률까지 계산·판정형으로 정리한 실전 마스터 팩",
@@ -1221,11 +1464,13 @@
       "bytesRaw": 6162495,
       "encoding": "gzip",
       "sha256Gz": "14c6bd1bb3babfc14a4d08a0365091c36e07a8be21777dba35af090610627a04",
+      "sha256": "c70dc030af9acb1e388c7821124fdb8cc7470d3e89d32253188a6be31da1eecb",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-acoustics-noise-control-ince-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-iatf16949-vda63-aspice-2026",
       "appId": "tech-iatf16949-vda63-aspice-2026",
+      "packageId": "kr.workinvision.tech-iatf16949-vda63-aspice-2026",
       "title": "TechCert Pro · 글로벌 자동차 품질경영·프로세스 심사·ASPICE 마스터 — IATF 16949 · VDA 6.3 · APQP/PPAP · FMEA · MSA/SPC · Automotive SPICE 2,112문항",
       "subtitle": "IATF 16949 조항별 요구, VDA 6.3 P1~P7 심사와 등급·하향 규칙, AIAG APQP 5단계와 PPAP 18요소, AIAG-VDA FMEA 7단계와 AP, MSA GRR·카파, SPC 관리도·Cp/Cpk, Automotive SPICE 4.0 32개 프로세스까지 8과목 64단원 2,112문항 4지선다",
       "tagline": "심사 지적은 대부분 관리계획서·FMEA·측정시스템·공정능력에서 나옵니다. 여섯 표준을 하나의 흐름으로 정리했습니다.",
@@ -1241,11 +1486,13 @@
       "bytesRaw": 4932521,
       "encoding": "gzip",
       "sha256Gz": "42218a4cf3d3d41d1c91b06cbd26d8acdca556c87485633b0bdb610d3999f143",
+      "sha256": "e6abc012518e1d0188c08e2b8e7581685b27f885f3285918ee7f0aaea5843a1e",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-iatf16949-vda63-aspice-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-am-gdt-cmm-metrology-2026",
       "appId": "tech-am-gdt-cmm-metrology-2026",
+      "packageId": "kr.workinvision.tech-am-gdt-cmm-metrology-2026",
       "title": "TechCert Pro · 글로벌 적층제조(AM)·기하공차(GD&T)·좌표측정(CMM)·레이저 안전 마스터 (ISO/ASTM 52900 · ASME Y14.5-2018 · ISO 10360 · IEC 60825-1)",
       "subtitle": "적층제조 용어·7대 공정 · 금속 분말·용융지·잔류응력 · DfAM·빌드 방향·수축 보정 · GD&T 데이텀·재료조건 · 형상공차 · 윤곽도·흔들림·복합공차 · 기준온도·측정불확도 · CMM 구조·프로브·ISO 10360 성능시험 · 레이저 등급·MPE·OD · AM 품질인증·시험편 · 검사판정·표준문서 13과목 2,136문항 · 4지선다",
       "tagline": "공차는 숫자로 풀고 측정은 규격으로 증명한다 — 보너스 공차·가상조건·MPE 판정·에너지밀도·수축 보정·광학밀도를 직접 계산해 판정하는 AM·계측 실무 마스터 팩, 계산·판정 216문항 전건 파이썬 재검산",
@@ -1261,11 +1508,13 @@
       "bytesRaw": 4693587,
       "encoding": "gzip",
       "sha256Gz": "16f11062b553c265c7b1e86a592603aefd083c39e5c167b5f6200cf7682ff10c",
+      "sha256": "5016488b8a7499e5921112fd2c9e35f919f3eb07b90b9613563df80fafbdf68f",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-am-gdt-cmm-metrology-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-ev-charging-ocpp-iso15118-2026",
       "appId": "tech-ev-charging-ocpp-iso15118-2026",
+      "packageId": "kr.workinvision.tech-ev-charging-ocpp-iso15118-2026",
       "title": "TechCert Pro · 글로벌 전기차 충전 인프라·EVSE 상호운용·스마트충전 마스터 (IEC 61851 · ISO 15118 · OCPP 2.0.1 · NACS/CCS)",
       "subtitle": "충전 모드·AC/DC 에너지 전달 · 커넥터(J1772·Type 2·CCS·NACS·CHAdeMO·GB/T·MCS) · 제어 파일럿 CP/PP · DC 충전 시스템 · ISO 15118-2 Plug & Charge · ISO 15118-20 양방향·무선 · OCPP 2.0.1 CSMS · OCPI 로밍 정산 · 스마트충전·부하관리 · 설치·접지 · 시험·계량·인증 · 운영·고장진단·보안 13과목 2,120문항",
       "tagline": "충전 시간·에너지·손실·변압기 용량·차단기·전압강하·듀티비 전류한계까지 200개 계산·판정 문항을 파이썬으로 재검산한 EV 충전 인프라 마스터 팩 — OCPP 2.0.1·ISO 15118-20·OCPI 2.2·NACS/J3400·UL 2594/2202/2231 최신 규격 반영",
@@ -1281,11 +1530,13 @@
       "bytesRaw": 3452140,
       "encoding": "gzip",
       "sha256Gz": "b355b5fe2ba1d7851ee230a933b7e20a3c8b67ff96c74825cd61743115ef58f6",
+      "sha256": "2bb15de992f91a936129cdc0585c221abddad8d625e4843dc63d8220fe0a5f62",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-ev-charging-ocpp-iso15118-2026_pack.json.gz"
     },
     {
       "appSlug": "global-geotech-tunnel-ec7-tbm-2026",
       "appId": "global-geotech-tunnel-ec7-tbm-2026",
+      "packageId": "kr.workinvision.global-geotech-tunnel-ec7-tbm-2026",
       "title": "TechCert Pro · 글로벌 지반공학·터널(TBM/NATM)·Eurocode 7 실무 마스터 — 지반조사·압밀·지지력·말뚝·옹벽·사면·액상화",
       "subtitle": "토질역학 5과목 · Eurocode 7·조사 5과목 · 기초·말뚝·옹벽 5과목 · 터널·TBM 5과목 · 사면·연약지반 5과목 · 25과목 2,419문항 · 4지선다 · 계산·판정형 60문항 · 한국어 해설",
       "tagline": "EN 1997-1 설계접근법 DA1·DA2·DA3와 부분계수 A2·M2·R2, Terzaghi 압밀 Tv 0.848, Terzaghi·Meyerhof 지지력과 유효폭 B−2e, α·β 방법 말뚝 주면마찰과 군효율, Rankine 토압과 인장균열 2c/(γ√Ka), Seed & Idriss CSR과 Youd CRR·LPI, Peck 침하곡선과 EPB 막장압·테일보이드 그라우트, Q시스템·RQD까지 계산형·판정형으로 정리한 실전 마스터 팩",
@@ -1305,11 +1556,13 @@
       "bytesRaw": 4735378,
       "encoding": "gzip",
       "sha256Gz": "7235fbacf8a64c7a4dfb5055f740511fc8e1ae472d2f3dd786d659a3307e087d",
+      "sha256": "3008a4a652db214750a76af91eea36d0688c9da68edd2093ef425a417c7f1bde",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-geotech-tunnel-ec7-tbm-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-geothermal-hydro-ldes-2026",
       "appId": "tech-geothermal-hydro-ldes-2026",
+      "packageId": "kr.workinvision.tech-geothermal-hydro-ldes-2026",
       "title": "TechCert Pro · 글로벌 지열·양수발전·장주기 저장(LDES)·그리드스토리지 엔지니어링 마스터",
       "subtitle": "지열 자원·탐사·시추 · 플래시·바이너리 플랜트 · 지열정·저류층 관리 · EGS·심부지열 · 양수발전 수리·설계 · LDES 가치·경제성 · CAES·LAES·열저장 · 흐름전지 · 수소 P2X · 그리드 스토리지 통합 · 안전·규제 13과목 2,120문항 · 4지선다",
       "tagline": "지열·양수·LDES 13과목 2,120문항 · 지온구배·열류·지온계 탐사 · 플래시 단단/복단·ORC 8~12% · 스케일·부식·재주입 · EGS 자극·유도지진 · P=ρgQHη·왕복효율 70~80% · LDES LCOS·RTE·DoD · CAES 40~70%·LAES 냉열 · VRFB 65~80% · 수전해·LOHC·재전력화 30~40% · IEEE 1547·UL 9540/9540A·NFPA 855 · 계산 200건 파이썬 재검산",
@@ -1325,11 +1578,13 @@
       "bytesRaw": 3688943,
       "encoding": "gzip",
       "sha256Gz": "6280e646fb8ffec41bc3afed3f6ecc47ea769c0dd3dd622512071b7f0735748e",
+      "sha256": "157ef44c39366195795e6992f58049dbd0710c5049e0dedfecf2ee71fed344b1",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-geothermal-hydro-ldes-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-grid-hvdc-ibr-ieee2800-2026",
       "appId": "tech-grid-hvdc-ibr-ieee2800-2026",
+      "packageId": "kr.workinvision.tech-grid-hvdc-ibr-ieee2800-2026",
       "title": "TechCert Pro · 글로벌 차세대 전력계통·HVDC·그리드포밍 마스터 (IEEE 1547 · IEEE 2800 · HVDC MMC · Grid-Forming · 계통보호)",
       "subtitle": "IEEE 1547-2018 DER 연계 · IEEE 2800-2022 IBR 성능 · IBR 동특성·GFM/GFL · LCC·MMC HVDC · 직류 보호·MTDC · 그리드포밍·관성 · 계통보호 · 재생·BESS · 계통계획 · 적합성시험 13과목 2,120문항",
       "tagline": "차세대 전력계통 13과목 2,120문항 · 1547 리드스루·Volt-Var·단독운전 · 2800 송전 IBR 리드스루·무효전류·모델검증 · GFL/GFM · PLL·약계통·VSM·가상관성 · LCC 점호각·소호각·12펄스 · MMC 서브모듈·순환전류·DC 고장차단 · MTDC 드룹·DCCB · 거리·차동 보호 협조 · SCR·공진·SSO · 계산문항 200건 파이썬 재검산",
@@ -1345,11 +1600,13 @@
       "bytesRaw": 3534749,
       "encoding": "gzip",
       "sha256Gz": "e3b0417e481924f86f89aad3f57a6ccd4995a406db74357003e68df9585a41f6",
+      "sha256": "822d592458de6d4dee78bca67bfc96b46bc7f16d80d0e59c7cee2e254e644904",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-grid-hvdc-ibr-ieee2800-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-marine-energy-iec62600-2026",
       "appId": "tech-marine-energy-iec62600-2026",
+      "packageId": "kr.workinvision.tech-marine-energy-iec62600-2026",
       "title": "TechCert Pro · 글로벌 해양에너지(IEC 62600) 마스터 — 파력·조류 자원평가·성능, 부유식 하부구조·계류, 해저케이블·계통연계, OTEC·실증·경제성",
       "subtitle": "글로벌 해양에너지 IEC 62600 5트랙 25과목 · 표준·인증 5과목 · 자원·성능 5과목 · 부유체·계류·구조 5과목 · 전기·케이블·계통 5과목 · 설치·환경·경제 5과목 · 2,355문항 · 4지선다 · 파력 플럭스·Cp·동력밀도·계류장력·피로·LCOE 계산형 포함 · 한국어 해설",
       "tagline": "파력 플럭스 0.49·Hs²·Te, 베츠 한계 16/27, 조류 동력 0.5ρv³, 계류 설계장력 1.1·Tmean+1.5·Tdyn, 케이블 90℃와 250 m, 프로토타입 인증 최대 5년, OTEC 카르노 6.7%와 순효율 3~4% — 숫자로 판정하는 해양에너지 규격 실전 팩",
@@ -1369,11 +1626,13 @@
       "bytesRaw": 6214940,
       "encoding": "gzip",
       "sha256Gz": "5a3156d5fc2e8b40afd9d4adc9688a90c14ec89534ebd135d45abfa318b001da",
+      "sha256": "966c75fa69ea63f06a7c902ac0601b7c0795ff1ddde85d2878dbcbe8d661ba93",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-marine-energy-iec62600-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-lakehouse-snowflake-dbt-2026",
       "appId": "tech-lakehouse-snowflake-dbt-2026",
+      "packageId": "kr.workinvision.tech-lakehouse-snowflake-dbt-2026",
       "title": "TechCert Pro · 데이터 레이크하우스 & SnowPro·Databricks·Iceberg·dbt 마스터",
       "subtitle": "SnowPro Core·Advanced, Databricks Delta Lake·Unity Catalog, Apache Iceberg, dbt 9과목 2,190문항",
       "tagline": "데이터 레이크하우스 9과목 2,190문항 · SnowPro Core 4개 영역과 Advanced 아키텍처, Delta Lake·Unity Catalog·워크플로, Iceberg 명세·스냅샷·파티션 진화, dbt 모델·증분·테스트·시맨틱 레이어 · 계산·판정 문항 전수 Python 검산",
@@ -1389,11 +1648,13 @@
       "bytesRaw": 4130323,
       "encoding": "gzip",
       "sha256Gz": "5a562e2914a83c3af3a0f56c89b6fc19d4fdf2f39da6db403956ab1a25e6ec86",
+      "sha256": "b9ea935dba5493559a80d7efe2befea0e10ec5cf50d801ceddc086335b199760",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-lakehouse-snowflake-dbt-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-robotics-ros2-slam-control-2026",
       "appId": "tech-robotics-ros2-slam-control-2026",
+      "packageId": "kr.workinvision.tech-robotics-ros2-slam-control-2026",
       "title": "TechCert Pro · 로보틱스·ROS 2·SLAM·모션제어·로봇 안전 마스터 (ROS 2 DDS · 기구학·동역학 · PID·MPC · LiDAR·Visual SLAM · MoveIt2 · ISO 10218)",
       "subtitle": "ROS 2·DDS · 기구학·동역학 · 모션제어·MPC · LiDAR·Visual SLAM · Nav2·MoveIt2 · ISO 10218·13849 12과목 2,213문항",
       "tagline": "로보틱스 소프트웨어와 로봇 제어 전공 12과목 2,213문항 · ROS 2 노드·실행자·라이프사이클·TF2 · DDS 발견·QoS·SROS2 · 정·역기구학·DH·자코비안·특이점 · 라그랑주·뉴턴오일러 동역학 · PID·계산토크·궤적·임피던스 제어 · 상태공간·LQR·MPC·칼만필터 · LiDAR 스캔매칭·그래프 SLAM·AMCL · 비전·VIO·센서퓨전 · Nav2 코스트맵·전역·지역계획 · MoveIt2·OMPL·충돌검사 · ISO 10218·TS 15066·ISO 13849·IEC 62061 · EtherCAT·OPC UA·ISO 9283 · 계산문항 전수 Python 교차검산",
@@ -1409,11 +1670,13 @@
       "bytesRaw": 4563260,
       "encoding": "gzip",
       "sha256Gz": "9d823e9f9b6641860073b3642b22a344a85fbb951d76ba5c69333f04123d6f78",
+      "sha256": "fcbdd38d6fc289aa1791993be14148ccb14c237b614a5dc6c7e12fc2db0eb819",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-robotics-ros2-slam-control-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-cpp23-linux-ebpf-dpdk-2026",
       "appId": "tech-cpp23-linux-ebpf-dpdk-2026",
+      "packageId": "kr.workinvision.tech-cpp23-linux-ebpf-dpdk-2026",
       "title": "TechCert Pro · 모던 C++20/23·리눅스 커널·eBPF·DPDK 초저지연 시스템 마스터",
       "subtitle": "Concepts·Ranges·Coroutines·모듈, acquire-release·CAS·ABA·해저드 포인터, 캐시라인·SIMD·분기예측·NUMA, io_uring·거대 페이지·EEVDF·cgroups, eBPF/XDP·DPDK·PTP, perf·ftrace·sanitizer 6개 과목 2,112문항 · 4지선다",
       "tagline": "개념 한 줄과 사이클 한 칸을 계산으로 확인하는 초저지연 시스템 마스터 팩 — 구조체 패딩, 필터 결과 수, 폴드·constexpr 호출, 태그 창·백오프·CAS 시도, CPI·암달·SIMD 반복·NUMA 지연, cgroup 코어 환산·vruntime·링 크기, PTP 지연·패킷 예산·드리프트까지 288개 계산·판정 문항",
@@ -1434,11 +1697,13 @@
       "bytesRaw": 2676329,
       "encoding": "gzip",
       "sha256Gz": "7eb5e1c07dcef750118b60a89f2fe88959dca0082289a83af79b09732a403731",
+      "sha256": "c60c1105eb449b41424800383a506d5d16a7403956ffaa595417b2b9b28cce37",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-cpp23-linux-ebpf-dpdk-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-mobile-platform-internals-2026",
       "appId": "tech-mobile-platform-internals-2026",
+      "packageId": "kr.workinvision.tech-mobile-platform-internals-2026",
       "title": "TechCert Pro · 모바일 플랫폼 내부구조·성능·보안 마스터 (Android·ART·Kotlin · iOS·Swift·UIKit)",
       "subtitle": "ART·Zygote·Binder·LMK, Kotlin 코루틴·Flow·JVM GC, Swift ARC·dyld·Mach-O·Core Animation, 프레임 예산·비트맵 메모리·Vitals, Keystore·키체인·앱 서명, Gradle·R8·AAB·단계적 출시 6과목 2,100문항",
       "tagline": "TechCert Pro · 앱이 뜨고 그려지고 지켜지는 과정을 수치로 따지는 2,100문항 마스터 팩",
@@ -1454,11 +1719,13 @@
       "bytesRaw": 1950185,
       "encoding": "gzip",
       "sha256Gz": "663e851ed9fca5c9aa2c5ad4f6369350170a43979f813829eaa90c06a3653ffd",
+      "sha256": "6930427a8ba484650bb9666c6b90aaa56a3bf3c6fd36f674c1b90aa7d0edd934",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-mobile-platform-internals-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-nbic-boiler-pv-inspector-2026",
       "appId": "tech-nbic-boiler-pv-inspector-2026",
+      "packageId": "kr.workinvision.tech-nbic-boiler-pv-inspector-2026",
       "title": "TechCert Pro · 미국 National Board 보일러·압력용기 검사관 마스터 (IS 재운전 검사관 · AI 공인 검사관 · NBIC Part 1~4)",
       "subtitle": "NBIC Part 1~4 · IS·AI 위원회 5트랙 25과목 · 검사 기초·규정 · 설치 검사 · 재운전 검사 · 계산·시험·NDE · 안전장치·운전 · 2,350문항 · 4지선다 · 두께·MAWP·잔여수명·안전밸브 용량 계산형 포함 · 한국어 해설",
       "tagline": "미국 검사관 위원회 시험을 한국어로 — 85문항·70퍼센트 합격선, UG-27 두께식부터 잔여수명, Section I 6퍼센트 축적, VR 스탬프 수리까지 숫자로 판정하는 NBIC 실전 팩",
@@ -1478,11 +1745,13 @@
       "bytesRaw": 5889637,
       "encoding": "gzip",
       "sha256Gz": "38fc4aa225c5f22fc846906ea9469b04898a5ea46c284361823ab92021963ba8",
+      "sha256": "16437974e630d99c6e1c1c850d9aaa795d41fc2e457e7ef85188988deee281b4",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-nbic-boiler-pv-inspector-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-us-plumbing-design-aspe-cpd-2026",
       "appId": "tech-us-plumbing-design-aspe-cpd-2026",
+      "packageId": "kr.workinvision.tech-us-plumbing-design-aspe-cpd-2026",
       "title": "TechCert Pro · 미국 배관·기계설비 설계 마스터 (ASPE CPD · UPC/IPC) — 급수·온수 관경산정, 배수·통기·우수, 가스·의료가스, 시방·시험·유지관리",
       "subtitle": "미국 배관·기계설비 설계(ASPE CPD) 5트랙 25과목 · 코드·행정 5과목 · 급수·온수 5과목 · 배수·통기·우수 5과목 · 가스·특수가스 5과목 · 시공·시험·유지 5과목 · 2,350문항 · 4지선다 · 수두·손실·관경·펌프동력·급탕회복량·우수유량 계산형 포함 · 한국어 해설",
       "tagline": "0.433 psi/ft, ¼ in/ft 구배, 트랩 봉수 2~4 in, 잔류압 15 psi, 가스 0.5 in 수주, 의료가스 1.5배 시험, WaterSense 1.28 gpf — 숫자로 판정하는 배관 설계 실전 팩",
@@ -1502,11 +1771,13 @@
       "bytesRaw": 5349510,
       "encoding": "gzip",
       "sha256Gz": "640943ed8a54c65c03921d78faed3b2f024f9aa835f87f247cab7afa89a04a5e",
+      "sha256": "f5d40a55572a9bcbb7c746b1629e71af30e38fd8ebde2cb988c78509a9e508c5",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-us-plumbing-design-aspe-cpd-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-semiconductor-vlsi-rtl-uvm-2026",
       "appId": "tech-semiconductor-vlsi-rtl-uvm-2026",
+      "packageId": "kr.workinvision.tech-semiconductor-vlsi-rtl-uvm-2026",
       "title": "TechCert Pro · 반도체 VLSI·SystemVerilog RTL·UVM 검증·STA 타이밍 마스터",
       "subtitle": "불 대수·SystemVerilog RTL·FSM·CDC, UVM·SVA·기능 커버리지, STA 셋업/홀드 슬랙·OCV/AOCV, 합성·DFT·UPF 저전력, P&R·IR/EM, 공정·HBM 패키징·수율 6개 과목 2,112문항 · 4지선다",
       "tagline": "RTL 한 줄과 타이밍 슬랙 한 칸을 계산으로 확인하는 반도체 설계·검증 마스터 팩 — CDC MTBF, 셋업/홀드 슬랙, Fmax, 스캔 테스트 시간, IR 강하, 웨이퍼 수율까지 288개 계산·판정 문항",
@@ -1527,11 +1798,13 @@
       "bytesRaw": 2645471,
       "encoding": "gzip",
       "sha256Gz": "9395d7faa568b29e675cacf1ac95c6a34981097b275cfed4c7c8c4bb0c6a2931",
+      "sha256": "1022a08aac9f2dbaf5bd6cbda3a832500b72a5fe9fb3d1b11ea0f209b5e43421",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-semiconductor-vlsi-rtl-uvm-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-semiconductor-pkg-hbm-ucie-2026",
       "appId": "tech-semiconductor-pkg-hbm-ucie-2026",
+      "packageId": "kr.workinvision.tech-semiconductor-pkg-hbm-ucie-2026",
       "title": "TechCert Pro · 반도체 첨단 패키징·테스트·신뢰성 마스터 (CoWoS · HBM3E/HBM4 · Chiplet/UCIe · TSV/Hybrid Bonding · ATE/JEDEC)",
       "subtitle": "CoWoS·인터포저 · HBM3E/HBM4 · Chiplet/UCIe · TSV·하이브리드 본딩 · 범핑·조립·열·신호·시험·신뢰성 13과목 2,369문항",
       "tagline": "반도체 후공정·첨단 패키징 전공 13과목 2,369문항 · 패키지 구조·기판·2.5D·3D · CoWoS-S/R/L·레티클 배수·재배선 · HBM3E/HBM4 규격·비트 폭·적층·기본 다이 · TSV·하이브리드 본딩·W2W/D2W · 칩렛·UCIe 계층·범프 피치·대역폭 밀도 · 범핑·RDL·연삭·패널 레벨 · 다이 본딩·언더필·몰딩·열 계면 · 열저항·PDN·디커플링 · 삽입 손실·누화·아이 패턴 · ATE·KGD·번인·적층 시험 · 제이덱 신뢰성·MSL·ESD·가속 모델 · 수율·SPC·불량 분석 · 계산문항 전수 Python 교차검산",
@@ -1547,11 +1820,13 @@
       "bytesRaw": 4102510,
       "encoding": "gzip",
       "sha256Gz": "6dcc9ff5d268dd2f990cdb612f1464e247835e57125681c4d369c27d4cb442e2",
+      "sha256": "0a76379268e3467abae53ae68d0cf8fa225d554d5d076f65359284ec45953b2b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-semiconductor-pkg-hbm-ucie-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-distributed-db-consensus-2026",
       "appId": "tech-distributed-db-consensus-2026",
+      "packageId": "kr.workinvision.tech-distributed-db-consensus-2026",
       "title": "TechCert Pro · 분산 데이터베이스·합의 알고리즘·스토리지 엔진 마스터",
       "subtitle": "Raft·Paxos·Zab 합의, 2PC·Saga·TCC·MVCC, LSM-Tree·B-Tree·블룸필터, Spanner·CockroachDB·TiDB·Cassandra, CAP·CRDT·논리 시계, 용량·SLO·장애 대응 6과목 2,100문항",
       "tagline": "TechCert Pro · 합의와 복제부터 LSM 컴팩션·정족수 튜닝·용량 산정까지 2,100문항 마스터 팩",
@@ -1567,11 +1842,13 @@
       "bytesRaw": 1923278,
       "encoding": "gzip",
       "sha256Gz": "e4007dbb714adc5bfc8abfabddddb12ebdcc11824f26697bdb158e156dc2b92d",
+      "sha256": "bfd81f156b89cb5c5e678b97c53a17e0936f954ff171470564de00f8045191f0",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-distributed-db-consensus-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-gameengine-unreal-vulkan-2026",
       "appId": "tech-gameengine-unreal-vulkan-2026",
+      "packageId": "kr.workinvision.tech-gameengine-unreal-vulkan-2026",
       "title": "TechCert Pro · 실시간 3D 렌더링·게임엔진 아키텍처 마스터 (UE5·Vulkan·PBR·셰이더)",
       "subtitle": "UE5 Nanite·Lumen·GAS · Vulkan · PBR · HLSL/GLSL · 물리/복제 10과목 2,200문항",
       "tagline": "실시간 3D 렌더링·게임엔진 아키텍처 10과목 2,200문항 · Nanite 클러스터·비저빌리티 버퍼·HZB 컬링 · Lumen 표면 캐시·거리장·하드웨어 레이 트레이싱·MegaLights · GAS 어빌리티·이펙트·태그·예측 · Vulkan 1.4 인스턴스·자원·동기화·파이프라인·디스크립터 · PBR BRDF·색 관리 · HLSL/GLSL 실행 모델 · Chaos 물리·복제 · 계산문항 전수 Python 교차검산",
@@ -1587,11 +1864,13 @@
       "bytesRaw": 3626968,
       "encoding": "gzip",
       "sha256Gz": "de0c689330053a4d45788727f60c4f03bb20055ec38136c70a0d793fc3cdcbac",
+      "sha256": "d602f816227074d6cf1c559a4105d2ebec200b652fa17418064dd6b788c48cb7",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-gameengine-unreal-vulkan-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-streaming-kafka-flink-2026",
       "appId": "tech-streaming-kafka-flink-2026",
+      "packageId": "kr.workinvision.tech-streaming-kafka-flink-2026",
       "title": "TechCert Pro · 실시간 스트리밍 데이터 엔지니어링 마스터 (Kafka·Flink·CDC)",
       "subtitle": "Kafka 코어·운영, Flink 런타임, 스트림 SQL·CDC, 이벤트 기반 아키텍처, 용량 산정 6개 영역 2,100문항 · 4지선다",
       "tagline": "파티션 하나, 오프셋 하나, 체크포인트 하나를 계산으로 확인하는 스트리밍 마스터 팩 — 처리량·보존 디스크·컨슈머 랙·워터마크 지연·상태 크기·이벤트 유실률까지 전부 파이썬으로 검산한 계산·판정 문항",
@@ -1612,11 +1891,13 @@
       "bytesRaw": 2689165,
       "encoding": "gzip",
       "sha256Gz": "770e50bfee9278fa5130078bd1dc3ad76d4eabce66013573602863ebc6f6e11f",
+      "sha256": "068d9f4f91cd997d2af7cdcf9a4e5f1e6bc0b881d3577781faf5b87e9a9a374f",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-streaming-kafka-flink-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-quantum-web3-rust-wasm-2026",
       "appId": "tech-quantum-web3-rust-wasm-2026",
+      "packageId": "kr.workinvision.tech-quantum-web3-rust-wasm-2026",
       "title": "TechCert Pro · 양자컴퓨팅(Qiskit)·블록체인 보안·Rust·WebAssembly 마스터",
       "subtitle": "양자컴퓨팅·PQC·블록체인·스마트컨트랙트 감사·Rust·WebAssembly 6개 자격 통합 2,100문항",
       "tagline": "TechCert Pro · Qiskit·PQC·Web3 보안·Rust·Wasm 2,100문항 차세대 시스템 마스터 팩",
@@ -1637,11 +1918,35 @@
       "bytesRaw": 2024463,
       "encoding": "gzip",
       "sha256Gz": "091fa7c9244da6e65a228e557b7250672a6129efe474233799b4c5da12667e33",
+      "sha256": "694a13283d699252da2c22d2c9c528522dccdc4fd72e4575348a01c578a35372",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-quantum-web3-rust-wasm-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "tech-nuclear-qa-nqa1-iso19443-2026",
+      "appId": "tech-nuclear-qa-nqa1-iso19443-2026",
+      "packageId": "kr.workinvision.tech-nuclear-qa-nqa1-iso19443-2026",
+      "title": "TechCert Pro · 원자력 품질보증 리드 오디터 마스터 — ASME NQA-1 18요구사항·10 CFR 50 부록 B·ISO 19443 ITNS 2,245문항",
+      "subtitle": "NQA-1 18요구사항 · 부록 B 18기준 · ISO 19443 ITNS 2,245문항 · 4지선다 · 계산·판정형 75문항 포함 · 한국어 해설·보기별 오답 이유",
+      "tagline": "조직·설계·구매·검사·부적합·기록·심사 요구와 원자력 안전문화·ITNS·CFSI를 리드오디터 자격 기준까지 한 번에 정리한 원자력 품질보증 마스터 팩",
+      "category": "8. TechCert Pro",
+      "examNames": [
+        "원자력 품질보증 리드 오디터 (ASME NQA-1 · ISO 19443 · 10 CFR 50 Appendix B)"
+      ],
+      "subjectCount": 9,
+      "questionCount": 2245,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:11+09:00",
+      "bytes": 401843,
+      "bytesRaw": 5770324,
+      "encoding": "gzip",
+      "sha256Gz": "199b9aa9d7afe88b99fe2102cb9c23f8b563e79313c0b34da57624ca8ca542e4",
+      "sha256": "04e8f72e290444ea51e88762ccfb1f5156c26fe2fa84ba9d79ad106af7123187",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-nuclear-qa-nqa1-iso19443-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-sat-spectrum-orbit-debris-2026",
       "appId": "tech-sat-spectrum-orbit-debris-2026",
+      "packageId": "kr.workinvision.tech-sat-spectrum-orbit-debris-2026",
       "title": "TechCert Pro · 위성 주파수·궤도 자원·우주잔해물 거버넌스 마스터 — ITU 전파규칙(RR) · NGSO 조정·마일스톤 · CCSDS 데이터링크 · ISO 24113/IADC · SSA·STM",
       "subtitle": "ITU 전파규칙 5과목 · 위성망 조정·등록 5과목 · NGSO 군집 운용 5과목 · CCSDS 데이터링크 5과목 · 우주잔해물·SSA 5과목 · 25과목 2,476문항 · 4지선다 · 링크버짓·마일스톤·재진입 확률 계산형 포함 · 한국어 해설",
       "tagline": "NGSO 7년 100% 배치·2년 10%·5년 50% 마일스톤, 정지궤도 묘도 235+1000·CR·A/m, 링크버짓 C/N₀ 228.6 규칙, EPFD 한계 −160dBW/m²/Hz, CCSDS 1,024옥텟 프레임·COP-1 창, ISO 24113 5년 처분과 10⁻⁴ 재진입 위험 한계까지 계산·판정형으로 정리한 실전 마스터 팩",
@@ -1661,11 +1966,13 @@
       "bytesRaw": 6029547,
       "encoding": "gzip",
       "sha256Gz": "19cfbce9405d5c0f63eb2dd3c7312e2b92c2f2620e72d22b78fc1432fd57833d",
+      "sha256": "66b477c247a5d42688a59c1f73687720d7fdc113e3c9c72295add05be52a0f26",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-sat-spectrum-orbit-debris-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-infra-asset-its-v2x-2026",
       "appId": "tech-infra-asset-its-v2x-2026",
+      "packageId": "kr.workinvision.tech-infra-asset-its-v2x-2026",
       "title": "TechCert Pro · 인프라 자산관리·스마트교통(ITS)·V2X 마스터 — ISO 55001 · 철도·도로·교량·항만 · C-ITS",
       "subtitle": "자산관리 체계 5과목 · ITS·교통운영 5과목 · V2X·C-ITS 5과목 · 철도 인프라 5과목 · 도로·교량·항만 5과목 · 25과목 2,395문항 · 4지선다 · 계산·판정형 포함 · 한국어 해설",
       "tagline": "ISO 55001:2024 SAMP·7.6 데이터·10.3 예측조치, EN 13848-5 IAL 16mm·궤간 +28mm, 23 CFR 650.311 점검 12·24·48·72개월, NBI 상태등급 9→0, PCI 0~100과 AASHTO SN, BSM 10Hz·CAM 1~10Hz, 미국 5.9GHz 상위 30MHz와 유럽 5875~5905MHz, SCMS 가명인증서, 웹스터 주기·그린실즈 용량·버퍼지수·EAC·NPV까지 계산형·판정형으로 정리한 실전 마스터 팩",
@@ -1685,11 +1992,13 @@
       "bytesRaw": 4677896,
       "encoding": "gzip",
       "sha256Gz": "e152e66e3def9f5362140467fce3e32625e08057855425fad8f91534cb9c29a7",
+      "sha256": "ca80473d68f90f1392dddc717a46e9b21302c22cc58a08a811315eee4b296471",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-infra-asset-its-v2x-2026_pack.json.gz"
     },
     {
       "appSlug": "tfvaultpro",
       "appId": "tfvaultpro",
+      "packageId": "com.workinvision.tfvaultpro",
       "title": "Terraform & Vault Associate 2026",
       "subtitle": "2 certifications · 2,160 questions · 60 commands · 68 papers",
       "tagline": "HashiCorp Terraform Associate (003) and Vault Associate (003), with HCL, Terraform CLI and Vault CLI command drills",
@@ -1706,11 +2015,13 @@
       "bytesRaw": 5275257,
       "encoding": "gzip",
       "sha256Gz": "c302633d8a0cfd9807d828645650acf7156f2cf67b27fbbe3dd795ed42853904",
+      "sha256": "26084487f9ac713e6864ce4ef5a2d4b8c3593b68d6585bd61c3e7ff796e96c4d",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tfvaultpro_pack.json.gz"
     },
     {
       "appSlug": "us-aami-cbet-cce-biomedical-clinical-engineering-pro",
       "appId": "us-aami-cbet-cce-biomedical-clinical-engineering-pro",
+      "packageId": "com.workinvision.usaamicbetpro",
       "title": "US Biomedical Equipment Technician and Clinical Engineer (AAMI CBET / CCE) Pro — 미국 의공기사·임상공학 통합 문제은행",
       "subtitle": "US Biomedical Equipment Technician and Clinical Engineer (AAMI CBET / CCE) Pro",
       "tagline": "US Biomedical Equipment Technician and Clinical Engineer (AAMI CBET / CCE) Pro",
@@ -1727,11 +2038,13 @@
       "bytesRaw": 15584851,
       "encoding": "gzip",
       "sha256Gz": "edad552613346c3d10a8efb6dea00962e152132b663274efb1accc0a297f0af8",
+      "sha256": "180a23e2dae5201b049462ced5fb9b788f58555fdb1a8aff2dd600fe37c30a7e",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-aami-cbet-cce-biomedical-clinical-engineering-pro_pack.json.gz"
     },
     {
       "appSlug": "usbrewingdistillingpro",
       "appId": "usbrewingdistillingpro",
+      "packageId": "com.workinvision.usbrewingdistillingpro",
       "title": "US Brewing, Distilling & Beverage Ops Pro",
       "subtitle": "IBD Brewing · IBD Distilling · Cicerone & TTB",
       "tagline": "양조·증류·음료 3개 자격 · 12개 영역 · 2,150문항 · 실무 랩 18종",
@@ -1749,11 +2062,13 @@
       "bytesRaw": 5460358,
       "encoding": "gzip",
       "sha256Gz": "f64d083f34ebf84930f14730ff2601f3a14555fdbe02db2ea5b2dd6e93095a18",
+      "sha256": "1ba468e634a5a525cbda4a41507a010c16e0778d27c0617a399ad795ea428da7",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/usbrewingdistillingpro_pack.json.gz"
     },
     {
       "appSlug": "usbroadcastavpro",
       "appId": "usbroadcastavpro",
+      "packageId": "com.workinvision.usbroadcastavpro",
       "title": "US Broadcast, AV & Live Production Pro",
       "subtitle": "AVIXA CTS · CTS-D · CTS-I · SBE CBT · CBRE · ETCP 리거·공연 전기기사",
       "tagline": "AV·방송·공연 3개 자격 · 14개 영역 · 15개 시험지 · 실무 랩 19종",
@@ -1771,11 +2086,13 @@
       "bytesRaw": 6320608,
       "encoding": "gzip",
       "sha256Gz": "bc8f1b058b8c46f0fcf97739de3dfff819f3088fd3aa6faf1d3e044816b6a7b2",
+      "sha256": "f184de8c7e718e8236781a3b49ef25d8ae44ca288f144bc0c94dd1286d259e88",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/usbroadcastavpro_pack.json.gz"
     },
     {
       "appSlug": "us-certified-construction-manager-pro",
       "appId": "us-certified-construction-manager-pro",
+      "packageId": "com.workinvision.uscmaaccmpro",
       "title": "US Certified Construction Manager (CMAA CCM) Pro — 미국 건설사업관리 12과목 통합 문제은행",
       "subtitle": "US Certified Construction Manager (CMAA CCM) Pro",
       "tagline": "US Certified Construction Manager (CMAA CCM) Pro",
@@ -1791,11 +2108,13 @@
       "bytesRaw": 12394024,
       "encoding": "gzip",
       "sha256Gz": "107f7a18367079672a1c31b11d851b2997f004adeaa88ee4bb7909951c854b27",
+      "sha256": "ab4277b985b7419758ad684b406cd6e03f100ffdaa508b8d3dbf0609123cac84",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-certified-construction-manager-pro_pack.json.gz"
     },
     {
       "appSlug": "us-asa-cca-agronomist-pro",
       "appId": "us-asa-cca-agronomist-pro",
+      "packageId": "com.workinvision.usasaccapro",
       "title": "US Certified Crop Adviser & Agronomist (ASA CCA / CPAg) Pro — 미국 작물자문가·농학전문가 12과목 통합 문제은행",
       "subtitle": "US Certified Crop Adviser & Agronomist (ASA CCA / CPAg) Pro",
       "tagline": "US Certified Crop Adviser & Agronomist (ASA CCA / CPAg) Pro",
@@ -1811,11 +2130,13 @@
       "bytesRaw": 17168133,
       "encoding": "gzip",
       "sha256Gz": "96746b697c0ff0dc2c41ae78ee396106538398733daa95b0e8db570d0f15964c",
+      "sha256": "f1c31910fa3fd846e7c4dbccd55e9ff27180eed969ed4305858bd7479fb0fbce",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-asa-cca-agronomist-pro_pack.json.gz"
     },
     {
       "appSlug": "us-aee-cem-cem-pro",
       "appId": "us-aee-cem-cem-pro",
+      "packageId": "com.workinvision.usaeecempro",
       "title": "US Certified Energy Manager, Auditor & Commissioning (AEE CEM / CEA / CxA) Pro — 미국 에너지관리·감사·빌딩커미셔닝 통합 문제은행",
       "subtitle": "US Certified Energy Manager, Auditor & Commissioning (AEE CEM / CEA / CxA) Pro",
       "tagline": "US Certified Energy Manager, Auditor & Commissioning (AEE CEM / CEA / CxA) Pro",
@@ -1831,11 +2152,13 @@
       "bytesRaw": 13850229,
       "encoding": "gzip",
       "sha256Gz": "02e0f3814c08ea40eb19c33baf3338cf3378de351c27b1e00f77e6aa65c30541",
+      "sha256": "9553209374e4982cc7bc29a1ce0121d648b30f9891a3fb0af708a83275312985",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-aee-cem-cem-pro_pack.json.gz"
     },
     {
       "appSlug": "us-ift-cfs-pro",
       "appId": "us-ift-cfs-pro",
+      "packageId": "com.workinvision.usiftcfspro",
       "title": "US Certified Food Scientist (IFT CFS) Pro — 미국 식품과학전문가 12과목 통합 문제은행",
       "subtitle": "US Certified Food Scientist (IFT CFS) Pro",
       "tagline": "US Certified Food Scientist (IFT CFS) Pro",
@@ -1851,11 +2174,13 @@
       "bytesRaw": 15325117,
       "encoding": "gzip",
       "sha256Gz": "49d954759bf20902809592d5c236377a104d3a4e5353c440140845c5609f9ac2",
+      "sha256": "1ef27aae460b6969be88c90dd2296104135a976695e18e09e8438a2a3863a167",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-ift-cfs-pro_pack.json.gz"
     },
     {
       "appSlug": "us-ia-irrigation-pro",
       "appId": "us-ia-irrigation-pro",
+      "packageId": "com.workinvision.usiairrigationpro",
       "title": "US Certified Irrigation Designer & Auditor (IA CID / CLIA) Pro — 미국 관개설계사·감사전문가 12과목 통합 문제은행",
       "subtitle": "US Certified Irrigation Designer & Auditor (IA CID / CLIA) Pro",
       "tagline": "US Certified Irrigation Designer & Auditor (IA CID / CLIA) Pro",
@@ -1871,11 +2196,13 @@
       "bytesRaw": 15588064,
       "encoding": "gzip",
       "sha256Gz": "1a57016178781f7cb655c88b69cda44487766985d2a12794c4a9327a9d919674",
+      "sha256": "d5a1ffec0f54ee863b09b789f5d73af95904f1d9f1a3e9827c76491840369435",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-ia-irrigation-pro_pack.json.gz"
     },
     {
       "appSlug": "us-stle-cls-oma-pro",
       "appId": "us-stle-cls-oma-pro",
+      "packageId": "com.workinvision.usstleclspro",
       "title": "US Certified Lubrication and Tribology Specialist (STLE CLS / OMA) Pro — 미국 윤활·트라이볼로지·오일분석 통합 문제은행",
       "subtitle": "US Certified Lubrication and Tribology Specialist (STLE CLS / OMA) Pro",
       "tagline": "US Certified Lubrication and Tribology Specialist (STLE CLS / OMA) Pro",
@@ -1891,11 +2218,13 @@
       "bytesRaw": 16903846,
       "encoding": "gzip",
       "sha256Gz": "4f4aba132e6d48dc99f3b29f73e421dfcdf92beb01f14353198b226bb1db29bc",
+      "sha256": "0b5b66776d8dd2d4ab8bf0c47df0b3d7c822c1788997b98bf2fc82267243b129",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-stle-cls-oma-pro_pack.json.gz"
     },
     {
       "appSlug": "us-asprs-cp-cms-pro",
       "appId": "us-asprs-cp-cms-pro",
+      "packageId": "com.workinvision.usasprscppro",
       "title": "US Certified Photogrammetrist and Mapping Scientist (ASPRS CP / CMS) Pro — 미국 사진측량·지도제작과학자 12과목 통합 문제은행",
       "subtitle": "US Certified Photogrammetrist and Mapping Scientist (ASPRS CP / CMS) Pro",
       "tagline": "US Certified Photogrammetrist and Mapping Scientist (ASPRS CP / CMS) Pro",
@@ -1911,11 +2240,13 @@
       "bytesRaw": 17127562,
       "encoding": "gzip",
       "sha256Gz": "a6175d01e0b8dd4255e8be27bd8f0d0b2fd21b10011a2cccc9bce3cc13489689",
+      "sha256": "4960cc31a03a12143b669fdab3e3ce961a771994f3f59be3aa2961f37fe01235",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-asprs-cp-cms-pro_pack.json.gz"
     },
     {
       "appSlug": "us-aih-ph-professional-hydrologist-pro",
       "appId": "us-aih-ph-professional-hydrologist-pro",
+      "packageId": "com.workinvision.usaihphpro",
       "title": "US Certified Professional Hydrologist Pro — 미국 전문수문학자 12과목 통합 문제은행",
       "subtitle": "US Certified Professional Hydrologist Pro",
       "tagline": "US Certified Professional Hydrologist Pro",
@@ -1931,11 +2262,13 @@
       "bytesRaw": 14063388,
       "encoding": "gzip",
       "sha256Gz": "f50f0f3a17adbd19acfcdb775f97e094d32f2a21ce4f9b0795a9fe4e9e2ffb58",
+      "sha256": "8fcf709329f5af41859d7ce6982d69b13de861621fe366bfd5bb4d2799a2307b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-aih-ph-professional-hydrologist-pro_pack.json.gz"
     },
     {
       "appSlug": "us-savecvs-pro",
       "appId": "us-savecvs-pro",
+      "packageId": "com.workinvision.ussavecvspro",
       "title": "US Certified Value Specialist & Value Methodology (SAVE CVS / VMA) Pro — 미국 공인 가치전문가·가치방법론 12과목 통합 문제은행",
       "subtitle": "US Certified Value Specialist & Value Methodology (SAVE CVS / VMA) Pro",
       "tagline": "US Certified Value Specialist & Value Methodology (SAVE CVS / VMA) Pro",
@@ -1951,11 +2284,13 @@
       "bytesRaw": 17095528,
       "encoding": "gzip",
       "sha256Gz": "92c1b4e7ee230b7282bd98aa9d3593ac4a784c33fe6018fdfbc653ed398fc603",
+      "sha256": "3a7542bd2349d85651d8a447592589b31e1def7ad0c93e40ff118194e5fa383d",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-savecvs-pro_pack.json.gz"
     },
     {
       "appSlug": "uscorrosioncoatingpro",
       "appId": "uscorrosioncoatingpro",
+      "packageId": "com.workinvision.uscorrosioncoatingpro",
       "title": "US Corrosion, Coatings & Cathodic Protection Pro",
       "subtitle": "AMPP CIP · AMPP CP · Corrosion science",
       "tagline": "부식·도장·음극 보호 3개 트랙 · 13개 영역 · 2,196문항 · 실무 랩 18종",
@@ -1973,11 +2308,13 @@
       "bytesRaw": 5198811,
       "encoding": "gzip",
       "sha256Gz": "8c459801ee9b69e2d7d91039c1492c18ac07e41cc2216e8030f215cb4e0f37c5",
+      "sha256": "6e8168084be3c0707fb42bba5a8e9c211e32e2d39671f6d96692caf665b2891a",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/uscorrosioncoatingpro_pack.json.gz"
     },
     {
       "appSlug": "us-healthcare-facility-management-pro",
       "appId": "us-healthcare-facility-management-pro",
+      "packageId": "com.workinvision.usashechfmpro",
       "title": "US Healthcare Facility Management (ASHE CHFM) Pro — 미국 의료시설 관리 2트랙 통합 문제은행",
       "subtitle": "US Healthcare Facility Management (ASHE CHFM) Pro",
       "tagline": "US Healthcare Facility Management (ASHE CHFM) Pro",
@@ -1994,11 +2331,13 @@
       "bytesRaw": 12638070,
       "encoding": "gzip",
       "sha256Gz": "0db6c529fa2858735ddf77be478937c134222945a4d91347c9f7199c71f67954",
+      "sha256": "fbd00f7b0be8052d0d72e7bff672262fb31af2d625f4783db4994de1fe0b0312",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-healthcare-facility-management-pro_pack.json.gz"
     },
     {
       "appSlug": "us-healthcphims-pro",
       "appId": "us-healthcphims-pro",
+      "packageId": "com.workinvision.ushealthcphimspro",
       "title": "US Healthcare Information Systems & Clinical Informatics Pro — 보건정보시스템·임상정보학 3트랙 통합 문제은행",
       "subtitle": "US Healthcare Information Systems & Clinical Informatics Pro",
       "tagline": "US Healthcare Information Systems & Clinical Informatics Pro",
@@ -2016,11 +2355,13 @@
       "bytesRaw": 8795363,
       "encoding": "gzip",
       "sha256Gz": "c8ea617202cf9237fd3c8c11050daa74a08c84ee9a5a3130af25680f5d527bcd",
+      "sha256": "0d8832afafb4b7fdfe0d85712ece3a35407e1c4501753c335e6834fe00817a49",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-healthcphims-pro_pack.json.gz"
     },
     {
       "appSlug": "us-incose-se-pro",
       "appId": "us-incose-se-pro",
+      "packageId": "com.workinvision.usincosepro",
       "title": "US INCOSE Systems Engineering (ASEP / CSEP / ESEP) Pro — 미국 시스템 공학(ASEP·CSEP·ESEP) 3트랙 통합 문제은행",
       "subtitle": "US INCOSE Systems Engineering (ASEP / CSEP / ESEP) Pro",
       "tagline": "US INCOSE Systems Engineering (ASEP / CSEP / ESEP) Pro",
@@ -2038,11 +2379,13 @@
       "bytesRaw": 10763849,
       "encoding": "gzip",
       "sha256Gz": "03e645dce78aba46e10d8dd192f97fcb6e8e5fd6ecb6366b6fcebd7757ec81a1",
+      "sha256": "70888e9bc6bf2742db1798c9e59739766603435671d221aa5015d695b9a1912b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-incose-se-pro_pack.json.gz"
     },
     {
       "appSlug": "usihergoradpro",
       "appId": "usihergoradpro",
+      "packageId": "com.workinvision.usihergoradpro",
       "title": "US Industrial Hygiene, Ergonomics & Radiation Pro",
       "subtitle": "BGC CIH · BCPE CPE/CHFP/CUXP · ABHP CHP · NRRPT",
       "tagline": "산업위생·인간공학·방사선 3개 자격 · 14개 영역 · 15개 시험지 · 실무 랩 18종",
@@ -2060,11 +2403,13 @@
       "bytesRaw": 6763080,
       "encoding": "gzip",
       "sha256Gz": "21c7995e7ec6b729889a8188325fb1bd584c9211a7ec0a0e1d4d55599735d7e4",
+      "sha256": "98f5d3acc2f0b2de59a72f242340f207f8ab30ef6b27f2d0aa3b6faea137de8c",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/usihergoradpro_pack.json.gz"
     },
     {
       "appSlug": "us-clarb-lare-pro",
       "appId": "us-clarb-lare-pro",
+      "packageId": "com.workinvision.usclarblarepro",
       "title": "US Landscape Architect Registration Examination (CLARB LARE) Pro — 미국 조경건축사 등록시험 12과목 통합 문제은행",
       "subtitle": "US Landscape Architect Registration Examination (CLARB LARE) Pro",
       "tagline": "US Landscape Architect Registration Examination (CLARB LARE) Pro",
@@ -2080,11 +2425,13 @@
       "bytesRaw": 16820984,
       "encoding": "gzip",
       "sha256Gz": "7157d7bffee5ea168d35a35e5ec46c237a917d1fdfcef5ffede4399a3d1deec3",
+      "sha256": "f17c0d72dbd50006bc0414bc5ff6259023a5a7ad5632c8796ed064a32cf39e3b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-clarb-lare-pro_pack.json.gz"
     },
     {
       "appSlug": "us-ncqlp-lc-pro",
       "appId": "us-ncqlp-lc-pro",
+      "packageId": "com.workinvision.usncqlplcpro",
       "title": "US Lighting Certified (NCQLP LC) Pro — 미국 조명 인증 전문가 12과목 통합 문제은행",
       "subtitle": "US Lighting Certified (NCQLP LC) Pro",
       "tagline": "US Lighting Certified (NCQLP LC) Pro",
@@ -2100,11 +2447,13 @@
       "bytesRaw": 16656146,
       "encoding": "gzip",
       "sha256Gz": "6c7f0a301e2729c96903bafff9d2acf4eb9196418bef892612243b7914ef848d",
+      "sha256": "11c2900c6989e1eb1109168a25c637db9a2e98f4431e11da22332774cfa5f04b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-ncqlp-lc-pro_pack.json.gz"
     },
     {
       "appSlug": "uslocksmithpro",
       "appId": "uslocksmithpro",
+      "packageId": "com.workinvision.uslocksmithpro",
       "title": "US Locksmith, Physical Security & Access Control Pro",
       "subtitle": "ALOA CRL / CPL / CML · Safes & Automotive · Access Control",
       "tagline": "자물쇠·금고·출입 통제 3개 트랙 · 12개 영역 · 2,160문항 · 실무 랩 18종",
@@ -2122,11 +2471,13 @@
       "bytesRaw": 8457252,
       "encoding": "gzip",
       "sha256Gz": "89e00c424552887cba2f06efe7d7c6d7829a6ccc6e60eafb12e224be84379326",
+      "sha256": "5cbdcfe82800b4fdd1c6137d5646f780381f09facd2af06833f9b139b57a174c",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/uslocksmithpro_pack.json.gz"
     },
     {
       "appSlug": "us-smrp-cmrp-reliability-pro",
       "appId": "us-smrp-cmrp-reliability-pro",
+      "packageId": "com.workinvision.ussmrpcmrppro",
       "title": "US Maintenance & Reliability Engineering Pro — 미국 보전·신뢰성공학 2트랙 통합 문제은행",
       "subtitle": "US Maintenance & Reliability Engineering (SMRP CMRP) Pro",
       "tagline": "US Maintenance & Reliability Engineering (SMRP CMRP) Pro",
@@ -2143,11 +2494,13 @@
       "bytesRaw": 13311238,
       "encoding": "gzip",
       "sha256Gz": "6fe026edf74912022fa1bf1b704c22ecd43371d7c51cbaeb0b8922253846d93b",
+      "sha256": "fb403f6c6b27cf12e0e5867cc8fe1bb250a5875032219a9a888a05beb8982c17",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-smrp-cmrp-reliability-pro_pack.json.gz"
     },
     {
       "appSlug": "us-nerc-system-operator-pro",
       "appId": "us-nerc-system-operator-pro",
+      "packageId": "com.workinvision.usnercsysoppro",
       "title": "US NERC System Operator Pro — 미국 전력계통 운용사(신뢰도 조정·송전·균형) 통합 문제은행",
       "subtitle": "US NERC System Operator (Reliability Coordinator / Transmission / Balancing) Pro",
       "tagline": "US NERC System Operator (Reliability Coordinator / Transmission / Balancing) Pro",
@@ -2164,11 +2517,13 @@
       "bytesRaw": 12414704,
       "encoding": "gzip",
       "sha256Gz": "0e87fa75967910aa697c75fafd4352035c7a0792c231459b90b26b547cc48d38",
+      "sha256": "f830a4a4dae53c049e816f30b86373d75d4210a044c5fe3f7617f7ef588ea7b9",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-nerc-system-operator-pro_pack.json.gz"
     },
     {
       "appSlug": "uspesttermitepro",
       "appId": "uspesttermitepro",
+      "packageId": "com.workinvision.uspesttermitepro",
       "title": "US Pest Control, Termite & Fumigation Pro",
       "subtitle": "ESA ACE · State Structural Pest Core · Termite/WDO & Structural Fumigation",
       "tagline": "방제·흰개미·훈증 3개 자격 · 13개 영역 · 2,150문항 · 실무 랩 17종",
@@ -2186,11 +2541,13 @@
       "bytesRaw": 5349564,
       "encoding": "gzip",
       "sha256Gz": "4f0dbdd459b26bb5477c06445f6b0c3b6ffc4ff438ae4758a0042714eab8d373",
+      "sha256": "152a0439a178d8a180aaaa04bb733583f6e61c622c4e64fd3b1a66529d7050e8",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/uspesttermitepro_pack.json.gz"
     },
     {
       "appSlug": "us-privacy-ai-gov-pro",
       "appId": "us-privacy-ai-gov-pro",
+      "packageId": "com.workinvision.usiappprivacyaipro",
       "title": "US Privacy & AI Governance (IAPP CIPP/US, CIPM & AIGP) Pro — 미국 개인정보법·프로그램 관리·인공지능 거버넌스 3트랙 통합 문제은행",
       "subtitle": "US Privacy & AI Governance (IAPP CIPP/US, CIPM & AIGP) Pro",
       "tagline": "US Privacy & AI Governance (IAPP CIPP/US, CIPM & AIGP) Pro",
@@ -2208,11 +2565,13 @@
       "bytesRaw": 10113124,
       "encoding": "gzip",
       "sha256Gz": "aa4e6b9c6a52643dc75d929b4e2bde5ed250792709560c0b85e039a2b4ff8ac2",
+      "sha256": "2e79559e4b8d051939f78ad5b56563598081fea094e2d623ced2a835b48b0ff3",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-privacy-ai-gov-pro_pack.json.gz"
     },
     {
       "appSlug": "us-asbog-pg-professional-geologist-pro",
       "appId": "us-asbog-pg-professional-geologist-pro",
+      "packageId": "com.workinvision.usasbogpgpro",
       "title": "US Professional Geologist & Fundamentals of Geology (ASBOG PG / FG) Pro — 미국 전문 지질학자 12과목 통합 문제은행",
       "subtitle": "US Professional Geologist & Fundamentals of Geology (ASBOG PG / FG) Pro",
       "tagline": "US Professional Geologist & Fundamentals of Geology (ASBOG PG / FG) Pro",
@@ -2228,11 +2587,13 @@
       "bytesRaw": 15351254,
       "encoding": "gzip",
       "sha256Gz": "6660e84815608db2deb51a8147809a7691830f8def76e0b28f392bab9bbfc223",
+      "sha256": "06fdf85c900a974083e2f22f31c398d3dd5e0eaa680b10e921bf307c77a5a457",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-asbog-pg-professional-geologist-pro_pack.json.gz"
     },
     {
       "appSlug": "us-quality-engineer-six-sigma-pro",
       "appId": "us-quality-engineer-six-sigma-pro",
+      "packageId": "com.workinvision.usasqcqepro",
       "title": "US Quality Engineer & Six Sigma Black Belt Pro — 미국 품질공학·식스시그마 2트랙 통합 문제은행",
       "subtitle": "US Certified Quality Engineer & Six Sigma Black Belt (ASQ CQE / CSSBB) Pro",
       "tagline": "US Certified Quality Engineer & Six Sigma Black Belt (ASQ CQE / CSSBB) Pro",
@@ -2249,11 +2610,13 @@
       "bytesRaw": 14199780,
       "encoding": "gzip",
       "sha256Gz": "7a81492fda34480a3c4ea0d83f72cbb0c2ec5ee9a491fd242a4977b3f413f094",
+      "sha256": "848e1187cd33381aff19443a60da4aa0562391c2c49ca14cbd1d9f96dd15df89",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-quality-engineer-six-sigma-pro_pack.json.gz"
     },
     {
       "appSlug": "us-bcsp-csp-asp-pro",
       "appId": "us-bcsp-csp-asp-pro",
+      "packageId": "com.workinvision.usbcspcsppro",
       "title": "US Safety Professional Pro — 미국 산업안전 전문가(CSP·ASP) 14과목 통합 문제은행",
       "subtitle": "US Certified Safety & Health Professional (BCSP CSP / ASP) Pro",
       "tagline": "US Certified Safety & Health Professional (BCSP CSP / ASP) Pro",
@@ -2270,11 +2633,13 @@
       "bytesRaw": 12045281,
       "encoding": "gzip",
       "sha256Gz": "3df6a757dac37afa53e3f00d8e68aefbf0d18e99e6858f04d7f969cf57e425ba",
+      "sha256": "e595a3d253909cd4c7fbb444af7e3c4d23a2083aaa260a96e8069cf27819de7d",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-bcsp-csp-asp-pro_pack.json.gz"
     },
     {
       "appSlug": "ussolarenergypro",
       "appId": "ussolarenergypro",
+      "packageId": "com.workinvision.ussolarenergypro",
       "title": "US Solar, Storage & Energy Pro",
       "subtitle": "NABCEP PVIP · PVDS · ESIP · AEE CEM · BPI 건물 에너지 분석",
       "tagline": "태양광·저장·건물 에너지 3개 자격 · 15개 영역 · 14개 시험지 · 실무 랩 20종",
@@ -2292,11 +2657,13 @@
       "bytesRaw": 6818085,
       "encoding": "gzip",
       "sha256Gz": "daf8bc7a32e34073e965b0e888e09fbcf33765bc5e1f6b4d5cb9b18d4167f0ee",
+      "sha256": "51dd3019e4eefd5ee37e73893e7f904ac949d270428635afb1541ebe24bcde02",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/ussolarenergypro_pack.json.gz"
     },
     {
       "appSlug": "usstationaryboilerpro",
       "appId": "usstationaryboilerpro",
+      "packageId": "com.workinvision.usstationaryboilerpro",
       "title": "US Stationary Engineer, Boiler & Steam Plant Ops Pro",
       "subtitle": "NIULPE / ASOPE · ASME Code · Water, Turbine & Chiller",
       "tagline": "동력기사·ASME 규정·증기 플랜트 3개 트랙 · 12개 영역 · 2,160문항 · 실무 랩 18종",
@@ -2314,11 +2681,13 @@
       "bytesRaw": 11832867,
       "encoding": "gzip",
       "sha256Gz": "0dc40e7bfb21f829aa5989d255b43e6db91867132e567e966a131d37f020adc2",
+      "sha256": "a171fb4bb597a3f4604553ed6cc92dc2330799ee86c5fa46cdf1d2d732dbf987",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/usstationaryboilerpro_pack.json.gz"
     },
     {
       "appSlug": "us-cpesc-storm-pro",
       "appId": "us-cpesc-storm-pro",
+      "packageId": "com.workinvision.uscpescstormpro",
       "title": "US Stormwater, Erosion and Sediment Control (EnviroCert CPESC / CESSWI) Pro — 미국 우수·침식·퇴적물 관리 통합 문제은행",
       "subtitle": "US Stormwater, Erosion and Sediment Control (EnviroCert CPESC / CESSWI) Pro",
       "tagline": "US Stormwater, Erosion and Sediment Control (EnviroCert CPESC / CESSWI) Pro",
@@ -2334,11 +2703,13 @@
       "bytesRaw": 16762918,
       "encoding": "gzip",
       "sha256Gz": "154a70f230c37b11b70a9927ffaded32c57ec136606b4621f33c4e85f59b67fd",
+      "sha256": "6ab5a2e63c566c85e4a7493a24f735829899f1b1a36cfa06871e9278b9bfdcaa",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-cpesc-storm-pro_pack.json.gz"
     },
     {
       "appSlug": "us-hazmat-dangerous-goods-pro",
       "appId": "us-hazmat-dangerous-goods-pro",
+      "packageId": "com.workinvision.usihmmchmmpro",
       "title": "US 유해물질 관리·위험물 전문가 Pro — 미국 유해물질·위험물 2트랙 통합 문제은행",
       "subtitle": "US Hazardous Materials Management & Dangerous Goods (IHMM CHMM / CDGP) Pro",
       "tagline": "US Hazardous Materials Management & Dangerous Goods (IHMM CHMM / CDGP) Pro",
@@ -2355,11 +2726,13 @@
       "bytesRaw": 12284606,
       "encoding": "gzip",
       "sha256Gz": "96daed93a847de8960961f32d8ea16d9358cc4ea2202d9ed570251dceb674868",
+      "sha256": "e82f36cc21370981286af89f6cd8586af1cdc32adf52a9bb92b5712c88ddf741",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-hazmat-dangerous-goods-pro_pack.json.gz"
     },
     {
       "appSlug": "dbtpro",
       "appId": "dbtpro",
+      "packageId": "com.workinvision.dbtpro",
       "title": "dbt Analytics Engineering 2026",
       "subtitle": "2,125 questions · 65-question 120-minute mock papers · 42 SQL/Jinja/YAML code labs",
       "tagline": "dbt Analytics Engineering Certification across the eight exam areas, with incremental strategy, testing, deployment, mesh and semantic layer drills",
@@ -2375,11 +2748,13 @@
       "bytesRaw": 4587159,
       "encoding": "gzip",
       "sha256Gz": "c8d7c24aca1f4e9394bb53a1b627b1dc54743254522a2d817dedb411b6442cde",
+      "sha256": "9edc40139e666dd2a1a1dc3e4cb92bfd7e3f609d6ac9199efa15a051a3bddf4f",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/dbtpro_pack.json.gz"
     },
     {
       "appSlug": "jp-shoubou-setsubishi-2026",
       "appId": "jp-shoubou-setsubishi-2026",
+      "packageId": "kr.workinvision.jp-shoubou-setsubishi-2026",
       "title": "消防設備士 마스터 — 일본 소방설비사 甲種·乙種 학과시험 (消防設備士試験)",
       "subtitle": "消防関係法令 · 基礎的知識 · 消防用設備等の構造・機能・工事・整備",
       "tagline": "일본 소방시험연구센터가 공고한 消防設備士 학과시험(전 종별 4지선다 단일정답·甲種 45문항 3시간15분·乙種 30문항 1시간45분·과목별 40%·전체 60% 합격)을 그대로 옮긴 3,300문항",
@@ -2395,11 +2770,13 @@
       "bytesRaw": 7864790,
       "encoding": "gzip",
       "sha256Gz": "3abbd65b75a39d0b2da87c1dc7ff588603a3a9f627dca7a311ede2e4a80b62e2",
+      "sha256": "cc50f8c3cbf302dcf3f18cdd2a62e97d7dfe994e9e4e2129cacb800ca8fc129d",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/jp-shoubou-setsubishi-2026_pack.json.gz"
     },
     {
       "appSlug": "global-cissp-cism-2026",
       "appId": "global-cissp-cism-2026",
+      "packageId": "kr.workinvision.global-cissp-cism-2026",
       "title": "국제 CISSP·CISM 정보보안",
       "subtitle": null,
       "tagline": null,
@@ -2415,11 +2792,13 @@
       "bytesRaw": 4131969,
       "encoding": "gzip",
       "sha256Gz": "de7cef116730a851227af0664e0e78176b33bdbea14657366ad917c4fa0c0a9c",
+      "sha256": "67b2bd3f0c784bacda277faeb7706093fd16acf49092f6929a037e93ffffc0ea",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-cissp-cism-2026_pack.json.gz"
     },
     {
       "appSlug": "global-cybersec-pro",
       "appId": "global-cybersec-pro",
+      "packageId": "kr.workinvision.superapp.globalcybersecpro",
       "title": "글로벌 정보보안(CISSP·CISM)",
       "subtitle": "일반",
       "tagline": "TechCert Pro · 2,631문항 통합 팩",
@@ -2435,11 +2814,13 @@
       "bytesRaw": 1656754,
       "encoding": "gzip",
       "sha256Gz": "c42f137603c5db29f88282a27929557125a62632a2a23d966d67ea3a90194979",
+      "sha256": "ecbd2f2b958676ede096e3f8d77cffa1b361dfdabff9f81749a973c9b4a179a6",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-cybersec-pro_pack.json.gz"
     },
     {
       "appSlug": "tech-data-lakehouse-2026",
       "appId": "tech-data-lakehouse-2026",
+      "packageId": "com.workinvision.techdatalakehouse2026",
       "title": "데이터 레이크하우스 마스터 (Snowflake·Databricks·dbt·Airflow)",
       "subtitle": "4개 자격·기술 통합 2,100문항",
       "tagline": "TechCert Pro · Snowflake·Databricks·dbt·Airflow 2,100문항 데이터 엔지니어링 마스터 팩",
@@ -2458,11 +2839,13 @@
       "bytesRaw": 1761880,
       "encoding": "gzip",
       "sha256Gz": "bd86605345f85ea499d7d79ee76f22d8080a89ba217b5bdeeadb78140b6ef074",
+      "sha256": "96244d876d04650660cb39e11ba4688d8170ad55cbfd33346af6fb9b729afdb8",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-data-lakehouse-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-cloud-redteam-secops-2026",
       "appId": "tech-cloud-redteam-secops-2026",
+      "packageId": "kr.workinvision.tech-cloud-redteam-secops-2026",
       "title": "멀티클라우드 보안·Offensive Red Team 엔지니어링 마스터",
       "subtitle": "클라우드 보안 아키텍처·오펜시브 레드팀·공급망 보안 15과목 2,267문항",
       "tagline": "멀티클라우드 보안(AWS SCS-C03·Azure SC-100/SC-500)과 레드팀(OSCP+·CRTP·Active Directory 공격 경로), 공급망 보안(SLSA·SBOM) 15과목 2,267문항 · 정책 평가·탐지·사고대응·제로트러스트·ATT&CK·AD 공격·클라우드 권한 상승·SLSA 판정 · CVSS·위험비용 계산문항 전수 Python 교차검산",
@@ -2478,11 +2861,35 @@
       "bytesRaw": 4113258,
       "encoding": "gzip",
       "sha256Gz": "11f32badf7c0650bb7760ab074656cf4a0dd66d0ac0ddcb9b02b9d66630b4149",
+      "sha256": "ca7630071342c32e5b9fcb0f93e05fbd2d190cda34dfaa58125a26d7e45c5990",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-cloud-redteam-secops-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "us-icc-code-inspection-2027",
+      "appId": "us-icc-code-inspection-2027",
+      "packageId": "kr.workinvision.us-icc-code-inspection-2027",
+      "title": "미국 ICC 코드검사관 마스터 — International Code Council National Certification 4지선다 4분야 (Building Code Inspection · Electrical Code Inspection · Mechanical Code Inspection · Plumbing Code Inspection)",
+      "subtitle": "ICC National Certification · 2021 International Codes(2020 NEC) · 오픈북 50~80문항·2~3.5시간 · four-option, multiple choice format, with one option on each question scored as correct",
+      "tagline": "ICC 공식 Examination Information Bulletin 문언 그대로 — 「Test questions are in four-option, multiple-choice format, with one answer on each question scored as correct.」. 국가자격시험은 2021 International Codes(2020 NEC) 제1판을 기준으로 출제되고, 주택·상업 검사관과 계획검토관 자격(1B·1E·1M·1P·2B·2E·2M·2P·3B·3E·3M·3P)이 같은 4개 기술분야로 묶인다",
+      "category": "08_TechCert_Pro",
+      "examNames": [
+        "ICC National Certification — Building Code Inspection (1B·2B·3B) · Electrical Code Inspection (2E·3E) · Mechanical Code Inspection (1M·2M·3M) · Plumbing Code Inspection (1P·2P·3P)"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:11+09:00",
+      "bytes": 687143,
+      "bytesRaw": 5280237,
+      "encoding": "gzip",
+      "sha256Gz": "52eca95f5c764781593cc1f8b5a7362bf7498fbe92ce38ee65686a4c68159eb3",
+      "sha256": "da37e50b709690cb594bba7d1f20699c4bf1f930686f7cedf13b71c166217a50",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-icc-code-inspection-2027_pack.json.gz"
     },
     {
       "appSlug": "tech-embedded-autosar-ros-2026",
       "appId": "tech-embedded-autosar-ros-2026",
+      "packageId": "kr.workinvision.tech-embedded-autosar-ros-2026",
       "title": "임베디드·AUTOSAR·ISO 26262·ROS 2 실무 마스터",
       "subtitle": "5개 영역 통합 2,364문항",
       "tagline": "TechCert Pro · AUTOSAR·ISO 26262·ISO/SAE 21434·FreeRTOS·ROS 2 실무 2,364문항",
@@ -2502,11 +2909,13 @@
       "bytesRaw": 2615994,
       "encoding": "gzip",
       "sha256Gz": "75995df3ffb64720ef7461f33472bde501581a9af070143d33985a582f98fb33",
+      "sha256": "64dc755095460efd1c19bd9865964a2894b6317a240238dc97c4ba24e7897861",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-embedded-autosar-ros-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-smr-fusion-solidstate-sic-2026",
       "appId": "tech-smr-fusion-solidstate-sic-2026",
+      "packageId": "kr.workinvision.tech-smr-fusion-solidstate-sic-2026",
       "title": "차세대 원자력 SMR·핵융합·전고체배터리·전력반도체(SiC/GaN) 마스터",
       "subtitle": "SMR 설계·인허가, 플라스마 물리, 전고체 계면, SiC/GaN 소자 15과목 2,238문항",
       "tagline": "소형모듈원자로·원자로 물리·핵연료, 핵융합 플라스마·블랭킷·삼중수소, 전고체배터리 계면·리튬이온 안전, SiC MOSFET·GaN HEMT·전력변환·계통연계 15과목 2,238문항 · 반응도·연소도·용량·손실·접합온도·LCOE·증식비 계산문항 전수 Python 교차검산",
@@ -2522,11 +2931,13 @@
       "bytesRaw": 4201104,
       "encoding": "gzip",
       "sha256Gz": "e138de0fbe800893e22711bf85b39ed9a7c7b3d338114d3d7fef84ac5ec254aa",
+      "sha256": "88e43fa3a16606cd97caad595f923fb0d35cec007840fe904ef637a48ae960c6",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-smr-fusion-solidstate-sic-2026_pack.json.gz"
     },
     {
       "appSlug": "tableaupass",
       "appId": "tableaupass",
+      "packageId": "kr.workinvision.tableaupass",
       "title": "태블로 데스크톱 기초 마스터 — Salesforce Certified Tableau Desktop Foundations (구 Tableau Desktop Specialist)",
       "subtitle": "Domain 1: Connecting to and Preparing Data · Domain 2: Exploring and Analyzing Data · Domain 3: Sharing Insights · Domain 4: Understanding Tableau Concepts — 4개 공식 도메인 · 4지선다 3,300문항",
       "tagline": "2025년 7월 Salesforce 인증으로 편입된 태블로 기초 자격 — 45문항·60분 시험의 4개 도메인 3,300문항",
@@ -2542,11 +2953,13 @@
       "bytesRaw": 4468915,
       "encoding": "gzip",
       "sha256Gz": "fb50908af68b28d5f4e01f086a6724eb41a982356f0602e7f0c0ca352608c45c",
+      "sha256": "8d89637e11791e37a70fba1e7a7788440218abb3898ce0d8ed3149737347a1c6",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tableaupass_pack.json.gz"
     },
     {
       "appSlug": "nse4pass",
       "appId": "nse4pass",
+      "packageId": "kr.workinvision.nse4pass",
       "title": "포티넷 네트워크 보안 전문가 4급 마스터 — Fortinet NSE 4 FortiOS Administrator",
       "subtitle": "Deployment and System Configuration · Firewall Policies and Authentication · Content Inspection · Routing · VPNs — 5개 공식 출제영역 · 4지선다",
       "tagline": "FortiOS 8.0 Administrator 시험의 5개 공식 출제영역을 담은 3,300문항 — 7.6 시험은 2027-02-28까지 운영",
@@ -2562,6 +2975,7 @@
       "bytesRaw": 5609735,
       "encoding": "gzip",
       "sha256Gz": "1968d89c999329b28fc516551e769f3dcc1ff146fad9ff4b909e8d314e5bd1cb",
+      "sha256": "377008f16248add6262322a0abbf29718fea86dac2c2c07706b97e974e858c78",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/nse4pass_pack.json.gz"
     }
   ]

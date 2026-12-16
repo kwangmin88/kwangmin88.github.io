@@ -3,28 +3,22 @@
   "manifestType": "category_manifest",
   "category": "06_EuroCert_Master",
   "displayName": "EuroCert Master",
-  "designSystem": "SEED Design V3",
-  "accent": {
-    "main": "#1D4ED8",
-    "dark": "#1E40AF",
-    "soft": "#DBE6FE",
-    "tint": "#F2F6FF",
-    "onAccent": "#FFFFFF"
-  },
-  "bundleVersion": "3.24.0",
+  "bundleVersion": "3.25.0",
   "cdnProfile": "gzip",
-  "packCount": 90,
-  "questionCount": 223714,
-  "subjectCount": 878,
-  "updatedAt": "2026-12-16T05:21:56+09:00",
+  "packCount": 94,
+  "questionCount": 236914,
+  "subjectCount": 906,
+  "basePath": "packs/",
+  "updatedAt": "2026-12-17T04:52:10+09:00",
   "movedTo": "https://kwangmin88.github.io/superapp-cdn-c/manifest_part3.json",
   "movedCategoryManifest": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/manifest-gz.json",
   "stub": true,
-  "note": "v3.24.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.25.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "bs7671pass",
       "appId": "bs7671pass",
+      "packageId": "kr.workinvision.bs7671pass",
       "title": "18th Edition 배선규정 마스터 — BS 7671:2018+A4:2026 (City & Guilds 2382-26)",
       "subtitle": "Scope, object and fundamental principles · Definitions · Assessment of general characteristics · Protection for safety · Selection and erection of equipment · Inspection and testing · Special installations or locations · Functional requirements",
       "tagline": "2382-26 시험 사양의 8개 학습성과(60문항·120분·약 60 % 합격·open book)를 그대로 옮긴 4지선다 3,300문항 — Part 4·5에 48 % 배분",
@@ -40,11 +34,13 @@
       "bytesRaw": 4666728,
       "encoding": "gzip",
       "sha256Gz": "67b8fa9d35d68914432bee1ec71a9de9e4d4a7173111701b839c6af1cdb297ff",
+      "sha256": "8967b53c187fdc7b70a2412a11696d7006fb92d2afe63d74fb113d745379d42c",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/bs7671pass_pack.json.gz"
     },
     {
       "appSlug": "skmvsr",
       "appId": "skmvsr",
+      "packageId": "com.workinvision.skmvsr",
       "title": "Autoškola B 2026 — Slovensko",
       "subtitle": "10 okruhov · 2 230 otázok · 65 značiek · 52 testov",
       "tagline": "Pravidlá cestnej premávky, prednosť a situácie so slovenskou skúškou 40 otázok, 100 bodov a hranicou 90 bodov",
@@ -60,11 +56,13 @@
       "bytesRaw": 5116809,
       "encoding": "gzip",
       "sha256Gz": "609634d6f060a4db8e13e0769d2dd7648ccc1ba58bf195904aaa086391d979d4",
+      "sha256": "df6019763f828a90adf36ef11a621b5d18daae432e764db1442d7d6619a0338d",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/skmvsr_pack.json.gz"
     },
     {
       "appSlug": "czetesty",
       "appId": "czetesty",
+      "packageId": "com.workinvision.czetesty",
       "title": "Autoškola B 2026 — Česko",
       "subtitle": "7 okruhů · 2 300 otázek · 83 značek · 52 testů",
       "tagline": "Pravidla provozu, bezpečná jízda a situace s českou zkouškou 25 otázek, 50 bodů a hranicí 43 bodů",
@@ -80,11 +78,13 @@
       "bytesRaw": 5082827,
       "encoding": "gzip",
       "sha256Gz": "17bb432b935857b6132723c6f14f2f6c1f72bc97f90b920f712ddbe1f95c54c5",
+      "sha256": "ee0c705694030a2ca2059ac755df9daf84c88df6c5e0c85ffc179ab3f74a4eba",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/czetesty_pack.json.gz"
     },
     {
       "appSlug": "hukresz",
       "appId": "hukresz",
+      "packageId": "com.workinvision.hukresz",
       "title": "B kategóriás jogosítvány 2026 — Magyarország",
       "subtitle": "9 témakör · 2 220 kérdés · 70 jelzőtábla · 38 vizsga",
       "tagline": "KRESZ-szabályok, elsőbbség és magyar viszonyok az 55 kérdéses, 75 pontos vizsgához",
@@ -100,11 +100,13 @@
       "bytesRaw": 5400220,
       "encoding": "gzip",
       "sha256Gz": "61fb4e6cbd1347b993fdc3afca21bdd0f0b1fd9b05087a93be255c509e62268c",
+      "sha256": "66ae6cabe0646a02055bb2e638a6ecd34c58d94f0a4ff9e2d620220f2a7fc88a",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/hukresz_pack.json.gz"
     },
     {
       "appSlug": "eetransport",
       "appId": "eetransport",
+      "packageId": "com.workinvision.eetransport",
       "title": "B-kategooria teooriaeksam 2026 — Eesti",
       "subtitle": "7 teemat · 2 170 küsimust · 64 märki · 38 eksamit",
       "tagline": "Liiklusohutus, liiklusseadus ja Eesti olud normiga 35 õiget 40-st ning liiklusohutus 9/10",
@@ -120,11 +122,13 @@
       "bytesRaw": 4796775,
       "encoding": "gzip",
       "sha256Gz": "34daf18efafe4faca6e0fa3d9dc0f8e6534140b0b4bc700061de593888e3f815",
+      "sha256": "b9be91bc3f760cf72679c6fa89ed7aa3da50f4bde9bf80e54df4eddb3b0bf7a8",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/eetransport_pack.json.gz"
     },
     {
       "appSlug": "nlcbrtheorie",
       "appId": "nlcbrtheorie",
+      "packageId": "com.workinvision.nlcbrtheorie",
       "title": "CBR Theorie-examen B 2026",
       "subtitle": "8 onderwerpen 2.165 vragen + 58 borden + 36 examens",
       "tagline": "Gevaarherkenning, verkeersregels en verkeersinzicht in één app",
@@ -140,11 +144,13 @@
       "bytesRaw": 4439527,
       "encoding": "gzip",
       "sha256Gz": "ff87c75dd2ab6fc526408c38de05da52e9425e2fdfd87d41664e17bf62b36c0a",
+      "sha256": "6f5389e8566deed68ace0393c03953fb3ea5aa9908db171aab77fc35e92150e5",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/nlcbrtheorie_pack.json.gz"
     },
     {
       "appSlug": "cisipass",
       "appId": "cisipass",
+      "packageId": "kr.workinvision.cisipass",
       "title": "CISI IOC 마스터 — 영국 투자운용·오퍼레이션 8단원",
       "subtitle": "Introduction to Securities and Investment · United Kingdom Financial Regulation · Asset Servicing · Client Money and Assets · Collective Investment Schemes Administration · Global Securities Operations · Transfer Agency Administration and Oversight · Technology in Investment Management — 8개 단원 · 4지선다 3,300문항",
       "tagline": "CISI Investment Operations Certificate — 단원별 50~100문항·70% 합격, 8단원 배분 3,300문항",
@@ -160,11 +166,13 @@
       "bytesRaw": 10976213,
       "encoding": "gzip",
       "sha256Gz": "ed8ab80e6652301e1e1fc43c70c4eeda24ca9bbbf46b5f5acd357813ad4472b8",
+      "sha256": "225e84a8fd14b72fcf87cd277dd596d3e78fead1a5a308f85abf3e098e66e08c",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/cisipass_pack.json.gz"
     },
     {
       "appSlug": "es-carrera-judicial-2026",
       "appId": "es-carrera-judicial-2026",
+      "packageId": "kr.workinvision.es-carrera-judicial-2026",
       "title": "Carrera Judicial y Fiscal 마스터 — 스페인 법관·검사 선발 1차 시험 (Escuela Judicial 2026)",
       "subtitle": "Derecho Constitucional y de la Unión Europea · Derecho Civil · Derecho Penal — Parte General · Derecho Penal — Parte Especial · Derecho Procesal Civil · Derecho Procesal Penal",
       "tagline": "CGPJ 공고(BOE-A-2026-12918)의 1차 시험 구조 — 100문항·4지선다·정답 1,00/오답 −0,33/무응답 0·2시간 45분·상위 1,650명 cut-off를 그대로 옮긴 3,300문항",
@@ -180,11 +188,13 @@
       "bytesRaw": 6313786,
       "encoding": "gzip",
       "sha256Gz": "4d9f48ae7674234653f432a250100392024f58203292c25367c6a22c057e9016",
+      "sha256": "6b1c149a994fcf7e165c7069bdcf6e1998b43f291965f3da75376663d9989f03",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-carrera-judicial-2026_pack.json.gz"
     },
     {
       "appSlug": "it-coni-commissione-2026",
       "appId": "it-coni-commissione-2026",
+      "packageId": "kr.workinvision.it-coni-commissione-2026",
       "title": "Commissione indipendente 스포츠 재정감독 마스터 — 이탈리아 프로스포츠 구단 재정감독관 공채 (F3)",
       "subtitle": "Ordinamento sportivo e controlli sull'equilibrio economico-finanziario · Diritto societario e bilancio · Regolamenti federali e licenze · Diritto amministrativo, trasparenza e dati personali · Lavoro pubblico · Lingua inglese · Competenze informatiche",
       "tagline": "이탈리아 총리실 산하 독립위원회(프로스포츠 구단 재정감독) F3 공채의 35문항·60분·4지선다·+1/−0,30/0점과 네 문턱(24,50/35 · 17,50/25 · 3,50/5 · 3,50/5)을 그대로 옮긴 3,300문항",
@@ -200,11 +210,13 @@
       "bytesRaw": 6662685,
       "encoding": "gzip",
       "sha256Gz": "ee6cc9001d3bf85c2af989dba22797aafa97519fcf3b966203f637ba1777978f",
+      "sha256": "73cf46e6e8eed33b3e23e7b6752fdfdea50924aedb0845eac08cd30a8c05f335",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/it-coni-commissione-2026_pack.json.gz"
     },
     {
       "appSlug": "ptimtcodigo",
       "appId": "ptimtcodigo",
+      "packageId": "com.workinvision.ptimtcodigo",
       "title": "Código da Estrada — Categoria B 2026",
       "subtitle": "5 temas · 2.160 perguntas + 74 sinais + 40 provas",
       "tagline": "Prioridades, sinais, velocidades, segurança e veículo na prova teórica do IMT",
@@ -220,11 +232,13 @@
       "bytesRaw": 4135644,
       "encoding": "gzip",
       "sha256Gz": "8bcc8cd63bbe0aa4938b2b47e640b16c4709be37075b687f1e9444ba3f22224f",
+      "sha256": "a47a7b9b43f5c7bf1ec0e0c7fed2fdb8ed8a6753a5082ce1d2ca29735b4262ba",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/ptimtcodigo_pack.json.gz"
     },
     {
       "appSlug": "hr-matura-2027",
       "appId": "hr-matura-2027",
+      "packageId": "kr.workinvision.hr-matura-2027",
       "title": "Državna matura 마스터 — 크로아티아 국가 졸업시험 4지선다 5과목 (Kemija·Biologija·Geografija·Povijest·Psihologija)",
       "subtitle": "Kemija · Biologija · Geografija · Povijest · Psihologija",
       "tagline": "NCVVO 공식 «Ispitni katalog za državnu maturu 2026./2027.» 그대로 — 과목별 4지선다 단일정답(zadatci višestrukoga izbora, četiri ponuđena odgovora, jedan točan)만 수록 (Kemija 35·Biologija 35·Geografija 21·Povijest 46·Psihologija 27문항), 개방형은 범위 밖. 과목별 단독 모의고사와 3,300문항 문제은행, 성적은 1~5등급(ocjena 2 이상 합격)",
@@ -240,11 +254,13 @@
       "bytesRaw": 5476965,
       "encoding": "gzip",
       "sha256Gz": "083dde897759523fe3bb529833f0a331719d3602535a8169d03c019bcfc54475",
+      "sha256": "06cd416f04d41f1a683cfc495e34dae56bb8304ecddfd5159771181db2b1d6cf",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/hr-matura-2027_pack.json.gz"
     },
     {
       "appSlug": "easaatplpass",
       "appId": "easaatplpass",
+      "packageId": "kr.workinvision.easaatplpass",
       "title": "EASA ATPL 마스터 — 유럽 항공운송조종사 이론시험",
       "subtitle": "Air Law · Aircraft General Knowledge · Mass and Balance · Performance · Flight Planning · Human Performance · Meteorology · General and Radio Navigation · Operational Procedures · Principles of Flight · Communications · 4지선다 3,300문항",
       "tagline": "13페이퍼 671문항·20시간 45분 구성 그대로 — 3,300문항, 과목별 실제 문항 수·시간 모의고사, 과목별 75% 합격선",
@@ -260,11 +276,13 @@
       "bytesRaw": 8206945,
       "encoding": "gzip",
       "sha256Gz": "a5000862772a8ed2985940c0bf27ae4a489287e45c09ce23e8000fa7d86be12a",
+      "sha256": "95ba77e38c346ccf5dfa5a296600ea1706a370104ec2933635d2b840183ba20b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/easaatplpass_pack.json.gz"
     },
     {
       "appSlug": "es-fse-eir-2026",
       "appId": "es-fse-eir-2026",
+      "packageId": "kr.workinvision.es-fse-eir-2026",
       "title": "EIR 마스터 — 스페인 간호 전문의 수련 선발시험 (Formación Sanitaria Especializada · Enfermería)",
       "subtitle": "Ciencias básicas · Farmacología clínica · Nutrición y dietética · Procesos fisiopatológicos · Cuidados de enfermería en el adulto · en el niño y el adolescente · en la persona mayor · Enfermería comunitaria y salud pública · Salud mental y cuidados psiquiátricos · Cuidados paliativos y control del dolor · Gestión, legislación y ética · TIC aplicadas a los cuidados",
       "tagline": "스페인 보건부 Orden SND/854/2026(BOE 2026-08-10)의 200문항+예비 10문항·4지선다 단일정답·4시간 30분·정답 +3점/오답 −1점 배점을 그대로 옮긴 3,300문항",
@@ -280,11 +298,79 @@
       "bytesRaw": 6222970,
       "encoding": "gzip",
       "sha256Gz": "a039312e9beff17fcb35b9a64bfb29ed5358806d3245a1047f56f898b97df251",
+      "sha256": "c89b43e69068d147cb388d7af15f3e4212fe3dc7c562a5efefc5eea0e449c01e",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-fse-eir-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "euro-epso-ad6-economists-2027",
+      "appId": "euro-epso-ad6-economists-2027",
+      "packageId": "kr.workinvision.euro-epso-ad6-economists-2027",
+      "title": "EU EPSO AD6 경제학자 마스터 — Administrators (AD 6) in the fields of microeconomics/macroeconomics, financial economics and industrial economics field-related MCQ 4지선다 10과목 (Macroeconomic and fiscal surveillance · Economic and fiscal forecasting · Macroeconomic modelling and econometric analysis · EU budget and programme economic analysis · Financial markets and financial institutions analysis · Financial risk, stress testing and asset valuation · EU funding instruments and treasury operations · Competition economics and market power · Industrial policy, single market and supply chains · Market investigation and policy evaluation)",
+      "subtitle": "EPSO/AD/402/23 · 30 questions · 40 minutes · four answer options · 15/30",
+      "tagline": "EPSO 공식 문언 그대로 — field-related test의 모든 문항은 네 개의 선택지 중 오직 하나만 정답(EPSO Specialists 안내), 시험은 30문항·40분·0~30점·15/30 통과 후 고득점 순위로 평가되며 과목은 공고 ANNEX II의 3개 분야 직무를 10축으로 묶어 따랐다",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "EPSO/AD/402/23 – Administrators (AD 6) in the fields of microeconomics/macroeconomics, financial economics and industrial economics — field-related MCQ test"
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:03+09:00",
+      "bytes": 473147,
+      "bytesRaw": 7476939,
+      "encoding": "gzip",
+      "sha256Gz": "f91e9e088047833edda6d75bc40c9203bc63affa486420facae42c3af176387c",
+      "sha256": "9c9ccef1c91f5ff1646cca7f804cf5d81c569c435af017e9e589950209d8bdcf",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-epso-ad6-economists-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "euro-epso-ad7-audit-2027",
+      "appId": "euro-epso-ad7-audit-2027",
+      "packageId": "kr.workinvision.euro-epso-ad7-audit-2027",
+      "title": "EU EPSO AD7 감사 분야 마스터 — Administrators (AD 7) in the field of audit field-related MCQ 4지선다 8과목 (Strategic and annual audit planning · Audit execution and audit procedures · IT system audits · Financial management, risk management, governance and internal control assessment · Audit reporting, opinions and recommendations · Audit assignment leadership and team coordination · Audit methodology, tools and knowledge management · Quality assurance and peer review)",
+      "subtitle": "EPSO/AD/428/26 · 30 questions · 40 minutes · four answer options",
+      "tagline": "EPSO 공식 문언 그대로 — field-related test의 모든 문항은 네 개의 선택지 중 오직 하나만 정답(EPSO Specialists 안내), 시험은 30문항·40분·15/30 통과 후 고득점 순위로 평가되며 과목은 공고 ANNEX II의 직무 8축을 그대로 따랐다",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "EPSO/AD/428/26 – Administrators (AD 7) in the field of audit — field-related MCQ test"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:04+09:00",
+      "bytes": 600171,
+      "bytesRaw": 7218386,
+      "encoding": "gzip",
+      "sha256Gz": "736601f6f9571c2ae6a3b52c43e37da657d3980316cc1d9da895bc6b813b72e3",
+      "sha256": "ec8411bef0a2d662f95297c8a8a50706f5f631abf315f121bc4725519a7380df",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-epso-ad7-audit-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "euro-epso-ict-ad7-2027",
+      "appId": "euro-epso-ict-ad7-2027",
+      "packageId": "kr.workinvision.euro-epso-ict-ad7-2027",
+      "title": "EU EPSO ICT AD7 마스터 — EPSO/AD/429/26 field-related MCQ 4지선다 4분야 (ICT Infrastructure · ICT Project Management · Clouds and Networks · Data Science)",
+      "subtitle": "EPSO/AD/429/26 · 분야별 30문항·40분·합격 15/30 · Each question has four possible answer options, only one of which is correct",
+      "tagline": "EPSO 공식 공고(OJ C/2026/2425) 그대로 — 2027년 1월 시행 예정인 AD7 ICT 경쟁시험의 field-related MCQ는 분야별 30문항·40분이며 15/30 이상이어야 하고 동시에 고득점자 순위에 들어야 다음 단계로 갑니다. 분야는 ICT infrastructure · ICT project management · Clouds and networks · Data science 네 가지이고, 응시자는 한 분야만 선택할 수 있습니다",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "EPSO/AD/429/26 ICT AD7 — ICT infrastructure · ICT project management · Clouds and networks · Data science"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:04+09:00",
+      "bytes": 983863,
+      "bytesRaw": 6521219,
+      "encoding": "gzip",
+      "sha256Gz": "928cdcb88f884d6b35aa21053e2a7123308093d835dbceea80848a8ef7bbc43d",
+      "sha256": "340404969c5aab438addbee23397980e8601c3f5722bce015264ef3e5c5256ec",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-epso-ict-ad7-2027_pack.json.gz"
     },
     {
       "appSlug": "pl-egzamin-zawodowy-2027",
       "appId": "pl-egzamin-zawodowy-2027",
+      "packageId": "kr.workinvision.pl-egzamin-zawodowy-2027",
       "title": "Egzamin zawodowy 마스터 — 폴란드 직업자격 필기시험(Formuła 2019) 4지선다 3자격 (웹·애플리케이션·데이터베이스 운용 · 요리 조리·제공 · 전기설비 설치·유지보수)",
       "subtitle": "Tworzenie i administrowanie stronami i aplikacjami internetowymi oraz bazami danych · Przygotowanie i wydawanie dań · Montaż, uruchamianie i konserwacja instalacji, maszyn i urządzeń elektrycznych",
       "tagline": "CKE(중앙시험위원회) 공식 규정 그대로 — 자격마다 40문항·4지선다 단일정답·60분·40점 만점에 20점(50%) 이상이면 필기 합격. 자격별 단독 모의고사와 3,300문항 문제은행",
@@ -300,11 +386,13 @@
       "bytesRaw": 6460955,
       "encoding": "gzip",
       "sha256Gz": "86bf769c23f060ca7d00960f7d6eb2fc748570acce728acf1361482d83b10b14",
+      "sha256": "08e715d3d83201c9b851f827a2294e79ffc039c24e730402f31728c25481e688",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/pl-egzamin-zawodowy-2027_pack.json.gz"
     },
     {
       "appSlug": "de-einbuergerungstest-2027",
       "appId": "de-einbuergerungstest-2027",
+      "packageId": "kr.workinvision.de-einbuergerungstest-2027",
       "title": "Einbürgerungstest 마스터 — 독일 연방 귀화시험(Test „Leben in Deutschland“) 4지선다 3주제영역 (Leben in der Demokratie·Geschichte und Verantwortung·Mensch und Gesellschaft)",
       "subtitle": "Leben in der Demokratie · Geschichte und Verantwortung · Mensch und Gesellschaft",
       "tagline": "EinbTestV(귀화시험령) 그대로 — 33문항·60분·4지선다 단일정답, 17/33 이상이면 귀화시험 합격(15/33은 LiD 수료), 감점 없음. 주제영역별 단독 모의고사와 3,300문항 문제은행",
@@ -320,11 +408,13 @@
       "bytesRaw": 6383064,
       "encoding": "gzip",
       "sha256Gz": "d24650f8bf2515edc4873f47b3e8d2baa9c7df34bf45f5414988313879149986",
+      "sha256": "8337ff273c3ca770d7edb85ac650966ee9c3d721b16ed41c0abe42bcc3290f2a",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/de-einbuergerungstest-2027_pack.json.gz"
     },
     {
       "appSlug": "euro-ets-epbd-red3-eed-2026",
       "appId": "euro-ets-epbd-red3-eed-2026",
+      "packageId": "kr.workinvision.euro-ets-epbd-red3-eed-2026",
       "title": "EuroCert Master · EU 기후·에너지 규제 마스터 (EU ETS·EPBD·RED III·EED)",
       "subtitle": "EU ETS·ETS2·CBAM · EPBD 2024/1275 · RED III 2023/2413 · EED 2023/1791 5개 시험 2,207문항",
       "tagline": "배출권 총량·무상할당·MSR·MRV와 항공·해운·ETS2·CBAM(EU ETS), 제로에미션건물·MEPS·EPC·태양광(EPBD), 재생에너지 42.5%·산업 재생수소·인허가 가속(RED III), 에너지절감 의무·감사·지역난방(EED)을 4지선다·계산형·사례형으로 정리한 실무 마스터 팩",
@@ -344,11 +434,13 @@
       "bytesRaw": 3871708,
       "encoding": "gzip",
       "sha256Gz": "6e09574567d4b2715626d1f99e4960d0a085291f895734bd5ce762f8c183a9f2",
+      "sha256": "6abb2dec262a4274f37808162e61aa3900eecd0d6f5976a3ac97cc3b3cad05b5",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-ets-epbd-red3-eed-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-battery-crma-recycling-2026",
       "appId": "euro-battery-crma-recycling-2026",
+      "packageId": "kr.workinvision.euro-battery-crma-recycling-2026",
       "title": "EuroCert Master · EU 배터리 규정·핵심원자재법·순환경제 마스터 — 배터리 여권·탄소발자국·재활용·CRMA·WEEE/RoHS·폐기물 이동",
       "subtitle": "EU 2023/1542 배터리 규정 · CRMA 2024/1252 · WEEE/RoHS · 폐기물 이동 5과목 40단원 2,120문항 · 4지선다",
       "tagline": "배터리 한 개가 EU 시장에 들어가고, 쓰이고, 다시 원료가 되어 국경을 넘기까지 — 규정·계산·재활용·공급망을 한 흐름으로 정리한 유럽 환경규제 마스터 팩입니다",
@@ -368,11 +460,13 @@
       "bytesRaw": 5899298,
       "encoding": "gzip",
       "sha256Gz": "2dc4e31d5bd57c586449c72310ed44fba82cd3b32cc093e856c0c5967fab3029",
+      "sha256": "0e0442121ab7ed5271992b37f7eee80ea818af93ff87c80ef2102f1cc2f2565f",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-battery-crma-recycling-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-bank-crr3-crd6-prudential-2026",
       "appId": "euro-bank-crr3-crd6-prudential-2026",
+      "packageId": "kr.workinvision.euro-bank-crr3-crd6-prudential-2026",
       "title": "EuroCert Master · EU 은행 건전성·자본규제 마스터 — CRR3·CRD6, 자본·유동성·레버리지, SREP·버퍼, BRRD2/SRMR 결의·MREL, MiFID II·EMIR 자본시장 규제",
       "subtitle": "EU 은행 건전성·자본시장 규제 5트랙 25과목 · 자본규제 기초 5과목 · 유동성·집중위험 5과목 · 감독·거버넌스 5과목 · 결의·위기관리 5과목 · 자본시장 규제 5과목 · 2,440문항 · 4지선다 · CET1·LCR·NSFR·레버리지·거대익스포저·산출하한·MREL·MDA 계산형 포함 · 한국어 해설",
       "tagline": "CET1 4.5%·T1 6%·총자본 8%, CCB 2.5%, 산출하한 50→72.5%, LCR·NSFR 100%, 레버리지 3%, 거대익스포저 25%, MREL 18%·6.75% — CRR3·CRD6 숫자로 판정하는 EU 은행규제 실전 팩",
@@ -392,11 +486,13 @@
       "bytesRaw": 7129016,
       "encoding": "gzip",
       "sha256Gz": "0f0d6035701b1421503b06b3af6376faa15709156f5590d1931b42ca55f4bb45",
+      "sha256": "9d7007b969f8581de22928049b9fd8462af97ae2e49a95e17f0c6810378dda1e",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-bank-crr3-crd6-prudential-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-chemical-product-compliance-2026",
       "appId": "euro-chemical-product-compliance-2026",
+      "packageId": "kr.workinvision.euro-chemical-product-compliance-2026",
       "title": "EuroCert Master · EU 화학물질·제품환경규제 마스터 (REACH·CLP·RoHS·WEEE·EPR)",
       "subtitle": "REACH 등록·CSR·SVHC, CLP 분류·표시·PCN, RoHS 10대 물질·WEEE 6분류·배터리 규정, EPR·PPWR·SUPD·PFAS, SDS 16항목·노출시나리오, 크로스보더 계산 6개 과목 2,160문항 · 4지선다",
       "tagline": "등록 톤수 구간과 마감기한, 혼합물 ATE·M계수, RoHS 균질물질 ppm, WEEE·배터리 수거율, 재생원료·EPR 수수료, PFAS 25/250ppb·총불소 50mg/kg, 제33조 0.1%·45일까지 계산형·판정형 문항으로 훈련하는 유럽 화학물질·제품환경규제 마스터 팩",
@@ -417,11 +513,13 @@
       "bytesRaw": 3061123,
       "encoding": "gzip",
       "sha256Gz": "864444bc4ad01c95612a0e5383126eda7d6aa0ebb7e90acf9612a039bcc66694",
+      "sha256": "e595e3d3d8d2de768fa4580660c4eef8913cf887e717a5e863fecc790caa6263",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-chemical-product-compliance-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-food-fssc22000-brcgs-efsa-2026",
       "appId": "euro-food-fssc22000-brcgs-efsa-2026",
+      "packageId": "kr.workinvision.euro-food-fssc22000-brcgs-efsa-2026",
       "title": "EuroCert Master · FSSC 22000 v6·BRCGS·IFS·EU 식품안전(EFSA) 마스터",
       "subtitle": "FSSC 22000 v6 추가요건·PRP/OPRP/CCP, BRCGS Issue 9 등급표, IFS Food v8 KO·채점, EU 일반식품법·RASFF·신규식품, EC 2073/2005 미생물·콜드체인·D/Z/F0, FIR 1169/2011 표시·FCM·TRACES 6개 과목 2,160문항 · 4지선다",
       "tagline": "미생물 n/c/m/M 판정과 D값·Z값·F0 계산, IFS 점수율·KO 감점, BRCGS 부적합 건수별 등급 판정, RASFF 48·24시간, 영양표 NRV·에너지 계수·강조 기준, 알레르겐 교차접촉과 이물 검출까지 계산형·판정형 문항으로 훈련하는 유럽 식품안전 인증 마스터 팩",
@@ -442,11 +540,13 @@
       "bytesRaw": 2843416,
       "encoding": "gzip",
       "sha256Gz": "d50ffcee83414e519846a40af14d00e9ec9d139eddd7929d9f98db1349604d6b",
+      "sha256": "b5cf62ed7252e836e98447c6c15454b25dbd896937f24af8bfd66a402c0b999c",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-food-fssc22000-brcgs-efsa-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-maritime-imo-stcw-law-2026",
       "appId": "euro-maritime-imo-stcw-law-2026",
+      "packageId": "kr.workinvision.euro-maritime-imo-stcw-law-2026",
       "title": "EuroCert Master · 국제 해사·IMO 협약·STCW·해상보험·해운물류 마스터",
       "subtitle": "IMO 4대 협약(SOLAS·MARPOL·STCW·MLC) / COLREG / EU ETS 해운·FuelEU·CII·EEXI / 해상보험·공동해손·P&I / 용선계약·체선료 / PSC·ISM·ISPS·IMDG 6과목 2,160문항",
       "tagline": "국제 해사 6과목 2,160문항 · EUA 의무량·FuelEU 벌칙·공동해손 분담·체선료·적하 SDR 한도 계산문항 전수 검산 · 2018~2026 연도·회차 태깅",
@@ -467,11 +567,13 @@
       "bytesRaw": 2444267,
       "encoding": "gzip",
       "sha256Gz": "740205aa8e66eb87f409ab4bbd160d439233ae5abfae97eb1c7adfdf9709bac6",
+      "sha256": "72bb07bd1a79c4efb0059d18ad5cebf7de3d7f9c923d66f354449c575dfa6296",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-maritime-imo-stcw-law-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-uk-cta-aca-tax-audit-2026",
       "appId": "euro-uk-cta-aca-tax-audit-2026",
+      "packageId": "kr.workinvision.euro-uk-cta-aca-tax-audit-2026",
       "title": "EuroCert Master · 영국 ACA·CTA 세무사·EU VAT·필라2 글로벌 최저한세 마스터",
       "subtitle": "영국 ICAEW ACA(FRS 102) / 영국 CTA 세무 / EU VAT·관세 / OECD 이전가격 / 필라2 / EU 법정감사·AML 6과목 2,160문항",
       "tagline": "영국 세무·EU 부가세·이전가격·필라2 6과목 2,160문항 · 한계구제·CGT·GloBE 추가세액·사분위 조정 계산문항 전수 검산 · 2018~2026 연도·회차 태깅",
@@ -492,11 +594,13 @@
       "bytesRaw": 2680174,
       "encoding": "gzip",
       "sha256Gz": "1c15b1645861137fc8e1d4dfe6a12387877703639395ec7bb864fa2138ae01ee",
+      "sha256": "84ef591606061c8fd9eda2fd6e1ce50e9c527f755fb5f4357f4a15a8e5b45838",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-uk-cta-aca-tax-audit-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-csrd-esrs-breeam-lca-2026",
       "appId": "euro-csrd-esrs-breeam-lca-2026",
+      "packageId": "kr.workinvision.euro-csrd-esrs-breeam-lca-2026",
       "title": "EuroCert Master · 유럽 ESG 공시·건축환경 규격 마스터 (CSRD·ESRS·CBAM·BREEAM)",
       "subtitle": "CSRD·ESRS·EU Taxonomy·CBAM·BREEAM·EN 15978 LCA 10과목 2,234문항",
       "tagline": "유럽 ESG 공시·건축환경 규격 10과목 2,234문항 · CSRD 적용범위·단계적 시행·개정 옴니버스 · ESRS 1·2와 E1~E5·S1~S4·G1 데이터포인트 · 이중 중요성 · EU Taxonomy 실질기여·DNSH·최소보호조치와 3대 KPI · CBAM 내재배출·증서·신고 · BREEAM 등급·가중치·최소기준 · EN 15978 모듈 A~D와 EPD · 계산문항 전수 Python 교차검산",
@@ -512,11 +616,13 @@
       "bytesRaw": 3356440,
       "encoding": "gzip",
       "sha256Gz": "d764d3ad1b12b0f13ec59bee07321ac5698b317b5a3bd5df4b6f0c3ee92d6404",
+      "sha256": "285fa9c49d86ffddaca1240c6461c854340a2b761240eb1a40b3f164cd73487b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-csrd-esrs-breeam-lca-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-mdr-ivdr-ema-gmp-2026",
       "appId": "euro-mdr-ivdr-ema-gmp-2026",
+      "packageId": "kr.workinvision.euro-mdr-ivdr-ema-gmp-2026",
       "title": "EuroCert Master · 유럽 MDR·IVDR 의료기기·EMA 의약품 인허가·EU GMP 마스터",
       "subtitle": "MDR 부속서 VIII 등급분류·GSPR·UDI·EUDAMED, IVDR Class A~D·성능평가·동반진단, ISO 13485·14971·CER, EMA 중앙심사·CTR, Annex 1 무균·QP 배치출하, PSUR·리콜·ICH 6개 과목 2,160문항 · 4지선다",
       "tagline": "수술적 침습 30일 기준 등급 판정과 Class I 상향, 진단 민감도·특이도·LoD, RPN·5×5 위험 매트릭스, CP 210일·시계정지, Grade A~D 입자·침강균 한도, F0·SAL·LRV, PSUR 주기와 15일 보고, 회수율·PRR까지 계산형·판정형 문항으로 훈련하는 유럽 규제 마스터 팩",
@@ -537,11 +643,13 @@
       "bytesRaw": 2615482,
       "encoding": "gzip",
       "sha256Gz": "7958996cbb4c972d15c9a8917b366202b388d25bab7deb98c949781c4e2b6834",
+      "sha256": "db3b2a3b076371b543ed1605a9f2df06e6d959a74844315a7e480fdc66209215",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-mdr-ivdr-ema-gmp-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-defence-dualuse-edf-procure-2026",
       "appId": "euro-defence-dualuse-edf-procure-2026",
+      "packageId": "kr.workinvision.euro-defence-dualuse-edf-procure-2026",
       "title": "EuroCert Master · 유럽 국방조달·이중용도·방위산업 규제 마스터 (EU Dual-Use 2021/821 · Defence Procurement 2009/81/EC · EDF · EDIP · ICT 보안)",
       "subtitle": "EU 국방조달 2009/81/EC · 역내이전 2009/43/EC · 이중용도 2021/821 · catch-all·중개·기술지원 · EDF 2021/697 · EDIP·EDIRPA·ASAP·SAFE · EUCI·산업보안 · 13과목 2,120문항",
       "tagline": "유럽 국방·이중용도 규제 13과목 2,120문항 · 국방조달 2009/81 임계금액·절차·보안·공급보장·하도급 · 이중용도 2021/821 카테고리 0~9·EU001~EU008·Annex IV · 역내이전 허가·인증 · EDF 적격성·지원율 100%/20~80%·보너스 35%p · EDIP 15억 유로·SAFE 65% 원산지 · EUCI 4등급·PSC/FSC · 계산문항 200건 파이썬 재검산",
@@ -557,11 +665,13 @@
       "bytesRaw": 4549729,
       "encoding": "gzip",
       "sha256Gz": "953b43ad856d8ba1a3237b91ca8e5ec6c2505b3ab9c0dbde8570f28347f1dba2",
+      "sha256": "0cb4200b72b2347377e367f634c92a82c405b4a069fd043ab6a5c697901fe847",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-defence-dualuse-edf-procure-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-nzia-netzero-industry-2026",
       "appId": "euro-nzia-netzero-industry-2026",
+      "packageId": "kr.workinvision.euro-nzia-netzero-industry-2026",
       "title": "EuroCert Master · 유럽 넷제로산업법(NZIA)·전략프로젝트·산업탈탄소 마스터 — EU 2024/1735 · 조달·경매 · CO2 저장 · 2,132문항",
       "subtitle": "NZIA 법제 5과목, 시장접근·CO2·인력 4과목, 산업탈탄소·감독 4과목 13과목 65단원 2,132문항 · 4지선다",
       "tagline": "넷제로 기술 19종과 40퍼센트 배치 벤치마크, 전략프로젝트 지정 기준과 9·12개월 인허가 기한, 공공조달·경매의 지속가능성과 회복력 가중치, 50메가톤 CO2 주입역량과 석유·가스 생산자 분담, ETS·CBAM과 부문별 감축기술까지 한국어 해설로 정리했습니다",
@@ -579,11 +689,13 @@
       "bytesRaw": 5609300,
       "encoding": "gzip",
       "sha256Gz": "a0d71c55efff6b78d70262b333a021ce208c851926eb7e6ca648dbf998ce2217",
+      "sha256": "16df899a6e8539a8d9814172072ebaa52e58a37761fdd011a97a87cad14583a4",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-nzia-netzero-industry-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-eudr-csddd-fsc-gi-2026",
       "appId": "euro-eudr-csddd-fsc-gi-2026",
+      "packageId": "kr.workinvision.euro-eudr-csddd-fsc-gi-2026",
       "title": "EuroCert Master · 유럽 산림·공급망 실사·농식품 지리적표시 마스터 — EU EUDR · CSDDD · FSC/PEFC · EU PDO/PGI/TSG · CBAM/ESPR 2,112문항",
       "subtitle": "EUDR 적용범위·실사·성명서, CBAM 확정기간, CSDDD 공급망 실사, FSC·PEFC Chain of Custody, PDO/PGI/TSG 등록·보호까지 8과목 64단원 2,112문항 4지선다",
       "tagline": "2026년 12월 30일 EUDR 시행과 CBAM 확정기간, 2029년 CSDDD 적용을 앞두고 산림·공급망·지리적표시 규제를 한 번에 정리했습니다.",
@@ -599,11 +711,13 @@
       "bytesRaw": 4885373,
       "encoding": "gzip",
       "sha256Gz": "5c139c85a3b9527c95a577f9f5beca8d5b789ab2b6ce2372ca3edac80d1bcbf6",
+      "sha256": "ff3e4f29458c96202dd50be21f7047154e51cf8422fd8d85da50d7cd39123905",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-eudr-csddd-fsc-gi-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-eqe-epc-upc-ip-2026",
       "appId": "euro-eqe-epc-upc-ip-2026",
+      "packageId": "kr.workinvision.euro-eqe-epc-upc-ip-2026",
       "title": "EuroCert Master · 유럽 특허변리사 마스터 (EPC·EQE·UPC·EUIPO)",
       "subtitle": "EPC·특허성·보정·이의·통합특허·UPC·EQE·EU 상표·디자인·PCT 10과목 2,328문항",
       "tagline": "유럽 특허변리사(EQE) 기초부터 UPC·EUIPO 실무까지 10과목 2,328문항 · EPC 출원·심사·이의·심판 · G 1/24·G 1/25 청구범위 해석과 명세서 적응 · 통합특허 18개국과 통합특허법원 관할·opt-out · EQE 2026 개편 M1·M2와 과목별 답안 전략 · EU 상표 절대적·상대적 거절이유와 이의·무효 · 2026 EU 디자인 개편(단일 수수료·50개 다출원) · PCT와 유로-PCT 31개월 · SPC·영업비밀·집행 · 기한·수수료 계산문항 전수 교차검산",
@@ -619,11 +733,13 @@
       "bytesRaw": 3547498,
       "encoding": "gzip",
       "sha256Gz": "283a2b9914ab9bc296f6099c14ed346354615539bd466b91f9fcc43d71c591b5",
+      "sha256": "be32de33b4bfc4bf8346a6143e6d2c28bb6ebe03c35bf82f611b68f0e6d89ba7",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-eqe-epc-upc-ip-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-fidic-nec4-bim-iso19650-2026",
       "appId": "euro-fidic-nec4-bim-iso19650-2026",
+      "packageId": "kr.workinvision.euro-fidic-nec4-bim-iso19650-2026",
       "title": "EuroCert Master · 유럽·국제 건설계약·BIM·프로젝트관리 마스터 — FIDIC 2017 · NEC4 ECC · ISO 19650 · JCT",
       "subtitle": "FIDIC Red/Yellow/Silver 2017 · NEC4 ECC · ISO 19650 BIM 정보관리 · 영국 JCT · 클레임·분쟁·원가관리 6과목 2,184문항 · 4지선다 · 한국어 해설",
       "tagline": "엔지니어의 결정과 28일 통지, 8주 보상이벤트, CDE 4상태와 정보 컨테이너, JCT 기한 연장과 유보금, 지연분석과 분쟁해결까지 계약의 시간축을 따라 훈련하는 통합 팩",
@@ -644,11 +760,13 @@
       "bytesRaw": 4649560,
       "encoding": "gzip",
       "sha256Gz": "a33ac1e72e92d3a16643f44c96132bca2d666a87d49ccc6bcd6c20d8f51ace1a",
+      "sha256": "8a74e7eb2fb2e2acb30d936ead31a9e2f06834dfeda446fa8dfff8f929ed23eb",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-fidic-nec4-bim-iso19650-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-competition-procurement-fsr-2026",
       "appId": "euro-competition-procurement-fsr-2026",
+      "packageId": "kr.workinvision.euro-competition-procurement-fsr-2026",
       "title": "EuroCert Master · 유럽·영국 경쟁법·공공조달·보조금·통상규제 마스터 (TFEU 101·102 · EUMR · Procurement Act 2023 · FSR)",
       "subtitle": "TFEU 101·102 · EUMR · 2014/24/EU · Procurement Act 2023 · SCA 2022 · FSR · 반덤핑 12과목 2,348문항",
       "tagline": "유럽·영국 경쟁법·공공조달·보조금·통상규제 12과목 2,348문항 · TFEU 101 협약·카르텔·101(3) 면제 · VBER 2022·TTBER 2026·수평지침 2023 · TFEU 102 남용·리베이트·약탈가격·필수설비 · EUMR 역치·SIEC·2026 합병지침 · 과징금 2006 지침·관대제도·손해배상 지침 · 2014/24/EU 절차·선정·낙찰·비정상 저가 · 인하우스·계약변경·양허·구제 · 영국 CA 1998·DMCC 2024·CMA · Procurement Act 2023 · SCA 2022·EU 국가보조 · FSR 신고·균형심사·시정조치 · 반덤핑·상계관세·IPI · 계산문항 전수 Python 교차검산",
@@ -664,11 +782,13 @@
       "bytesRaw": 5808163,
       "encoding": "gzip",
       "sha256Gz": "96c3bc4377bc4329c746f363625ca1d4268dce2ca2c3439609e349aefa806471",
+      "sha256": "d32b7aa65c9aa27dc03e3ab4fe3ab1e0d828f244b3c45265612dcdd5686c2960",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-competition-procurement-fsr-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-functional-safety-rams-2026",
       "appId": "euro-functional-safety-rams-2026",
+      "packageId": "kr.workinvision.euro-functional-safety-rams-2026",
       "title": "EuroCert Master · 유럽·영국 항공우주·철도·기능안전 엔지니어링 규격 마스터 (EN 9100 · EN 5012x RAMS · IEC 61508 SIL · ISO 26262 ASIL · DO-178C/254)",
       "subtitle": "IEC 61508 SIL · ISO 26262 ASIL · EN 50126/50128/50129 RAMS · EN 9100 항공우주 품질 · DO-178C/DO-254 개발보증 · 기계안전·CE 6과목 2,100문항 · 4지선다 · 한국어 해설",
       "tagline": "SIL 4의 PFD 10⁻⁵~10⁻⁴, ASIL D의 PMHF 10 FIT, DO-178C DAL A의 71개 목표, EN ISO 13849 PL e의 PFHd 10⁻⁸~10⁻⁷까지 2,100제로 훈련하는 유럽 기능안전 규격 통합 팩",
@@ -689,11 +809,13 @@
       "bytesRaw": 3534556,
       "encoding": "gzip",
       "sha256Gz": "166a8b235fcfdc86ec4015c8b1b76e334c91b486ffd022610eff632b63190b88",
+      "sha256": "6560cdfecef16b2af385b4860a5fbddea6cedc2f6fbf30fbb324123ebc9b201e",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-functional-safety-rams-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-offshore-wind-atex-dnv-2026",
       "appId": "euro-offshore-wind-atex-dnv-2026",
+      "packageId": "kr.workinvision.euro-offshore-wind-atex-dnv-2026",
       "title": "EuroCert Master · 유럽·영국 해상풍력·해양플랜트·수소 안전 규격 마스터 (GWO·DNV·IMCA·ATEX/IECEx)",
       "subtitle": "GWO BST/BTT·ART, DNV-ST-0126/0437, 해상작업·IMCA, ATEX·IECEx·IEC 60079, 수소 안전 10과목 2,281문항 · 4지선다",
       "tagline": "유럽·영국 해상풍력·해양 안전 규격 10과목 2,281문항 · GWO 5모듈 BST와 24개월 재인증·WINDA 기록 · BTT 7모듈과 ART·EFA · DNV-ST-0126 한계상태·부식·피로·그라우트·세굴 · DNV-ST-0437 풍력등급·하중사례·해상 부지조건 · DNV-ST-N001·IMCA 인양·DP·잭업 · ISO 19900·SCR 2015 안전사례·SECE · ATEX 2014/34/EU·1999/92/EC·DSEAR·UKCA · IEC 60079 방폭형식·표시·검사·수리 · 수소 LFL·구역·ISO 19880/22734 · 계산문항 전수 Python 교차검산",
@@ -709,11 +831,13 @@
       "bytesRaw": 3696622,
       "encoding": "gzip",
       "sha256Gz": "68d83ff79a2a8cfdc1c947f8ae5302373d66ffd3eb3dcbacc17718240a8caf5b",
+      "sha256": "8c60bca226058bcc4066e80bf70474cb72a11aa2c41e3430c33557d73068b68e",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-offshore-wind-atex-dnv-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-solvency2-ifrs17-reinsurance-2026",
       "appId": "euro-solvency2-ifrs17-reinsurance-2026",
+      "packageId": "kr.workinvision.euro-solvency2-ifrs17-reinsurance-2026",
       "title": "EuroCert Master · 유럽·영국·스위스 보험·재보험 규제 마스터 — Solvency II · IFRS 17 · SST · Solvency UK",
       "subtitle": "1기둥 정량요건 5과목 · 2기둥 지배구조 5과목 · 3기둥·계리 5과목 · IFRS 17 5과목 · 재보험·지역규제 5과목 · 25과목 2,382문항 · 4지선다 · 계산·판정형 포함 · 한국어 해설",
       "tagline": "SCR 99.5%·MCR 85%·25~45% 코리도, 2027년 자본비용률 4.75%와 시간조정계수 0.96^t, 주식 39%·49%·부동산 25%·환율 25%, 사망률 +15%·장수 -20%·대량해지 40%, SFCR 14주·SFCR 개정 18주, IFRS 17 CSM·PAA·VFA, 스위스 SST 99% ES, 영국 리스크마진 4%까지 계산·판정형으로 정리한 실전 마스터 팩",
@@ -733,11 +857,13 @@
       "bytesRaw": 4856157,
       "encoding": "gzip",
       "sha256Gz": "633986e437c5ca34cad7216ac875752fdf82c982b10a4daa1b659ce00a5eaa91",
+      "sha256": "a7793c9190eeda8dfe7f7d1b46ca640a64a7aa834a787a2ed6281b34f9a0233a",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-solvency2-ifrs17-reinsurance-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-eurocode-structural-2026",
       "appId": "euro-eurocode-structural-2026",
+      "packageId": "kr.workinvision.euro-eurocode-structural-2026",
       "title": "EuroCert Master · 유로코드(Eurocode) 구조설계 마스터",
       "subtitle": "EN 1990~1999 기초·작용·콘크리트·강·합성·목·조적·지반·내진·실행인증 10과목 2,267문항",
       "tagline": "유로코드 구조설계 10과목 2,267문항 · 설계작업수명·신뢰성등급·하중조합(1.35G+1.5Q)·적설·풍압·콘크리트 휨전단·강구조 좌굴·합성 스터드·목재 k_mod·조적 세장비·지반 설계접근법·내진 스펙트럼·EN 1090 실행등급 · 계산문항 전수 Python 교차검산",
@@ -753,11 +879,13 @@
       "bytesRaw": 3512813,
       "encoding": "gzip",
       "sha256Gz": "cb64d372521b2c1a34f6d39b873b7facafb08e0812ccea5bbdb2dd1af6cf8f18",
+      "sha256": "1f5b69fb779a7379cda60eb851cbc7cc5bcfec53efc83a351493aef58e0bb663",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-eurocode-structural-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-uk-cii-financial-planning-2026",
       "appId": "euro-uk-cii-financial-planning-2026",
+      "packageId": "kr.workinvision.euro-uk-cii-financial-planning-2026",
       "title": "EuroCert · 영국 보험·재무설계·자산관리 마스터 (CII DipPFS·ACII · FCA COBS · Solvency II · UK 연금·상속세)",
       "subtitle": "CII 재무설계 규제·윤리 · 투자 원리·자산배분 · 개인 세제·상속세 · 연금·은퇴설계 · 보호·생명·건강보험 · 재무설계 실무·고객관리 · FCA COBS·Solvency II·보험계약 · 유럽·국제 보험·연금 규제 8과목 64단원 2,112문항 · 4지선다 · 한국어 해설",
       "tagline": "영국 재무설계 현장에서 실제로 판단해야 하는 것 — 소비자 의무의 네 가지 결과, 상속세 공제와 7년 규칙, 연금 납입 한도와 인출 순서, 적합성 증명 — 을 규정·계산·사례 세 각도로 함께 꿰는 실무 마스터 팩입니다",
@@ -780,11 +908,13 @@
       "bytesRaw": 3890500,
       "encoding": "gzip",
       "sha256Gz": "63e119a0d1c5fbe08ff6c7910799cb13c8368c799cc2b3faaec6f1e7ea2c3c88",
+      "sha256": "4066525a9b228901d54765019120235c396ab7c0482a59c4a82affd58febc8d6",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-uk-cii-financial-planning-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-uk-hse-nebosh-cdm-bs9999-2026",
       "appId": "euro-uk-hse-nebosh-cdm-bs9999-2026",
+      "packageId": "kr.workinvision.euro-uk-hse-nebosh-cdm-bs9999-2026",
       "title": "EuroCert · 영국·유럽 산업안전·건설규제·화재안전 마스터 (NEBOSH Diploma · CDM 2015 · BS 9999 · IOSH)",
       "subtitle": "NEBOSH 원리·법규·경영체계 · 직업보건 유해요인 · 사고조사·인간요인 · 화재·폭발·비상 · CDM 2015 건설 설계관리 · BS 9999 피난설계 · IOSH 관리감독 실무 · EU·ISO 45001·ILO 규제 8과목 64단원 2,112문항 · 4지선다 · 한국어 해설",
       "tagline": "영국과 유럽 현장에서 안전 담당자가 실제로 판단해야 하는 것 — 위험성평가의 적정성, 발주자와 설계자의 책임 경계, 피난 폭과 이동거리의 산정, 화재 시 관리등급 — 을 규정·계산·사례 세 각도로 함께 꿰는 실무 마스터 팩입니다",
@@ -807,11 +937,13 @@
       "bytesRaw": 3662965,
       "encoding": "gzip",
       "sha256Gz": "a24eed9139210e65ee9bfc0ef28f1ab8b95cdef2575cee6ee7929557505b66c9",
+      "sha256": "b90d3b4971af4084b7eb0b4d1beab5361cd8be7fe885f57f1c2a43fd489cbd14",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-uk-hse-nebosh-cdm-bs9999-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-labor-relations-collective-2026",
       "appId": "euro-labor-relations-collective-2026",
+      "packageId": "kr.workinvision.euro-labor-relations-collective-2026",
       "title": "EuroCert · 유럽 노사관계·단체교섭·근로조건·사회보장 마스터 — EU 지침 · 독일 BetrVG · 영국 ERA · 프랑스 Code du travail",
       "subtitle": "EU 지침 5과목 · 독일 5과목 · 영국 5과목 · 프랑스 5과목 · 비교·계산 5과목 · 25과목 2,210문항 · 4지선다 · 계산·판정형 포함 · 한국어 해설",
       "tagline": "2003/88/EC 주당 48시간과 11시간 휴식, 2018/957 장기파견 12개월, 883/2004 A1, BetrVG 제9조 위원 수와 공동결정, KSchG 3주 제소기간, 영국 ERA 부당해고 자격기간과 2027년 6개월 전환, WTR 5.6주 연차, 프랑스 35시간과 25·50퍼센트 연장 할증, CSE와 50퍼센트 서명, 퇴직연금 개혁까지 — 유럽 노사 실무를 4지선다와 계산형으로 정리한 실전 마스터 팩",
@@ -831,11 +963,13 @@
       "bytesRaw": 4193633,
       "encoding": "gzip",
       "sha256Gz": "2eda1dfff670fc2037067b01c1606ed7e0f7e7ae06921398437a04c87bfbc47c",
+      "sha256": "4eb78d24dd0e05f8925577f1c9b85f86bfff743e3f4bc794da52e4ffc371f115",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-labor-relations-collective-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-urban-planning-baugb-nppf-2026",
       "appId": "euro-urban-planning-baugb-nppf-2026",
+      "packageId": "kr.workinvision.euro-urban-planning-baugb-nppf-2026",
       "title": "EuroCert · 유럽 도시계획·토지이용·건축법전 실무 마스터 — 영국 NPPF·TCPA 1990 · 독일 BauGB·BauNVO · EU 환경규범",
       "subtitle": "EU 계획규범 5과목 · 영국 계획법 5과목 · 독일 도시계획·건축법 5과목 · 계산·비교 5과목 · 20과목 2,236문항 · 4지선다 · 계산·판정형 포함 · 한국어 해설",
       "tagline": "표준방법 0.8퍼센트·소득 조정 0.95, 5년 공급 버퍼 5·20퍼센트, 주택공급실적 95·85·75퍼센트, 그린벨트 황금률 +15퍼센트포인트·상한 50퍼센트, CIL 요율×순증가 면적×공사비지수, 생물다양성 10퍼센트·30년, GRZ 0.4·GFZ 1.2·부대시설 50퍼센트 초과, 2만 제곱미터 내부개발 신속절차, 이격거리 0.4 H·최소 3미터까지 — 영국·독일·EU 도시계획 실무를 계산형과 판정형으로 정리한 실전 마스터 팩",
@@ -854,11 +988,13 @@
       "bytesRaw": 3948503,
       "encoding": "gzip",
       "sha256Gz": "94265291d28ea612a8e2bcd8524fb1da35b33213f65be38db196248e76e0863a",
+      "sha256": "9ee970eaa6f4d9b9e16fd63337a574c4b43b91dd7d8f156d0bc7e23d96bd18a4",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-urban-planning-baugb-nppf-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-sqe-crfpa-staatsexamen-2026",
       "appId": "euro-sqe-crfpa-staatsexamen-2026",
+      "packageId": "kr.workinvision.euro-sqe-crfpa-staatsexamen-2026",
       "title": "EuroCert · 유럽 변호사·사법시험 마스터 (영국 SQE1·2 · 프랑스 CRFPA · 독일 Staatsexamen · EU법)",
       "subtitle": "영국 SQE1 FLK1·FLK2 / 프랑스 CRFPA / 독일 Staatsexamen / 독·프 공법 / EU 실체법 6과목 2,160문항",
       "tagline": "유럽 변호사·사법시험 6과목 2,160문항 · 상속분·유류분·과실상계·과징금 상한 계산문항 전수 검산 · 2018~2026 연도·회차 태깅",
@@ -878,11 +1014,13 @@
       "bytesRaw": 2844126,
       "encoding": "gzip",
       "sha256Gz": "5dbb80e6120e6e9c741b1d55f0485bd913845e3904a3f87f8db73243d222c89c",
+      "sha256": "d00088eb28d07d2be4570cb4ab872bf4d7d8c0fa12749847597460956e8dcf25",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-sqe-crfpa-staatsexamen-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-espr-dpp-ppwr-circular-2026",
       "appId": "euro-espr-dpp-ppwr-circular-2026",
+      "packageId": "kr.workinvision.euro-espr-dpp-ppwr-circular-2026",
       "title": "EuroCert · 유럽 순환경제·에코디자인·디지털제품여권·포장재 규제 마스터 — ESPR 2024/1781 · DPP · PPWR 2025/40 · WEEE/RoHS",
       "subtitle": "ESPR 규제체계 · 디지털제품여권(DPP) · PPWR 포장재 규정 · WEEE·RoHS·SCIP 폐전자 규제 · 순환경제·LCA·그린클레임 5과목 40단원 2,280문항 · 4지선다",
       "tagline": "제품 설계부터 여권 정보, 포장재 등급과 재생원료, 폐전자 회수와 국경 이동, 그리고 그 근거가 되는 전과정평가까지 — 유럽 순환경제 규제를 한 팩으로 정리했습니다",
@@ -902,11 +1040,13 @@
       "bytesRaw": 4383716,
       "encoding": "gzip",
       "sha256Gz": "4135304e02b8bd25f877c3de77ccc3d12702d753a28b5ca205435960c1608a59",
+      "sha256": "b7b2e414834b31d9a9a29867f39d9f66722d8a20d8d0fcba994293238288147a",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-espr-dpp-ppwr-circular-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-bac-abitur-ucat-2026",
       "appId": "euro-bac-abitur-ucat-2026",
+      "packageId": "kr.workinvision.euro-bac-abitur-ucat-2026",
       "title": "EuroCert · 유럽 주요국 대입·의대적성 마스터 (독일 Abitur·TMS · 프랑스 Bac · 스페인 EBAU · 영국 UCAT)",
       "subtitle": "독일 Abitur·TMS / 프랑스 Bac·PASS / 스페인 EBAU / 영국 UCAT 6과목 2,160제",
       "tagline": "유럽 4국 대입·의대적성 6과목 2,160문항 · 계산문항 전수 검산 · 2018~2026 연도·회차 태깅",
@@ -927,11 +1067,13 @@
       "bytesRaw": 2128865,
       "encoding": "gzip",
       "sha256Gz": "7d3dd5ebbb6df3919cfd906b540687e488132266744717dad72636871984d366",
+      "sha256": "3229675cae4219f09e22574b66a4e8353211945e69744833ed29578558cc5590",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-bac-abitur-ucat-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-fr-it-es-civil-labor-2026",
       "appId": "euro-fr-it-es-civil-labor-2026",
+      "packageId": "kr.workinvision.euro-fr-it-es-civil-labor-2026",
       "title": "EuroCert · 프랑스·이탈리아·스페인 민사·상사·노무 마스터 (Code civil · Codice civile · Código civil · 회사법 · 노동법)",
       "subtitle": "프랑스 계약·불법행위·물권·상사·노동 · 이탈리아 민법·회사·도산·노동 · 스페인 민·상·노동 8과목 64단원 2,112문항 · 4지선다 · 한국어 해설",
       "tagline": "유럽 라틴 3국의 실무에서 실제로 판단해야 하는 것 — 프랑스의 유류분과 위약금 감액, 이탈리아의 계약금 배액과 TFR, 스페인의 유류분 3분의 1과 부당해고 33일분 — 을 조문·계산·사례 세 각도로 함께 꿰는 실무 마스터 팩입니다",
@@ -954,11 +1096,13 @@
       "bytesRaw": 4936141,
       "encoding": "gzip",
       "sha256Gz": "c6bad62f74c366db2b9252a19b62857a9713a018cbb5044d1aac042c7b16e8ec",
+      "sha256": "a4ccdb22f0d8949b0f58b9bd5c3011245a41a504e12199cfc6c8c27f4027154b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-fr-it-es-civil-labor-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-uk-fintech-mica-fca-2026",
       "appId": "euro-uk-fintech-mica-fca-2026",
+      "packageId": "kr.workinvision.euro-uk-fintech-mica-fca-2026",
       "title": "EuroPass EU · MiCA·PSD3·UK FCA 핀테크·결제규제 마스터",
       "subtitle": "MiCA 암호자산 · PSD2/PSD3·SEPA 즉시이체 · UK FCA Consumer Duty·SM&CR · AMLR·트래블룰 · AI Act 금융 고위험 AI·EUDI 지갑 · 국경간 여권·자본 계산 6과목 2,100문항 · 4지선다 · 한국어 해설",
       "tagline": "CASP 자기자본 5만·12만5천·15만 유로, ART 준비금 2%, SCA 30·100·500유로 한도, Consumer Duty 4대 성과, TFR 1천 유로, 고위험 AI 3천5백만 유로, 안전보관 1대1까지 2,100제로 계산하는 유럽 핀테크 규제 통합 팩",
@@ -979,11 +1123,13 @@
       "bytesRaw": 3798392,
       "encoding": "gzip",
       "sha256Gz": "8b64e35f2af4f213028d6b2258275fac26c6faac3088aff44efc16cc786bf52a",
+      "sha256": "790648a4af7f506ba5e898f807213ef2f68450faba57d72e891fb6cd070426cb",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-uk-fintech-mica-fca-2026_pack.json.gz"
     },
     {
       "appSlug": "noforerkort",
       "appId": "noforerkort",
+      "packageId": "com.workinvision.noforerkort",
       "title": "Førerkort klasse B 2026 — Norge",
       "subtitle": "7 emner · 2 215 spørsmål · 69 skilt · 38 prøver",
       "tagline": "Trafikkregler, vikeplikt og norske forhold med normen 38 riktige av 45",
@@ -999,11 +1145,13 @@
       "bytesRaw": 4185568,
       "encoding": "gzip",
       "sha256Gz": "31dbe1411fa93c5137e1231fe6ad5588e99064d2306d6aa9ec74e9925155ffca",
+      "sha256": "a25eab743f73cd91b7ba877b048138a320ed4cc41f029b7f75952bfc374aa044",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/noforerkort_pack.json.gz"
     },
     {
       "appSlug": "es-gestion-procesal-2026",
       "appId": "es-gestion-procesal-2026",
+      "packageId": "kr.workinvision.es-gestion-procesal-2026",
       "title": "Gestión Procesal 마스터 — 스페인 법원사무직 공개채용 (Cuerpo de Gestión Procesal y Administrativa)",
       "subtitle": "Derecho Constitucional, Derechos Fundamentales y Organización del Estado · Organización y Estructura del Poder Judicial · Normas Comunes a todos los Procedimientos Civiles · Procedimientos Civiles · Registro Civil · Procedimiento Penal · Procedimiento Contencioso Administrativo y Laboral · Normativa sobre Derecho Mercantil",
       "tagline": "스페인 법무부 Orden PJC/1549/2025(BOE 2025-12-30)의 100문항·4지선다 단일정답·100분·정답 +0.60/오답 −0.15·60점 만점 30점 합격을 그대로 옮긴 3,300문항",
@@ -1019,11 +1167,13 @@
       "bytesRaw": 5236119,
       "encoding": "gzip",
       "sha256Gz": "f6caf771cdb60f65b158a536a0401d97ef0b9ace7251ded7c5e6ddb8ae7dc651",
+      "sha256": "a470b1609e9db522d4000e673a7c990bf70f772e7faa5fc74e6361c1d5bf3a91",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-gestion-procesal-2026_pack.json.gz"
     },
     {
       "appSlug": "es-topografia-ito-2026",
       "appId": "es-topografia-ito-2026",
+      "packageId": "kr.workinvision.es-topografia-ito-2026",
       "title": "Ingeniero Técnico en Topografía 마스터 — 스페인 국가 공채 (Cuerpo de Ingenieros Técnicos en Topografía)",
       "subtitle": "Organización y Funcionamiento de la Administración Pública · Administración Geográfica · Geodesia y Geofísica · Geoinformación · Observación del Territorio, Topografía y Cartografía",
       "tagline": "스페인 BOE 공고(A-2026-24137)의 1차 시험 구조 — 100문항·180분·4지선다 단일정답·오답 1/3 감점·20점 만점 10점 이상 합격을 그대로 옮긴 3,300문항",
@@ -1039,11 +1189,13 @@
       "bytesRaw": 7208895,
       "encoding": "gzip",
       "sha256Gz": "9fffd969404d6228979ff0015a0344a9801918d72f4a2be7cf74d36de4260600",
+      "sha256": "d3f27baff427de0b62a2bea15d20307304275962c789f09f40a4946964024f8e",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-topografia-ito-2026_pack.json.gz"
     },
     {
       "appSlug": "iedtt",
       "appId": "iedtt",
+      "packageId": "com.workinvision.iedtt",
       "title": "Ireland RSA Driver Theory Test 2026",
       "subtitle": "5 areas · 2,140 questions · 63 signs · 71 mock papers",
       "tagline": "The five RSA theory-test areas, the real 40-question format and 35 to pass",
@@ -1059,11 +1211,13 @@
       "bytesRaw": 3852392,
       "encoding": "gzip",
       "sha256Gz": "aa652af14869e97604267e9a4946c691caf58e7f743dfbca9c04f221ff73b0f8",
+      "sha256": "0684fbae61e2540c605ce8416e737e3ad7f2cef38ebe075d332abc4c008a0383",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/iedtt_pack.json.gz"
     },
     {
       "appSlug": "dkkorekort",
       "appId": "dkkorekort",
+      "packageId": "com.workinvision.dkkorekort",
       "title": "Kørekort B 2026 — Danmark",
       "subtitle": "8 emner · 2.140 spørgsmål · 74 tavler · 38 prøver",
       "tagline": "Sikkerhed, regler og vigepligt med den danske prøve på 25 spørgsmål og højst fem fejl",
@@ -1079,11 +1233,13 @@
       "bytesRaw": 4807821,
       "encoding": "gzip",
       "sha256Gz": "ee9d9c8ed04f23d2cb9370eee872cc1289fdcb71165db5ac3a5b6a129f4321cf",
+      "sha256": "b920d63188262eb16fc9ae6cb1ca822fc065587900514c965171293aaf3608a1",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/dkkorekort_pack.json.gz"
     },
     {
       "appSlug": "lvcsdd",
       "appId": "lvcsdd",
+      "packageId": "com.workinvision.lvcsdd",
       "title": "Latvijas CSDD B teorijas eksāmens 2026",
       "subtitle": "8 tēmas · 2 130 jautājumi · 77 zīmes · 34 komplekti",
       "tagline": "Zīmes, noteikumi un priekšroka ar eksāmenu 30 jautājumos un 27 pareizām atbildēm",
@@ -1099,11 +1255,13 @@
       "bytesRaw": 5290280,
       "encoding": "gzip",
       "sha256Gz": "760e3df33de22403295cc438a8bf9ef23f42a8cfa39776df561264b880cb4ce8",
+      "sha256": "d2bae0792fee190f1876614fcefa1a4c5073ad64732695ee3e066f2ba07db640",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/lvcsdd_pack.json.gz"
     },
     {
       "appSlug": "es-mir-2026",
       "appId": "es-mir-2026",
+      "packageId": "kr.workinvision.es-mir-2026",
       "title": "MIR 마스터 — 스페인 전문의 수련의 선발시험 (Formación Sanitaria Especializada)",
       "subtitle": "Morfología · Medicina social e investigación · Procedimientos diagnósticos y terapéuticos · Patologías cardiocirculatorias · respiratorias · digestivas · nefrourinarias · endocrinas · neurológicas · infecciosas · dermatológicas y hematológicas · oftalmológicas y ORL · ginecológicas y obstétricas · pediátricas · psiquiátricas · urgencias y geriatría",
       "tagline": "스페인 보건부 Orden SND/854/2026(BOE 2026-08-10)의 200문항+예비 10문항·4지선다 단일정답·4시간 30분·정답 +3점/오답 −1점 배점을 그대로 옮긴 3,300문항",
@@ -1119,11 +1277,13 @@
       "bytesRaw": 5791122,
       "encoding": "gzip",
       "sha256Gz": "0c1f28486305f448147c6f5d384fa4297910a318cf77120fe63c29d90b79e198",
+      "sha256": "23d906f9c869759ba8b33144106bfffa2b62c899db196fc355241ef3c51c187c",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-mir-2026_pack.json.gz"
     },
     {
       "appSlug": "xk-matura-shteterore-2027",
       "appId": "xk-matura-shteterore-2027",
+      "packageId": "kr.workinvision.xk-matura-shteterore-2027",
       "title": "Matura Shtetërore 마스터 — Provimi i Maturës Shtetërore (Kosovë) 4과목 (Gjuhë Shqipe dhe Letërsi·Gjuhë Angleze·Matematikë·Biologji)",
       "subtitle": "Gjuhë Shqipe dhe Letërsi · Gjuhë Angleze · Matematikë · Biologji",
       "tagline": "MAShTI/QSHA 공식 시험지 구조 그대로 — 100문항·4지선다 단일정답·150분, 과목별 25문항, 40%(40문항) 이상 정답이면 합격. 과목별 단독 모의고사와 3,300문항 문제은행. 4번째 과목은 수험생이 선택(이 앱은 자연계 선택과목 Biologji 수록)",
@@ -1139,11 +1299,13 @@
       "bytesRaw": 4929656,
       "encoding": "gzip",
       "sha256Gz": "b4b5f88f9447cded9cb09dca6f32960d9ccaa049c69f392576e3bb66acea1d0c",
+      "sha256": "8a1063c52943190f17813bea8eb722212f4e97fcba22158a841a4509a3ac418f",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/xk-matura-shteterore-2027_pack.json.gz"
     },
     {
       "appSlug": "es-fse-pir-2026",
       "appId": "es-fse-pir-2026",
+      "packageId": "kr.workinvision.es-fse-pir-2026",
       "title": "PIR 마스터 — 스페인 임상심리 전문의 수련 선발시험 (Formación Sanitaria Especializada · Psicología)",
       "subtitle": "Psicopatología y psicoterapia del adulto · infancia y adolescencia · Psicología clínica de la salud · Evaluación psicológica · Psicología básica · Estadística, psicometría y diseños experimentales · Ética y deontología · Personalidad · Diferencial · Psicobiología, neuropsicología y psicofarmacología · Social · Evolutiva",
       "tagline": "스페인 보건부 Orden SND/854/2026(BOE 2026-08-10)의 200문항+예비 10문항·4지선다 단일정답·4시간 30분·정답 +3점/오답 −1점 배점을 그대로 옮긴 3,300문항",
@@ -1159,11 +1321,13 @@
       "bytesRaw": 6314425,
       "encoding": "gzip",
       "sha256Gz": "0168fdaa4ceebc7766fee0f33d7a3c006376382b6eb0d3dc8758b88ecfee355a",
+      "sha256": "d76d786dd94f64dc0d4bddf0756c9a75e7e419b1223c3bfcda006cfe33ce5c7e",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-fse-pir-2026_pack.json.gz"
     },
     {
       "appSlug": "prince2pass",
       "appId": "prince2pass",
+      "packageId": "kr.workinvision.prince2pass",
       "title": "PRINCE2 마스터 — 국제 프로젝트관리 자격",
       "subtitle": "Principles · Business Case · Organizing · Plans · Quality · Risk · Issues · Progress · People · Processes and Tailoring · 4지선다 3,300문항",
       "tagline": "전 세계 100만 명 이상 인증 — Foundation 60문항·Practitioner 70문항 대비 3,300문항",
@@ -1179,11 +1343,13 @@
       "bytesRaw": 7909322,
       "encoding": "gzip",
       "sha256Gz": "e14617dd7e4b88e2d53f81569b826c1d27f52dbac4f8a3e19c9ad2e4171ebe04",
+      "sha256": "2296493fe179565f998ff94f414e3047ff7b14615be8a263c7915f8c7a572074",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/prince2pass_pack.json.gz"
     },
     {
       "appSlug": "it-patente-b-2026",
       "appId": "it-patente-b-2026",
+      "packageId": "com.workinvision.itpatenteb2026",
       "title": "Patente B · 이탈리아 운전면허 & 시민권 마스터",
       "subtitle": "이탈리아 Patente B 필기 3과목 2,100+문항 · Codice della Strada · CILS B1 Cittadinanza",
       "tagline": "표지·우선권 · 속도·ZTL·벌점 · 차량·응급처치·시민권 기초 2,100+제 · 4지선다 · 한국어 해설",
@@ -1199,11 +1365,13 @@
       "bytesRaw": 1682331,
       "encoding": "gzip",
       "sha256Gz": "524764d85e4d2a5ea79c0110720f90e9b16ea37e1c46df0dfc6ea86cf1c18fb4",
+      "sha256": "861da6c2a6b2b0b765e58fe0f2cc07b257b8c82fd62b87248868a937a2f62c32",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/it-patente-b-2026_pack.json.gz"
     },
     {
       "appSlug": "pl-prawo-jazdy-2026",
       "appId": "pl-prawo-jazdy-2026",
+      "packageId": "com.workinvision.plprawojazdy2026",
       "title": "Prawo Jazdy Kat. B · 폴란드 운전면허 마스터",
       "subtitle": "폴란드 운전면허 Kat. B 필기 3과목 2,100+문항 · Znaki drogowe · Pierwszeństwo · 중동부 유럽 공통규정",
       "tagline": "표지·우선권 · 속도·벌점·음주 · 차량·응급처치·비네트 2,100+제 · 4지선다 · 한국어 해설·폴란드어 원어 병기",
@@ -1219,11 +1387,13 @@
       "bytesRaw": 1386491,
       "encoding": "gzip",
       "sha256Gz": "b75ad484c1b73c2784f4905261346625e4091efbdb270d789ee998c6e29d5c2b",
+      "sha256": "071866f41c18ce19ac9b668553a6d2fc7950e7fa0351c0716ed639b7b9fcd47b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/pl-prawo-jazdy-2026_pack.json.gz"
     },
     {
       "appSlug": "pt-recrutamento-centralizado-ts-2026",
       "appId": "pt-recrutamento-centralizado-ts-2026",
+      "packageId": "kr.workinvision.pt-recrutamento-centralizado-ts-2026",
       "title": "Recrutamento Centralizado 마스터 — 포르투갈 중앙행정 채용통합절차 PCC (Técnico Superior · Gestão Patrimonial)",
       "subtitle": "Organização política e administrativa do Estado · Princípios da atividade administrativa · Ética e deontologia do serviço público · Modelos de governação e gestão pública · Políticas públicas: processo e ferramentas · Gestão Financeira · Gestão da Logística · Logística e Sustentabilidade Ambiental · Contabilidade Pública · Contratação Pública · Cadastro e Inventário dos Bens do Estado · Regime Jurídico do Parque de Veículos do Estado · Auditoria Contabilística · Métodos Quantitativos aplicados à Gestão",
       "tagline": "DGAEP(ERC) 통합채용절차 공고·주리 평의록(Ata n.º 1)과 응시자 안내서가 정한 그대로 — 60문항·4지선다·120분·복잡도별 배점(15×0,25 + 35×0,30 + 10×0,575 = 20점)·오답 감점 없음·9,50점 이상 통과를 옮긴 3,300문항",
@@ -1239,11 +1409,13 @@
       "bytesRaw": 6529217,
       "encoding": "gzip",
       "sha256Gz": "3e5354c51ff69cb2e20660ff0490b99eb19fecbb03a13c2c02a3af1df94181be",
+      "sha256": "e1bd07789d4ecde3e61b2d82b6aa5fb34c592772bb24a78e9aac54a9e70d733f",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/pt-recrutamento-centralizado-ts-2026_pack.json.gz"
     },
     {
       "appSlug": "berijbewijs",
       "appId": "berijbewijs",
+      "packageId": "com.workinvision.berijbewijs",
       "title": "Rijbewijs B 2026 — België",
       "subtitle": "8 onderwerpen · 2.180 vragen · 70 borden · 38 examens",
       "tagline": "Veilig rijden, regels en inzicht met de Belgische puntennorm van 41 op 50",
@@ -1259,11 +1431,13 @@
       "bytesRaw": 4951910,
       "encoding": "gzip",
       "sha256Gz": "2e9bdb7fd973396fae96d24b043bf4badaaf539949e9733af5146ba91b2c155b",
+      "sha256": "03a9c83ef591015b4634c48bd8cf973b7c53a03eb814bebc27b9a73e7abe65ca",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/berijbewijs_pack.json.gz"
     },
     {
       "appSlug": "tolcpass",
       "appId": "tolcpass",
+      "packageId": "kr.workinvision.tolcpass",
       "title": "TOLC 마스터 — 이탈리아 대학입학 시험",
       "subtitle": "Matematica·Logica·Comprensione del testo·Conoscenze e competenze acquisite·Fisica·Chimica·Biologia·Scienze della Terra·Ragionamento verbale e numerico·Inglese · 5지선다 3,300문항",
       "tagline": "2025년 32만4,026회 응시·23만4,590명 — 1,241개 학부과정이 쓰는 이탈리아 표준 입학시험",
@@ -1279,11 +1453,13 @@
       "bytesRaw": 2199658,
       "encoding": "gzip",
       "sha256Gz": "e07b0bef853c77dfb28bc78e3227462376a8ee2adb552f45d9505a116417c1f4",
+      "sha256": "099755259b90d34bd93606ef7bed7953915046900346275448c8ec9771e7c7f1",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/tolcpass_pack.json.gz"
     },
     {
       "appSlug": "ltregitra",
       "appId": "ltregitra",
+      "packageId": "com.workinvision.ltregitra",
       "title": "Teorijos egzaminas B 2026 — Lietuva",
       "subtitle": "9 temos · 2 117 klausimų · 69 ženklai · 38 egzaminai",
       "tagline": "Rizika, pirmenybė ir KET su Regitros norma: 30 klausimų, 30 minučių, 24 teisingi",
@@ -1299,11 +1475,13 @@
       "bytesRaw": 5214552,
       "encoding": "gzip",
       "sha256Gz": "c6e78bf2f3b9f43e2852de6cf983f1a2f843a2c4d794c0a98048191b6e377dde",
+      "sha256": "c86c8c580124dcdef57ab00bc15c60993bec91a72d19372e579f9b15321d4923",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/ltregitra_pack.json.gz"
     },
     {
       "appSlug": "ukgcapass",
       "appId": "ukgcapass",
+      "packageId": "kr.workinvision.ukgcapass",
       "title": "UK GCSE·A-Level 마스터 — 18과목",
       "subtitle": "AQA·Pearson Edexcel·OCR 공통 출제범위 · 4지선다 2,100문항 · GCSE 9-1 / A-Level A*–E",
       "tagline": "2025년 GCSE 577만7,020건·A-Level 82만1,875건이 응시한 영국 국가시험을 한 앱에",
@@ -1319,11 +1497,13 @@
       "bytesRaw": 2091999,
       "encoding": "gzip",
       "sha256Gz": "69f8f061bce4e373d27d97fc20b9402ea827a444fb5a3b17c42a7c545e3211d1",
+      "sha256": "a79216f480a73bacf4909ca9eab523cd384d04830daa0aa8a338535256aa6fe9",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/ukgcapass_pack.json.gz"
     },
     {
       "appSlug": "it-vvf-vigile-fuoco-2026",
       "appId": "it-vvf-vigile-fuoco-2026",
+      "packageId": "kr.workinvision.it-vvf-vigile-fuoco-2026",
       "title": "Vigile del Fuoco 마스터 — 이탈리아 소방대원 공채 (Corpo nazionale dei vigili del fuoco, 400 posti)",
       "subtitle": "Storia d'Italia dal 1861 ad oggi · Elementi di chimica e fisica · Quesiti di tipo logico-deduttivo e analitico · Uso delle apparecchiature e delle applicazioni informatiche più diffuse e della lingua inglese",
       "tagline": "이탈리아 내무부 소방대(VVF) 400명 공채 예선(bando n. 2488/2026)의 40문항·40분·4지선다·+1/−0.33/0점 구조와 4개 공식 문제 유형을 그대로 옮긴 3,300문항",
@@ -1339,11 +1519,13 @@
       "bytesRaw": 6404510,
       "encoding": "gzip",
       "sha256Gz": "49e37591511197be7064a7f3dada3f6089ac16e1c910ae4254acf0cd42adb335",
+      "sha256": "1eec8f726db1d8a0b9ee818cd3c72f8df0cf10d1c693b30517b86baec91b3893",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/it-vvf-vigile-fuoco-2026_pack.json.gz"
     },
     {
       "appSlug": "atfuehrerschein",
       "appId": "atfuehrerschein",
+      "packageId": "com.workinvision.atfuehrerschein",
       "title": "Österreich Führerschein B 2026",
       "subtitle": "12 Themen · 2.150 Fragen · 71 Zeichen · 50 Prüfungsbögen",
       "tagline": "Grundwissen und Modul B in der echten Form: 20 Fragen je Modul, 80 % zum Bestehen",
@@ -1359,11 +1541,13 @@
       "bytesRaw": 4394883,
       "encoding": "gzip",
       "sha256Gz": "39aa58bbe43f53613e317593b681fe000b81c513a2fb8afce6937ee0e35f431f",
+      "sha256": "d75c874b56593273b05f63ad6a08585fc3899949b5347b702413cc1b6486a5e1",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/atfuehrerschein_pack.json.gz"
     },
     {
       "appSlug": "gr-asep-panhellenic-2026",
       "appId": "gr-asep-panhellenic-2026",
+      "packageId": "kr.workinvision.gr-asep-panhellenic-2026",
       "title": "ΑΣΕΠ Πανελλήνιος Γραπτός Διαγωνισμός 마스터 — 그리스 국가공무원 공개경쟁 필기 (Δοκιμασία Εξέτασης Γνώσεων)",
       "subtitle": "Συνταγματικό Δίκαιο · Διοικητικό Δίκαιο · Ευρωπαϊκοί Θεσμοί και Δίκαιο · Οικονομικές Επιστήμες · Πληροφορική και Ψηφιακή Διακυβέρνηση · Σύγχρονη Ιστορία της Ελλάδας (1864 - σήμερα) · Κώδικας Κατάστασης Πολιτικών Διοικητικών Υπαλλήλων και Υπαλλήλων Ν.Π.Δ.Δ. · Γενικός Κανονισμός για την Προστασία Δεδομένων (GDPR) · Διοίκηση Επιχειρήσεων και Οργανισμών · Διοίκηση Ανθρώπινου Δυναμικού · Κώδικας Συμπεριφοράς Δημοσίων Υπαλλήλων",
       "tagline": "ΑΣΕΠ 공식 「Οδηγίες Υποψηφίων」(1Γ/2025)의 지식시험 구조 — 25문항·4지선다·문항당 4점·100점 만점·25분·필기 총점의 50%를 그대로 옮긴 3,300문항. 2026년 4월 갱신 Μητρώο Θεμάτων의 11개 영역 1,988문항 배분에 비례",
@@ -1379,11 +1563,13 @@
       "bytesRaw": 8023699,
       "encoding": "gzip",
       "sha256Gz": "52d476d66483785aed9c710c3706e4d2fc08998789b0002ae8f5a76e873addbd",
+      "sha256": "dc6f17e21b49f9d8ef5c7e2157ee4cfa946cf68e2f482c84490e2a68969af8b8",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/gr-asep-panhellenic-2026_pack.json.gz"
     },
     {
       "appSlug": "gryme",
       "appId": "gryme",
+      "packageId": "com.workinvision.gryme",
       "title": "Ελληνική Εξέταση Θεωρίας Β 2026",
       "subtitle": "8 θέματα · 2.115 ερωτήσεις · 71 πινακίδες · 34 θέματα",
       "tagline": "Σήματα, κανόνες και προτεραιότητα με το θέμα των 30 ερωτήσεων και 29 για επιτυχία",
@@ -1399,11 +1585,13 @@
       "bytesRaw": 6700081,
       "encoding": "gzip",
       "sha256Gz": "da8150fea4ae47abb55e477f71beef33bb994c09611cba6606a3739a6e7377f1",
+      "sha256": "188fc84f6fb8cdb64925f3d92e946541dc4600cd6a7afac10192dde099b432de",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/gryme_pack.json.gz"
     },
     {
       "appSlug": "bg-dzi-pp-2027",
       "appId": "bg-dzi-pp-2027",
+      "packageId": "kr.workinvision.bg-dzi-pp-2027",
       "title": "ДЗИ 마스터 — 불가리아 교육과학부(МОН) 국가졸업시험 профилирана подготовка 4지선다 3과목 (Математика·Физика и астрономия·Химия и опазване на околната среда)",
       "subtitle": "Математика · Физика и астрономия · Химия и опазване на околната среда",
       "tagline": "불가리아 MОН 공식 시험지 그대로 — 선택형 문항은 네 개 선택지(А·Б·В·Г) 중 하나만 정답, 물리·화학은 ЧАСТ 1 30문항·90분, 수학은 ЧАСТ 1 15문항·90분, 최대점의 30% 이상이면 합격",
@@ -1419,11 +1607,13 @@
       "bytesRaw": 4269150,
       "encoding": "gzip",
       "sha256Gz": "8600babcd936c441aeb9b34120562d9ec9623c6e0acf8e06ff48c0c155ebe1bf",
+      "sha256": "f4cc6558f6426502156640baa94e8801ff72abb33e9dd76a53d21ed89714a4c3",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/bg-dzi-pp-2027_pack.json.gz"
     },
     {
       "appSlug": "icdlpass",
       "appId": "icdlpass",
+      "packageId": "kr.workinvision.icdlpass",
       "title": "국제 디지털 리터러시 자격 마스터 — International Certification of Digital Literacy",
       "subtitle": "Computer & Online Essentials · Documents · Presentation · Spreadsheets · Teamwork · Cyber Security · Information Literacy · 4지선다 3,300문항",
       "tagline": "100개국 2만 개 시험센터·누적 7,000만 회 응시의 글로벌 디지털 자격 — ICDL Workforce 7모듈 3,300문항",
@@ -1439,11 +1629,13 @@
       "bytesRaw": 3204689,
       "encoding": "gzip",
       "sha256Gz": "601025b0fe8fbb9f1c63f7eaf6dc3e75c8bd22ca6ea792ef0de75747a4afcc5a",
+      "sha256": "a197bf9b5cacd470a5eea36f857fce5fea911f9f7d3085f237ffdafa57c06524",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/icdlpass_pack.json.gz"
     },
     {
       "appSlug": "fr-de-cert-master",
       "appId": "fr-de-cert-master",
+      "packageId": "kr.workinvision.superapp.frdecertmaster",
       "title": "독일 귀화시험(Einbürgerungstest, BAMF)",
       "subtitle": "일반",
       "tagline": "EuroCert Master · 460문항 통합 팩",
@@ -1459,11 +1651,13 @@
       "bytesRaw": 202244,
       "encoding": "gzip",
       "sha256Gz": "b2c56c754079ae57004054b70b91bae0e8b4f1dcd4c8df1a764f2e1f4ea058d6",
+      "sha256": "58001bcb4685737c2c94add12eed0e601286a07617f6a20eca3b1f47f2632c90",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/fr-de-cert-master_pack.json.gz"
     },
     {
       "appSlug": "de-angelschein-2026",
       "appId": "de-angelschein-2026",
+      "packageId": "com.workinvision.angelschein2026",
       "title": "독일 낚시면허 Angelschein (Fischerprüfung)",
       "subtitle": "독일 낚시면허 Angelschein",
       "tagline": "독일 낚시면허 Angelschein",
@@ -1479,11 +1673,13 @@
       "bytesRaw": 3433840,
       "encoding": "gzip",
       "sha256Gz": "1008f53c910296b12558adf2a0e7a6d18a945c0c20ee805ccf57af5a74f94511",
+      "sha256": "cae57ca3b46e6b1f93d40e4ab362710175b9206e6cc30382bf1c5e67f0fcba6b",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/de-angelschein-2026_pack.json.gz"
     },
     {
       "appSlug": "eu-de-tax-wp-ihk-pro",
       "appId": "eu-de-tax-wp-ihk-pro",
+      "packageId": "kr.workinvision.superapp.eudetaxwpihkpro",
       "title": "독일 세무사(Steuerberater) · IHK",
       "subtitle": "ao · estg · kstg",
       "tagline": "EuroCert Master · 2,510문항 통합 팩",
@@ -1499,11 +1695,13 @@
       "bytesRaw": 2507270,
       "encoding": "gzip",
       "sha256Gz": "ee1964f5f50bf17899fe1ef4cc7929d8f6576fee2d64b39b472cf779e41dba13",
+      "sha256": "8e3d0f53be3b1405d01d3f2415a448a9dfba45d98a1d8f278a68bc868e6f32d6",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/eu-de-tax-wp-ihk-pro_pack.json.gz"
     },
     {
       "appSlug": "de-jagdschein-2026",
       "appId": "de-jagdschein-2026",
+      "packageId": "com.workinvision.jagdschein2026",
       "title": "독일 수렵면허 Jagdschein (Jägerprüfung)",
       "subtitle": "독일 수렵면허 Jagdschein",
       "tagline": "독일 수렵면허 Jagdschein",
@@ -1519,11 +1717,13 @@
       "bytesRaw": 5058863,
       "encoding": "gzip",
       "sha256Gz": "27c2d56289e03a4f56a7bd12126dc6a06dc8b1c42ad0940880397ee684555d30",
+      "sha256": "e7185df0ed114194fe5b6fea914f7e7136993c958e81baf514f8e9bd6fe85092",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/de-jagdschein-2026_pack.json.gz"
     },
     {
       "appSlug": "20-ttalki-de-fuehrerschein",
       "appId": "20-ttalki-de-fuehrerschein",
+      "packageId": "kr.workinvision.superapp.20ttalkidefuehrerschein",
       "title": "독일 운전면허(Führerschein) 이론",
       "subtitle": "일반",
       "tagline": "EuroCert Master · 2,100문항 통합 팩",
@@ -1539,11 +1739,13 @@
       "bytesRaw": 1159622,
       "encoding": "gzip",
       "sha256Gz": "4249e297cccdd3846067c3ac1ce3632f3154cf30a77d4eae151c13e80ff318c7",
+      "sha256": "ebe5a64589fee1258b39bdf3ffd6468bf1795eb0e50393075b070476581f9f70",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/20-ttalki-de-fuehrerschein_pack.json.gz"
     },
     {
       "appSlug": "euro-baltics-adriatic-driving-2026",
       "appId": "euro-baltics-adriatic-driving-2026",
+      "packageId": "com.workinvision.eurobalticsadriaticdriving2026",
       "title": "발트3국·아드리아 6국 운전면허 마스터 (에스토니아·라트비아·리투아니아·크로아티아·슬로베니아·슬로바키아)",
       "subtitle": "에스토니아 Transpordiamet · 라트비아 CSDD · 리투아니아 Regitra · 크로아티아 HAK · 슬로베니아 AMZS/AVP · 슬로바키아 MV SR 4과목 2,100+문항",
       "tagline": "에스토니아 0.2‰·겨울 타이어 12~3월, 라트비아 벌점 16점·겨울 4 mm, 리투아니아 초보 2년 제한·0.0‰, 크로아티아 38문항 108점, 슬로베니아 40문항 143점·비네트, 슬로바키아 0.0‰·전자 비네트까지 4지선다 2,100+제",
@@ -1562,11 +1764,35 @@
       "bytesRaw": 1634657,
       "encoding": "gzip",
       "sha256Gz": "d39901d80281b7ec1f9d19dcfe024b802321bb3c330a4e6fb22c50d806490034",
+      "sha256": "b4cbe9acfb4c11f1fc12183c44d7403de1a80b1fc8e80e0d000568fd813938ab",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-baltics-adriatic-driving-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "be-toelatingsexamen-arts-tandarts-2027",
+      "appId": "be-toelatingsexamen-arts-tandarts-2027",
+      "packageId": "kr.workinvision.be-toelatingsexamen-arts-tandarts-2027",
+      "title": "벨기에 의대·치대 입학선발 마스터 — Toelatingsexamen arts en tandarts (플란데런) 4지선다 6과목 (Wiskunde · Fysica · Chemie · Biologie · Empathie en Communicatie · Teksten en figuren verwerken)",
+      "subtitle": "Vlaamse overheid meerkeuzevraagexamen · KIW 40문항 + GC 40문항 · vier antwoordmogelijkheden, één correct · giscorrectie +3/0/−1",
+      "tagline": "Vlaamse overheid 「Werkings- en examenreglement toelatingsexamens」 ARTIKEL 27 문언 그대로 — 「Voor elke examenvraag van KIW zijn er vier antwoordmogelijkheden. Per examenvraag is slechts één antwoordmogelijkheid correct.」·「Voor GC zijn er voor elke examenvraag vier antwoordmogelijkheden. Per examenvraag is slechts één antwoordmogelijkheid correct.」. KIW는 wiskunde·fysica·chemie·biologie 각 10문항, GC는 empathie en communicatie 15문항과 teksten en figuren verwerken 25문항이며, 정답 +3점·무응답 0점·오답 −1점(giscorrectie)이 적용된다. 6과목 36단원 3,300문항, 전 과목 단독 모의고사 포함",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Toelatingsexamen arts en tandarts (Vlaanderen) — KIW (wiskunde·fysica·chemie·biologie) + GC (EMCO·VAARDIG)"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:02+09:00",
+      "bytes": 652614,
+      "bytesRaw": 4800687,
+      "encoding": "gzip",
+      "sha256Gz": "a73ae17f68232063b8936f4faf4003511c95adc4ccc87bc3b5ce748338db857e",
+      "sha256": "a79be438d97666321b0f3e3737b45d3742623db6dd9eb1a7eab81999269fd3b3",
+      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/be-toelatingsexamen-arts-tandarts-2027_pack.json.gz"
     },
     {
       "appSlug": "nordic-no-dk-fi-driving-2026",
       "appId": "nordic-no-dk-fi-driving-2026",
+      "packageId": "com.workinvision.nordicnodkfidriving2026",
       "title": "북유럽 3국 운전면허 마스터 (노르웨이·덴마크·핀란드)",
       "subtitle": "노르웨이 Klasse B · 덴마크 Teoriprøve · 핀란드 Ajokortti B 3과목 2,100+문항",
       "tagline": "노르웨이 prikkbelastning·터널·트램, 덴마크 klip·자전거 우선, 핀란드 겨울 타이어·순록·엘크까지 4지선다 2,100+제",
@@ -1584,11 +1810,13 @@
       "bytesRaw": 1506922,
       "encoding": "gzip",
       "sha256Gz": "c4d13ed04c4b0eb2e6df86e2d5a486873a5fb8f869fa1b0653cb4441a6beef2b",
+      "sha256": "764a9893a4d06478d21b242bbed5bb7b884389669b0844f011f95301ee4f0efb",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/nordic-no-dk-fi-driving-2026_pack.json.gz"
     },
     {
       "appSlug": "se-korkort-2026",
       "appId": "se-korkort-2026",
+      "packageId": "kr.workinvision.superapp.sekorkort2026",
       "title": "스웨덴 운전면허(Körkort) 이론",
       "subtitle": "hastighet · vajningsplikt · omkorning",
       "tagline": "EuroCert Master · 2,005문항 통합 팩",
@@ -1604,11 +1832,13 @@
       "bytesRaw": 1055841,
       "encoding": "gzip",
       "sha256Gz": "fa0c0108dab6f8697dd6974257ac4643ad18e0f37e170bad49d85c79e0117b31",
+      "sha256": "7f11443239c19b073dde998c37f54767aa9083fcd5ba727c25052a75942c2131",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/se-korkort-2026_pack.json.gz"
     },
     {
       "appSlug": "18-ttalki-es-testdgt",
       "appId": "18-ttalki-es-testdgt",
+      "packageId": "kr.workinvision.superapp.18ttalkiestestdgt",
       "title": "스페인 운전면허(DGT) 이론",
       "subtitle": "일반",
       "tagline": "EuroCert Master · 2,100문항 통합 팩",
@@ -1624,11 +1854,13 @@
       "bytesRaw": 934643,
       "encoding": "gzip",
       "sha256Gz": "ce17aa35a6c99c5038cad7094a14a2bd705922be09b512122dbd9b59454b79cc",
+      "sha256": "3eb08564d5f0cf0d72728e2baed54a21d231b60c302e2ae24eb6d85f29530d56",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/18-ttalki-es-testdgt_pack.json.gz"
     },
     {
       "appSlug": "citb-hse-2026",
       "appId": "citb-hse-2026",
+      "packageId": "kr.workinvision.superapp.citbhse2026",
       "title": "영국 CITB HSE 안전보건",
       "subtitle": "일반",
       "tagline": "EuroCert Master · 2,014문항 통합 팩",
@@ -1644,11 +1876,13 @@
       "bytesRaw": 1463343,
       "encoding": "gzip",
       "sha256Gz": "48aaaf9d20dda88f25be3e22f1f06d86af2bcf782e0760e7ba0b1f2d6aa6693b",
+      "sha256": "375f836fba279af78709b05dc6b42c8f391cdb7f459d6f39d3ee52ba0968abcb",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/citb-hse-2026_pack.json.gz"
     },
     {
       "appSlug": "uk-lifeinuk-2026",
       "appId": "uk-lifeinuk-2026",
+      "packageId": "kr.workinvision.uk-lifeinuk-2026",
       "title": "영국 Life in the UK 2026 — 영주권·시민권 시험",
       "subtitle": "영국 Life in the UK 영주권",
       "tagline": "영국 Life in the UK 영주권",
@@ -1664,11 +1898,13 @@
       "bytesRaw": 2787407,
       "encoding": "gzip",
       "sha256Gz": "c7c6a866533f11095d6a1ffa7b9d3a6b106e45dba6454a57fb17b93214c7dec7",
+      "sha256": "55a0359d8b4b87cbdb84b252d6387b552b8e107d0de1d034615f4ede00f8614e",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/uk-lifeinuk-2026_pack.json.gz"
     },
     {
       "appSlug": "nmccbtpass",
       "appId": "nmccbtpass",
+      "packageId": "kr.workinvision.nmccbtpass",
       "title": "영국 NMC 간호 역량시험 마스터 — Nursing and Midwifery Council Test of Competence 2021 Nursing",
       "subtitle": "Part A: Numeracy · Platform 1~7 · Annexe A · Annexe B — 10개 출제영역 · 4지선다 3,300문항",
       "tagline": "해외 간호사의 영국 등록 관문 — 115문항·180분 블루프린트를 10개 영역 3,300문항으로",
@@ -1684,11 +1920,13 @@
       "bytesRaw": 5014863,
       "encoding": "gzip",
       "sha256Gz": "a767ff61b2bcc60b3a9d651d19296a566cb0279e356a86bb27bd4a8bc18bb75e",
+      "sha256": "e13175154b2c25e6848c52e67c77295bf86fdd1b93d93770226a9dc40d8aaae8",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/nmccbtpass_pack.json.gz"
     },
     {
       "appSlug": "siapass",
       "appId": "siapass",
+      "packageId": "kr.workinvision.siapass",
       "title": "영국 SIA 민간경비 마스터 — 도어 슈퍼바이저·경비원·CCTV",
       "subtitle": "Level 2 자격 6과목 · 2,100문항 · 4지선다 대비",
       "tagline": "SIA 면허에 필요한 Level 2 세 자격의 필기 시험을 한 앱에 — 합격 기준까지 그대로",
@@ -1704,11 +1942,13 @@
       "bytesRaw": 2441703,
       "encoding": "gzip",
       "sha256Gz": "a03840c4a395eb55d9abc8ee386d9129710d69a2983a0889b7ec1eb60924fe7d",
+      "sha256": "d25ec176ec7dd88cb16f3966db4dbe8a68942bb881053345da937da5c56089e3",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/siapass_pack.json.gz"
     },
     {
       "appSlug": "cemappass",
       "appId": "cemappass",
+      "packageId": "kr.workinvision.cemappass",
       "title": "영국 모기지 자문 자격 마스터 — Certificate in Mortgage Advice and Practice (CeMAP)",
       "subtitle": "Industry, Regulation and Key Parties · Skills, Principles and Ethical Behaviours · Mortgage Law, Practice and Application · Mortgage Products and Post Completion · Assessment of Mortgage Advice Knowledge — 5개 단원 · 4지선다 3,300문항",
       "tagline": "CeMAP — 단원별 40·40·50·40·60문항, 70% 합격, 5개 단원 3,300문항",
@@ -1724,11 +1964,13 @@
       "bytesRaw": 8729009,
       "encoding": "gzip",
       "sha256Gz": "52d6da22a944ce1f95d7acf58fcf16170e7064ddb8f61c34b7123319626cc056",
+      "sha256": "4ada068aabd65ce07f4380e08160af9ec4e9f4d5b1c51e30a0deb277d3207c9c",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/cemappass_pack.json.gz"
     },
     {
       "appSlug": "ciiinsurpass",
       "appId": "ciiinsurpass",
+      "packageId": "kr.workinvision.ciiinsurpass",
       "title": "영국 보험 자격증 마스터 — Certificate in Insurance (Chartered Insurance Institute) IF1·IF2·IF3·IF4",
       "subtitle": "Insurance, Legal and Regulatory · General Insurance Business · Insurance Underwriting Process · Insurance Claims Handling Process — 4개 단원 · 4지선다",
       "tagline": "CII Certificate in Insurance — 단원별 100·100·75·75문항, 70% 합격, 4개 단원 3,300문항",
@@ -1744,11 +1986,13 @@
       "bytesRaw": 10982378,
       "encoding": "gzip",
       "sha256Gz": "bfabcaf7d2f51d0fc0c90fb668872fcdd91dec740b9e8034dc922153fa23960e",
+      "sha256": "eae966781070b516aec6acd4afa28d678f70cabcec617f45d0f49aa1027342fa",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/ciiinsurpass_pack.json.gz"
     },
     {
       "appSlug": "uk-driving-theory-2026",
       "appId": "uk-driving-theory-2026",
+      "packageId": "kr.workinvision.uk-driving-theory-2026",
       "title": "영국 운전면허 이론 DVSA 2026",
       "subtitle": "영국 운전면허 이론 DVSA",
       "tagline": "영국 운전면허 이론 DVSA",
@@ -1764,11 +2008,13 @@
       "bytesRaw": 3254382,
       "encoding": "gzip",
       "sha256Gz": "3f3fe604ff8ac524f380f64efd777ade60d3b493aaabda7e60281e17bd950012",
+      "sha256": "357031a323d077dbc8cb6b7a959faac9b868f437af1d1693a1eac1e75b9a60e3",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/uk-driving-theory-2026_pack.json.gz"
     },
     {
       "appSlug": "nmtpass",
       "appId": "nmtpass",
+      "packageId": "kr.workinvision.nmtpass",
       "title": "우크라이나 국가 멀티과목 시험 마스터 — Національний мультипредметний тест",
       "subtitle": "Українська мова · Математика · Історія України + вибірковий предмет — 2026년 공표 9과목 · 4지선다 3,300문항",
       "tagline": "2026년 등록 359,981명 — 본시험 응시 324,288명 · 4블록 114문항·240분 구조 그대로 9과목 3,300문항",
@@ -1784,11 +2030,13 @@
       "bytesRaw": 4183263,
       "encoding": "gzip",
       "sha256Gz": "b797baf6a2b7a2e35ed4274a3c0a2c2c36cda067849177a58f8f739ea9c85ada",
+      "sha256": "c427d4c12cf62271c6d6b7b1ab93db769df484738c12bdf696010176c381dcf2",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/nmtpass_pack.json.gz"
     },
     {
       "appSlug": "euro-drone-adr-gdpr-2026",
       "appId": "euro-drone-adr-gdpr-2026",
+      "packageId": "com.workinvision.eurodroneadrgdpr2026",
       "title": "유럽 EASA 드론·ADR 위험물·GDPR·RYA 해상 마스터",
       "subtitle": "EASA Open A1/A3·A2 · ADR 위험물 도로운송 · GDPR/CIPP/E · RYA Day Skipper 4과목 2,100문항",
       "tagline": "A1·A2·A3 거리와 C0~C4 클래스, UN 번호와 터널 제한 코드 A~E, 6대 적법근거와 72시간 침해통지, COLREGs·IALA-A·12분법 조석 계산까지 4지선다 2,100제",
@@ -1807,11 +2055,13 @@
       "bytesRaw": 1209590,
       "encoding": "gzip",
       "sha256Gz": "065db8bdad3cbdea6d0e1222ad96db7dc3c71beec3671a4c8fd49a4381bc86ed",
+      "sha256": "1fd3a20a3fa5bd097f30c44490bf150d83ba8e69bf0b32ec6fac51c5946fa0aa",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-drone-adr-gdpr-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-dataact-dsa-dma-dga-2026",
       "appId": "euro-dataact-dsa-dma-dga-2026",
+      "packageId": "kr.workinvision.euro-dataact-dsa-dma-dga-2026",
       "title": "유럽 데이터·디지털 법규 마스터 (Data Act·DSA·DMA·DGA)",
       "subtitle": "EU Data Act · Digital Services Act · Digital Markets Act · Data Governance Act 5개 시험 2,236문항",
       "tagline": "연결제품 데이터 접근권과 클라우드 전환(Data Act), 중개서비스 면책·플랫폼 의무·초대형 플랫폼(DSA), 게이트키퍼 지정과 제5·6·7조(DMA), 공공부문 재사용·데이터 중개·이타주의(DGA)를 4지선다·계산형·사례형으로 정리한 실무 마스터 팩",
@@ -1831,11 +2081,13 @@
       "bytesRaw": 4884364,
       "encoding": "gzip",
       "sha256Gz": "8322152bf5e7ad2fd41c7598516ba94bbd5cdffad6a1a642a6baecd928a02b35",
+      "sha256": "1aefdc4c5e772238c11a7875f09b3a2d05c16e48e0ffe86f346f5460f4206c45",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-dataact-dsa-dma-dga-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-dora-nis2-cyber-2026",
       "appId": "euro-dora-nis2-cyber-2026",
+      "packageId": "kr.workinvision.euro-dora-nis2-cyber-2026",
       "title": "유럽 디지털·금융·사이버보안 규제 마스터 (DORA·NIS2·CRA·eIDAS 2.0·ISO/IEC 27001)",
       "subtitle": "EU DORA · NIS2 지침 · Cyber Resilience Act · eIDAS 2.0 · ISO/IEC 27001:2022/27701 6개 영역 2,392문항",
       "tagline": "DORA 4시간·24시간·72시간·1개월 보고 기한과 10만 유로 물질성 임계값, NIS2 24·72시간·1개월 보고와 10M/2%·7M/1.4% 과징금, CRA 24·72시간 보고와 15M/2.5% 제재, EUDI 지갑·QEAA, ISO 27001 93통제·27701 PIMS까지 4지선다 2,392제",
@@ -1856,11 +2108,13 @@
       "bytesRaw": 2367467,
       "encoding": "gzip",
       "sha256Gz": "f6f649192ec7aa2d14444251adc368ca536c9576233c55b503267d172f3162e5",
+      "sha256": "26b91f9e284a9d317e3bca4d0d448e4e32ee0ec49f13fa2df806d893668d6781",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-dora-nis2-cyber-2026_pack.json.gz"
     },
     {
       "appSlug": "part66pass",
       "appId": "part66pass",
+      "packageId": "kr.workinvision.part66pass",
       "title": "유럽 항공기 정비사 면허 기본지식시험 마스터 — Aircraft Maintenance Licence (Part-66) Basic Knowledge Examination (B1.1 터빈 항공기 · B2 항공전자)",
       "subtitle": "Module 1~11 · 13 · 14 · 15 · 17 — B1.1·B2 15개 모듈 · 4지선다 3,300문항",
       "tagline": "유럽연합 규정 (EU) No 1321/2014 Part-66 — B1.1·B2 기본지식 15개 모듈 3,300문항, 모듈별 실제 문항 수·시간 모의고사",
@@ -1876,11 +2130,13 @@
       "bytesRaw": 9327533,
       "encoding": "gzip",
       "sha256Gz": "4a2d228a2801ddc7f216fe0b6cf6766532a0b0d106f6806ea10c135e30c1ee05",
+      "sha256": "26b2d9655c2ace77e4ad7e9c5b2e4ff4ffa981b5e1655f23211c5acd89e731b0",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/part66pass_pack.json.gz"
     },
     {
       "appSlug": "euro-central-east-driving-2026",
       "appId": "euro-central-east-driving-2026",
+      "packageId": "com.workinvision.eurocentraleastdriving2026",
       "title": "중동부·남유럽 4국 운전면허 마스터 (체코·헝가리·루마니아·그리스)",
       "subtitle": "체코 Autoškola · 헝가리 KRESZ · 루마니아 DRPCIV · 그리스 ΚΟΚ 4과목 2,100+문항",
       "tagline": "체코 벌점 12점·전자 비네트, 헝가리 벌점 18점·트램 우선, 루마니아 초보 표시판·로비네타, 그리스 ΣΕΣΟ 25점·도심 30 km/h까지 4지선다 2,100+제",
@@ -1899,11 +2155,13 @@
       "bytesRaw": 1614385,
       "encoding": "gzip",
       "sha256Gz": "aa70fe403f94403f57be9bfaa33e79cd31362ad722cab56bd9d6c6490bf336fe",
+      "sha256": "bfcb5c1a9b3f17304da1a6b88f305bd7e1271525799b8d4608c80271c21a8f15",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-central-east-driving-2026_pack.json.gz"
     },
     {
       "appSlug": "civiquepass",
       "appId": "civiquepass",
+      "packageId": "kr.workinvision.civiquepass",
       "title": "프랑스 시민통합시험 마스터 — Examen civique",
       "subtitle": "2026년 의무화 · 40문항 45분 · 5개 주제 4지선다",
       "tagline": "장기체류증·영주권·귀화에 필수, 프랑스 시민통합시험 40문항을 2,100문항으로",
@@ -1919,11 +2177,13 @@
       "bytesRaw": 2311877,
       "encoding": "gzip",
       "sha256Gz": "ad0296d90a6f2d71ca45c65ac500ddc298dc536eaa8d8ea269f5b7fc91bf44f1",
+      "sha256": "412ee4bcf87d47546412ecebc95753e75203633e1d50d4f201a580bf84664359",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/civiquepass_pack.json.gz"
     },
     {
       "appSlug": "19-ttalki-fr-codedelaroute",
       "appId": "19-ttalki-fr-codedelaroute",
+      "packageId": "kr.workinvision.superapp.19ttalkifrcodedelaroute",
       "title": "프랑스 운전면허(Code de la route)",
       "subtitle": "일반",
       "tagline": "EuroCert Master · 2,000문항 통합 팩",
@@ -1939,6 +2199,7 @@
       "bytesRaw": 1056913,
       "encoding": "gzip",
       "sha256Gz": "3a418d8069af01933b98726fa603ad9259738fba86647e0609ce1693516185ab",
+      "sha256": "0b3a51c7ddf2fd6039a58095b6d52b63f813190544e4343154ab1bd09030da1f",
       "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/19-ttalki-fr-codedelaroute_pack.json.gz"
     }
   ]

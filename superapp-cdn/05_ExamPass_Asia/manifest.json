@@ -3,28 +3,22 @@
   "manifestType": "category_manifest",
   "category": "05_ExamPass_Asia",
   "displayName": "ExamPass Asia",
-  "designSystem": "SEED Design V3",
-  "accent": {
-    "main": "#1D4ED8",
-    "dark": "#1E40AF",
-    "soft": "#DBE6FE",
-    "tint": "#F2F6FF",
-    "onAccent": "#FFFFFF"
-  },
-  "bundleVersion": "3.24.0",
+  "bundleVersion": "3.25.0",
   "cdnProfile": "gzip",
-  "packCount": 92,
-  "questionCount": 300818,
-  "subjectCount": 716,
-  "updatedAt": "2026-12-16T05:21:56+09:00",
+  "packCount": 96,
+  "questionCount": 314018,
+  "subjectCount": 735,
+  "basePath": "packs/",
+  "updatedAt": "2026-12-17T04:52:10+09:00",
   "movedTo": "https://kwangmin88.github.io/superapp-cdn-b/manifest_part2.json",
   "movedCategoryManifest": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/manifest-gz.json",
   "stub": true,
-  "note": "v3.24.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.25.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "in-upsc-cds-2027",
       "appId": "in-upsc-cds-2027",
+      "packageId": "kr.workinvision.in-upsc-cds-2027",
       "title": "CDS 마스터 — 인도 연방공무원위원회(UPSC) Combined Defence Services Examination 4지선다 3과목 (English·General Knowledge·Elementary Mathematics)",
       "subtitle": "English · General Knowledge · Elementary Mathematics",
       "tagline": "UPSC 시험공고 그대로 — 전 과목 객관식, 문항마다 네 개 선택지 중 하나가 정답, 영어·일반지식·초급수학 각 100점·2시간, 오답은 배점의 1/3 감점, OTA 지원자는 영어·일반지식만",
@@ -40,11 +34,13 @@
       "bytesRaw": 3734541,
       "encoding": "gzip",
       "sha256Gz": "32db6fdad1c1523e1a49723433643036ed0bf68f9e9861c685d0abc63876621b",
+      "sha256": "99fb4deecac859459b81de9a1d101253ccc5106731fcf3d6f0a5d92fb7a83e77",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/in-upsc-cds-2027_pack.json.gz"
     },
     {
       "appSlug": "clatpass",
       "appId": "clatpass",
+      "packageId": "kr.workinvision.clatpass",
       "title": "CLAT 마스터 — 인도 법학 입학시험(UG) 5개 과목",
       "subtitle": "English Language · Current Affairs, including General Knowledge · Legal Reasoning · Logical Reasoning · Quantitative Techniques",
       "tagline": "Consortium of NLUs의 UG-CLAT 5개 과목 120문항 구성을 그대로 옮긴 3,300문항 — 영어 24 · 시사·상식 28 · 법적 추론 30 · 논리 추론 26 · 수리 12, 오답 -0.25 감점 반영",
@@ -60,11 +56,13 @@
       "bytesRaw": 7878918,
       "encoding": "gzip",
       "sha256Gz": "2bd5671d92eee4a695a5249b21b79a6cd891cc0e26f170621d7ea4b6966cc488",
+      "sha256": "b8a35250be4748aa7128d51e398a08f7a7c00d861382a54ae8efc6ec85966f82",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/clatpass_pack.json.gz"
     },
     {
       "appSlug": "cscpass",
       "appId": "cscpass",
+      "packageId": "kr.workinvision.cscpass",
       "title": "CSC 공무원시험 마스터 — 필리핀 CSE-PPT Professional",
       "subtitle": "Verbal Ability · Numerical Ability · Analytical Ability · General Information — 4개 하위검사 · 4지선다 3,300문항",
       "tagline": "필리핀 공무위원회(CSC) Career Service Examination – Pen and Paper Test, Professional Level — 4개 하위검사 3,300문항 · general rating 80.00 기준",
@@ -80,11 +78,13 @@
       "bytesRaw": 4082548,
       "encoding": "gzip",
       "sha256Gz": "5fd806100edd86fdfdf101adcf4e23fdda87408f9a4d1ac95d151347878960a5",
+      "sha256": "607305fc1e08a5e9772669859b53302e55233a2ff222a920bf29ea7fb243fa78",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/cscpass_pack.json.gz"
     },
     {
       "appSlug": "in-csir-net-2027",
       "appId": "in-csir-net-2027",
+      "packageId": "kr.workinvision.in-csir-net-2027",
       "title": "CSIR-UGC NET 마스터 — 인도 CSIR 연구장학생·조교수 자격시험 4지선다 4과목 (Chemical Sciences·Life Sciences and Bio-Technology·Physical Sciences·Earth, Atmospheric, Ocean and Planetary Sciences) 3,300문항",
       "subtitle": "Chemical Sciences · Life Sciences and Bio-Technology · Physical Sciences · Earth, Atmospheric, Ocean and Planetary Sciences",
       "tagline": "인도 NTA 공고문 그대로 — 문항마다 네 개 선택지 가운데 하나만 정답, Part A 공통 적성·Part B 전공 기초·Part C 전공 심화 3부 구성, 과목별 200점, 오답은 25% 감점(지구과학 Part C는 33%), 부마다 정해진 수만 채점",
@@ -100,11 +100,13 @@
       "bytesRaw": 6017574,
       "encoding": "gzip",
       "sha256Gz": "ab946ede08657f3af720ba38e6a170aa265ce9726be50602a89c1e8e7de9ed0c",
+      "sha256": "d2293ab1ccb497971d50aaa2732c5c75267a7e88c9a369bee85678f338e41b58",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/in-csir-net-2027_pack.json.gz"
     },
     {
       "appSlug": "ctetpass",
       "appId": "ctetpass",
+      "packageId": "kr.workinvision.ctetpass",
       "title": "CTET 인도 교원자격시험 마스터 — Paper I·II",
       "subtitle": "CBSE Central Teacher Eligibility Test · 아동발달·교육학·언어·수학·EVS·과학·사회과학 · 4지선다 2,100문항",
       "tagline": "2024년 12월 한 회차에만 17만 명이 응시한 인도 교원자격시험, 150문항 4지선다 구조 그대로",
@@ -120,11 +122,13 @@
       "bytesRaw": 2146559,
       "encoding": "gzip",
       "sha256Gz": "b4ae4142782f32df99f4aa20819a0cdf4b685d13c2c515558b32159149b92625",
+      "sha256": "a125c935d35e6feb9a37f79807931d1f0617c651d83d7803ec1648dc329bea91",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/ctetpass_pack.json.gz"
     },
     {
       "appSlug": "asia-tw-hk-sg-labor-tax-2026",
       "appId": "asia-tw-hk-sg-labor-tax-2026",
+      "packageId": "kr.workinvision.asia-tw-hk-sg-labor-tax-2026",
       "title": "ExamPass Asia · 대만·홍콩·싱가포르·말레이시아 세무·노동·상법 마스터",
       "subtitle": "싱가포르 고용법·CPF·EP/SP/WP·CIT·GST · 홍콩 EO·MPF·양층 이윤세·회사법 · 대만 LSA·건강보험·영리사업소득세·외국인투자 · 말레이시아 고용법·EPF·SOCSO·SST · 태국·베트남 외국인투자·노동허가·원천징수·조세조약 · 아시아 크로스보더 급여·퇴직·연차 계산 6과목 2,100문항 · 4지선다 · 한국어 해설",
       "tagline": "CPF 37%와 상한임금 8,000달러, 홍콩 468 연속계약과 3분의 2 보상금, 대만 특별휴가 3~30일과 6개월 퇴직금 상한, 말레이시아 EPF 13%와 상한 6,000링깃, 태국 퇴직금 400일분과 베트남 외국인계약자세까지 2,100제로 계산·개념·사례를 훈련하는 아시아 세무·노동법 팩",
@@ -145,11 +149,13 @@
       "bytesRaw": 3034662,
       "encoding": "gzip",
       "sha256Gz": "2c11e646103abcb478dad8b4901bfab0739587d04142f17d15d7ff64f27ac308",
+      "sha256": "b591ab38ecf3281d2e719974699d5220b5274c8339d739a6e56db203523decaf",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-tw-hk-sg-labor-tax-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-th-ph-tax-investment-2026",
       "appId": "asia-th-ph-tax-investment-2026",
+      "packageId": "kr.workinvision.asia-th-ph-tax-investment-2026",
       "title": "ExamPass Asia · 동남아 세무·투자 실무 마스터 — 태국·필리핀 (Revenue Code · BOI · NIRC/CREATE · PEZA · 노동·사회보장)",
       "subtitle": "태국·필리핀 세무·회계·회사법·노동·투자 9개 시험 12과목 2,263문항 · 4지선다 · 계산·판정형 포함 · 한국어 해설",
       "tagline": "태국 SME 단계세율(30만 바트 면세·15%·20%)과 PND 51의 150일, 7% VAT와 1.8백만 바트 등록기준, 사회보장 5%·5%·2.75%(상한 15,000바트), 필리핀 25%·20% 법인세와 MCIT 2%, 12% VAT·3백만 페소 기준, 8% 단일세와 25만 페소 면세, 13개월 수당과 분리수당, PEZA 5% GIE, ATIGA 40% 원산지 — 두 나라의 세금·회사·노동·투자 실무를 계산형과 판정형으로 정리한 마스터 팩",
@@ -173,11 +179,13 @@
       "bytesRaw": 4313143,
       "encoding": "gzip",
       "sha256Gz": "f011d2a9ca9b4a68685701e2872b33617b758e175fa6059220b4ba7ab758c6e8",
+      "sha256": "168c3cbe3b3602c5e0b26d7d94cc5682f35a7b7c47caf5858e3e687311f91bfb",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-th-ph-tax-investment-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-sg-hk-tw-surveying-arch-2026",
       "appId": "asia-sg-hk-tw-surveying-arch-2026",
+      "packageId": "kr.workinvision.asia-sg-hk-tw-surveying-arch-2026",
       "title": "ExamPass Asia · 싱가포르·홍콩·대만 건축·측량·부동산 전문자격 마스터 (HKIS QSD·BS · SISV · PEB · 대만 建築師·技師)",
       "subtitle": "HKIS 수량·건축측량, 홍콩 건축법규, SISV 측량·감정, PEB·BCA 건축통제, 대만 건축사·기사 6과목 48단원 2,160문항",
       "tagline": "공사비 산정에서 허가·감리·감정·지적·보상까지 — 동아시아 건설·부동산 전문자격의 규제와 계산을 한 흐름으로 정리한 마스터 팩입니다",
@@ -198,11 +206,13 @@
       "bytesRaw": 5378816,
       "encoding": "gzip",
       "sha256Gz": "781870d5d69a8abf952c77b0ff9c6e11d796bae53e06947d0869ff2d35560c24",
+      "sha256": "e42d061d82431be37fb8e57594c38070e34a69a2b447202e9fcdf6ce2b20c9c8",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-sg-hk-tw-surveying-arch-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-india-asean-ca-tax-law-2026",
       "appId": "asia-india-asean-ca-tax-law-2026",
+      "packageId": "kr.workinvision.asia-india-asean-ca-tax-law-2026",
       "title": "ExamPass Asia · 인도 ICAI CA·싱가포르·아세안 세무·외투법·GST 마스터",
       "subtitle": "인도 ICAI CA·Ind AS·기업법·SEBI 공시 · 인도 소득세·TDS·MAT·GST·관세 · 싱가포르 ISCA·법인세 17%·GST 9%·MAS 규제 · 베트남 투자법·CIT·VAT·FCT·노동법 · 인도네시아·말레이시아 PPh·PPN·SST·OSS·할랄 · 아세안+인도 조세조약·PE·RCEP 원산지 6과목 2,100문항 · 4지선다 · 한국어 해설",
       "tagline": "Ind AS 115 5단계와 Ind AS 116 리스부채, GST ITC 상계 순서와 180일 규칙, 인도 22%·15%·MAT 15%, 싱가포르 부분면세와 9% GST, 베트남 FCT 총액환산, 인도네시아 11/12 과세표준과 PPh 23, 말레이시아 15%·17% 구간, RCEP RVC 40%와 누적 기준까지 2,100제로 계산·개념·사례를 훈련하는 아시아 세무·외투법 팩",
@@ -223,11 +233,13 @@
       "bytesRaw": 3228158,
       "encoding": "gzip",
       "sha256Gz": "e489efd05159bf63e1f93f1248bc587c1448fc8f07ddb87ea9a58b151e890369",
+      "sha256": "6d0d872fa5f2a8ff23277bc7768bb3d5e846cedbf0f7ac696eb1204c49116fe0",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-india-asean-ca-tax-law-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-in-icsi-cs-icmai-cma-iibf-2026",
       "appId": "asia-in-icsi-cs-icmai-cma-iibf-2026",
+      "packageId": "kr.workinvision.asia-in-icsi-cs-icmai-cma-iibf-2026",
       "title": "ExamPass Asia · 인도 ICSI CS·ICMAI CMA·IIBF JAIIB/CAIIB 마스터",
       "subtitle": "인도 ICSI CS 회사법·지배구조 · CS 증권법·자본시장(SEBI) · CS 비서실무·컴플라이언스 · ICMAI CMA 원가회계·원가감사 · CMA 관리회계·성과관리 · IIBF JAIIB/CAIIB 은행 실무 6과목 2,100문항 · 4지선다 · 한국어 해설",
       "tagline": "이사회 정족수와 21일 통지, 특별결의 3분의 2, MGT-7 60일·AOC-4 30일, 공개매수 26%와 연 5% 증분, EOQ와 환산량, 공헌이익과 안전한계, EMI·순이자마진·자본비율까지 2,100제로 인도 기업·금융 전문자격을 훈련하는 팩",
@@ -248,11 +260,13 @@
       "bytesRaw": 2873326,
       "encoding": "gzip",
       "sha256Gz": "2f5b2d4c1ec8b31181c66ab75e19ff3849442287f2e4c9195328697127e68aef",
+      "sha256": "fa7f804871e66f0468f8a659e345abbbe975366b639f88c905a7e94747624cf6",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-in-icsi-cs-icmai-cma-iibf-2026_pack.json.gz"
     },
     {
       "appSlug": "in-jee-neet-2026",
       "appId": "in-jee-neet-2026",
+      "packageId": "com.workinvision.injeeneet2026",
       "title": "ExamPass Asia · 인도 JEE·NEET 마스터",
       "subtitle": "JEE Main·Advanced · NEET UG 물리·화학·수학·생물 2,100문항",
       "tagline": "인도 공학·의학 대입(JEE Main·Advanced·NEET UG) NCERT 범위 물리·화학·수학·생물 2,100제 · 4지선다 · 한국어 해설 + 영어 원어 용어",
@@ -269,11 +283,13 @@
       "bytesRaw": 1093377,
       "encoding": "gzip",
       "sha256Gz": "9436b8d15860fe0ecb0140b244adeb887e68ee2f9dbd4fa88518f365f2442108",
+      "sha256": "4901554232cb43a9ed6067bed1b2dbeda977c95c4c141aabec3a7a7a171b733f",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/in-jee-neet-2026_pack.json.gz"
     },
     {
       "appSlug": "jp-hoikushi-2026",
       "appId": "jp-hoikushi-2026",
+      "packageId": "kr.workinvision.jp-hoikushi-2026",
       "title": "ExamPass Asia · 일본 보육사(保育士) 국가시험 마스터",
       "subtitle": "保育原理 · 教育原理 · 社会的養護 · 子ども家庭福祉 · 社会福祉 · 保育の心理学 · 子どもの保健 · 子どもの食と栄養 · 保育実習理論 9과목 2,100문항 · 5지선다",
       "tagline": "일본 보육사 국가시험 필기 9과목을 보육지침의 원리, 아동권리와 사회적 양호, 발달이론과 관찰 사례, 감염증·응급처치, 이유식과 알레르기, 음악·조형 기초까지 2,100제로 훈련하는 통합 대비 팩",
@@ -289,11 +305,13 @@
       "bytesRaw": 6943586,
       "encoding": "gzip",
       "sha256Gz": "751b5d0e3093ad9c8a004753ea3ada71cef8b6c41c1fdf519695c3006561e35a",
+      "sha256": "7e08d5c054a8b8ea898fb8855b386eb7ec155760c3e318176fee58f9e977c92f",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jp-hoikushi-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-jp-shoshi-kantei-cma-2026",
       "appId": "asia-jp-shoshi-kantei-cma-2026",
+      "packageId": "kr.workinvision.asia-jp-shoshi-kantei-cma-2026",
       "title": "ExamPass Asia · 일본 사법서사·부동산감정사·증권아나리스트(CMA) 마스터 — 司法書士 · 不動産鑑定士 · 証券アナリスト 2,144문항",
       "subtitle": "司法書士 11법과목과 등기서식, 不動産鑑定士 단답식 행정법규·감정이론과 논문식, 証券アナリスト 1·2차 6개 학습분야 — 13과목 104단원 2,144문항 · 4지선다 · 한국어 해설",
       "tagline": "등기의 효력과 신청 방식, 감정평가 3방식과 가격형성요인, CAPM·듀레이션·WACC — 일본 법무·부동산·금융 전문자격의 판단 기준을 한국어 해설로 정리했습니다",
@@ -311,11 +329,13 @@
       "bytesRaw": 5744267,
       "encoding": "gzip",
       "sha256Gz": "93bce97a80ce7b629c55475939977f4e56ddbb915277ba73ec26b4d108226efd",
+      "sha256": "70a23da14c1f7ca56022b1d685d59ea953da87fe8ad3c566c4ab76105294b292",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-jp-shoshi-kantei-cma-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-jp-zeirishi-2026",
       "appId": "asia-jp-zeirishi-2026",
+      "packageId": "kr.workinvision.asia-jp-zeirishi-2026",
       "title": "ExamPass Asia · 일본 세리사(税理士) 시험 마스터 — 簿記論·財務諸表論·法人税法·所得税法·相続税法·消費税法·国税徴収法 2,152문항",
       "subtitle": "세리사 5과목 66단원 — 복식부기·재무제표 이론, 법인세 조정, 소득·상속세 계산, 소비세와 국세징수 절차까지 2,152문항 4지선다",
       "tagline": "일본 세리사 시험의 회계 2과목과 세법 3과목을 한 팩에 — 한도 계산과 조정 논리를 한국어 해설로 정리했습니다",
@@ -331,11 +351,13 @@
       "bytesRaw": 5296486,
       "encoding": "gzip",
       "sha256Gz": "bb58a9d514ccd534db619c5cd1bfca7a99081611305c7594ad916c8f5e9b8c7c",
+      "sha256": "18537953c4dcbda6c436ee347142974e7f8a92d305fe716881f9dc00207f5de2",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-jp-zeirishi-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-jp-medical-pharma-nurse-2026",
       "appId": "asia-jp-medical-pharma-nurse-2026",
+      "packageId": "kr.workinvision.asia-jp-medical-pharma-nurse-2026",
       "title": "ExamPass Asia · 일본 의사·약제사·간호사 국가시험 마스터",
       "subtitle": "의사국가시험 기초의학·임상의학 · 약제사국가시험 약물동태·약리·제제·병태약물치료·의약품안전·법규 · 간호사국가시험 필수·성인·모성·소아간호 · 공중위생·사회보장·의료관계법규 2,160문항 · 4지선다",
       "tagline": "일본 3대 보건의료 국가시험(医師·薬剤師·看護師)의 공식 출제범위를 해부·생리·병리, 내과·외과·응급, 약물동태 계산과 투여량·수액 점적, 감도·특이도·NPV, 개호보험·의료법규까지 2,160제로 훈련하는 통합 대비 팩",
@@ -353,11 +375,13 @@
       "bytesRaw": 2357717,
       "encoding": "gzip",
       "sha256Gz": "e6f3380df8722785b9cfb776a8f3a8133f48033658d5dec800845e0b8fba8b7e",
+      "sha256": "82c5352b82013ba5ec12426c682a3cf3b11cd7b59ca358912bb4bb876556f06d",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-jp-medical-pharma-nurse-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-jp-denken-energy-gijutsushi-2026",
       "appId": "asia-jp-denken-energy-gijutsushi-2026",
+      "packageId": "kr.workinvision.asia-jp-denken-energy-gijutsushi-2026",
       "title": "ExamPass Asia · 일본 전기·에너지·기술사 마스터 — 電験二種 · エネルギー管理士 · 技術士 1차·2차 2,148문항",
       "subtitle": "電験二種 1차 4과목, エネルギー管理士 4課目, 技術士 1차 3과목과 2차 필수·선택·구술까지 13과목 104단원 2,148문항 · 4지선다",
       "tagline": "발전과 송배전의 계산, 에너지 관리의 법령과 열설비, 기술사의 문제해결과 윤리 — 일본 전기·에너지·기술 분야 국가자격의 판단 기준을 한국어 해설로 정리했습니다",
@@ -376,11 +400,13 @@
       "bytesRaw": 6196845,
       "encoding": "gzip",
       "sha256Gz": "9441e363c24b0c79b19652cee7e4256ee6f130703ca3c4b9d511fb8ce9f978ac",
+      "sha256": "643693303c870423c2daa4cdb1a292af0b46b7da0ac0e55e82480fd286b74f68",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-jp-denken-energy-gijutsushi-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-jp-it-sec-nw-2026",
       "appId": "asia-jp-it-sec-nw-2026",
+      "packageId": "kr.workinvision.asia-jp-it-sec-nw-2026",
       "title": "ExamPass Asia · 일본 정보처리기술자 심화 마스터 (AP·SC·NW·DB)",
       "subtitle": "응용정보기술자(AP) 테크놀로지·매니지먼트 · 정보처리안전확보지원사(SC) 보안 · 네트워크(NW) · 데이터베이스(DB) · PM·SA 실무 2,191문항 · 4지선다",
       "tagline": "IPA 실러버스(Ver.7.2·4.1·2.1)의 고도 구분을 서브네팅·가용성·RAID·캐시·EVM·정규화·실행계획 계산까지 2,191제로 훈련하는 일본 IT 국가시험 대비 팩",
@@ -400,11 +426,13 @@
       "bytesRaw": 2466775,
       "encoding": "gzip",
       "sha256Gz": "e1b3efbf8eccfe389ab9642329d24dec1ebc6041d212877a3c11d6ea406d0ed5",
+      "sha256": "3e4948fa23ad3b202167486a3d341e276129afef844b519c53e127e690d026ab",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-jp-it-sec-nw-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-cn-hk-sg-finance-cpa-2026",
       "appId": "asia-cn-hk-sg-finance-cpa-2026",
+      "packageId": "kr.workinvision.asia-cn-hk-sg-finance-cpa-2026",
       "title": "ExamPass Asia · 중국·홍콩·싱가포르 금융·회계·증권 마스터 (CICPA·HKSI·CMFAS·SAC)",
       "subtitle": "중국 공인회계사(CICPA)·기업회계준칙(CAS)·감사 · 중국 증치세·기업소득세·경제법 · 증권업종사자(SAC)·기금종사자(AMAC) 규제 · 홍콩 HKSI LE Paper 1·7·8과 SFC 규제 · 싱가포르 CMFAS(RES 1A·RES 5·CM-EIP)와 MAS 규제 · 역외위안화(CNH)·크로스보더 자산관리 2,160문항 · 4지선다",
       "tagline": "CICPA 60점 합격선과 5년 유효, CAS 14호 5단계 수익인식, 리스부채 현재가치, 기대신용손실, 증치세 13·9·6%와 2026년 시행 增值税法, 기업소득세 25%·5%·15%, HKSI LE 70% 합격선과 SFC 13개 규제활동, CMFAS 개편(RES 1A·RES 5·CM-EIP)과 MAS 7개 규제활동, CNH와 Bond Connect·Swap Connect까지 계산·개념·사례 2,160제",
@@ -425,11 +453,13 @@
       "bytesRaw": 3029408,
       "encoding": "gzip",
       "sha256Gz": "e8a90d282992e9bfe6185c7278b2b8726feea532b61321ea3027d3141d8a8f0b",
+      "sha256": "1c49e977c55939f9ebffd77aa9415012ff67a7d61795b0867583c16178b16e28",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-cn-hk-sg-finance-cpa-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-rcep-customs-trade-2026",
       "appId": "asia-rcep-customs-trade-2026",
+      "packageId": "kr.workinvision.asia-rcep-customs-trade-2026",
       "title": "ExamPass Asia · 한·중·일 RCEP·통관사·중국 해관·수출입 무역실무 마스터",
       "subtitle": "일본 통관사(関税法·関税定率法·NACCS) · 중국 해관·보관원(加工贸易·出口退税) · RCEP 원산지(CTC/RVC·누적·증명) · HS 품목분류(한10·중10·일9자리)와 WTO 과세가격 · 아시아 해상항공 물류·Incoterms 2020·UCP 600 · 대만·홍콩·싱가포르·베트남 아세안 통관·검역·인증 6과목 2,100문항",
       "tagline": "RVC 40% 직접법·공제법, CIF 과세가격과 로열티 가산, 중국 완세가격·증치세 13%·소비세, 지보금 0.5‰, 일본 관세·소비세 10%, 신용장 네고·충전중량·CBM·체선료까지 2,100제로 계산·개념·사례를 훈련하는 아시아 통관·무역실무 팩",
@@ -450,11 +480,13 @@
       "bytesRaw": 3572837,
       "encoding": "gzip",
       "sha256Gz": "0593c7a585457be222674b855cf26353768653580c63c64252656aa90369998b",
+      "sha256": "a60af072d500d388f16df34482aa18fbffb1da7dba34db5afb0d7cf8cd8ab7de",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-rcep-customs-trade-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-kr-jp-cn-ip-patent-2026",
       "appId": "asia-kr-jp-cn-ip-patent-2026",
+      "packageId": "kr.workinvision.asia-kr-jp-cn-ip-patent-2026",
       "title": "ExamPass Asia · 한·중·일 지식재산권·특허·상표·PCT 국제출원 마스터",
       "subtitle": "일본 변리사(특허법·실용신안법·의장법·상표법·부정경쟁방지법) · 중국 전리대리사(전리법·상표법·심사지남) · PCT 국제출원 · 파리조약·마드리드·헤이그 · 영업비밀·FRAND 라이선싱 2,142문항 · 4지선다",
       "tagline": "파리 우선권 12·6개월, PCT 30개월 국내단계, 특허 존속기간 20년·연장 5년, 의장 25년, 마드리드 5년 종속기간, FRAND 교섭까지 기한과 요건을 2,142제로 훈련하는 한·중·일 IP 실무 대비 팩",
@@ -475,11 +507,13 @@
       "bytesRaw": 2590891,
       "encoding": "gzip",
       "sha256Gz": "509c43b18bf0bc2e7b5e2294c4e183e059349943afd098b6520a5835374ceb0c",
+      "sha256": "1d408744402d4f4cb800633087eea723efa24e0d8446f99064e08807f6b8aa38",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-kr-jp-cn-ip-patent-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-hk-my-cpa-company-secretary-2026",
       "appId": "asia-hk-my-cpa-company-secretary-2026",
+      "packageId": "kr.workinvision.asia-hk-my-cpa-company-secretary-2026",
       "title": "ExamPass Asia · 홍콩 HKICPA QP·말레이시아 MICPA/MIA·회사비서(HKCGI·MAICSA) 마스터",
       "subtitle": "홍콩·말레이시아 공인회계사·회사비서 6과목 42단원 2,206문항 · 4지선다 · 계산형 포함 · 한국어 해설",
       "tagline": "HKFRS 15·16·9와 HKFRS 3·17, Cap.622 무액면가·SCR·지급능력진술, 양층 세율 8.25%·16.5%와 급여세 누진세액, MFRS·MPERS와 15%·17%·24% 구간세율, SST 8%·6%와 e-Invoice 시행일, RPGT 30·20·15·10%, HKCGI 15시간·MAICSA 22시간 CPD까지 — 홍콩·말레이시아 회계·세무·회사비서 실무를 4지선다와 계산형으로 정리한 실전 마스터 팩",
@@ -500,11 +534,13 @@
       "bytesRaw": 3710541,
       "encoding": "gzip",
       "sha256Gz": "4c570ba58cf89b2ff67d204e3a536e8e19bce89d8ff095dbe44e5360d7c35ca7",
+      "sha256": "1a9745417b5bad884a2f4b75f919909118fbdc7d4f2a298fffcefb6b5e132729",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-hk-my-cpa-company-secretary-2026_pack.json.gz"
     },
     {
       "appSlug": "lk-ol-2027",
       "appId": "lk-ol-2027",
+      "packageId": "kr.workinvision.lk-ol-2027",
       "title": "G.C.E. O/L 마스터 — 스리랑카 중등수료시험(Ordinary Level) Paper I 4지선다 3과목 (Business & Accounting Studies·Information & Communication Technology·Health & Physical Education)",
       "subtitle": "Business & Accounting Studies · Information & Communication Technology · Health & Physical Education",
       "tagline": "Department of Examinations Sri Lanka 공식 시험 구조 그대로 — Paper I 40문항·4지선다 단일정답·1문항 1점·60분, Paper II(구조·서술형 60점)와 실기는 범위 밖. 2026 개정 등급표 기준 S(40%) 이상이면 과목 합격. 과목별 단독 모의고사와 3,300문항 문제은행",
@@ -520,11 +556,13 @@
       "bytesRaw": 5583734,
       "encoding": "gzip",
       "sha256Gz": "da984ff4396015c65f8977de533c819cd05ad034ff9c936ca700107e31ecf4cb",
+      "sha256": "4c72317eb0b92d23b175a00c9f293297ccbd74fe8e7fa22c5693243c9a3c5657",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/lk-ol-2027_pack.json.gz"
     },
     {
       "appSlug": "hk-hkdse-2027",
       "appId": "hk-hkdse-2027",
+      "packageId": "kr.workinvision.hk-hkdse-2027",
       "title": "HKDSE 마스터 — 香港中學文憑考試 4지선다 객관식 4과목 (化學·經濟·企業、會計與財務概論·數學（必修部分）)",
       "subtitle": "化學 · 經濟 · 企業、會計與財務概論 · 數學（必修部分）",
       "tagline": "香港考試及評核局(HKEAA) 공식 평가구조 그대로 — 4지선다 단일정답 객관식 시험지만 수록 (化學 試卷一甲部 36문항·經濟 試卷一 45문항·企業、會計與財務概論 試卷一甲部 24문항·數學（必修部分） 試卷二 45문항), 과목별 단독 모의고사와 3,300문항 문제은행. 서술형·실험평가(SBA)는 범위 밖, 성적은 第1~5級(5*·5**) 기준참조",
@@ -540,11 +578,13 @@
       "bytesRaw": 5115299,
       "encoding": "gzip",
       "sha256Gz": "46b31ab47ab64936b7a7ae149452e8cdaa1a2557cba20f6aa4b303f9ccd461cd",
+      "sha256": "8b25c1cc19e2868206a1ef0ed01fe96fdc389d2c909f4b102a1109831d1a291d",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/hk-hkdse-2027_pack.json.gz"
     },
     {
       "appSlug": "bdhscpass",
       "appId": "bdhscpass",
+      "packageId": "kr.workinvision.bdhscpass",
       "title": "HSC 마스터 — বাংলাদেশ উচ্চমাধ্যমিক সার্টিফিকেট",
       "subtitle": "বাংলা প্রথম পত্র · বাংলা দ্বিতীয় পত্র · English 1st Paper · তথ্য ও যোগাযোগ প্রযুক্তি · পদার্থবিজ্ঞান প্রথম ও দ্বিতীয় পত্র · রসায়ন প্রথম ও দ্বিতীয় পত্র · জীববিজ্ঞান প্রথম ও দ্বিতীয় পত্র · উচ্চতর গণিত প্রথম পত্র · হিসাববিজ্ঞান প্রথম পত্র · 4지선다 3,300문항",
       "tagline": "২০২৬ সালের HSC-তে ১২,৭০,৫৮৩ জন পরীক্ষার্থী — ৩০ নম্বরের MCQ অংশকে ১২과목 ৩,৩০০문항으로",
@@ -560,11 +600,13 @@
       "bytesRaw": 5210277,
       "encoding": "gzip",
       "sha256Gz": "056da76804e44b188202e72da370955bef0672438ee8e4ada0a736ddb97e6098",
+      "sha256": "0d025b3dfe269a2366515e21a4c99631a110f7c139b9202d3ebc19d2a7a7e014",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/bdhscpass_pack.json.gz"
     },
     {
       "appSlug": "iiqepass",
       "appId": "iiqepass",
+      "packageId": "kr.workinvision.iiqepass",
       "title": "IIQE Paper I 마스터 — 홍콩 보험중개인 자격시험 보험이론·원칙",
       "subtitle": "RISK AND INSURANCE · LEGAL PRINCIPLES · PRINCIPLES OF INSURANCE · CORE FUNCTIONS OF AN INSURANCE COMPANY · STRUCTURE OF HONG KONG INSURANCE INDUSTRY · REGULATORY FRAMEWORK OF INSURANCE INDUSTRY · ETHICAL AND OTHER RELATED ISSUES",
       "tagline": "IIQE 공식 Study Notes가 공개한 7개 장과 장별 비중(12/16/30/9/5/21/7)을 그대로 옮긴 4지선다 3,300문항 — Paper I 75문항·120분·70% 합격 기준 반영",
@@ -580,11 +622,13 @@
       "bytesRaw": 6746589,
       "encoding": "gzip",
       "sha256Gz": "78726cb262db58a17013741cf2e58c351fa68482ae3ae88f0a65f85287dbeae3",
+      "sha256": "fe7b43b382ac3d98adf0d70ac25555ad024bc3120e352eb550f6a3b03354810b",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/iiqepass_pack.json.gz"
     },
     {
       "appSlug": "mdcatpass",
       "appId": "mdcatpass",
+      "packageId": "kr.workinvision.mdcatpass",
       "title": "MDCAT 마스터 — 파키스탄 의·치대 입학시험",
       "subtitle": "Biology·Chemistry·Physics·English·Logical Reasoning · 4지선다 3,000문항",
       "tagline": "2025년 MDCAT 14만125명 응시 · MBBS·BDS 정원 2만2,000명 — 합격선 55%",
@@ -600,11 +644,13 @@
       "bytesRaw": 3307088,
       "encoding": "gzip",
       "sha256Gz": "802e698baefefcd938d250b1490550087bbd778afdcc74a9065786f7df167508",
+      "sha256": "0557bddb7b5c093540307cc6a4bb788ff9cc57da5f7fadec23acfa99f438a071",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/mdcatpass_pack.json.gz"
     },
     {
       "appSlug": "nismvapass",
       "appId": "nismvapass",
+      "packageId": "kr.workinvision.nismvapass",
       "title": "NISM V-A 마스터 — 인도 뮤추얼펀드 판매인 자격 12단원",
       "subtitle": "Concept and Role of a Mutual Fund · Fund Structure and Constituents · Legal and Regulatory Environment · Offer Document · Fund Distribution and Channel Management Practices · Accounting, Valuation and Taxation · Investor Service · Return, Risk and Performance of Funds · Mutual Fund Scheme Selection · Selecting the Right Investment Products for Investors · Helping Investors with Financial Planning · Recommending Model Portfolios and Financial Plans — 12단원 · 4지선다 3,300문항",
       "tagline": "NISM-Series-V-A — 100문항·2시간·50점 합격·감점 없음, 공식 12단원 가중치 그대로 3,300문항",
@@ -620,11 +666,13 @@
       "bytesRaw": 5900200,
       "encoding": "gzip",
       "sha256Gz": "37dda1cc95ce616e9161addd6db3e96977c184a137f325832184b53b91b09e9b",
+      "sha256": "b94710e4dd6681cc4da3a2890bcb1142f7562425be1927630d7d51f4fe07907d",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/nismvapass_pack.json.gz"
     },
     {
       "appSlug": "nepalseepass",
       "appId": "nepalseepass",
+      "packageId": "kr.workinvision.nepalseepass",
       "title": "Nepal SEE 마스터 — 중등교육 수료시험",
       "subtitle": "Compulsory Nepali · Compulsory English · Compulsory Mathematics · Science and Technology · Social Studies · Optional Mathematics · Computer Science · Office Management and Accountancy · 4지선다 3,300문항",
       "tagline": "2081(2025) SEE 응시 514,017명·시험장 2,079곳 — 8과목 3,300문항, 전 과목 단독 모의고사와 5과목 종합 50문항",
@@ -640,11 +688,13 @@
       "bytesRaw": 3298434,
       "encoding": "gzip",
       "sha256Gz": "d8271ea6229f5360beeb989ff601b407de3fc31a7e8889a8356adbc5c1b72690",
+      "sha256": "952c0540bffd04d8cc60056e2b033e8e4e279ac1d3fe957426539a16bf00dffe",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/nepalseepass_pack.json.gz"
     },
     {
       "appSlug": "criminologistpass",
       "appId": "criminologistpass",
+      "packageId": "kr.workinvision.criminologistpass",
       "title": "PRC Criminologist 마스터 — 필리핀 범죄학자 국가시험 (Licensure Examination for Criminologists)",
       "subtitle": "Criminal Law and Jurisprudence · Criminology · Crime Detection and Investigation · Law Enforcement Administration · Forensic Science · Correctional Administration — 6개 공식 과목 · 4지선다 3,300문항",
       "tagline": "PRC 2024 표준출제표의 6과목·과목당 100문항 구성을 그대로 옮긴 4지선다 3,300문항 — 가중평균 75%·과목별 60% 미만 불가 기준 반영",
@@ -660,11 +710,13 @@
       "bytesRaw": 6052944,
       "encoding": "gzip",
       "sha256Gz": "eda257983adf36dbb4bf50a0360024d99be73514be3e5b5b91105e674d2f6e44",
+      "sha256": "8d35b248add9c738cbfd85987a754262db4244baf0e12071e6d128611d45b9fc",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/criminologistpass_pack.json.gz"
     },
     {
       "appSlug": "letpass",
       "appId": "letpass",
+      "packageId": "kr.workinvision.letpass",
       "title": "PRC LET 마스터 — 필리핀 교사임용시험 17과목",
       "subtitle": "Purposive Communication in English · Malayuning Komunikasyon sa Wikang Filipino · Science and Technology · Mathematics · Readings in Philippine History and Society · The Life and Works of Rizal · Ethics · The Contemporary World · Art Appreciation · Understanding the Self · Teaching Profession · The Teacher and the School Curriculum · Methods and Strategies of Teaching · Educational Technology · The Child and Adolescent Learners and Learning Principles · Assessment of Learning · Field Study and Teaching Internship — 17개 과목 · 4지선다 3,300문항",
       "tagline": "PRC Licensure Examination for Professional Teachers — General Education 40% · Professional Education 60%, 17과목 배분 3,300문항",
@@ -680,11 +732,13 @@
       "bytesRaw": 10137950,
       "encoding": "gzip",
       "sha256Gz": "0a00bc92cf67420050ae96ea5a6fc5567def929f56773e08ce450509c9445763",
+      "sha256": "cd117ac5206d5802cd8230b71ac06d90f6aefec7f838d3dff9d7470d8b392b42",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/letpass_pack.json.gz"
     },
     {
       "appSlug": "rrbntpcpass",
       "appId": "rrbntpcpass",
+      "packageId": "kr.workinvision.rrbntpcpass",
       "title": "RRB NTPC 마스터 — 인도 철도 비기술직 공채시험 (CBT 1·2)",
       "subtitle": "Mathematics · General Intelligence and Reasoning · General Awareness",
       "tagline": "RRB NTPC 공고 기준 1단계 CBT(100문항·90분)와 2단계 CBT(120문항·90분)를 그대로 옮긴 4지선다 3,300문항 — 일반상식 1,320 · 수학 990 · 추리 990, 오답 1/3 감점 반영",
@@ -700,11 +754,13 @@
       "bytesRaw": 2992661,
       "encoding": "gzip",
       "sha256Gz": "9da34b631a6e8e173fdfb975371cb709916d25065f89d13455cae9a813d631c5",
+      "sha256": "95a8be11ac720a8aa723bb0665f6c24214901ba54703d9038ababf82111472b1",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/rrbntpcpass_pack.json.gz"
     },
     {
       "appSlug": "sg-sec-g3-2027",
       "appId": "sg-sec-g3-2027",
+      "packageId": "kr.workinvision.sg-sec-g3-2027",
       "title": "SEC G3 마스터 — Singapore-Cambridge Secondary Education Certificate 2027 과학 6과목 Paper 1",
       "subtitle": "Physics · Chemistry · Biology · Science (Physics, Chemistry) · Science (Physics, Biology) · Science (Chemistry, Biology)",
       "tagline": "SEAB 2027 SEC G3 공식 실러버스 그대로 — Paper 1은 40문항·A~D 4지선다·1시간(60분), Physics·Chemistry·Biology는 과목 총점의 30%, Science 3종은 20%. 과목별 단독 모의고사와 3,300문항 문제은행. Paper 2·3과 Science 3종의 Paper 5는 범위 밖 고지",
@@ -720,11 +776,13 @@
       "bytesRaw": 5099620,
       "encoding": "gzip",
       "sha256Gz": "74cb1b7a53772cac1262f44c2076ad9e65fa6ce882845f92a351ef7cd2f5e35e",
+      "sha256": "5733b53404f9081838c01590eefa1b294f7742f5d3628634c9d170041c4c675f",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/sg-sec-g3-2027_pack.json.gz"
     },
     {
       "appSlug": "in-ssc-cgl-2027",
       "appId": "in-ssc-cgl-2027",
+      "packageId": "kr.workinvision.in-ssc-cgl-2027",
       "title": "SSC CGL 마스터 — 인도 인사선발위원회(SSC) Combined Graduate Level 시험 Tier-I 4지선다 4과목 (General Intelligence and Reasoning·General Awareness·Quantitative Aptitude·English Comprehension) 3,300문항",
       "subtitle": "General Intelligence and Reasoning · General Awareness · Quantitative Aptitude · English Comprehension",
       "tagline": "SSC 공식 시험계획 그대로 — 100문항·200점·60분(2026년부터 과목별 15분 타이머), 4지선다 단일정답, 오답 1개당 0.50점 감점. 과목별 단독 모의고사와 3,300문항 문제은행",
@@ -740,11 +798,13 @@
       "bytesRaw": 3406899,
       "encoding": "gzip",
       "sha256Gz": "a8106e13305d6a5941388112796896a9c8a3ede450035f998dd12c2f44b8e3e5",
+      "sha256": "8c9353ec26850682c3f1d3b30fd19e23271a5fb3d21e0fe2e6752ef18fceac4e",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/in-ssc-cgl-2027_pack.json.gz"
     },
     {
       "appSlug": "sa-tahsili-2027",
       "appId": "sa-tahsili-2027",
+      "packageId": "kr.workinvision.sa-tahsili-2027",
       "title": "Tahsili 마스터 — 사우디 Qiyas التحصيل الدراسي للتخصصات العلمية 4지선다 4과목 (الأحياء والبيئة·الكيمياء·الفيزياء·الرياضيات)",
       "subtitle": "الأحياء والبيئة · الكيمياء · الفيزياء · الرياضيات",
       "tagline": "Qiyas 공식 안내책자 그대로 — 문항마다 네 개 선택지(أ·ب·ج·د) 중 하나가 정답, 110문항·5부문(각 22문항)·125분, 계산기 금지, 합격 없이 점수만 산출해 대학이 반영",
@@ -760,11 +820,13 @@
       "bytesRaw": 4244078,
       "encoding": "gzip",
       "sha256Gz": "369fca8af4f5efc31cbcac8fdf42c30f6822d30fbb885b23a60bb3e80e4bbed6",
+      "sha256": "93dad604065c188cfaa6bf98aff5a7acb632f2bb04da76d72646428648f48fed",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/sa-tahsili-2027_pack.json.gz"
     },
     {
       "appSlug": "vn-vnuhcm-dgnl-2026",
       "appId": "vn-vnuhcm-dgnl-2026",
+      "packageId": "kr.workinvision.vn-vnuhcm-dgnl-2026",
       "title": "ĐGNL 마스터 — 호치민국립대(ĐHQG-HCM) 대학입학 능력평가시험",
       "subtitle": "Tiếng Việt · Tiếng Anh · Toán học · Logic và phân tích số liệu · Suy luận khoa học",
       "tagline": "베트남 호치민국립대 평가센터의 2026년 시험 구조(120문항·4지선다 단일정답·150분·영역 30/30/30/12/18·IRT 1,200점)를 그대로 옮긴 3,300문항",
@@ -780,11 +842,13 @@
       "bytesRaw": 4171263,
       "encoding": "gzip",
       "sha256Gz": "66457bad6d23c00cd3a66d4a2cd557381e3e738d7d823acf7ffcf169955bd516",
+      "sha256": "44ccf291407c24b337f6a5cabe4e821b6e81951e5c0eaddb4fee5c7327efab35",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/vn-vnuhcm-dgnl-2026_pack.json.gz"
     },
     {
       "appSlug": "il-pet-2027",
       "appId": "il-pet-2027",
+      "packageId": "kr.workinvision.il-pet-2027",
       "title": "הבחינה הפסיכומטרית 마스터 — 이스라엘 NITE 심리평가시험(פסיכומטרי) 4지선다 2영역 (חשיבה מילולית·חשיבה כמותית)",
       "subtitle": "חשיבה מילולית · חשיבה כמותית",
       "tagline": "NITE 공식 안내 그대로 — 전 문항 4지선다 단일정답, 객관식 섹션 5개(각 20분) 중 영역별 2개씩 4개 채점, 영역 점수 50~150·총점 200~800, 오답 감점 없음. 영역별 단독 모의고사와 3,300문항 문제은행",
@@ -800,11 +864,13 @@
       "bytesRaw": 3615408,
       "encoding": "gzip",
       "sha256Gz": "06d01ed1253e77a003cbe571c7d7df586914d880c4853a00cd0d023f30d86aa0",
+      "sha256": "38645382366f2aee9ae546b71cf7d3e251c5ab8d4658a3f63e1d679dd95b296a",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/il-pet-2027_pack.json.gz"
     },
     {
       "appSlug": "jo-tawjihi-2027",
       "appId": "jo-tawjihi-2027",
+      "packageId": "kr.workinvision.jo-tawjihi-2027",
       "title": "التوجيهي 마스터 — امتحان شهادة الدراسة الثانوية العامة الأردني (النظام الجديد) 4지선다 4과목 (الفيزياء·الكيمياء·العلوم الحياتية·علوم الأرض والبيئة)",
       "subtitle": "الفيزياء · الكيمياء · العلوم الحياتية · علوم الأرض والبيئة",
       "tagline": "وزارة التربية والتعليم الأردنية 공식 시험지 구조 그대로 — 전 문항 4지선다 단일정답·광학판독(القارئ الضوئي) 전면 객관식, 과목별 50문항, 과목 합격 40%. 과목별 단독 모의고사와 3,300문항 문제은행. 문학·어학·수학 등 서술형이 있는 과목은 범위 밖",
@@ -820,11 +886,13 @@
       "bytesRaw": 6603456,
       "encoding": "gzip",
       "sha256Gz": "971a067b6d2e6209fd7476c7945232499e57e4982c236fc7c5bbad69c9876eab",
+      "sha256": "192c5668b29fdb031779c140010b117687f8343fce1af62ff791a892a7c00248",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jo-tawjihi-2027_pack.json.gz"
     },
     {
       "appSlug": "ir-konkur-tajrobi-2027",
       "appId": "ir-konkur-tajrobi-2027",
+      "packageId": "kr.workinvision.ir-konkur-tajrobi-2027",
       "title": "کنکور تجربی 마스터 — آزمون سراسری گروه علوم تجربی ۵ درس (زیست‌شناسی·فیزیک·شیمی·ریاضی·زمین‌شناسی)",
       "subtitle": "زیست‌شناسی · فیزیک · شیمی · ریاضی · زمین‌شناسی",
       "tagline": "۳ دفترچه · ۱۵۵ سوال · ۱۸۰ دقیقه · ۴ گزینه‌ای با یک پاسخ درست · هر پاسخ درست ۳ نمره و هر پاسخ غلط ۱ نمره منفی · بدون پاسخ ۰",
@@ -840,11 +908,13 @@
       "bytesRaw": 4634950,
       "encoding": "gzip",
       "sha256Gz": "bd39a7ac83f149ac90df6be9273ebdc1179f708909bc1b4e4cae05d0bd631eff",
+      "sha256": "0fba9938b027c18b1726fa3caaefb782745af8b350ac136f2cd4701446a9d6a9",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/ir-konkur-tajrobi-2027_pack.json.gz"
     },
     {
       "appSlug": "np-loksewa-2083",
       "appId": "np-loksewa-2083",
+      "packageId": "kr.workinvision.np-loksewa-2083",
       "title": "लोक सेवा 마스터 — 네팔 공공서비스위원회(लोक सेवा आयोग) प्रारम्भिक वस्तुगत परीक्षा 4지선다 2과목 (सामान्य ज्ञान·सामान्य बौद्धिक परीक्षण) 3,300문항",
       "subtitle": "सामान्य ज्ञान · सामान्य बौद्धिक परीक्षण",
       "tagline": "लोक सेवा आयोग 승인 पाठ्यक्रम(२०८१/०३/२०) 그대로 — 4지선다 단일정답, 50문항×2점=100점·45분, 일반상식 30문항·지적능력 20문항, 45점 이상 통과, 오답 1개당 배점 20% 감점. 과목별 단독 모의고사와 3,300문항 문제은행",
@@ -860,11 +930,13 @@
       "bytesRaw": 9831024,
       "encoding": "gzip",
       "sha256Gz": "ef5d486fe057631009faa60aa2dea8c7b33588ba5067f0ae82b9a6bbba5401c4",
+      "sha256": "8aefed1aed09e00fb768fc04fa9dbf55ca3f38722143e475640e4043ae9b7b2f",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/np-loksewa-2083_pack.json.gz"
     },
     {
       "appSlug": "mentalhealthpass",
       "appId": "mentalhealthpass",
+      "packageId": "kr.workinvision.mentalhealthpass",
       "title": "メンタルヘルス・マネジメント検定Ⅱ種 마스터 — 일본 멘탈헬스 매니지먼트 검정 Ⅱ종（ラインケアコース）",
       "subtitle": "メンタルヘルスケアの意義と管理監督者の役割 · ストレスおよびメンタルヘルスに関する基礎知識 · 職場環境等の評価および改善の方法 · 個々の労働者への配慮 · 労働者からの相談への対応（話の聴き方、情報提供および助言の方法等） · 社内外資源との連携 · 心の健康問題をもつ復職者への支援の方法",
       "tagline": "오사카상공회의소 검정시험이 공개한 7개 출제내용을 그대로 옮긴 4지선다 3,300문항 — 선택문제 50문항·120분·100점 만점 70점 합격 기준 반영",
@@ -880,11 +952,13 @@
       "bytesRaw": 5617474,
       "encoding": "gzip",
       "sha256Gz": "ac71932ba943217feabb950396aa6bcf187d52f076c8318c9db575ef67486fd9",
+      "sha256": "144bfb3a2dd573ea42dd36687df1d8f9985d21fc136be392fa21d71bb4ea95f1",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/mentalhealthpass_pack.json.gz"
     },
     {
       "appSlug": "kojinhogopass",
       "appId": "kojinhogopass",
+      "packageId": "kr.workinvision.kojinhogopass",
       "title": "個人情報保護士 마스터 — 일본 개인정보보호사 인정시험",
       "subtitle": "個人情報保護法とマイナンバー法の理解 · 個人情報保護の対策と情報セキュリティ",
       "tagline": "전일본정보학습진흥협회가 공개한 2개 과제와 12·4개 출제영역을 그대로 옮긴 4지선다 3,300문항 — 100문항·150분·과제별 70% 합격 기준 반영",
@@ -900,11 +974,13 @@
       "bytesRaw": 7047403,
       "encoding": "gzip",
       "sha256Gz": "0ae19e5a8c90cb161d6a0506f2dad174dce6d2bde86934cdf994046be9fbb6ff",
+      "sha256": "d39a83a7100472626f115ef4e6f77872b825582f438f150e09167142921a7ad1",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kojinhogopass_pack.json.gz"
     },
     {
       "appSlug": "twcreditpass",
       "appId": "twcreditpass",
+      "packageId": "kr.workinvision.twcreditpass",
       "title": "初階授信人員 마스터 — 대만 금융연수원(TABF) 여신 자격",
       "subtitle": "授信法規 · 授信實務",
       "tagline": "TABF 114.6.1適用 簡章의 전문과목 2과목, 50·80문항·60·90분·4選1 단일정답, 과목별 70점 합격 기준을 그대로 옮긴 4지선다 3,300문항",
@@ -920,11 +996,13 @@
       "bytesRaw": 7247017,
       "encoding": "gzip",
       "sha256Gz": "8dc73a72c9a6db1a5efebb63f8efb06700687b7a0387fe0c23a224ca322e0c54",
+      "sha256": "35dc5334c99201082ba7e1deb4824a9c6ea266185993d661b9d4aa1d95caf17c",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twcreditpass_pack.json.gz"
     },
     {
       "appSlug": "jpkikenbutsu4",
       "appId": "jpkikenbutsu4",
+      "packageId": "com.workinvision.jpkikenbutsu4",
       "title": "危険物取扱者 乙種第4類 2026",
       "subtitle": "3科目 2,240問 + 模試33回",
       "tagline": "第4類7品名の性状から指定数量の計算まで、乙4の35問を一冊で",
@@ -940,11 +1018,13 @@
       "bytesRaw": 4904066,
       "encoding": "gzip",
       "sha256Gz": "1a2ad5edf77f27273ffab0285f8ded3999d6404a8888b89bf53637763d889970",
+      "sha256": "ced12797884b700a4a304264f02713ca7840ed25349db3d3071a6850767431a4",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jpkikenbutsu4_pack.json.gz"
     },
     {
       "appSlug": "jp-takken-fp-pro",
       "appId": "jp-takken-fp-pro",
+      "packageId": "kr.workinvision.superapp.jptakkenfppro",
       "title": "宅建 · FP(일본 금융·부동산)",
       "subtitle": "制限行為能力 · 意思表示 · 代理",
       "tagline": "ExamPass Asia · 3,504문항 통합 팩",
@@ -960,11 +1040,13 @@
       "bytesRaw": 6410655,
       "encoding": "gzip",
       "sha256Gz": "0f9806a565e454473d63cfcfa56ba7418ad5efe364759da13aa48858172069d9",
+      "sha256": "4b99b56f786d85e6dda32c00510bd3fce10a62817c4d6d5b4464c8159346802a",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jp-takken-fp-pro_pack.json.gz"
     },
     {
       "appSlug": "12-ttalki-jp-nisshoboki-3000",
       "appId": "12-ttalki-jp-nisshoboki-3000",
+      "packageId": "kr.workinvision.superapp.12ttalkijpnisshoboki3000",
       "title": "日商簿記 2·3급",
       "subtitle": "商業簿記 · 工業簿記 · 原価計算",
       "tagline": "ExamPass Asia · 3,919문항 통합 팩",
@@ -980,11 +1062,13 @@
       "bytesRaw": 6913563,
       "encoding": "gzip",
       "sha256Gz": "7ef612a26cf6fdfd7fc787aab18575553982ec34a5727e24b26984bc1329badb",
+      "sha256": "77b9eb6f4f5666cdb8f99a39816aa3c3255e1d7d12cb628867f9f688b07c6d18",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/12-ttalki-jp-nisshoboki-3000_pack.json.gz"
     },
     {
       "appSlug": "jpfutsumenkyo",
       "appId": "jpfutsumenkyo",
+      "packageId": "com.workinvision.jpfutsumenkyo",
       "title": "普通自動車免許 学科試験 2026",
       "subtitle": "仮免50問・本免95問 2,288問 + 模試20回",
       "tagline": "標識79種と危険予測まで、普通免許の学科を一冊で",
@@ -1000,11 +1084,13 @@
       "bytesRaw": 4592507,
       "encoding": "gzip",
       "sha256Gz": "7ad77b15813b3c4b7cb5eb608103e9234691562677c6070fb2667bb63e731fb9",
+      "sha256": "77648308cf819966366343da5ce58db2663c0a078b10c5d24adb84ed0a01f880",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jpfutsumenkyo_pack.json.gz"
     },
     {
       "appSlug": "twaccountingpass",
       "appId": "twaccountingpass",
+      "packageId": "kr.workinvision.twaccountingpass",
       "title": "會計事務-資訊 丙級 마스터 — 대만 勞動部 技術士技能檢定",
       "subtitle": "會計基本概念 · 平時會計處理程序 · 期末會計處理程序 · 會計資訊系統概念 · 相關法令之規定",
       "tagline": "勞動部 115年度全國技術士技能檢定簡章의 丙級 학과(單選 80문항·1.25점·100분·4選1, 60점 합격)와 會計事務 職類規範 丙級(項別 資訊)을 그대로 옮긴 3,300문항",
@@ -1020,11 +1106,13 @@
       "bytesRaw": 6053301,
       "encoding": "gzip",
       "sha256Gz": "04b9fa485d17e5e891d5f09bef3b420f73eeac29d48607dcac7a4c1923e22c4e",
+      "sha256": "bde86563b27e481c784bdfacbe4de7f0008735f77443812a8c04743272493e75",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twaccountingpass_pack.json.gz"
     },
     {
       "appSlug": "twbakerypass",
       "appId": "twbakerypass",
+      "packageId": "kr.workinvision.twbakerypass",
       "title": "烘焙食品-麵包 丙級 마스터 — 대만 勞動部 技術士技能檢定",
       "subtitle": "產品分類 · 原料之選用 · 產品製作 · 品質鑑定 · 包裝 · 貯存 · 食品安全衛生 및 영양 공용과목",
       "tagline": "勞動部 115年度全國技術士技能檢定簡章의 丙級 학과(單選 80題·1.25점·100분·4選1, 60점 합격)와 烘焙食品 職類規範·食品安全衛生 공용규범을 그대로 옮긴 3,300문항",
@@ -1040,11 +1128,13 @@
       "bytesRaw": 6641023,
       "encoding": "gzip",
       "sha256Gz": "b503827e6297021fa78e8ab550a27ac54d6f878d69220870bebaab9be341d7c1",
+      "sha256": "226f80fc716439e907afe91b61da8e564ee1e9ddd1774dfc49d7cc008b3761d0",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twbakerypass_pack.json.gz"
     },
     {
       "appSlug": "tw-physical-therapist-2026",
       "appId": "tw-physical-therapist-2026",
+      "packageId": "kr.workinvision.tw-physical-therapist-2026",
       "title": "物理治療師 마스터 — 대만 물리치료사 국가시험(專技高考)",
       "subtitle": "神經疾病物理治療學 · 骨科疾病物理治療學 · 心肺疾病與小兒疾病物理治療學 · 物理治療基礎學（包括解剖學、生理學、肌動學與生物力學） · 物理治療學概論（包括物理治療史、物理治療倫理學與物理治療行政管理學） · 物理治療技術學（包括電療學、熱療學、操作治療學與輔具學）",
       "tagline": "대만 考選部가 정한 6개 응시과목과 80문항·60분·단일선택 형식을 그대로 옮긴 4지선다 3,300문항 — 6과목 평균 60점과 신경·정형·심폐소아 3과목 각 60점을 동시에 넘어야 하는 이중 문턱 합격 기준 반영",
@@ -1060,11 +1150,13 @@
       "bytesRaw": 5723871,
       "encoding": "gzip",
       "sha256Gz": "ab02f5c14f71be2967aa293c004c5f8fbeaba8accbdadd4adbf4429a313a1806",
+      "sha256": "5ad46eac00623b2b366648fba62a74ac7205029c6b1019134bf5db0db2324358",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-physical-therapist-2026_pack.json.gz"
     },
     {
       "appSlug": "tw-veterinarian-2026",
       "appId": "tw-veterinarian-2026",
+      "packageId": "kr.workinvision.tw-veterinarian-2026",
       "title": "獸醫師 마스터 — 대만 수의사 국가시험(專技高考)",
       "subtitle": "獸醫病理學 · 獸醫藥理學 · 獸醫實驗診斷學 · 獸醫普通疾病學 · 獸醫傳染病學 · 獸醫公共衛生學",
       "tagline": "대만 考選部가 공고한 6개 응시과목과 80문항·60분·단일선택 형식을 그대로 옮긴 4지선다 3,300문항 — 6과목 평균 60점·0점 과목 불가 합격 기준 반영",
@@ -1080,11 +1172,13 @@
       "bytesRaw": 5579411,
       "encoding": "gzip",
       "sha256Gz": "afb22ddc61b03d8764adb485a1595d5a39a55ddfd7df6a01696dd420b70e319c",
+      "sha256": "a52c4c0577e3fbe5500aec54b34d9d57e82b28ed6f7f1b99ed56301ec9dc3949",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-veterinarian-2026_pack.json.gz"
     },
     {
       "appSlug": "twwealthpass",
       "appId": "twwealthpass",
+      "packageId": "kr.workinvision.twwealthpass",
       "title": "理財規劃人員 마스터 — 대만 금융연수원(TABF) 자산관리 자격",
       "subtitle": "理財工具 · 理財規劃實務",
       "tagline": "TABF 113.1.1適用 電腦應試說明의 2개 응시과목, 각 50문항·60·90분·4選1 단일정답, 과목별 70점 합격 기준을 그대로 옮긴 3,300문항",
@@ -1100,11 +1194,13 @@
       "bytesRaw": 5626623,
       "encoding": "gzip",
       "sha256Gz": "d999c7de4851c2e5c18ad01cd3f35d76cffa86817179d24dfa24570c316b7a99",
+      "sha256": "f3ed45a4346a0ebebe248b78408658a6a47824d53534392d81f9519a9ded66ab",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twwealthpass_pack.json.gz"
     },
     {
       "appSlug": "china-question-bank",
       "appId": "china-question-bank",
+      "packageId": "kr.workinvision.superapp.chinaquestionbank",
       "title": "知题库 — 중국 高考·공무원·자격 20과목",
       "subtitle": "가오카오 어문 · 가오카오 수학 · 가오카오 영어",
       "tagline": "ExamPass Asia · 44,969문항 통합 팩",
@@ -1120,11 +1216,13 @@
       "bytesRaw": 39347063,
       "encoding": "gzip",
       "sha256Gz": "236cd81169aef346b1a6c834d478ede5732f5fad7a4c448f3c324ae0c2ab8738",
+      "sha256": "d94d4d54e9fc47544231bc3e49ce696596b43cbb5db28023b7a8a4b73bc01d99",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/china-question-bank_pack.json.gz"
     },
     {
       "appSlug": "jpdenki2",
       "appId": "jpdenki2",
+      "packageId": "com.workinvision.jpdenki2",
       "title": "第二種電気工事士 学科 2026",
       "subtitle": "7科目 2,112問 + 模試22回",
       "tagline": "電気の基礎から複線図・法令まで、学科50問を一冊で",
@@ -1140,11 +1238,57 @@
       "bytesRaw": 4000666,
       "encoding": "gzip",
       "sha256Gz": "a5f43d71823f1ec89f82a31e3a81e0a949910157e3410e3a5460e5575bb0e783",
+      "sha256": "8ae19b35b1b867596098a07a282b03f75f9882b8ca30f2005042c2647085e88c",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jpdenki2_pack.json.gz"
+    },
+    {
+      "appSlug": "tw-tve-business-2027",
+      "appId": "tw-tve-business-2027",
+      "packageId": "kr.workinvision.tw-tve-business-2027",
+      "title": "統測 마스터 — 四技二專統一入學測驗 商業與管理群 專業科目(一)(二) 4지선다 5과목 3,300문항 (商業概論 · 數位科技概論 · 數位科技應用 · 會計學 · 經濟學)",
+      "subtitle": "四技二專統一入學測驗 09 商業與管理群 · 專業科目(一)(二) · 50題·100分·每題四個選項僅一個正確",
+      "tagline": "통측 공식 시험지 문언 그대로 — 「本試題本均為單一選擇題，每題都有 (A)、(B)、(C)、(D) 四個選項，請選一個最適當答案」. 전문과목(일)은 商業概論·數位科技概論·數位科技應用, 전문과목(이)는 會計學·經濟學으로 각 50문항·100분·100점이며, 과목·단원은 115學年度 統測 考試大綱(114.08.12 公告)의 科目別 大綱 項目을 그대로 따랐다",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "四技二專統一入學測驗 商業與管理群 — 專業科目(一) 商業概論·數位科技概論·數位科技應用 / 專業科目(二) 會計學·經濟學"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:02+09:00",
+      "bytes": 831620,
+      "bytesRaw": 5130267,
+      "encoding": "gzip",
+      "sha256Gz": "1c775f69ca88a63629e168472f87bb3842e6796e40a75e46bf6578c34cb44a70",
+      "sha256": "e89b0b1d0d2686a3767f48e5ce44b05108576269420159874b16ba684a751157",
+      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-tve-business-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "tw-tve-electrical-2027",
+      "appId": "tw-tve-electrical-2027",
+      "packageId": "kr.workinvision.tw-tve-electrical-2027",
+      "title": "統測 전기·전자 마스터 — 四技二專統一入學測驗 電機與電子群 電機類 專業科目(一)(二) 4지선다 6과목 3,300문항 (基本電學 · 基本電學實習 · 電子學 · 電子學實習 · 電工機械 · 電工機械實習)",
+      "subtitle": "四技二專統一入學測驗 · 電機與電子群 電機類 · 專業科目(一)(二) 각 50題·100分 · 每題四個選項僅一個正確",
+      "tagline": "통측 공식 시험지 문언 그대로 — 「本試題本均為單一選擇題，每題都有 (A)、(B)、(C)、(D) 四個選項，請選一個最適當答案」. 전문과목(일)은 基本電學·基本電學實習·電子學·電子學實習, 전문과목(이)는 電工機械·電工機械實習이며, 과목·단원은 115學年度 統測 考試大綱(114.08.12 公告)의 03 電機與電子群電機類 科目別 大綱 項目을 그대로 따랐다",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "四技二專統一入學測驗 電機與電子群 電機類 — 專業科目(一) 基本電學·基本電學實習·電子學·電子學實習 / 專業科目(二) 電工機械·電工機械實習"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:02+09:00",
+      "bytes": 706995,
+      "bytesRaw": 4921430,
+      "encoding": "gzip",
+      "sha256Gz": "c154a4da7447f32b1d8b9ec345cb86450fdbe20ac7b5d9ea8196178156ef2c88",
+      "sha256": "9217d7e89eefdea46669fe7f587016b2c2f7c9909298b29612275dd1f2f4aad6",
+      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-tve-electrical-2027_pack.json.gz"
     },
     {
       "appSlug": "twotpass",
       "appId": "twotpass",
+      "packageId": "kr.workinvision.twotpass",
       "title": "職能治療師 마스터 — 대만 의료기술 국가시험(專技高考)",
       "subtitle": "解剖學與生理學 · 職能治療學概論（包括職能治療之歷史、哲學、角色與功能、理論基礎、倫理與規範、行政管理） · 生理障礙職能治療學 · 心理障礙職能治療學 · 小兒職能治療學 · 職能治療技術學（包括職能治療之評估方法與技術、活動分析與應用、治療方法與技術）",
       "tagline": "대만 考選部가 공고한 6개 응시과목과 80문항·60분·단일선택 형식을 그대로 옮긴 4지선다 3,300문항 — 6과목 평균 60점 및 3개 임상과목 각 60점 기준 반영",
@@ -1160,11 +1304,13 @@
       "bytesRaw": 5277140,
       "encoding": "gzip",
       "sha256Gz": "367ade2ede05e227f5ec0363203d5acd1440f2b856a462adce4270eba54cf691",
+      "sha256": "225c171b7480dacf0d1d441d929cb83138bc65bd471e955d90240c10715659b3",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twotpass_pack.json.gz"
     },
     {
       "appSlug": "twcguidepass",
       "appId": "twcguidepass",
+      "packageId": "kr.workinvision.twcguidepass",
       "title": "華語導遊人員 마스터 — 대만 관광 導遊評量(交通部觀光署)",
       "subtitle": "導遊執業實務（包括導覽解說、旅遊安全與緊急事件處理、觀光心理與行為、航空票務、急救常識、國際禮儀） · 導遊執業法規（包括觀光行政與法規、臺灣地區與大陸地區人民關係條例、兩岸現況認識） · 觀光資源概要（包括臺灣歷史、臺灣地理、觀光資源維護）",
       "tagline": "대만 交通部觀光署 116年 評量簡章의 3개 응시과목과 50문항·60분·4지선다 단일정답을 그대로 옮긴 3,300문항 — 과목 평균 60점 합격 기준 반영",
@@ -1180,11 +1326,13 @@
       "bytesRaw": 7902209,
       "encoding": "gzip",
       "sha256Gz": "1a36328acdd3f434e7e27f43aa9120e6fbe30390ef49c721b850e1194087c32d",
+      "sha256": "934e6f56ca0618dcd2885db9fd045355f0557a32a44bffe5c8de8bb8ae728bda",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twcguidepass_pack.json.gz"
     },
     {
       "appSlug": "twcleaderpass",
       "appId": "twcleaderpass",
+      "packageId": "kr.workinvision.twcleaderpass",
       "title": "華語領隊 마스터 — 대만 관광 국가평가(評量測驗)",
       "subtitle": "領隊執業實務（包括領隊技巧、航空票務、急救常識、旅遊安全與緊急事件處理、國際禮儀） · 領隊執業法規（包括觀光法規、入出境相關法規、外匯常識、民法債編旅遊專節與國外旅遊定型化契約、臺灣地區與大陸地區人民關係條例、兩岸現況認識） · 觀光資源概要（包括世界歷史、世界地理、觀光資源維護）",
       "tagline": "대만 交通部觀光署가 공고한 華語領隊 3개 응시과목과 50문항·60분·단일선택 형식을 그대로 옮긴 4지선다 3,300문항 — 3과목 평균 60점·0점 과목 불가 합격 기준 반영",
@@ -1200,11 +1348,13 @@
       "bytesRaw": 7167335,
       "encoding": "gzip",
       "sha256Gz": "77262410f652803220a308901b3bc63fa5f11015d51e4a0001a61a2ada4608d1",
+      "sha256": "0cb9afa4e952ad99e773278856dae61d014023ec5eb3cbcaffa3a7ecc53c780c",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twcleaderpass_pack.json.gz"
     },
     {
       "appSlug": "tw-pharmacist-2026",
       "appId": "tw-pharmacist-2026",
+      "packageId": "kr.workinvision.tw-pharmacist-2026",
       "title": "藥師 마스터 — 대만 약사 국가고시(專技高考 分階段)",
       "subtitle": "藥學(一)（包括藥理學與藥物化學） · 藥學(二)（包括藥物分析與生藥學（含中藥學）） · 藥學(三)（包括藥劑學與生物藥劑學） · 藥學(四)（包括調劑學與臨床藥學） · 藥學(五)（包括藥物治療學） · 藥學(六)（包括藥事行政與法規）",
       "tagline": "대만 考選部 藥師 分階段考試 6개 공식 응시과목을 4지선다 3,300문항으로 — 1단계 240문항·2단계 210문항 실전 모의와 단계별 평균 60점·0점 과목 불가 판정",
@@ -1220,11 +1370,13 @@
       "bytesRaw": 6128303,
       "encoding": "gzip",
       "sha256Gz": "cc3c11a97c73b574ba904dbd7f31db4c5664f2b714bb3e669c643d5472324a53",
+      "sha256": "edc549a1ff3978bd5c5111618f09c04f8232a9598bfeb04e309248b6258d8fdc",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-pharmacist-2026_pack.json.gz"
     },
     {
       "appSlug": "tw-nurse-2026",
       "appId": "tw-nurse-2026",
+      "packageId": "kr.workinvision.tw-nurse-2026",
       "title": "護理師 마스터 — 대만 간호사 국가시험(專技高考)",
       "subtitle": "基礎醫學（包括解剖學、生理學、病理學、藥理學、微生物學與免疫學） · 基本護理學（包括護理原理、護理技術）與護理行政 · 內外科護理學 · 產兒科護理學 · 精神科與社區衛生護理學",
       "tagline": "대만 考選部가 공고한 5개 응시과목과 50문항·60분·단일선택 형식을 그대로 옮긴 4지선다 3,300문항 — 5과목 평균 60점·0점 과목 불가 합격 기준 반영",
@@ -1240,11 +1392,13 @@
       "bytesRaw": 6091221,
       "encoding": "gzip",
       "sha256Gz": "173fe2b6d2e27dfa8ecf3a0122a2dca194ab2a0928268fadc462a6c4e6ce6e03",
+      "sha256": "b5580a873b8f55e619f33dca7b80bf7c82741986f076af69c63b0b9507c7c2fa",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-nurse-2026_pack.json.gz"
     },
     {
       "appSlug": "kashikinpass",
       "appId": "kashikinpass",
+      "packageId": "kr.workinvision.kashikinpass",
       "title": "貸金業務取扱主任者 마스터 — 일본 대금업무취급주임자 국가자격시험",
       "subtitle": "法及び関係法令に関すること · 貸付け及び貸付けに付随する取引に関する法令及び実務に関すること · 資金需要者等の保護に関すること · 財務及び会計に関すること",
       "tagline": "일본貸金業協会가 공개한 4개 시험과목과 제20회 실제 출제수(27/15/5/3)를 그대로 옮긴 4지선다 3,300문항 — 50문항·120분·제20회 합격기준 31/50 반영",
@@ -1260,11 +1414,13 @@
       "bytesRaw": 6366042,
       "encoding": "gzip",
       "sha256Gz": "15757e2eb43e72586442025d04a8241cc07882b15e748ec523d5c81a98496195",
+      "sha256": "203ba4697e251ed3ef032f046ead4821ac6d1c640b142dd3f497ce49f26f8f71",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kashikinpass_pack.json.gz"
     },
     {
       "appSlug": "chintaipass",
       "appId": "chintaipass",
+      "packageId": "kr.workinvision.chintaipass",
       "title": "賃貸不動産経営管理士 마스터 — 일본 임대주택 경영관리사 (국가자격·国土交通大臣登録試験)",
       "subtitle": "法に関する事項 · 管理受託契約に関する事項 · 賃貸住宅の賃貸借に関する事項 · 管理業務として行う賃貸住宅の維持保全に関する事項 · 家賃、敷金、共益費その他の金銭の管理に関する事項 · 管理業務その他の賃貸住宅の管理の実務に関する事項",
       "tagline": "国土交通省令이 정한 공식 출제범위 6항목을 그대로 옮긴 4지선다 3,300문항 — 실제 50문항·120분·38문항 이상 합격 기준에 맞춘 모의고사 포함",
@@ -1280,11 +1436,13 @@
       "bytesRaw": 5558277,
       "encoding": "gzip",
       "sha256Gz": "e9525da3f10368cbbe8f0aa8b51d1cf691997c66ba999ab2542baef5a9e12040",
+      "sha256": "7de840e83536aa61f24efdce1008bf91eab1087ecd75f692c4d1cb6cf8f781e0",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/chintaipass_pack.json.gz"
     },
     {
       "appSlug": "twfleaderpass",
       "appId": "twfleaderpass",
+      "packageId": "kr.workinvision.twfleaderpass",
       "title": "通用制外語領隊人員(英語) 마스터 — 대만 관광 領隊評量",
       "subtitle": "領隊執業實務（包括領隊技巧、航空票務、急救常識、旅遊安全與緊急事件處理、國際禮儀） · 領隊執業法規（包括觀光法規、入出境相關法規、外匯常識、民法債編旅遊專節與國外旅遊定型化契約、臺灣地區與大陸地區人民關係條例、兩岸現況認識） · 觀光資源概要（包括世界歷史、世界地理、觀光資源維護） · 外國語（英語）",
       "tagline": "대만 交通部觀光署 116年 評量簡章의 4개 응시과목(전문 3과목 50문항·60분 + 영어 80문항·80분)과 4지선다 단일정답을 그대로 옮긴 3,300문항 — 평균 60점 및 영어 50점 기준 반영",
@@ -1300,11 +1458,13 @@
       "bytesRaw": 6895239,
       "encoding": "gzip",
       "sha256Gz": "28c8ae440016c9c7b4af68a28ea1bb17f291c0778b8ff7290af8a1abb0f710fb",
+      "sha256": "b6a6e330a52eb2ebb7886ec514edbb1f821614d2b846c91207875616d9afe60f",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twfleaderpass_pack.json.gz"
     },
     {
       "appSlug": "unkanpass",
       "appId": "unkanpass",
+      "packageId": "kr.workinvision.unkanpass",
       "title": "運行管理者（貨物）マスター — 일본 화물자동차운송사업 운행관리자 국가시험",
       "subtitle": "貨物自動車運送事業法関係 · 道路運送車両法関係 · 道路交通法関係 · 労働基準法関係 · その他運行管理者の業務に関し必要な実務上の知識及び能力",
       "tagline": "운행관리자시험센터가 공개한 5개 출제분야와 문항수(8/4/5/6/7)를 그대로 옮긴 4지선다 3,300문항 — 30문항·90분·60%(18문항)와 분야별 최소정답 합격 기준 반영",
@@ -1320,11 +1480,13 @@
       "bytesRaw": 7059839,
       "encoding": "gzip",
       "sha256Gz": "5cc7ba0414f83a1dda46c8d43b98c0c005914df0a54fedb3242149a3949e6d63",
+      "sha256": "da68594cd7f81b1ad8bb61c0437a4b41eb942ff650be0a56d4e3711baade10bd",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/unkanpass_pack.json.gz"
     },
     {
       "appSlug": "twradtechpass",
       "appId": "twradtechpass",
+      "packageId": "kr.workinvision.twradtechpass",
       "title": "醫事放射師 마스터 — 대만 의료기술 국가시험(專技高考)",
       "subtitle": "基礎醫學（包括解剖學、生理學與病理學） · 醫學物理學與輻射安全 · 放射線器材學（包括磁振學與超音波學） · 放射線診斷原理與技術學 · 放射線治療原理與技術學 · 核子醫學診療原理與技術學",
       "tagline": "대만 考選部가 공고한 6개 응시과목과 80문항·60분·단일선택 형식을 그대로 옮긴 4지선다 3,300문항 — 총점 평균 60점 합격 기준 반영",
@@ -1340,11 +1502,13 @@
       "bytesRaw": 5935713,
       "encoding": "gzip",
       "sha256Gz": "6152f3d061eb3b0f91a8d4436465202e21246864e78f80539026f73b8a451390",
+      "sha256": "daa77a724af69a4682448ade7c82321b411e041006aad5b0c0bfd0ede5236941",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twradtechpass_pack.json.gz"
     },
     {
       "appSlug": "twmedtechpass",
       "appId": "twmedtechpass",
+      "packageId": "kr.workinvision.twmedtechpass",
       "title": "醫事檢驗師 마스터 — 대만 의료기술 국가시험(專技高考)",
       "subtitle": "臨床生理學與病理學 · 臨床血液學與血庫學 · 醫學分子檢驗學與臨床鏡檢學（包括寄生蟲學） · 微生物學與臨床微生物學（包括細菌與黴菌） · 生物化學與臨床生化學 · 臨床血清免疫學與臨床病毒學",
       "tagline": "대만 考選部가 공고한 6개 응시과목과 80문항·60분·단일선택 형식을 그대로 옮긴 4지선다 3,300문항 — 6과목 평균 60점·0점 과목 불가 합격 기준 반영",
@@ -1360,11 +1524,13 @@
       "bytesRaw": 5873429,
       "encoding": "gzip",
       "sha256Gz": "798fa75d1120bf0d808ca1c75893e84245beec971f4cb9f1132396d293beba30",
+      "sha256": "39c5079d81393808d6cd1d08599b8dd5e6840f303d0e382ecd8d1615a77a44ec",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twmedtechpass_pack.json.gz"
     },
     {
       "appSlug": "twbankicpass",
       "appId": "twbankicpass",
+      "packageId": "kr.workinvision.twbankicpass",
       "title": "銀行內部控制與內部稽核 마스터 — 대만 금융연수원(TABF) 자격",
       "subtitle": "銀行內部控制與內部稽核法規 · 銀行內部控制與內部稽核",
       "tagline": "TABF 113.1.1適用 電腦應試說明의 2개 응시과목, 50·80문항·60·90분·4選1 단일정답, 과목별 70점 합격 기준을 그대로 옮긴 3,300문항",
@@ -1380,11 +1546,13 @@
       "bytesRaw": 6538826,
       "encoding": "gzip",
       "sha256Gz": "57b32247e8865fab616612d4f322b7dc9e66905260970cb7240a2c8e191d3353",
+      "sha256": "ad79e86c895a72d04a2bcf5186bd19aff1fe83c0f970e5f3f4800a53a2713455",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twbankicpass_pack.json.gz"
     },
     {
       "appSlug": "twofficeapppass",
       "appId": "twofficeapppass",
+      "packageId": "kr.workinvision.twofficeapppass",
       "title": "電腦軟體應用 丙級 마스터 — 대만 勞動部 技術士技能檢定",
       "subtitle": "電腦概論 · 應用軟體使用 · 系統軟體使用 · 資訊安全 · 資訊相關職類共用 · 공통 4과목",
       "tagline": "勞動部 115年度全國技術士技能檢定簡章의 丙級 학과(單選 80題·1.25점·100분·4選1, 60점 합격)를 그대로 옮긴 3,300문항",
@@ -1400,11 +1568,13 @@
       "bytesRaw": 6646665,
       "encoding": "gzip",
       "sha256Gz": "1a71f8fa1c1d490d5c05e8f3729e693ccc8820f8b56dd4fadc79afd4285f4048",
+      "sha256": "6cc423ff24f24af619a8be4465baac9d7f7d5213658854a560aaf1d96be4e201",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twofficeapppass_pack.json.gz"
     },
     {
       "appSlug": "denken3pass",
       "appId": "denken3pass",
+      "packageId": "kr.workinvision.denken3pass",
       "title": "電験三種 마스터 — 일본 전기주임기술자",
       "subtitle": "이론·전력·기계·법규 2,100문항 · 5지택일 · 과목당 60점",
       "tagline": "일본 국가시험 電験三種 4과목을 한 앱에 — 계산형·법규형 문항까지",
@@ -1420,11 +1590,13 @@
       "bytesRaw": 3410891,
       "encoding": "gzip",
       "sha256Gz": "8f927d7e11a04772c5eb20e18823268dc693715ddcdface3dd0dbb69507ff094",
+      "sha256": "e829c25638bfc33003e93627bafcc673957909b8daf1cbcb473b63ab0216a23c",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/denken3pass_pack.json.gz"
     },
     {
       "appSlug": "asia-gcc-id-driving-2026",
       "appId": "asia-gcc-id-driving-2026",
+      "packageId": "com.workinvision.asiagcciddriving2026",
       "title": "걸프·인도네시아 운전면허 마스터",
       "subtitle": "UAE RTA · 사우디 Dallah · 카타르·오만 GCC · 인도네시아 SIM A·C 운전면허 이론 2,100제",
       "tagline": "블랙포인트 24점 UAE, Saher 사우디, Fahes·14점 카타르, 좌측통행 인도네시아의 표지·속도·음주·벌점을 4지선다 2,100제로 마스터",
@@ -1443,11 +1615,13 @@
       "bytesRaw": 2228588,
       "encoding": "gzip",
       "sha256Gz": "aeecc01ec4fed14a3b2640407e5d67544508a8bab1a136b31d7318d8985594e8",
+      "sha256": "8b5ad17c591e0fa75b42ba35a4f00c370e86fcc55755e8f06a74451deba13c51",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-gcc-id-driving-2026_pack.json.gz"
     },
     {
       "appSlug": "tw-driving-gsat-2026",
       "appId": "tw-driving-gsat-2026",
+      "packageId": "com.workinvision.twdrivinggsat2026",
       "title": "대만 운전면허 필기 & 學測 社會 마스터",
       "subtitle": "대만 汽機車 필기 2과목 + 學測 社會 3,000제",
       "tagline": "도로교통법규·標誌標線號誌 + 臺灣史·地理·公民 4지선다 마스터",
@@ -1464,11 +1638,13 @@
       "bytesRaw": 1796569,
       "encoding": "gzip",
       "sha256Gz": "3ad8664511a9fdff1553d5d3bb4292795e440fb17839fdf5fd176c3ba82eb9ab",
+      "sha256": "b6eecc7ee3ca17939a3e2a3279f4d3e030ccb95140f14ef0c780e7672048b757",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-driving-gsat-2026_pack.json.gz"
     },
     {
       "appSlug": "sea-sg-hk-my-driving-2026",
       "appId": "sea-sg-hk-my-driving-2026",
+      "packageId": "com.workinvision.seasghkmydriving2026",
       "title": "동남아 3국 운전면허 마스터 (싱가포르·홍콩·말레이시아)",
       "subtitle": "싱가포르 BTT·FTT 750제 + 홍콩 Road Users' Code 700제 + 말레이시아 JPJ KPP01 650제",
       "tagline": "좌측통행 3개 지역의 표지·통행규칙·벌점·음주·터널요금을 4지선다 2,100제로 마스터",
@@ -1486,11 +1662,13 @@
       "bytesRaw": 1573064,
       "encoding": "gzip",
       "sha256Gz": "ccc383fae16a468a97c8d3cc09861f94b82872edde8d782083b73d685b59b02b",
+      "sha256": "3d4bb5d1ebb7c63d5ae94c314a7143a3771b336165e1899822caecde2772ea6d",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/sea-sg-hk-my-driving-2026_pack.json.gz"
     },
     {
       "appSlug": "thptpass",
       "appId": "thptpass",
+      "packageId": "kr.workinvision.thptpass",
       "title": "베트남 고교 졸업시험 마스터 — Kỳ thi tốt nghiệp Trung học phổ thông",
       "subtitle": "Toán·Ngữ văn·Tiếng Anh·Vật lí·Hóa học·Sinh học·Lịch sử·Địa lí·Giáo dục kinh tế và pháp luật·Tin học · 4지선다 3,300문항",
       "tagline": "2026년 응시 121만3,695명 — 베트남 역사상 최대 규모 졸업시험을 한 문제은행에",
@@ -1506,11 +1684,13 @@
       "bytesRaw": 2534104,
       "encoding": "gzip",
       "sha256Gz": "e03c140f37b9b86bdc745b1c4fdd3adc0632f22f8c827725bb86700067fe45d0",
+      "sha256": "07d1992ea9038ef9044da040ffa3d55909ad769fedcbb1a949b290b77a217926",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/thptpass_pack.json.gz"
     },
     {
       "appSlug": "quduratpass",
       "appId": "quduratpass",
+      "packageId": "kr.workinvision.quduratpass",
       "title": "사우디 대학입학 적성시험 마스터 — اختبار القدرات العامة",
       "subtitle": "التناظر اللفظي · إكمال الجمل · الخطأ السياقي · استيعاب المقروء · الحساب · الهندسة · الجبر · تفسير البيانات — 공식 8개 영역 · 4지선다 3,300문항",
       "tagline": "2025년 대학입학 시험 251만 건 규모, 사우디 전국 대학이 요구하는 적성시험 — 공식 8영역 3,300문항",
@@ -1526,11 +1706,13 @@
       "bytesRaw": 4154975,
       "encoding": "gzip",
       "sha256Gz": "2f7dc81208cbc3302188be3648b6907f5252edae2af92966cf0c3207061cd04d",
+      "sha256": "6cbc17f3422334dae10b666036413ad67b246564af498cf2c70dd5358e393e25",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/quduratpass_pack.json.gz"
     },
     {
       "appSlug": "ch-autotheorie-2026",
       "appId": "ch-autotheorie-2026",
+      "packageId": "kr.workinvision.ch-autotheorie-2026",
       "title": "스위스 운전면허 Autotheorie",
       "subtitle": null,
       "tagline": null,
@@ -1546,11 +1728,13 @@
       "bytesRaw": 3388652,
       "encoding": "gzip",
       "sha256Gz": "2968615b988de8fa54fe01c1b0b8ca77a9cc5edcece99b760ae9594fd44a1c7b",
+      "sha256": "78765fd8833777282f531885a7b4ebe1a92e823ae924aed440fab2ecc9ef6729",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/ch-autotheorie-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-dlt-lto-upsc-2026",
       "appId": "asia-dlt-lto-upsc-2026",
+      "packageId": "com.workinvision.asiadltltoupsc2026",
       "title": "아시아 DLT·LTO·GPLX·UPSC 마스터",
       "subtitle": "태국 DLT·필리핀 LTO·베트남 GPLX 운전면허 이론 + 인도 UPSC·SSC 기초 2,100제",
       "tagline": "동남아 3국 운전면허 규정(좌·우측통행·속도·표지·음주·벌점)과 인도 헌법·역사·지리·경제를 4지선다 2,100제로 마스터",
@@ -1569,11 +1753,13 @@
       "bytesRaw": 1998799,
       "encoding": "gzip",
       "sha256Gz": "1e58855696e89be2ae703e7c72e7a47661c274159d027993aae47a8238ad56a1",
+      "sha256": "c4e0d2156c174fd194a94161bd28ce9bb851679cb2ed352289a04940a98877f2",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-dlt-lto-upsc-2026_pack.json.gz"
     },
     {
       "appSlug": "gatepass",
       "appId": "gatepass",
+      "packageId": "kr.workinvision.gatepass",
       "title": "인도 GATE 마스터 — Graduate Aptitude Test in Engineering",
       "subtitle": "General Aptitude · Computer Science and Information Technology · Electronics and Communication Engineering · Civil Engineering · 13개 논문 + 공통 4지선다",
       "tagline": "2026년 논문 단위 등록 1,011,719건 · 응시 797,434건 · 합격 156,318명 — 인도 공학 대학원·공기업 관문 14과목 3,300문항",
@@ -1589,11 +1775,35 @@
       "bytesRaw": 7962109,
       "encoding": "gzip",
       "sha256Gz": "0b99b79e258836ba1ab9adb809eba47c81610a840f892e63040eeaa5787c6055",
+      "sha256": "ef8e3aac8d129b8267c3c8648c59ccbac933e527f3fcd1bd7c7349d0768e9b21",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/gatepass_pack.json.gz"
+    },
+    {
+      "appSlug": "in-upsc-nda-2027",
+      "appId": "in-upsc-nda-2027",
+      "packageId": "kr.workinvision.in-upsc-nda-2027",
+      "title": "인도 NDA 국방·해군사관학교 마스터 — UPSC NDA & NA 4지선다 3과목 (Mathematics·English·General Knowledge) 3,300문항",
+      "subtitle": "Mathematics · English · General Knowledge",
+      "tagline": "인도 연방공무원위원회(UPSC) 공식 시험지 지시문 그대로 — 문항마다 네 개 선택지 가운데 하나만 정답, 오답은 배점의 1/3 감점, Mathematics 300점·General Ability Test 600점(계 900점)을 각 2시간 30분에 푼다",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "UPSC National Defence Academy & Naval Academy Examination (NDA & NA)"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:01+09:00",
+      "bytes": 667974,
+      "bytesRaw": 4799999,
+      "encoding": "gzip",
+      "sha256Gz": "1bcd8c5ec4a190681b3b99658d390a2ad8f3861c11578bd5b2667599f22c8fcb",
+      "sha256": "03f9340f7fed41dc789dfa10e98e6d44370061c6bb0cafdc4df7a4e75d55a64f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/in-upsc-nda-2027_pack.json.gz"
     },
     {
       "appSlug": "ugcnetpass",
       "appId": "ugcnetpass",
+      "packageId": "kr.workinvision.ugcnetpass",
       "title": "인도 대학강사·박사과정 자격시험 마스터 — University Grants Commission National Eligibility Test (UGC-NET) 일반논문 Paper I",
       "subtitle": "Teaching Aptitude · Research Aptitude · Comprehension · Communication · Mathematical Reasoning and Aptitude · Logical Reasoning · Data Interpretation · Information and Communication Technology · People, Development and Environment · Higher Education System — 10개 단원 · 4지선다",
       "tagline": "UGC-NET Paper I — 단원별 5문항·50문항·100점, 오답 감점 없음, 10개 단원 3,300문항",
@@ -1609,11 +1819,13 @@
       "bytesRaw": 7733949,
       "encoding": "gzip",
       "sha256Gz": "de88afde6ee2cc5598c35e3ad638c9853e37d1972708eb4b10f9bf1338729c4c",
+      "sha256": "97a2b61f0ff83c68bffde8ba5ca4d5577490dfba8e07b6c7c01c0de1b8bce68c",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/ugcnetpass_pack.json.gz"
     },
     {
       "appSlug": "cuetugpass",
       "appId": "cuetugpass",
+      "packageId": "kr.workinvision.cuetugpass",
       "title": "인도 중앙대학 입학시험 마스터 — CUET (UG) 2026 · 일반적성·상경·인문·사회 10과목",
       "subtitle": "General Aptitude Test · English · Accountancy / Book Keeping · Business Studies · Economics / Business Economics · History · Political Science · Psychology · Sociology · Environmental Science — 10개 과목 · 4지선다",
       "tagline": "CUET(UG) 2026 — 과목별 50문항·250점·60분, +5/−1 채점, 10개 과목 3,300문항",
@@ -1629,11 +1841,13 @@
       "bytesRaw": 8934238,
       "encoding": "gzip",
       "sha256Gz": "4bd0e4456d49b239999fa8b8b74dabfa059ba5ca27e5996ef6b147fa3dc80a16",
+      "sha256": "e88a704688fad85d8309fe1372a6193ef8e275428d91afb2a1433ac4f78fec2c",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/cuetugpass_pack.json.gz"
     },
     {
       "appSlug": "kenchikushi1pass",
       "appId": "kenchikushi1pass",
+      "packageId": "kr.workinvision.kenchikushi1pass",
       "title": "일본 1급 건축사(一級建築士) 학과시험 마스터",
       "subtitle": "学科5科目 125問 · 4지선다 2,100문항",
       "tagline": "계획・환경설비・법규・구조・시공, 1급 건축사 학과시험 5과목을 한 앱에",
@@ -1649,11 +1863,13 @@
       "bytesRaw": 3562345,
       "encoding": "gzip",
       "sha256Gz": "7789b3e1a36cceec10f3c3a78c561cc3ae9296870f4a2adaee69d967ff321506",
+      "sha256": "023bf56c2640db6ffe3f0b3f926739497cf4dbf7a1cf9df61e55feae63ae70d7",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kenchikushi1pass_pack.json.gz"
     },
     {
       "appSlug": "02-ttalki-jp-itpassport-fe",
       "appId": "02-ttalki-jp-itpassport-fe",
+      "packageId": "kr.workinvision.superapp.02ttalkijpitpassportfe",
       "title": "일본 ITパスポート · 基本情報技術者",
       "subtitle": "1 · 2 · 3",
       "tagline": "ExamPass Asia · 1,883문항 통합 팩",
@@ -1669,11 +1885,13 @@
       "bytesRaw": 1410754,
       "encoding": "gzip",
       "sha256Gz": "e0f93df42fa2d217c471e87b16ca0387806f97c3fdbe4a3b4b6f405df33f32fe",
+      "sha256": "7049925e45d5f1c0327ad48c26acbe92916ea36aac8520834b12f9e4dcfb14ff",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/02-ttalki-jp-itpassport-fe_pack.json.gz"
     },
     {
       "appSlug": "jp-kaigo-2026",
       "appId": "jp-kaigo-2026",
+      "packageId": "kr.workinvision.superapp.jpkaigo2026",
       "title": "일본 개호복지사(介護福祉士)",
       "subtitle": "일반",
       "tagline": "ExamPass Asia · 2,440문항 통합 팩",
@@ -1689,11 +1907,13 @@
       "bytesRaw": 1784118,
       "encoding": "gzip",
       "sha256Gz": "f82027440d48cfb38b6f056d2262ace81540e322202b534a3eb0d7ead4ad60fe",
+      "sha256": "7925a80dc1d1d4b5502a111c29a1ed16896a167b74a71fe36f409369d488ff5c",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jp-kaigo-2026_pack.json.gz"
     },
     {
       "appSlug": "caremanagerpass",
       "appId": "caremanagerpass",
+      "packageId": "kr.workinvision.caremanagerpass",
       "title": "일본 개호지원전문원 실무연수 수강시험 마스터 — 介護支援専門員実務研修受講試験",
       "subtitle": "介護支援分野 · 保健医療サービスの知識等 · 福祉サービスの知識等 — 3분야 4지선다",
       "tagline": "第28回 受験者50,601명·합격률25.6% 일본 케어매네저 시험 — 3분야 3,300문항",
@@ -1709,11 +1929,13 @@
       "bytesRaw": 6723282,
       "encoding": "gzip",
       "sha256Gz": "f5fc24321bf22f0e8f1385da2aa7e617b7d6cc614985a19da3d01b5f7582ebdf",
+      "sha256": "d8f49bd21d9d7db1ae52bb0b3eb62638412d3417d80daa34b0978eb555ccb522",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/caremanagerpass_pack.json.gz"
     },
     {
       "appSlug": "kanrishuninpass",
       "appId": "kanrishuninpass",
+      "packageId": "kr.workinvision.kanrishuninpass",
       "title": "일본 관리업무주임자(管理業務主任者) 마스터",
       "subtitle": "5분야 50문항 · 4지선다 대비 · 2,100문항",
       "tagline": "위탁계약·회계·유지수선·적정화법·구분소유법, 관리업무주임자 5분야를 한 앱에",
@@ -1729,11 +1951,13 @@
       "bytesRaw": 4182333,
       "encoding": "gzip",
       "sha256Gz": "3a7879c843cf0c45e75018c6b99f1b028042c209a054c7901c8e9fc4ab740d20",
+      "sha256": "ba8407168308e9c4387d0a71f644cc48b696e0884f43e5b8d04352cda26253c5",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kanrishuninpass_pack.json.gz"
     },
     {
       "appSlug": "kanrieiyoushipass",
       "appId": "kanrieiyoushipass",
+      "packageId": "kr.workinvision.kanrieiyoushipass",
       "title": "일본 관리영양사(管理栄養士) 국가시험 마스터",
       "subtitle": "9과목 + 응용력 200문항 · 5지선다 대비",
       "tagline": "국민건강·임상영양부터 급식경영까지, 관리영양사 10개 출제영역을 한 앱에",
@@ -1749,11 +1973,13 @@
       "bytesRaw": 3368383,
       "encoding": "gzip",
       "sha256Gz": "337be0d0ff9113385caea25c50aed731b8035d7fd4ea73f0b2c3ef6c00362af0",
+      "sha256": "352a0f0d4e5bc27db02b3deb1e001916e230c78ba0228e892b5c44011d312116",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kanrieiyoushipass_pack.json.gz"
     },
     {
       "appSlug": "japancommonpass",
       "appId": "japancommonpass",
+      "packageId": "kr.workinvision.japancommonpass",
       "title": "일본 대학입학 공통테스트 마스터 — 大学入学共通テスト",
       "subtitle": "国語 · 数学Ⅰ，数学Ａ · 英語（リーディング） · 情報Ⅰ · 13과목 4지선다",
       "tagline": "2026년도 46만 4,090명이 응시한 일본 최대 규모 대학입학시험 — 13과목 3,300문항",
@@ -1769,11 +1995,13 @@
       "bytesRaw": 9422062,
       "encoding": "gzip",
       "sha256Gz": "c19e807cd2071a5f7f8614526da63e562e45c4235fe8240e384ed2248d920620",
+      "sha256": "31d57fd2e6c7f030280d4bad60e8fe135f0e2c9ddb3d86c4da22623d2440b2be",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/japancommonpass_pack.json.gz"
     },
     {
       "appSlug": "shafukupass",
       "appId": "shafukupass",
+      "packageId": "kr.workinvision.shafukupass",
       "title": "일본 사회복지사(社会福祉士) 국가시험 마스터",
       "subtitle": "19과목 2,100문항 · 5지선다 · 129문항 225분 대비",
       "tagline": "공통 12과목과 전문 7과목, 6개 과목군 득점 조건까지 반영한 국가시험 대비",
@@ -1789,11 +2017,13 @@
       "bytesRaw": 3426249,
       "encoding": "gzip",
       "sha256Gz": "9d5d765d05c1b20d82b3708b0da2b2d8e2f230966c4e27f4392889d406cd2fbf",
+      "sha256": "d96470d876fdc08f599d6723e45d956061ab808f313bb7a86f631aa4a31df99d",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/shafukupass_pack.json.gz"
     },
     {
       "appSlug": "jp-sonpo-2026",
       "appId": "jp-sonpo-2026",
+      "packageId": "kr.workinvision.superapp.jpsonpo2026",
       "title": "일본 손해보험(損保) 자격",
       "subtitle": "일반",
       "tagline": "ExamPass Asia · 2,373문항 통합 팩",
@@ -1809,11 +2039,13 @@
       "bytesRaw": 1378357,
       "encoding": "gzip",
       "sha256Gz": "9a72cec6daceafde2e202430827cb2d89faff171dde52ede339fd6a91830f87e",
+      "sha256": "6d266de155e7c81958136b9ae456a2f6337d56d5c3912b7c8a1c9922ab5023e0",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jp-sonpo-2026_pack.json.gz"
     },
     {
       "appSlug": "travelmgrpass",
       "appId": "travelmgrpass",
+      "packageId": "kr.workinvision.travelmgrpass",
       "title": "일본 여행업무취급관리자(総合·国内) 마스터",
       "subtitle": "総合4과목·国内3과목 · 4지선다 2,100문항",
       "tagline": "여행업법·약관·국내실무·해외실무까지, 두 시험을 한 앱에",
@@ -1830,11 +2062,13 @@
       "bytesRaw": 3535415,
       "encoding": "gzip",
       "sha256Gz": "119ffe2b3b8fba50c29589281002440bcbe2c546485a8186e7a9d36cc7e4896f",
+      "sha256": "f8793f709dbbf52655ce0ae8ea17cca18f406457fb172e31f24bdc2daed119e5",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/travelmgrpass_pack.json.gz"
     },
     {
       "appSlug": "chourishipass",
       "appId": "chourishipass",
+      "packageId": "kr.workinvision.chourishipass",
       "title": "일본 조리사(調理師) 마스터",
       "subtitle": "6과목 60문항 · 4지선다 대비 · 2,100문항",
       "tagline": "공중위생학부터 조리이론·식문화까지, 조리사 시험 6과목을 한 앱에",
@@ -1850,11 +2084,13 @@
       "bytesRaw": 3108657,
       "encoding": "gzip",
       "sha256Gz": "ea4ac14067cf2c30a0cad4c05abf818f99de40589ee8cb289e9c4ac36fd8e445",
+      "sha256": "5ab48997a411c9d308860748d53113281e6e621a34c02f3b59506f736c436b73",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/chourishipass_pack.json.gz"
     },
     {
       "appSlug": "shindanshipass",
       "appId": "shindanshipass",
+      "packageId": "kr.workinvision.shindanshipass",
       "title": "일본 중소기업 진단사 1차 마스터 — 中小企業診断士 第1次試験",
       "subtitle": "経済学・経済政策 · 財務・会計 · 企業経営理論 · 運営管理 · 経営法務 · 経営情報システム · 中小企業経営・中小企業政策 — 7과목 4지선다",
       "tagline": "令和7年度 申込者26,211명·1차 합격률 23.7%의 일본 국가자격 — 7과목 3,300문항",
@@ -1870,11 +2106,13 @@
       "bytesRaw": 7205376,
       "encoding": "gzip",
       "sha256Gz": "ddf813979cb3c0a886086dd8a9b32c07474931acc13d4c984d45b9f1e426ea6a",
+      "sha256": "f059933abc47d282192ff3a7e26fc6b564a91601e7d266eaf89c0752a4d19217",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/shindanshipass_pack.json.gz"
     },
     {
       "appSlug": "jp-gyosei-sharoshi-boki-2026",
       "appId": "jp-gyosei-sharoshi-boki-2026",
+      "packageId": "com.workinvision.jpgyoseisharoshiboki2026",
       "title": "일본 행정서사 · 사노 · 일상부기 2급 · FP 2급 마스터",
       "subtitle": "行政書士 · 社会保険労務士 · 日商簿記2・3級 · FP2級 2,578題 (日本語問題・解説)",
       "tagline": "憲法・行政法・民法・会社法, 労基法・労災・雇用保険・健保・年金, 仕訳・決算整理・原価計算, 6つの係数・所得税・相続税まで4択/5択 2,578題",
@@ -1893,11 +2131,13 @@
       "bytesRaw": 2220271,
       "encoding": "gzip",
       "sha256Gz": "20f3fb5d2de564fc1cc6fb70f9241d6c5db7c7dff9bce85eaac1106ab17b94cb",
+      "sha256": "60a39031976d5845ad1f2a337cbebcf265e39a9325b1d2437f8f81ac2c9edf43",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jp-gyosei-sharoshi-boki-2026_pack.json.gz"
     },
     {
       "appSlug": "일본-행정서사-15개년-실제기출-앱",
       "appId": "일본-행정서사-15개년-실제기출-앱",
+      "packageId": "kr.workinvision.superapp.15",
       "title": "일본 행정서사(行政書士) 15개년",
       "subtitle": "basic_law · constitution · admin_law",
       "tagline": "ExamPass Asia · 744문항 통합 팩",
@@ -1913,11 +2153,35 @@
       "bytesRaw": 1493686,
       "encoding": "gzip",
       "sha256Gz": "af056b47772261ac8c7150d0af731f7c8def95b31903c6e2c69f9f95fbee4d87",
+      "sha256": "244c11d3d91f3ba70bb2b55f4270e54748976616cfa099da0ef231764faf3ca8",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/일본-행정서사-15개년-실제기출-앱_pack.json.gz"
+    },
+    {
+      "appSlug": "kg-ort-subject-2027",
+      "appId": "kg-ort-subject-2027",
+      "packageId": "kr.workinvision.kg-ort-subject-2027",
+      "title": "키르기스스탄 ОРТ 마스터 — Общереспубликанское тестирование предметные тесты",
+      "subtitle": "Математика · Физика · Химия · Биология · Английский язык — 5과목 4지선다 3,300문항",
+      "tagline": "키르기스스탄 대학입학시험 ОРТ의 предметные тесты 5과목을 실제 문항 수·시간 그대로 담은 3,300문항",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Общереспубликанское тестирование (ОРТ) — предметные тесты"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-17T04:53:01+09:00",
+      "bytes": 225611,
+      "bytesRaw": 4772941,
+      "encoding": "gzip",
+      "sha256Gz": "39faacb798082562ab4d5a16c0d744bab19e49993b68a92bf1f0fd04e247cf7e",
+      "sha256": "b9d39f25ce46d3100cc66aedb8f18aa88431863adfadafa610d3ceba1a87dd0a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kg-ort-subject-2027_pack.json.gz"
     },
     {
       "appSlug": "asia-hk-sg-tw-pro-2026",
       "appId": "asia-hk-sg-tw-pro-2026",
+      "packageId": "com.workinvision.asiahksgtwpro2026",
       "title": "홍콩·싱가포르·대만 부동산·공직 전문가 마스터",
       "subtitle": "싱가포르 RES(CEA) · 홍콩 CRE/BLNST·EAA · 대만 고보통공시 · 홍콩·싱가포르 회사법·세무·AML 2,100제",
       "tagline": "ABSD 60%·SSD 16%, 홍콩 AVD 구간세율, 대만 토지증치세 20/30/40%, HK 8.25/16.5%·SG 17%·GST 9%까지 4지선다 2,100제로 계산·개념·사례를 한 번에 정리",
@@ -1936,6 +2200,7 @@
       "bytesRaw": 2019568,
       "encoding": "gzip",
       "sha256Gz": "661d678807a08ce50dce8596261d3cbf594e50f79385cf2326198afd42c94363",
+      "sha256": "81e6a2e38ba8826701f30ffe08223ab25ff56cbe79a44c21c79d2105a93385f0",
       "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-hk-sg-tw-pro-2026_pack.json.gz"
     }
   ]
