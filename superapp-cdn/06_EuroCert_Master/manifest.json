@@ -3,17 +3,16 @@
   "manifestType": "category_manifest",
   "category": "06_EuroCert_Master",
   "displayName": "EuroCert Master",
-  "bundleVersion": "3.25.0",
+  "bundleVersion": "3.30.1",
   "cdnProfile": "gzip",
-  "packCount": 94,
-  "questionCount": 236914,
-  "subjectCount": 906,
+  "packCount": 124,
+  "questionCount": 335914,
+  "subjectCount": 1053,
   "basePath": "packs/",
-  "updatedAt": "2026-12-17T04:52:10+09:00",
-  "movedTo": "https://kwangmin88.github.io/superapp-cdn-c/manifest_part3.json",
-  "movedCategoryManifest": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/manifest-gz.json",
+  "updatedAt": "2026-12-23T09:37:55+09:00",
+  "movedTo": "https://kwangmin88.github.io/superapp-cdn-d/manifest_part4.json",
   "stub": true,
-  "note": "v3.25.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.30.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "bs7671pass",
@@ -28,14 +27,14 @@
       ],
       "subjectCount": 8,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T09:47:08+09:00",
-      "bytes": 319737,
-      "bytesRaw": 4666728,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:39+09:00",
+      "bytes": 466467,
+      "bytesRaw": 8447731,
       "encoding": "gzip",
-      "sha256Gz": "67b8fa9d35d68914432bee1ec71a9de9e4d4a7173111701b839c6af1cdb297ff",
-      "sha256": "8967b53c187fdc7b70a2412a11696d7006fb92d2afe63d74fb113d745379d42c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/bs7671pass_pack.json.gz"
+      "sha256Gz": "1dda969ebf7abef495571e9bc76ef16ba6d1d2032ffdcf66401eea37be0b2e95",
+      "sha256": "f2d9cc7d57500fd515507503e042dd180d2eb7ecaf52009f38fcc031b125d452",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/bs7671pass_pack.json.gz"
     },
     {
       "appSlug": "skmvsr",
@@ -57,7 +56,7 @@
       "encoding": "gzip",
       "sha256Gz": "609634d6f060a4db8e13e0769d2dd7648ccc1ba58bf195904aaa086391d979d4",
       "sha256": "df6019763f828a90adf36ef11a621b5d18daae432e764db1442d7d6619a0338d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/skmvsr_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/skmvsr_pack.json.gz"
     },
     {
       "appSlug": "czetesty",
@@ -79,7 +78,73 @@
       "encoding": "gzip",
       "sha256Gz": "17bb432b935857b6132723c6f14f2f6c1f72bc97f90b920f712ddbe1f95c54c5",
       "sha256": "ee0c705694030a2ca2059ac755df9daf84c88df6c5e0c85ffc179ab3f74a4eba",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/czetesty_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/czetesty_pack.json.gz"
+    },
+    {
+      "appSlug": "es-ayuntamiento-bocairent-auxiliar-2027",
+      "appId": "es-ayuntamiento-bocairent-auxiliar-2027",
+      "packageId": "kr.workinvision.es-ayuntamiento-bocairent-auxiliar-2027",
+      "title": "Ayuntamiento de Bocairent Auxiliar Administrativo 마스터 — 스페인 시청 공채 4지선다 3,300문항 (OEP 2026, Subgrupo C2, Temas 1–20)",
+      "subtitle": "Ayuntamiento de Bocairent (València, España) · Auxiliar Administrativo/a C2 · OEP 2026 · oposición libre (2 plazas + bolsa de trabajo) · primer ejercicio: 50 preguntas tipo test con cuatro respuestas alternativas (+ 5 de reserva) · 60 minutos · correcta +0,2 · errónea −0,05 · en blanco 0 · máximo 10 puntos · mínimo 5 · Annex II: Temas 1–20 (20 temas)",
+      "tagline": "스페인 발렌시아주 보카이렌트 시청(Ayuntamiento de Bocairent)이 OEP 2026으로 Auxiliar Administrativo/a(C2) 2명과 대체인력 풀(bolsa de trabajo)을 뽑는 공개채용(oposición libre) 시험입니다. 첫 번째 시험은 최대 60분 동안 50문항(+예비 5문항)의 4지선다 테스트로, 문항당 정답 +0,2점·오답 −0,05점·무응답 0점이며 10점 만점에 최소 5점 이상이어야 통과합니다. 시험 범위는 공고 제2부록(Annex II)의 20개 주제로, 헌법·지방자치·행정절차·공무원제도·지방재정·계약·도시계획·보조금·개인정보·평등·산업안전을 망라합니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Ayuntamiento de Bocairent — Auxiliar Administrativo/a (Escala de Administración General, Subescala Auxiliar, Subgrupo C2) — OEP 2026, oposición libre"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:27:47+09:00",
+      "bytes": 2195631,
+      "bytesRaw": 20509775,
+      "encoding": "gzip",
+      "sha256Gz": "9d672be62bdede809e9b92499f3f4386f42960368bea99c74ae8bd192c34e727",
+      "sha256": "35d83b70dda5487492a06a7ae2dad68d58c95850f240c6dae9b2ca7d43153203",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-ayuntamiento-bocairent-auxiliar-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-ayuntamiento-siguenza-auxiliar-2027",
+      "appId": "es-ayuntamiento-siguenza-auxiliar-2027",
+      "packageId": "kr.workinvision.es-ayuntamiento-siguenza-auxiliar-2027",
+      "title": "Ayuntamiento de Sigüenza Auxiliar Administrativo 마스터 — 스페인 시청 공채 5영역 4지선다 (OEP 2026, Subgrupo C2, Temas 1–40)",
+      "subtitle": "Ayuntamiento de Sigüenza (Guadalajara, España) · Auxiliar Administrativo/a C2 · OEP 2026 · concurso-oposición libre (2 plazas) · primer ejercicio: 50 preguntas tipo test con cuatro respuestas alternativas y solo una correcta (+ 5 de reserva) · 60 minutos · correcta +0,80 · errónea −0,20 · en blanco 0 · mínimo 20 puntos (sobre 40) · ANEXO II: Temas 1–40 (5 epígrafes)",
+      "tagline": "스페인 과달라하라 성 시긴사 시청(Ayuntamiento de Sigüenza)이 OEP 2026으로 Auxiliar Administrativo/a(C2) 2명을 뽑는 공개채용(concurso-oposición libre) 시험입니다. 첫 번째 시험은 60분 동안 50문항 (+예비 5문항)의 4지선다로, 네 개 대안 중 하나만 정답이며 문항당 정답 +0,80점·오답 −0,20점·무응답 0점으로 40점 만점에 최소 20점 이상이어야 통과합니다. 시험 범위는 공고 제2부록(ANEXO II)의 40개 주제로, Parte general(1–10), Procedimiento administrativo(11–20), Régimen local(21–30), Hacienda local y personal(31–36), Administración electrónica y protección de datos(37–40)로 나뉩니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Ayuntamiento de Sigüenza — Auxiliar Administrativo/a (Escala de Administración General, Subescala Auxiliar, Subgrupo C2) — OEP 2026, concurso-oposición libre"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:29:56+09:00",
+      "bytes": 2696950,
+      "bytesRaw": 21654567,
+      "encoding": "gzip",
+      "sha256Gz": "bf7ddb3086dd87f88d0634d2fa4f3852241990dba1d0927a3a10bec6016159df",
+      "sha256": "cd16f8a2e863d7a21a07e8bc7ccc26337339ce918b2f0167691eff5419c8c8bf",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-ayuntamiento-siguenza-auxiliar-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-ayuntamiento-valencia-auxiliar-2027",
+      "appId": "es-ayuntamiento-valencia-auxiliar-2027",
+      "packageId": "kr.workinvision.es-ayuntamiento-valencia-auxiliar-2027",
+      "title": "Ayuntamiento de València Auxiliar Administrativo 마스터 — 스페인 발렌시아시 공채 4지선다 3,300문항 (Grupo C2, Temas 1–21)",
+      "subtitle": "Ayuntamiento de València (València, España) · Auxiliar Administrativo/a · Escala de Administración General, Subescala Auxiliar, Grupo C2 · turno libre · oposición · primer ejercicio: 50 preguntas tipo test con cuatro respuestas alternativas · 70 minutos · calificación 0–10, mínimo 5 · penalización 1/3 por errónea (3 erróneas = 1 correcta) · Anexo (Temario): Temas 1–21",
+      "tagline": "스페인 발렌시아시(Ayuntamiento de València)가 Auxiliar Administrativo/a(일반행정직 보조, Grupo C2)를 공개채용(oposición, turno libre)으로 뽑는 시험입니다. 첫 번째 시험(obligatorio y eliminatorio)은 최대 70분 동안 50문항의 4지선다 테스트이고, 10점 만점에 최소 5점 이상이어야 통과하며, 오답은 1/3(오답 3개당 정답 1개)의 감점이 있습니다. 시험 범위는 공고 부록(Anexo)의 21개 주제(Temas 1–21)로 헌법·행정절차·지방자치·공무원제도·계약·지방재정·평등·전자행정을 망라합니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Ayuntamiento de València — Auxiliar Administrativo/a (Escala de Administración General, Subescala Auxiliar, Grupo C2) — turno libre, oposición"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:31:27+09:00",
+      "bytes": 2398653,
+      "bytesRaw": 23478224,
+      "encoding": "gzip",
+      "sha256Gz": "e1e1e0f10de4c3b8bc7e5c8bbffedf8277bc8546a31eaf2674fffe33643e26a8",
+      "sha256": "8f9ff9c1b311d6ae410056110426bd65afef1975705fb2b0721921c176b5d430",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-ayuntamiento-valencia-auxiliar-2027_pack.json.gz"
     },
     {
       "appSlug": "hukresz",
@@ -101,7 +166,7 @@
       "encoding": "gzip",
       "sha256Gz": "61fb4e6cbd1347b993fdc3afca21bdd0f0b1fd9b05087a93be255c509e62268c",
       "sha256": "66ae6cabe0646a02055bb2e638a6ecd34c58d94f0a4ff9e2d620220f2a7fc88a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/hukresz_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/hukresz_pack.json.gz"
     },
     {
       "appSlug": "eetransport",
@@ -123,7 +188,7 @@
       "encoding": "gzip",
       "sha256Gz": "34daf18efafe4faca6e0fa3d9dc0f8e6534140b0b4bc700061de593888e3f815",
       "sha256": "b9be91bc3f760cf72679c6fa89ed7aa3da50f4bde9bf80e54df4eddb3b0bf7a8",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/eetransport_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/eetransport_pack.json.gz"
     },
     {
       "appSlug": "nlcbrtheorie",
@@ -145,7 +210,7 @@
       "encoding": "gzip",
       "sha256Gz": "ff87c75dd2ab6fc526408c38de05da52e9425e2fdfd87d41664e17bf62b36c0a",
       "sha256": "6f5389e8566deed68ace0393c03953fb3ea5aa9908db171aab77fc35e92150e5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/nlcbrtheorie_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/nlcbrtheorie_pack.json.gz"
     },
     {
       "appSlug": "cisipass",
@@ -167,7 +232,7 @@
       "encoding": "gzip",
       "sha256Gz": "ed8ab80e6652301e1e1fc43c70c4eeda24ca9bbbf46b5f5acd357813ad4472b8",
       "sha256": "225e84a8fd14b72fcf87cd277dd596d3e78fead1a5a308f85abf3e098e66e08c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/cisipass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/cisipass_pack.json.gz"
     },
     {
       "appSlug": "es-carrera-judicial-2026",
@@ -189,7 +254,7 @@
       "encoding": "gzip",
       "sha256Gz": "4d9f48ae7674234653f432a250100392024f58203292c25367c6a22c057e9016",
       "sha256": "6b1c149a994fcf7e165c7069bdcf6e1998b43f291965f3da75376663d9989f03",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-carrera-judicial-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-carrera-judicial-2026_pack.json.gz"
     },
     {
       "appSlug": "it-coni-commissione-2026",
@@ -211,7 +276,7 @@
       "encoding": "gzip",
       "sha256Gz": "ee6cc9001d3bf85c2af989dba22797aafa97519fcf3b966203f637ba1777978f",
       "sha256": "73cf46e6e8eed33b3e23e7b6752fdfdea50924aedb0845eac08cd30a8c05f335",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/it-coni-commissione-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/it-coni-commissione-2026_pack.json.gz"
     },
     {
       "appSlug": "ptimtcodigo",
@@ -233,7 +298,73 @@
       "encoding": "gzip",
       "sha256Gz": "8bcc8cd63bbe0aa4938b2b47e640b16c4709be37075b687f1e9444ba3f22224f",
       "sha256": "a47a7b9b43f5c7bf1ec0e0c7fed2fdb8ed8a6753a5082ce1d2ca29735b4262ba",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/ptimtcodigo_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/ptimtcodigo_pack.json.gz"
+    },
+    {
+      "appSlug": "es-diputacion-caceres-auxiliar-2027",
+      "appId": "es-diputacion-caceres-auxiliar-2027",
+      "packageId": "kr.workinvision.es-diputacion-caceres-auxiliar-2027",
+      "title": "Diputación de Cáceres Auxiliar Administrativo 마스터 — 스페인 지방정부 공채 6영역 4지선다 3,300문항 (Programa común · Programa específico C2)",
+      "subtitle": "Diputación Provincial de Cáceres (España) · Auxiliar Administrativo C2 · turno libre (19 plazas) · único ejercicio de 90 preguntas + 7 de reserva con cuatro respuestas alternativas y una correcta · 115 minutos · 18 comunes + 72 específicas (52 teóricas + 20 prácticas) · correcta 0,1112 · cada 3 erróneas resta 1 correcta · cada 6 en blanco resta 1 correcta · mínimo 50 % de la puntuación máxima",
+      "tagline": "스페인 카세레스 주(州)정부(Diputación Provincial de Cáceres)가 Auxiliar Administrativo(C2, turno libre) 19명을 뽑는 공개채용 시험입니다. 시험은 115분 단일 테스트(90문항+예비 7문항, 문항당 4개 선택지 중 하나 정답)로, 공통 18문항과 전문 72문항(이론 52·실무 20)으로 구성됩니다. 오답 3개마다 정답 1개가 감점되고, 빈칸 6개마다 정답 1개가 감점되며, 최대 점수의 50% 이상이어야 통과합니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Diputación Provincial de Cáceres — Auxiliar Administrativo (Escala de Administración General, Subescala Administrativa, Clase Auxiliar, Grupo C, Subgrupo C2) — turno libre, concurso-oposición — OEP 2025 y 2026"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:27:45+09:00",
+      "bytes": 1630945,
+      "bytesRaw": 17582367,
+      "encoding": "gzip",
+      "sha256Gz": "56fab4c7b8c92423da082c35b10117105cc66cf2e8fa1f869896e28522319ae6",
+      "sha256": "2b054fefb3ed34a1a331bbf16fd797ad24cacc52183f34338176ffb37aee5cba",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-diputacion-caceres-auxiliar-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-diputacion-cordoba-auxiliar-2027",
+      "appId": "es-diputacion-cordoba-auxiliar-2027",
+      "packageId": "kr.workinvision.es-diputacion-cordoba-auxiliar-2027",
+      "title": "Diputación de Córdoba Auxiliar Administrativo 마스터 — 스페인 지방정부 공채 6영역 4지선다 3,300문항 (Bloque I Materias comunes · Bloque II Materias específicas)",
+      "subtitle": "Diputación Provincial de Córdoba (España) · Auxiliar Administrativo C2 · turno libre, oposición · único ejercicio de 90 preguntas tipo test (Parte primera 50 · Parte segunda 40) con cuatro respuestas alternativas y una válida · 150 minutos · Parte primera 15 puntos (mín. 7,5) + Parte segunda 20 puntos (mín. 10) · error −1/4",
+      "tagline": "스페인 코르도바 주(州)정부(Diputación Provincial de Córdoba)가 19명의 Auxiliar Administrativo(C2, turno libre)를 뽑는 공개채용 시험입니다. 시험은 단 한 번의 90문항 4지선다형 테스트(전반 50문항 + 후반 40문항, 150분)로 치러지며 두 부분 모두 최소 점수(7.5점·10점)를 넘겨야 합격합니다. 오답 1개당 정답 배점의 1/4이 감점됩니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Diputación Provincial de Córdoba — Auxiliar Administrativo/a (Escala de Administración General, Subescala Auxiliar, Grupo C, Subgrupo C2) — turno libre, oposición — OEP 2023, 2024 y 2025"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:33:05+09:00",
+      "bytes": 1216746,
+      "bytesRaw": 14202063,
+      "encoding": "gzip",
+      "sha256Gz": "27a6acba3a2fde73275c6694fef22994c50ef08a6cc47940fe8a8d06e636fb72",
+      "sha256": "073d0cb98ee09f458db1238b141dcaa1c5545980e9efede6b369e1ea5f89cfef",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-diputacion-cordoba-auxiliar-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-diputacion-toledo-auxiliar-2027",
+      "appId": "es-diputacion-toledo-auxiliar-2027",
+      "packageId": "kr.workinvision.es-diputacion-toledo-auxiliar-2027",
+      "title": "Diputación de Toledo Auxiliar Administrativo 마스터 — 스페인 지방정부 공채 5블록 4지선다 3,300문항 (OEP 2026, Subgrupo C2)",
+      "subtitle": "Diputación Provincial de Toledo (España) · Auxiliar Administrativo/a C2 · OEP 2026 · oposición libre (3 plazas turno libre + 1 reserva discapacidad) · primer ejercicio: 50 preguntas con cuatro respuestas alternativas y una sola correcta · 60 minutos · correcta +0,20 · errónea −0,05 · en blanco 0 · máximo 10 puntos, mínimo 5 para superar · Anexo XI (Temas 1–20)",
+      "tagline": "스페인 톨레도 주(州)정부(Diputación Provincial de Toledo)가 OEP 2026으로 Auxiliar Administrativo/a(C2) 4명(자유경쟁 3명+장애인 전형 1명)을 뽑는 공개채용 시험입니다. 첫 번째 시험은 60분 동안 50문항의 4지선다 객관식이며, 문항당 정답 +0,20점·오답 −0,05점·무응답 0점으로 최대 10점을 얻고 5점 이상이어야 통과합니다. 시험 범위는 불고지 제11부록(ANEXO XI)의 20개 주제입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Diputación Provincial de Toledo — Auxiliar Administrativo/a (Escala de Administración General, Subescala Auxiliar, Grupo C, Subgrupo C2) — OEP 2026, oposición libre"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:27:04+09:00",
+      "bytes": 1675614,
+      "bytesRaw": 17156051,
+      "encoding": "gzip",
+      "sha256Gz": "b43e8812924d3ac98bcf4d23e02f82c02969005c88c20124836c5eb67f951cd9",
+      "sha256": "e140c2df481e71a511560c67141fe7067ec14267a240b3aff0829a5526089db8",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-diputacion-toledo-auxiliar-2027_pack.json.gz"
     },
     {
       "appSlug": "hr-matura-2027",
@@ -248,14 +379,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T10:12:40+09:00",
-      "bytes": 249339,
-      "bytesRaw": 5476965,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:40+09:00",
+      "bytes": 375944,
+      "bytesRaw": 9166380,
       "encoding": "gzip",
-      "sha256Gz": "083dde897759523fe3bb529833f0a331719d3602535a8169d03c019bcfc54475",
-      "sha256": "06cd416f04d41f1a683cfc495e34dae56bb8304ecddfd5159771181db2b1d6cf",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/hr-matura-2027_pack.json.gz"
+      "sha256Gz": "077e6e60e2bcbc07dc4a79229cbea3a23b2cecdc00341d6904d254a886b21be7",
+      "sha256": "3c533bcaecc05c621d209dad5a07d20463e1c166548f355433b9fee780d39854",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/hr-matura-2027_pack.json.gz"
     },
     {
       "appSlug": "easaatplpass",
@@ -277,7 +408,7 @@
       "encoding": "gzip",
       "sha256Gz": "a5000862772a8ed2985940c0bf27ae4a489287e45c09ce23e8000fa7d86be12a",
       "sha256": "95ba77e38c346ccf5dfa5a296600ea1706a370104ec2933635d2b840183ba20b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/easaatplpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/easaatplpass_pack.json.gz"
     },
     {
       "appSlug": "es-fse-eir-2026",
@@ -299,7 +430,7 @@
       "encoding": "gzip",
       "sha256Gz": "a039312e9beff17fcb35b9a64bfb29ed5358806d3245a1047f56f898b97df251",
       "sha256": "c89b43e69068d147cb388d7af15f3e4212fe3dc7c562a5efefc5eea0e449c01e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-fse-eir-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-fse-eir-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-epso-ad6-economists-2027",
@@ -314,14 +445,14 @@
       ],
       "subjectCount": 10,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:03+09:00",
-      "bytes": 473147,
-      "bytesRaw": 7476939,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:39+09:00",
+      "bytes": 762527,
+      "bytesRaw": 11812431,
       "encoding": "gzip",
-      "sha256Gz": "f91e9e088047833edda6d75bc40c9203bc63affa486420facae42c3af176387c",
-      "sha256": "9c9ccef1c91f5ff1646cca7f804cf5d81c569c435af017e9e589950209d8bdcf",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-epso-ad6-economists-2027_pack.json.gz"
+      "sha256Gz": "1f5210b44ac43b07194c4ac89cf61ba227d3278fb6a6c6f482bfaf6a75707364",
+      "sha256": "410f73624b55f34663ec2ed454aeca95b3869cd2a174269c6e6abb70a00396ea",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-epso-ad6-economists-2027_pack.json.gz"
     },
     {
       "appSlug": "euro-epso-ad7-audit-2027",
@@ -336,14 +467,14 @@
       ],
       "subjectCount": 8,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:04+09:00",
-      "bytes": 600171,
-      "bytesRaw": 7218386,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:39+09:00",
+      "bytes": 838796,
+      "bytesRaw": 11586015,
       "encoding": "gzip",
-      "sha256Gz": "736601f6f9571c2ae6a3b52c43e37da657d3980316cc1d9da895bc6b813b72e3",
-      "sha256": "ec8411bef0a2d662f95297c8a8a50706f5f631abf315f121bc4725519a7380df",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-epso-ad7-audit-2027_pack.json.gz"
+      "sha256Gz": "5f4815e9fa5ab98f61d3bd28966dcd08ff01867f727289333932f190ba793915",
+      "sha256": "1ac66aa3578c242ae5079fac0bff484b9a5d1ed6e7ca84960dce3c7fa80a5033",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-epso-ad7-audit-2027_pack.json.gz"
     },
     {
       "appSlug": "euro-epso-ict-ad7-2027",
@@ -358,14 +489,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:04+09:00",
-      "bytes": 983863,
-      "bytesRaw": 6521219,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:39+09:00",
+      "bytes": 1269020,
+      "bytesRaw": 10443566,
       "encoding": "gzip",
-      "sha256Gz": "928cdcb88f884d6b35aa21053e2a7123308093d835dbceea80848a8ef7bbc43d",
-      "sha256": "340404969c5aab438addbee23397980e8601c3f5722bce015264ef3e5c5256ec",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-epso-ict-ad7-2027_pack.json.gz"
+      "sha256Gz": "29c40e2568c4ad6307d90267f1f6dc758297f708685d0279385193734462bb26",
+      "sha256": "b40a9a68a8d2094dfb5eb8fd1a901ad022f50bca03c2d8e33a7cfeab68cfa9ef",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-epso-ict-ad7-2027_pack.json.gz"
     },
     {
       "appSlug": "pl-egzamin-zawodowy-2027",
@@ -380,14 +511,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:41+09:00",
-      "bytes": 276886,
-      "bytesRaw": 6460955,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:40+09:00",
+      "bytes": 407619,
+      "bytesRaw": 10595115,
       "encoding": "gzip",
-      "sha256Gz": "86bf769c23f060ca7d00960f7d6eb2fc748570acce728acf1361482d83b10b14",
-      "sha256": "08e715d3d83201c9b851f827a2294e79ffc039c24e730402f31728c25481e688",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/pl-egzamin-zawodowy-2027_pack.json.gz"
+      "sha256Gz": "23554b99b91fcbbe5782932eec807227b1fdd8396837b9aff87ac9e3ae7b2f97",
+      "sha256": "999c76ec6d72797b00f7e2e7739a164c29c082ca0c630cb3caf62c584d8148c4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/pl-egzamin-zawodowy-2027_pack.json.gz"
     },
     {
       "appSlug": "de-einbuergerungstest-2027",
@@ -402,14 +533,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:40+09:00",
-      "bytes": 296137,
-      "bytesRaw": 6383064,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:39+09:00",
+      "bytes": 460891,
+      "bytesRaw": 10159912,
       "encoding": "gzip",
-      "sha256Gz": "d24650f8bf2515edc4873f47b3e8d2baa9c7df34bf45f5414988313879149986",
-      "sha256": "8337ff273c3ca770d7edb85ac650966ee9c3d721b16ed41c0abe42bcc3290f2a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/de-einbuergerungstest-2027_pack.json.gz"
+      "sha256Gz": "8ec29ca922de29f9b18a43089102949d15b9afc4683f9e2e49528d4c90f62c8c",
+      "sha256": "3510b4a4150b98c06c91037325524bee639a9e13bcbfd4417289c3386a043678",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/de-einbuergerungstest-2027_pack.json.gz"
     },
     {
       "appSlug": "euro-ets-epbd-red3-eed-2026",
@@ -435,7 +566,7 @@
       "encoding": "gzip",
       "sha256Gz": "6e09574567d4b2715626d1f99e4960d0a085291f895734bd5ce762f8c183a9f2",
       "sha256": "6abb2dec262a4274f37808162e61aa3900eecd0d6f5976a3ac97cc3b3cad05b5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-ets-epbd-red3-eed-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-ets-epbd-red3-eed-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-battery-crma-recycling-2026",
@@ -461,7 +592,7 @@
       "encoding": "gzip",
       "sha256Gz": "2dc4e31d5bd57c586449c72310ed44fba82cd3b32cc093e856c0c5967fab3029",
       "sha256": "0e0442121ab7ed5271992b37f7eee80ea818af93ff87c80ef2102f1cc2f2565f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-battery-crma-recycling-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-battery-crma-recycling-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-bank-crr3-crd6-prudential-2026",
@@ -487,7 +618,7 @@
       "encoding": "gzip",
       "sha256Gz": "0f0d6035701b1421503b06b3af6376faa15709156f5590d1931b42ca55f4bb45",
       "sha256": "9d7007b969f8581de22928049b9fd8462af97ae2e49a95e17f0c6810378dda1e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-bank-crr3-crd6-prudential-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-bank-crr3-crd6-prudential-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-chemical-product-compliance-2026",
@@ -507,14 +638,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2160,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T05:30:22+09:00",
-      "bytes": 318473,
-      "bytesRaw": 3061123,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 511024,
+      "bytesRaw": 6099551,
       "encoding": "gzip",
-      "sha256Gz": "864444bc4ad01c95612a0e5383126eda7d6aa0ebb7e90acf9612a039bcc66694",
-      "sha256": "e595e3d3d8d2de768fa4580660c4eef8913cf887e717a5e863fecc790caa6263",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-chemical-product-compliance-2026_pack.json.gz"
+      "sha256Gz": "76de0a4f47a1f4bada83e3a3b308cfe78ba893a4e4c07782769c12f556de8340",
+      "sha256": "047e3d6c02de5640f01d3d11c174d250318b9f33549009c72ab0054c26790847",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-chemical-product-compliance-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-food-fssc22000-brcgs-efsa-2026",
@@ -534,14 +665,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2160,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T22:01:12+09:00",
-      "bytes": 293150,
-      "bytesRaw": 2843416,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:53+09:00",
+      "bytes": 463749,
+      "bytesRaw": 5322528,
       "encoding": "gzip",
-      "sha256Gz": "d50ffcee83414e519846a40af14d00e9ec9d139eddd7929d9f98db1349604d6b",
-      "sha256": "b5cf62ed7252e836e98447c6c15454b25dbd896937f24af8bfd66a402c0b999c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-food-fssc22000-brcgs-efsa-2026_pack.json.gz"
+      "sha256Gz": "a87a114344e27662921cf01bc5163ded172a74eebab5fae6fddfa9c372081a62",
+      "sha256": "fb57f1f008a1fa49426a7c9f6411ddb26210c68c76ed46b0c380d6aa4879b0f1",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-food-fssc22000-brcgs-efsa-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-maritime-imo-stcw-law-2026",
@@ -561,14 +692,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2160,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:31+09:00",
-      "bytes": 237461,
-      "bytesRaw": 2444267,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:53+09:00",
+      "bytes": 395517,
+      "bytesRaw": 4715646,
       "encoding": "gzip",
-      "sha256Gz": "740205aa8e66eb87f409ab4bbd160d439233ae5abfae97eb1c7adfdf9709bac6",
-      "sha256": "72bb07bd1a79c4efb0059d18ad5cebf7de3d7f9c923d66f354449c575dfa6296",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-maritime-imo-stcw-law-2026_pack.json.gz"
+      "sha256Gz": "d5f08425681a8a1d10ba018ed9e13ab3d4db1dbe338e7c0827a1f5942ee0a776",
+      "sha256": "a6e581fb029016cb08760e0ebfa465f865b2eecceabbf1508989ddd9c9589afd",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-maritime-imo-stcw-law-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-uk-cta-aca-tax-audit-2026",
@@ -588,14 +719,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2160,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:31+09:00",
-      "bytes": 273018,
-      "bytesRaw": 2680174,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:53+09:00",
+      "bytes": 454258,
+      "bytesRaw": 5247898,
       "encoding": "gzip",
-      "sha256Gz": "1c15b1645861137fc8e1d4dfe6a12387877703639395ec7bb864fa2138ae01ee",
-      "sha256": "84ef591606061c8fd9eda2fd6e1ce50e9c527f755fb5f4357f4a15a8e5b45838",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-uk-cta-aca-tax-audit-2026_pack.json.gz"
+      "sha256Gz": "80863c0d61b67a9e6aca2b9c0c176b7979438f4db13c4997b9de9db0790f8584",
+      "sha256": "f032414f05f9bbfa94c88e71740ec06d9e536dabad3511a8234dd7e22793543a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-uk-cta-aca-tax-audit-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-csrd-esrs-breeam-lca-2026",
@@ -610,14 +741,14 @@
       ],
       "subjectCount": 11,
       "questionCount": 2234,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-14T10:16:48+09:00",
-      "bytes": 214636,
-      "bytesRaw": 3356440,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 247278,
+      "bytesRaw": 4513720,
       "encoding": "gzip",
-      "sha256Gz": "d764d3ad1b12b0f13ec59bee07321ac5698b317b5a3bd5df4b6f0c3ee92d6404",
-      "sha256": "285fa9c49d86ffddaca1240c6461c854340a2b761240eb1a40b3f164cd73487b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-csrd-esrs-breeam-lca-2026_pack.json.gz"
+      "sha256Gz": "79c6561dc63c76d64c5d65eb132122ec4db1662a1382fefee46040319ff6e92e",
+      "sha256": "31ade5e9595e2ebd4e7d46ee930857d2e82832acbf8ce68d0de77b0519464731",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-csrd-esrs-breeam-lca-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-mdr-ivdr-ema-gmp-2026",
@@ -637,14 +768,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2160,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T19:11:07+09:00",
-      "bytes": 255630,
-      "bytesRaw": 2615482,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:53+09:00",
+      "bytes": 412235,
+      "bytesRaw": 4914493,
       "encoding": "gzip",
-      "sha256Gz": "7958996cbb4c972d15c9a8917b366202b388d25bab7deb98c949781c4e2b6834",
-      "sha256": "db3b2a3b076371b543ed1605a9f2df06e6d959a74844315a7e480fdc66209215",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-mdr-ivdr-ema-gmp-2026_pack.json.gz"
+      "sha256Gz": "86dc506a77fc16b61982c058a6f1a505433c104da6833c378436a26091faec4e",
+      "sha256": "6cbc8c54a3a3c0746598a8af112b9877789aa59446b01dcc1b905d9e6379b7f4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-mdr-ivdr-ema-gmp-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-defence-dualuse-edf-procure-2026",
@@ -666,7 +797,7 @@
       "encoding": "gzip",
       "sha256Gz": "953b43ad856d8ba1a3237b91ca8e5ec6c2505b3ab9c0dbde8570f28347f1dba2",
       "sha256": "0cb4200b72b2347377e367f634c92a82c405b4a069fd043ab6a5c697901fe847",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-defence-dualuse-edf-procure-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-defence-dualuse-edf-procure-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-nzia-netzero-industry-2026",
@@ -690,7 +821,7 @@
       "encoding": "gzip",
       "sha256Gz": "a0d71c55efff6b78d70262b333a021ce208c851926eb7e6ca648dbf998ce2217",
       "sha256": "16df899a6e8539a8d9814172072ebaa52e58a37761fdd011a97a87cad14583a4",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-nzia-netzero-industry-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-nzia-netzero-industry-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-eudr-csddd-fsc-gi-2026",
@@ -712,7 +843,7 @@
       "encoding": "gzip",
       "sha256Gz": "5c139c85a3b9527c95a577f9f5beca8d5b789ab2b6ce2372ca3edac80d1bcbf6",
       "sha256": "ff3e4f29458c96202dd50be21f7047154e51cf8422fd8d85da50d7cd39123905",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-eudr-csddd-fsc-gi-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-eudr-csddd-fsc-gi-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-eqe-epc-upc-ip-2026",
@@ -727,14 +858,14 @@
       ],
       "subjectCount": 11,
       "questionCount": 2328,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-14T10:16:48+09:00",
-      "bytes": 226836,
-      "bytesRaw": 3547498,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 258562,
+      "bytesRaw": 4786894,
       "encoding": "gzip",
-      "sha256Gz": "283a2b9914ab9bc296f6099c14ed346354615539bd466b91f9fcc43d71c591b5",
-      "sha256": "be32de33b4bfc4bf8346a6143e6d2c28bb6ebe03c35bf82f611b68f0e6d89ba7",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-eqe-epc-upc-ip-2026_pack.json.gz"
+      "sha256Gz": "beff591963becdb6122e51b236a63c1dd6d152712c34fbffaf3ae97d193fceab",
+      "sha256": "c49ece3b1306e835fe14c4468c0c5f2f8f908c0de01eac8bc53daf86e7e4f727",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-eqe-epc-upc-ip-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-fidic-nec4-bim-iso19650-2026",
@@ -761,7 +892,7 @@
       "encoding": "gzip",
       "sha256Gz": "a33ac1e72e92d3a16643f44c96132bca2d666a87d49ccc6bcd6c20d8f51ace1a",
       "sha256": "8a74e7eb2fb2e2acb30d936ead31a9e2f06834dfeda446fa8dfff8f929ed23eb",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-fidic-nec4-bim-iso19650-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-fidic-nec4-bim-iso19650-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-competition-procurement-fsr-2026",
@@ -783,7 +914,7 @@
       "encoding": "gzip",
       "sha256Gz": "96c3bc4377bc4329c746f363625ca1d4268dce2ca2c3439609e349aefa806471",
       "sha256": "d32b7aa65c9aa27dc03e3ab4fe3ab1e0d828f244b3c45265612dcdd5686c2960",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-competition-procurement-fsr-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-competition-procurement-fsr-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-functional-safety-rams-2026",
@@ -803,14 +934,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T09:47:15+09:00",
-      "bytes": 202004,
-      "bytesRaw": 3534556,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:53+09:00",
+      "bytes": 304053,
+      "bytesRaw": 7082444,
       "encoding": "gzip",
-      "sha256Gz": "166a8b235fcfdc86ec4015c8b1b76e334c91b486ffd022610eff632b63190b88",
-      "sha256": "6560cdfecef16b2af385b4860a5fbddea6cedc2f6fbf30fbb324123ebc9b201e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-functional-safety-rams-2026_pack.json.gz"
+      "sha256Gz": "cc9c928ae8aee2e6225ebcd6e6af058e96754e6dcffaa3928da44de6e2feba20",
+      "sha256": "6fbb84caaead3a96c3da1653d300c7f38d91a043f98b1b738cd081572a3e7fb4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-functional-safety-rams-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-offshore-wind-atex-dnv-2026",
@@ -825,14 +956,14 @@
       ],
       "subjectCount": 11,
       "questionCount": 2281,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-14T10:16:49+09:00",
-      "bytes": 242808,
-      "bytesRaw": 3696622,
+      "version": "1.0.3",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 279291,
+      "bytesRaw": 4898683,
       "encoding": "gzip",
-      "sha256Gz": "68d83ff79a2a8cfdc1c947f8ae5302373d66ffd3eb3dcbacc17718240a8caf5b",
-      "sha256": "8c60bca226058bcc4066e80bf70474cb72a11aa2c41e3430c33557d73068b68e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-offshore-wind-atex-dnv-2026_pack.json.gz"
+      "sha256Gz": "02eb696c409640a72a97ac432406496192139f8cc53861b46e1bbcd78467924a",
+      "sha256": "133fec2dd36ae8a973230f6ae70f2ec7df92e4972bb61f80ca2870111c1b846d",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-offshore-wind-atex-dnv-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-solvency2-ifrs17-reinsurance-2026",
@@ -858,7 +989,7 @@
       "encoding": "gzip",
       "sha256Gz": "633986e437c5ca34cad7216ac875752fdf82c982b10a4daa1b659ce00a5eaa91",
       "sha256": "a7793c9190eeda8dfe7f7d1b46ca640a64a7aa834a787a2ed6281b34f9a0233a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-solvency2-ifrs17-reinsurance-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-solvency2-ifrs17-reinsurance-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-eurocode-structural-2026",
@@ -873,14 +1004,14 @@
       ],
       "subjectCount": 11,
       "questionCount": 2267,
-      "version": "1.0.2",
-      "updatedAt": "2026-12-14T10:16:48+09:00",
-      "bytes": 223752,
-      "bytesRaw": 3512813,
+      "version": "1.0.3",
+      "updatedAt": "2026-12-21T05:30:53+09:00",
+      "bytes": 264116,
+      "bytesRaw": 4912304,
       "encoding": "gzip",
-      "sha256Gz": "cb64d372521b2c1a34f6d39b873b7facafb08e0812ccea5bbdb2dd1af6cf8f18",
-      "sha256": "1f5b69fb779a7379cda60eb851cbc7cc5bcfec53efc83a351493aef58e0bb663",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-eurocode-structural-2026_pack.json.gz"
+      "sha256Gz": "b6cad4a0aaaad7e9b5e89dee4efc526e88054cfa636beade75b800c687999227",
+      "sha256": "2688d912b9ac9305b742d513f1eef51eecab98fca538cf9e92bd4c6bdcc31baf",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-eurocode-structural-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-uk-cii-financial-planning-2026",
@@ -909,7 +1040,7 @@
       "encoding": "gzip",
       "sha256Gz": "63e119a0d1c5fbe08ff6c7910799cb13c8368c799cc2b3faaec6f1e7ea2c3c88",
       "sha256": "4066525a9b228901d54765019120235c396ab7c0482a59c4a82affd58febc8d6",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-uk-cii-financial-planning-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-uk-cii-financial-planning-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-uk-hse-nebosh-cdm-bs9999-2026",
@@ -938,7 +1069,7 @@
       "encoding": "gzip",
       "sha256Gz": "a24eed9139210e65ee9bfc0ef28f1ab8b95cdef2575cee6ee7929557505b66c9",
       "sha256": "b90d3b4971af4084b7eb0b4d1beab5361cd8be7fe885f57f1c2a43fd489cbd14",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-uk-hse-nebosh-cdm-bs9999-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-uk-hse-nebosh-cdm-bs9999-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-labor-relations-collective-2026",
@@ -964,7 +1095,7 @@
       "encoding": "gzip",
       "sha256Gz": "2eda1dfff670fc2037067b01c1606ed7e0f7e7ae06921398437a04c87bfbc47c",
       "sha256": "4eb78d24dd0e05f8925577f1c9b85f86bfff743e3f4bc794da52e4ffc371f115",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-labor-relations-collective-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-labor-relations-collective-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-urban-planning-baugb-nppf-2026",
@@ -989,7 +1120,7 @@
       "encoding": "gzip",
       "sha256Gz": "94265291d28ea612a8e2bcd8524fb1da35b33213f65be38db196248e76e0863a",
       "sha256": "9ee970eaa6f4d9b9e16fd63337a574c4b43b91dd7d8f156d0bc7e23d96bd18a4",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-urban-planning-baugb-nppf-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-urban-planning-baugb-nppf-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-sqe-crfpa-staatsexamen-2026",
@@ -1008,14 +1139,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2160,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T16:26:47+09:00",
-      "bytes": 294873,
-      "bytesRaw": 2844126,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:53+09:00",
+      "bytes": 484640,
+      "bytesRaw": 5720938,
       "encoding": "gzip",
-      "sha256Gz": "5dbb80e6120e6e9c741b1d55f0485bd913845e3904a3f87f8db73243d222c89c",
-      "sha256": "d00088eb28d07d2be4570cb4ab872bf4d7d8c0fa12749847597460956e8dcf25",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-sqe-crfpa-staatsexamen-2026_pack.json.gz"
+      "sha256Gz": "68c15d3f1577ef12d553101e0a47b4987e947f084f51d8ea0666c97308797b1f",
+      "sha256": "b50a331b901acb4cb9b05b25da315d869066ac7105259d817ee33df6748e6bb2",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-sqe-crfpa-staatsexamen-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-espr-dpp-ppwr-circular-2026",
@@ -1041,7 +1172,7 @@
       "encoding": "gzip",
       "sha256Gz": "4135304e02b8bd25f877c3de77ccc3d12702d753a28b5ca205435960c1608a59",
       "sha256": "b7b2e414834b31d9a9a29867f39d9f66722d8a20d8d0fcba994293238288147a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-espr-dpp-ppwr-circular-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-espr-dpp-ppwr-circular-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-bac-abitur-ucat-2026",
@@ -1061,14 +1192,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2160,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T16:26:47+09:00",
-      "bytes": 176031,
-      "bytesRaw": 2128865,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 282923,
+      "bytesRaw": 4255466,
       "encoding": "gzip",
-      "sha256Gz": "7d3dd5ebbb6df3919cfd906b540687e488132266744717dad72636871984d366",
-      "sha256": "3229675cae4219f09e22574b66a4e8353211945e69744833ed29578558cc5590",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-bac-abitur-ucat-2026_pack.json.gz"
+      "sha256Gz": "b9cd5e4f7d8e328cd4e39f4cf55fa9ab9ae5aca15f50ad8ca05966b8245d6c13",
+      "sha256": "166e118ca4fed5fcea1d28322fcf3ddee56b98c333dcff45fcc3b1f4ffd8bd59",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-bac-abitur-ucat-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-fr-it-es-civil-labor-2026",
@@ -1097,7 +1228,7 @@
       "encoding": "gzip",
       "sha256Gz": "c6bad62f74c366db2b9252a19b62857a9713a018cbb5044d1aac042c7b16e8ec",
       "sha256": "a4ccdb22f0d8949b0f58b9bd5c3011245a41a504e12199cfc6c8c27f4027154b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-fr-it-es-civil-labor-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-fr-it-es-civil-labor-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-uk-fintech-mica-fca-2026",
@@ -1117,14 +1248,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T23:18:10+09:00",
-      "bytes": 227256,
-      "bytesRaw": 3798392,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:53+09:00",
+      "bytes": 350201,
+      "bytesRaw": 8057537,
       "encoding": "gzip",
-      "sha256Gz": "8b64e35f2af4f213028d6b2258275fac26c6faac3088aff44efc16cc786bf52a",
-      "sha256": "790648a4af7f506ba5e898f807213ef2f68450faba57d72e891fb6cd070426cb",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-uk-fintech-mica-fca-2026_pack.json.gz"
+      "sha256Gz": "7105a2696fa97c003ea38fcc7dadbdd9781f6846a845d6c1b090a0d8c7b085af",
+      "sha256": "ad95d26e4cd19ade1e44d2aaeaa51f684f9c523e78c0d227f8ae75b81218faf4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-uk-fintech-mica-fca-2026_pack.json.gz"
     },
     {
       "appSlug": "noforerkort",
@@ -1146,7 +1277,73 @@
       "encoding": "gzip",
       "sha256Gz": "31dbe1411fa93c5137e1231fe6ad5588e99064d2306d6aa9ec74e9925155ffca",
       "sha256": "a25eab743f73cd91b7ba877b048138a320ed4cc41f029b7f75952bfc374aa044",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/noforerkort_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/noforerkort_pack.json.gz"
+    },
+    {
+      "appSlug": "es-generalitat-valenciana-c1-01-2027",
+      "appId": "es-generalitat-valenciana-c1-01-2027",
+      "packageId": "kr.workinvision.es-generalitat-valenciana-c1-01-2027",
+      "title": "Generalitat Valenciana Cuerpo Administrativo C1-01 마스터 — 스페인 발렌시아 자치정부 공무원 채용시험 C1-01 4지선다 (Convocatoria 58/26 · Primer ejercicio: 110 preguntas · Parte general Temas 1–12 + Parte especial Temas 1–23)",
+      "subtitle": "Generalitat Valenciana (Comunitat Valenciana, España) · Cuerpo administrativo C1-01, cuerpo general · turno libre · oposición · convocatoria 58/26 (ORDEN 16/2026, DOGV núm. 10345, 20-04-2026) · primer ejercicio: cuestionario tipo test de 110 preguntas con cuatro respuestas alternativas · 30 parte general + 80 parte especial (15 teórico-prácticas y 15 de Informática básica y ofimática) · calificación 0–40, mínimo 20 · penalización 1/3 por error · segundo ejercicio práctico de Word y Excel (0–20, mínimo 10) · Anexo IV: parte general Temas 1–12; parte especial Temas 1–23 · 122 plazas",
+      "tagline": "스페인 발렌시아 자치정부(Generalitat Valenciana)가 Cuerpo administrativo C1-01(행정공무원, cuerpo general)을 공개채용(oposición, turno libre, convocatoria 58/26)으로 뽑는 시험입니다. 첫 번째 필기시험은 110문항 4지선다 테스트이며, 30문항은 parte general(헌법·발렌시아 자치제도·EU·평등·폭력·투명성), 80문항은 parte especial(행정절차·공무원제도·재정·정보화)이고 그중 15문항은 이론·실무형, 15문항은 «Informática básica y ofimática»에서 출제됩니다. 40점 만점에 20점 이상이면 통과이며, 오답은 1/3 감점(정답 수 − 오답/3)입니다. 두 번째 시험은 Word·Excel 실기(20점 만점, 10점 이상)이고, 두 시험 합계 60점 중 30점 이상이면 최종 합격입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Generalitat Valenciana — Cuerpo administrativo C1-01, cuerpo general, turno libre — Convocatoria 58/26 (oposición) — Primer ejercicio: 110 preguntas tipo test"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:27:18+09:00",
+      "bytes": 2439497,
+      "bytesRaw": 22580851,
+      "encoding": "gzip",
+      "sha256Gz": "6d8ead255ebb345764478c4f32c7d682e4b3dae83df65bf5e597fb4128e352d9",
+      "sha256": "7cc2bf9e21465f28630c3923a056fa366eaceb9eeece863824a6ba9075391642",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-generalitat-valenciana-c1-01-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-generalitat-valenciana-auxiliar-2027",
+      "appId": "es-generalitat-valenciana-auxiliar-2027",
+      "packageId": "kr.workinvision.es-generalitat-valenciana-auxiliar-2027",
+      "title": "Generalitat Valenciana Cuerpo Auxiliar 마스터 — 스페인 발렌시아 자치정부 공무원 채용시험 C2-01 4지선다 (Convocatoria 70/26 · Parte general + Parte especial, Temas 1–24)",
+      "subtitle": "Generalitat Valenciana (Comunitat Valenciana, España) · Cuerpo auxiliar C2-01, cuerpo general · turno libre · oposición · convocatoria 70/26 (ORDEN 9/2026, DOGV núm. 10331, 27-03-2026) · ejercicio único: 95 preguntas tipo test con cuatro respuestas alternativas · 30 parte general + 65 parte especial (10 atención a la ciudadanía · 10 informática básica y ofimática) · calificación 0–60, mínimo 30 · penalización 1/3 por error · Anexo IV: Temas 1–24 · 245 plazas",
+      "tagline": "스페인 발렌시아 자치정부(Generalitat Valenciana)가 Cuerpo auxiliar C2-01(보조공무원, cuerpo general)을 공개채용(oposición, turno libre, convocatoria 70/26)으로 뽑는 시험입니다. 시험은 95문항 4지선다 테스트 하나이며, 30문항은 parte general(헌법·발렌시아 자치제도·EU·평등·투명성·산업안전), 65문항은 parte especial(행정절차·공무원제도·재정·시민응대·전자행정·정보화)이고 그중 10문항은 «atención a la ciudadanía», 10문항은 «informática básica y ofimática»에서 출제됩니다. 60점 만점에 30점 이상이면 합격이며, 오답은 1/3 감점(정답 수 − 오답/3)입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Generalitat Valenciana — Cuerpo auxiliar C2-01, cuerpo general, turno libre — Convocatoria 70/26 (oposición)"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:30:49+09:00",
+      "bytes": 2289238,
+      "bytesRaw": 22529183,
+      "encoding": "gzip",
+      "sha256Gz": "cc213c4dc7815f4c74b8aa0fcfbc25922f7b81201716c179c595f643fce0a2b5",
+      "sha256": "461d78f9f6aa482c240a5a4f4f9fa7ff835e04df1f3c26c31232019db9ab8019",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-generalitat-valenciana-auxiliar-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-gva-subalternos-2027",
+      "appId": "es-gva-subalternos-2027",
+      "packageId": "kr.workinvision.es-gva-subalternos-2027",
+      "title": "Generalitat Valenciana Subalternos APT-APF-01 마스터 — 스페인 발렌시아 자치정부 기능직(서브알테르노) 채용시험 4지선다 (Convocatoria 80/26 · 80 preguntas · parte general 20 + parte especial 60 · Anexo IV 15 temas)",
+      "subtitle": "Comunitat Valenciana · Generalitat Valenciana · Conselleria de Economía, Hacienda y Administración Pública · Agrupación profesional funcionarial APT-APF-01, de subalternos, turno libre · Convocatoria 80/26 · 80 preguntas tipo test de 4 respuestas (20 parte general + 60 parte especial, 10 de Atención a la ciudadanía y 5 de Informática básica y ofimática) · 0–60 puntos, mínimo 30 · netas = aciertos − errores/3 · 400 plazas",
+      "tagline": "스페인 발렌시아 자치정부(Generalitat Valenciana)가 치르는 기능직 공무원(APT-APF-01, subalternos) 채용시험 80/26 회차입니다. 학위 요건 없이 응시할 수 있는 직급으로, ORDEN 6/2026의 Anexo IV가 parte general 7개 주제(헌법, 자치헌장·1983년 5호법, 평등·젠더폭력·투명성)와 parte especial 8개 주제(행정절차법·공공부문법, 발렌시아 공무원법·근무조건령, 시민응대·출입통제·개인정보, 산업안전·디지털보안)를 범위로 정합니다. 시험은 80문항 4지선다 단일정답(일반 20문항, 특별 60문항 중 시민응대 10문항·정보화 5문항)이고, 0~60점 환산에 30점 이상이면 합격이며 오답은 정답의 1/3을 감점합니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Pruebas selectivas de acceso a la agrupación profesional funcionarial APT-APF-01, de subalternos, turno libre — convocatoria 80/26 (Generalitat Valenciana)"
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:30:27+09:00",
+      "bytes": 2080725,
+      "bytesRaw": 25679938,
+      "encoding": "gzip",
+      "sha256Gz": "4f286284ac3cea877786b4e274fc66ea2cf0a0cc385d177b678d584150d79a3b",
+      "sha256": "8ed4715318b965d0cc45424e1130039aa780af3a602dd2bf147ec9c33e056eb0",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-gva-subalternos-2027_pack.json.gz"
     },
     {
       "appSlug": "es-gestion-procesal-2026",
@@ -1168,7 +1365,7 @@
       "encoding": "gzip",
       "sha256Gz": "f6caf771cdb60f65b158a536a0401d97ef0b9ace7251ded7c5e6ddb8ae7dc651",
       "sha256": "a470b1609e9db522d4000e673a7c990bf70f772e7faa5fc74e6361c1d5bf3a91",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-gestion-procesal-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-gestion-procesal-2026_pack.json.gz"
     },
     {
       "appSlug": "es-topografia-ito-2026",
@@ -1190,7 +1387,7 @@
       "encoding": "gzip",
       "sha256Gz": "9fffd969404d6228979ff0015a0344a9801918d72f4a2be7cf74d36de4260600",
       "sha256": "d3f27baff427de0b62a2bea15d20307304275962c789f09f40a4946964024f8e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-topografia-ito-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-topografia-ito-2026_pack.json.gz"
     },
     {
       "appSlug": "iedtt",
@@ -1212,7 +1409,7 @@
       "encoding": "gzip",
       "sha256Gz": "aa652af14869e97604267e9a4946c691caf58e7f743dfbca9c04f221ff73b0f8",
       "sha256": "0684fbae61e2540c605ce8416e737e3ad7f2cef38ebe075d332abc4c008a0383",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/iedtt_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/iedtt_pack.json.gz"
     },
     {
       "appSlug": "dkkorekort",
@@ -1234,7 +1431,7 @@
       "encoding": "gzip",
       "sha256Gz": "ee9d9c8ed04f23d2cb9370eee872cc1289fdcb71165db5ac3a5b6a129f4321cf",
       "sha256": "b920d63188262eb16fc9ae6cb1ca822fc065587900514c965171293aaf3608a1",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/dkkorekort_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/dkkorekort_pack.json.gz"
     },
     {
       "appSlug": "lvcsdd",
@@ -1256,7 +1453,7 @@
       "encoding": "gzip",
       "sha256Gz": "760e3df33de22403295cc438a8bf9ef23f42a8cfa39776df561264b880cb4ce8",
       "sha256": "d2bae0792fee190f1876614fcefa1a4c5073ad64732695ee3e066f2ba07db640",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/lvcsdd_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/lvcsdd_pack.json.gz"
     },
     {
       "appSlug": "es-mir-2026",
@@ -1278,7 +1475,7 @@
       "encoding": "gzip",
       "sha256Gz": "0c1f28486305f448147c6f5d384fa4297910a318cf77120fe63c29d90b79e198",
       "sha256": "23d906f9c869759ba8b33144106bfffa2b62c899db196fc355241ef3c51c187c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-mir-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-mir-2026_pack.json.gz"
     },
     {
       "appSlug": "xk-matura-shteterore-2027",
@@ -1293,14 +1490,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T08:04:17+09:00",
-      "bytes": 211469,
-      "bytesRaw": 4929656,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:40+09:00",
+      "bytes": 321825,
+      "bytesRaw": 8398305,
       "encoding": "gzip",
-      "sha256Gz": "b4b5f88f9447cded9cb09dca6f32960d9ccaa049c69f392576e3bb66acea1d0c",
-      "sha256": "8a1063c52943190f17813bea8eb722212f4e97fcba22158a841a4509a3ac418f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/xk-matura-shteterore-2027_pack.json.gz"
+      "sha256Gz": "9633ede3895a40ea979c343f1c282ae93b1407849bc90f8a08640361768b49bd",
+      "sha256": "ffbd0cf2a524a2e2e201a29cefff8c1254dd81a8a01e5dab1205f6ad90fad223",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/xk-matura-shteterore-2027_pack.json.gz"
     },
     {
       "appSlug": "es-fse-pir-2026",
@@ -1322,7 +1519,7 @@
       "encoding": "gzip",
       "sha256Gz": "0168fdaa4ceebc7766fee0f33d7a3c006376382b6eb0d3dc8758b88ecfee355a",
       "sha256": "d76d786dd94f64dc0d4bddf0756c9a75e7e419b1223c3bfcda006cfe33ce5c7e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/es-fse-pir-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-fse-pir-2026_pack.json.gz"
     },
     {
       "appSlug": "prince2pass",
@@ -1344,7 +1541,7 @@
       "encoding": "gzip",
       "sha256Gz": "e14617dd7e4b88e2d53f81569b826c1d27f52dbac4f8a3e19c9ad2e4171ebe04",
       "sha256": "2296493fe179565f998ff94f414e3047ff7b14615be8a263c7915f8c7a572074",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/prince2pass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/prince2pass_pack.json.gz"
     },
     {
       "appSlug": "it-patente-b-2026",
@@ -1359,14 +1556,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 2149,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T07:38:44+09:00",
-      "bytes": 146533,
-      "bytesRaw": 1682331,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:53+09:00",
+      "bytes": 260119,
+      "bytesRaw": 4026696,
       "encoding": "gzip",
-      "sha256Gz": "524764d85e4d2a5ea79c0110720f90e9b16ea37e1c46df0dfc6ea86cf1c18fb4",
-      "sha256": "861da6c2a6b2b0b765e58fe0f2cc07b257b8c82fd62b87248868a937a2f62c32",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/it-patente-b-2026_pack.json.gz"
+      "sha256Gz": "009067ca1965e9bfa8848fa95b7116f9bde79c0d4e7ff0fc1e0a23c7e58383c7",
+      "sha256": "756af38f24705323fe82253c0cf6a0cda420d37819b1b39d6c03625e5c7dd176",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/it-patente-b-2026_pack.json.gz"
     },
     {
       "appSlug": "pl-prawo-jazdy-2026",
@@ -1381,14 +1578,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T09:17:47+09:00",
-      "bytes": 128286,
-      "bytesRaw": 1386491,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 223498,
+      "bytesRaw": 2951747,
       "encoding": "gzip",
-      "sha256Gz": "b75ad484c1b73c2784f4905261346625e4091efbdb270d789ee998c6e29d5c2b",
-      "sha256": "071866f41c18ce19ac9b668553a6d2fc7950e7fa0351c0716ed639b7b9fcd47b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/pl-prawo-jazdy-2026_pack.json.gz"
+      "sha256Gz": "c01b7009e0f5e46dca7c127a2b1f46218a590d345fde8149de32695a73367444",
+      "sha256": "ca83fb0a13d4df74a2ef5e6bf1a6a4bb561929b3a9beced117bac2748e86b655",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/pl-prawo-jazdy-2026_pack.json.gz"
     },
     {
       "appSlug": "pt-recrutamento-centralizado-ts-2026",
@@ -1410,7 +1607,7 @@
       "encoding": "gzip",
       "sha256Gz": "3e5354c51ff69cb2e20660ff0490b99eb19fecbb03a13c2c02a3af1df94181be",
       "sha256": "e1bd07789d4ecde3e61b2d82b6aa5fb34c592772bb24a78e9aac54a9e70d733f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/pt-recrutamento-centralizado-ts-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/pt-recrutamento-centralizado-ts-2026_pack.json.gz"
     },
     {
       "appSlug": "berijbewijs",
@@ -1432,7 +1629,7 @@
       "encoding": "gzip",
       "sha256Gz": "2e9bdb7fd973396fae96d24b043bf4badaaf539949e9733af5146ba91b2c155b",
       "sha256": "03a9c83ef591015b4634c48bd8cf973b7c53a03eb814bebc27b9a73e7abe65ca",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/berijbewijs_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/berijbewijs_pack.json.gz"
     },
     {
       "appSlug": "tolcpass",
@@ -1447,14 +1644,14 @@
       ],
       "subjectCount": 10,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T18:45:26+09:00",
-      "bytes": 223468,
-      "bytesRaw": 2199658,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 362018,
+      "bytesRaw": 4557042,
       "encoding": "gzip",
-      "sha256Gz": "e07b0bef853c77dfb28bc78e3227462376a8ee2adb552f45d9505a116417c1f4",
-      "sha256": "099755259b90d34bd93606ef7bed7953915046900346275448c8ec9771e7c7f1",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/tolcpass_pack.json.gz"
+      "sha256Gz": "e00aca356043044d2b2a4ef0b0cf1fba7bda9cdcf578df232dee8f6fbac301ea",
+      "sha256": "0eb4ef9ee16d8d59bb84c827d76b74709a956f6f725a8e1e75518d6e0131890a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/tolcpass_pack.json.gz"
     },
     {
       "appSlug": "ltregitra",
@@ -1476,7 +1673,7 @@
       "encoding": "gzip",
       "sha256Gz": "c6e78bf2f3b9f43e2852de6cf983f1a2f843a2c4d794c0a98048191b6e377dde",
       "sha256": "c86c8c580124dcdef57ab00bc15c60993bec91a72d19372e579f9b15321d4923",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/ltregitra_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/ltregitra_pack.json.gz"
     },
     {
       "appSlug": "ukgcapass",
@@ -1491,14 +1688,14 @@
       ],
       "subjectCount": 18,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T15:12:16+09:00",
-      "bytes": 165855,
-      "bytesRaw": 2091999,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:40+09:00",
+      "bytes": 242261,
+      "bytesRaw": 3951377,
       "encoding": "gzip",
-      "sha256Gz": "69f8f061bce4e373d27d97fc20b9402ea827a444fb5a3b17c42a7c545e3211d1",
-      "sha256": "a79216f480a73bacf4909ca9eab523cd384d04830daa0aa8a338535256aa6fe9",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/ukgcapass_pack.json.gz"
+      "sha256Gz": "d05a0f42dedd82952c0d54b03459c744ca3d77705b63c71dc4cb585b6ad64dd2",
+      "sha256": "fbf29c92b76a462061a5168746179b64e59816aeb882c4bebabda7c76dafb2e5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/ukgcapass_pack.json.gz"
     },
     {
       "appSlug": "it-vvf-vigile-fuoco-2026",
@@ -1520,7 +1717,7 @@
       "encoding": "gzip",
       "sha256Gz": "49e37591511197be7064a7f3dada3f6089ac16e1c910ae4254acf0cd42adb335",
       "sha256": "1eec8f726db1d8a0b9ee818cd3c72f8df0cf10d1c693b30517b86baec91b3893",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/it-vvf-vigile-fuoco-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/it-vvf-vigile-fuoco-2026_pack.json.gz"
     },
     {
       "appSlug": "atfuehrerschein",
@@ -1542,7 +1739,7 @@
       "encoding": "gzip",
       "sha256Gz": "39aa58bbe43f53613e317593b681fe000b81c513a2fb8afce6937ee0e35f431f",
       "sha256": "d75c874b56593273b05f63ad6a08585fc3899949b5347b702413cc1b6486a5e1",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/atfuehrerschein_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/atfuehrerschein_pack.json.gz"
     },
     {
       "appSlug": "gr-asep-panhellenic-2026",
@@ -1564,7 +1761,7 @@
       "encoding": "gzip",
       "sha256Gz": "52d476d66483785aed9c710c3706e4d2fc08998789b0002ae8f5a76e873addbd",
       "sha256": "dc6f17e21b49f9d8ef5c7e2157ee4cfa946cf68e2f482c84490e2a68969af8b8",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/gr-asep-panhellenic-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/gr-asep-panhellenic-2026_pack.json.gz"
     },
     {
       "appSlug": "gryme",
@@ -1586,7 +1783,7 @@
       "encoding": "gzip",
       "sha256Gz": "da8150fea4ae47abb55e477f71beef33bb994c09611cba6606a3739a6e7377f1",
       "sha256": "188fc84f6fb8cdb64925f3d92e946541dc4600cd6a7afac10192dde099b432de",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/gryme_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/gryme_pack.json.gz"
     },
     {
       "appSlug": "bg-dzi-pp-2027",
@@ -1601,14 +1798,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:40+09:00",
-      "bytes": 290545,
-      "bytesRaw": 4269150,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:38+09:00",
+      "bytes": 471377,
+      "bytesRaw": 7625865,
       "encoding": "gzip",
-      "sha256Gz": "8600babcd936c441aeb9b34120562d9ec9623c6e0acf8e06ff48c0c155ebe1bf",
-      "sha256": "f4cc6558f6426502156640baa94e8801ff72abb33e9dd76a53d21ed89714a4c3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/bg-dzi-pp-2027_pack.json.gz"
+      "sha256Gz": "8786c98f3a1d5657517c5bdfc4f8c8699b06132041eda87d1cf4eb0df60687da",
+      "sha256": "0d59a2a54db4ed345bb0f8f83db0e77ff53a870e151ee1382e3236e90ed4a4f4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/bg-dzi-pp-2027_pack.json.gz"
     },
     {
       "appSlug": "icdlpass",
@@ -1623,14 +1820,36 @@
       ],
       "subjectCount": 7,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T16:26:53+09:00",
-      "bytes": 367586,
-      "bytesRaw": 3204689,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:40+09:00",
+      "bytes": 534619,
+      "bytesRaw": 5842917,
       "encoding": "gzip",
-      "sha256Gz": "601025b0fe8fbb9f1c63f7eaf6dc3e75c8bd22ca6ea792ef0de75747a4afcc5a",
-      "sha256": "a197bf9b5cacd470a5eea36f857fce5fea911f9f7d3085f237ffdafa57c06524",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/icdlpass_pack.json.gz"
+      "sha256Gz": "3bc922c2ebe7bb65e2b79dc97c0da67a9f2fe0d76d301e06deaface8c081867e",
+      "sha256": "83cac46fefd661e9f0eb246e4a9f7b3c8519a2d3cb8313c2d95487ff90212d91",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/icdlpass_pack.json.gz"
+    },
+    {
+      "appSlug": "es-granada-administrativo-2027",
+      "appId": "es-granada-administrativo-2027",
+      "packageId": "kr.workinvision.es-granada-administrativo-2027",
+      "title": "그라나다 도 소방청 행정사무원 마스터 — Diputación Provincial de Granada, Agencia Provincial de Extinción de Incendios Administrativo/a de Administración General (C1) (1직 · 단일시험 2부: 100문항(+5 예비) 4지선다 +1,00/−0,33 · 최소 50점, 단답형 50점 · 최소 25점, 총 160분 · 40개 테마 · BOP Granada 177/2026)",
+      "subtitle": "Diputación Provincial de Granada — Organismo Autónomo Agencia Provincial de Extinción de Incendios — Administrativo/a de Administración General, escala de Administración General, subescala Administrativa, Grupo C, Subgrupo C1, turno libre (1 plaza) — oposición libre con un ejercicio único obligatorio y eliminatorio compuesto de dos partes, a realizar en la misma sesión: primera parte, cuestionario tipo test de 100 preguntas más 5 de reserva, cuatro respuestas alternativas, +1,00 por acierto, −0,33 por error, 0,00 en blanco, mínimo 50 puntos (al menos una pregunta por cada uno de los 40 temas); segunda parte, cuestionario de preguntas cortas de tipo teórico-práctico, 0 a 50 puntos, mínimo 25 puntos; duración máxima total 160 minutos — Anexo I: Temario (40 temas: Constitución, Corona y Cortes, organización territorial, Estatuto de Autonomía para Andalucía, administración local y municipio, fuentes del Derecho Administrativo y hacienda local; atención a la ciudadanía, protección de datos, interesado, acto administrativo, expediente, silencio, notificación e instrucción; finalización, revisión, recursos, potestad sancionadora, responsabilidad patrimonial, potestad organizatoria, sesiones locales y expropiación; contratos, subvenciones, patrimonio, presupuesto y empleados públicos; empleo público local, bomberos, retribuciones, Seguridad Social, Agencia y Consorcio de Extinción de Incendios, igualdad de género, Windows y ofimática) — CE 1978; LO 2/2007 (Estatuto de Autonomía para Andalucía); Ley 39/2015; Ley 40/2015; TREBEP; LBRL; LCSP; TRLRHL; Ley 38/2003; Ley 19/2013; RGPD; Ley 12/2007 de Andalucía; Decreto 36/2025 de Andalucía",
+      "tagline": "스페인 그라나다 도의회 산하 자치기구인 그라나다 도 소방청(Agencia Provincial de Extinción de Incendios)이 뽑는 Administrativo/a de Administración General(일반행정 서기, C1) 1명 공개채용 시험입니다. BOP Granada 177호(2026-09-14) 기초에 따르면 단일 시험이 두 부분으로 나뉩니다. 1부는 40개 테마 전체에서 100문항(+5 예비)을 4지선다로 출제하고 정답 +1.00·오답 −0.33·무응답 0.00, 최소 50점이어야 통과하며, 2부는 같은 테마의 단답형(preguntas cortas) 50점 만점, 최소 25점입니다. 총 시험시간은 160분입니다. 헌법·안달루시아 자치법규·지방자치·행정절차·공공계약·지방재정·예산·공무원 제도·안달루시아 소방공무원 제도·사회보장·성평등·사무자동화(Windows·Ofimática)까지 40개 테마에서 고루 출제됩니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Administrativo/a de Administración General (Grupo C, Subgrupo C1) — Diputación Provincial de Granada, Agencia Provincial de Extinción de Incendios, 1 plaza, turno libre — oposición: 1.ª parte, test de 100 preguntas (+5 de reserva), 4 respuestas alternativas, +1,00 por acierto y −0,33 por error, mínimo 50 puntos; 2.ª parte, preguntas cortas teórico-prácticas, 0–50 puntos, mínimo 25; duración máxima total 160 minutos — Anexo I: 40 temas"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:32:21+09:00",
+      "bytes": 4296094,
+      "bytesRaw": 33688271,
+      "encoding": "gzip",
+      "sha256Gz": "38005c173d03c8f65ab031821ca5a5bdf40fead7bd2e0454389bfc028eb5ee50",
+      "sha256": "76ca53f8f6fe0b4759675d33a2d0209574c6e09925bf82cd1786a372e90fdba2",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-granada-administrativo-2027_pack.json.gz"
     },
     {
       "appSlug": "fr-de-cert-master",
@@ -1645,14 +1864,14 @@
       ],
       "subjectCount": 1,
       "questionCount": 460,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-12T00:00:58+09:00",
-      "bytes": 36152,
-      "bytesRaw": 202244,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:53+09:00",
+      "bytes": 53489,
+      "bytesRaw": 507230,
       "encoding": "gzip",
-      "sha256Gz": "b2c56c754079ae57004054b70b91bae0e8b4f1dcd4c8df1a764f2e1f4ea058d6",
-      "sha256": "58001bcb4685737c2c94add12eed0e601286a07617f6a20eca3b1f47f2632c90",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/fr-de-cert-master_pack.json.gz"
+      "sha256Gz": "cbdaf307fbf40bf2ec8fba058ba842b00d3c8b73402b13b7d402dfcaf3b85b32",
+      "sha256": "de663863cf8b5fef0ba38b5002a87e162967dfb567aeb531bcbcd42d1c6a73ff",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/fr-de-cert-master_pack.json.gz"
     },
     {
       "appSlug": "de-angelschein-2026",
@@ -1674,7 +1893,7 @@
       "encoding": "gzip",
       "sha256Gz": "1008f53c910296b12558adf2a0e7a6d18a945c0c20ee805ccf57af5a74f94511",
       "sha256": "cae57ca3b46e6b1f93d40e4ab362710175b9206e6cc30382bf1c5e67f0fcba6b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/de-angelschein-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/de-angelschein-2026_pack.json.gz"
     },
     {
       "appSlug": "eu-de-tax-wp-ihk-pro",
@@ -1689,14 +1908,14 @@
       ],
       "subjectCount": 21,
       "questionCount": 2510,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:30+09:00",
-      "bytes": 239270,
-      "bytesRaw": 2507270,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 420787,
+      "bytesRaw": 6029063,
       "encoding": "gzip",
-      "sha256Gz": "ee1964f5f50bf17899fe1ef4cc7929d8f6576fee2d64b39b472cf779e41dba13",
-      "sha256": "8e3d0f53be3b1405d01d3f2415a448a9dfba45d98a1d8f278a68bc868e6f32d6",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/eu-de-tax-wp-ihk-pro_pack.json.gz"
+      "sha256Gz": "698bcdc24f360508280fd8f017205a32c5de29d7103e9d423e87b0796d1d63bd",
+      "sha256": "20125edf704f840f9f51c484ecd89a2cbff8f82ee5deab9de59f120ff4759356",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/eu-de-tax-wp-ihk-pro_pack.json.gz"
     },
     {
       "appSlug": "de-jagdschein-2026",
@@ -1718,7 +1937,7 @@
       "encoding": "gzip",
       "sha256Gz": "27c2d56289e03a4f56a7bd12126dc6a06dc8b1c42ad0940880397ee684555d30",
       "sha256": "e7185df0ed114194fe5b6fea914f7e7136993c958e81baf514f8e9bd6fe85092",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/de-jagdschein-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/de-jagdschein-2026_pack.json.gz"
     },
     {
       "appSlug": "20-ttalki-de-fuehrerschein",
@@ -1733,14 +1952,124 @@
       ],
       "subjectCount": 1,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:28+09:00",
-      "bytes": 146815,
-      "bytesRaw": 1159622,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 232450,
+      "bytesRaw": 2949125,
       "encoding": "gzip",
-      "sha256Gz": "4249e297cccdd3846067c3ac1ce3632f3154cf30a77d4eae151c13e80ff318c7",
-      "sha256": "ebe5a64589fee1258b39bdf3ffd6468bf1795eb0e50393075b070476581f9f70",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/20-ttalki-de-fuehrerschein_pack.json.gz"
+      "sha256Gz": "1a895222921823f64b5e3936b22b848db78b97d9ca2c984f4d7b0f6feb0c0112",
+      "sha256": "767203039c3ba3798d59844cb87eb3589489a1a4aeb0e4f6aa838e63172bec68",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/20-ttalki-de-fuehrerschein_pack.json.gz"
+    },
+    {
+      "appSlug": "es-leon-auxiliar-administrativo-2027",
+      "appId": "es-leon-auxiliar-administrativo-2027",
+      "packageId": "kr.workinvision.es-leon-auxiliar-administrativo-2027",
+      "title": "레온 도의회 행정보조원 마스터 — Diputación Provincial de León Auxiliar Administrativo/a (C/C2, 17직) (테스트 40문항+4 예비 · 60분 · 4지선다 · +1,00/−0,33/0,00 · 최소 5점 · 실무 60분 · 29개 테마 · BOP León 8/2026)",
+      "subtitle": "Diputación Provincial de León — Auxiliar Administrativo/a, Administración General, subescala Auxiliar, grupo/subgrupo C/C2, OEP 2023–2025, 17 plazas (13 turno libre, 4 turno discapacidad) — oposición con un ejercicio único de dos partes: primera parte, cuestionario de 40 preguntas (+4 de reserva) sobre todo el temario, 4 respuestas alternativas, 60 minutos, +1,00 por acierto, −0,33 por error, 0,00 en blanco, mínimo 5 sobre 10; segunda parte, supuesto(s) práctico(s) de 60 minutos — Temario (Anexo I): Bloque I temas 1–8 (Constitución, derechos, Corona, Cortes y Gobierno, organización territorial y Estatuto de Castilla y León, Unión Europea, igualdad, protección de datos y transparencia, prevención de riesgos laborales), Bloque II temas 1–8 (Ley 39/2015, acto administrativo, validez, procedimiento, administración electrónica, Ley 40/2015, contratos del sector público) y Bloque III temas 1–13 (administración local, provincia, municipio, órganos colegiados, ordenanzas, subvenciones, personal local y TREBEP, haciendas locales, presupuesto, Windows 11, Word y Excel 2016) — CE 1978; LO 14/2007; Ley 39/2015; Ley 40/2015; TREBEP; LBRL; LOREG; LCSP; TRLRHL; Ley 38/2003; Ley 31/1995; LO 3/2007; Ley 1/2003 y Ley 2/2013 de Castilla y León; RGPD y LO 3/2018; Ley 19/2013",
+      "tagline": "스페인 레온 도의회(Diputación Provincial de León)가 뽑는 Auxiliar Administrativo/a(행정보조원, C/C2) 17명(자유전형 13, 장애인 전형 4) 공개채용 시험입니다. BOP León 8호(2026-01-14) 기초에 따르면 단일 시험이 두 부분으로 나뉘며, 1부는 29개 테마 전체에서 40문항(+4 예비), 4지선다, 60분, 정답 +1.00·오답 −0.33·무응답 0.00, 10점 만점에 5점 이상이어야 통과합니다. 2부는 테마와 관련된 실무형 문제(60분)입니다. 출제 범위는 헌법·국가기구, 카스티야레온 자치법령, 유럽연합, 평등·데이터보호·산업안전, 행정절차법·행정행위·행정심판, 공공계약, 지방자치·지방재정·예산과 사무자동화(Windows 11, Word·Excel 2016)입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar Administrativo/a (Grupo C, Subgrupo C2) — Diputación Provincial de León, OEP 2023–2025, 17 plazas (13 turno libre, 4 turno discapacidad) — oposición: ejercicio único de dos partes — primera parte, cuestionario de 40 preguntas (+4 de reserva) sobre todo el temario, 4 respuestas alternativas, 60 minutos, +1,00 por acierto y −0,33 por error, 0,00 en blanco, calificación 0–10 con mínimo 5; segunda parte, supuesto práctico de 60 minutos"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:29:59+09:00",
+      "bytes": 4641980,
+      "bytesRaw": 39534232,
+      "encoding": "gzip",
+      "sha256Gz": "3fd03fe0239509d34b046388cacad6cb76399ee310d6d12b6a15676c28ffd49d",
+      "sha256": "f6d8b2e9f37318903498736d48f8bfaebd07c89b8580b1e1a00d44a6b6f7160a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-leon-auxiliar-administrativo-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-comunidad-madrid-auxiliares-c2-2027",
+      "appId": "es-comunidad-madrid-auxiliares-c2-2027",
+      "packageId": "kr.workinvision.es-comunidad-madrid-auxiliares-c2-2027",
+      "title": "마드리드주 행정보조원(C2) 마스터 — Comunidad de Madrid, Cuerpo de Auxiliares, Administración General (Grupo C, Subgrupo C2 · 673 plazas · Orden 1628/2026 · BOCM núm. 165 · bloque I 40문항 + bloque II 30문항 · 4지선다)",
+      "subtitle": "Comunidad de Madrid · Consejería de Economía, Hacienda y Empleo · Cuerpo de Auxiliares, Administración General, Grupo C, Subgrupo C2 · acceso libre 673 plazas (47 reservadas a discapacidad) + promoción interna 10 · Orden 1628/2026, de 25 de junio (B.O.C.M. núm. 165, de 13 de julio de 2026) · primer ejercicio: 40 preguntas del bloque I (temas 1–15), cuatro respuestas alternativas, 45 minutos, 0–50 puntos (mínimo 25) · segundo ejercicio: 30 preguntas del bloque II (temas 16–21: Windows 11 y Microsoft 365 versión escritorio), 35 minutos, 0–50 puntos (mínimo 25) · primer ejercicio en junio de 2027 · Anexo III (21 temas)",
+      "tagline": "스페인 마드리드 자치주(Comunidad de Madrid) 경제재정고용부가 행정보조원(Cuerpo de Auxiliares, Administración General, Grupo C, Subgrupo C2)을 공개채용하는 시험입니다. 2026년 7월 13일자 BOCM 제165호(Orden 1628/2026)로 자유응시 673명(장애인 전형 47명 포함)과 내부승진 10명을 공고했습니다. 1차 시험은 ANEXO III의 bloque I(테마 1~15: 헌법·마드리드 자치령·정부조직·법원·행정행위·LPAC·행정소송·투명성·개인정보·공공계약·공무원법·사회보장·재정·양성평등·시민서비스·행정문서)에서 40문항, 2차 시험은 bloque II(테마 16~21: Windows 11, Word, Excel, Access, Power BI, Outlook, Microsoft 365 협업도구)에서 30문항이며, 각각 4지선다·오답 1/3 감점·50점 만점에 25점 이상이면 통과입니다. 1차 시험은 2027년 6월에 치러집니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Cuerpo de Auxiliares, Administración General (Grupo C, Subgrupo C2) — Comunidad de Madrid — acceso libre, oposición (orden 1628/2026)"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:27:56+09:00",
+      "bytes": 2511454,
+      "bytesRaw": 25508398,
+      "encoding": "gzip",
+      "sha256Gz": "215c1f0d9f88b327c0181912a899fef96f9b7a519332ff38444d9bf4bd870f34",
+      "sha256": "2d9883313e513cdb8830619a17bcfccef048011cf7c6e29fe0b058e56f533dbc",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-comunidad-madrid-auxiliares-c2-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "md-ance-digital-2026",
+      "appId": "md-ance-digital-2026",
+      "packageId": "kr.workinvision.md-ance-digital-2026",
+      "title": "몰도바 ANCE 디지털 역량 인증평가 마스터 — Evaluarea competențelor digitale 4지선다 4영역 (Informații și date · Comunicare și colaborare · Creare de conținut digital · Siguranță și rezolvarea problemelor)",
+      "subtitle": "ANCE / Ministerul Educației și Cercetării · niveluri elementar·intermediar·avansat · fiecare cu patru variante de răspuns, dintre care una singură corectă",
+      "tagline": "몰도바 교육연구부와 국가교육과정평가청(ANCE)이 2025년 처음 도입한 디지털 역량 인증평가 문언 그대로 — 「Testul include itemi de tip grilă, fiecare cu patru variante de răspuns, dintre care una singură corectă」라서 문항마다 네 개 선택지 중 하나만 정답입니다. 결과에 따라 elementar·intermediar·avansat 세 수준으로 인증되며, 인증서는 리세우 입학과 대학 교과 면제에 쓰입니다",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Evaluarea competențelor digitale — certificare oficială ANCE (nivelurile elementar · intermediar · avansat)"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:53+09:00",
+      "bytes": 542165,
+      "bytesRaw": 7166458,
+      "encoding": "gzip",
+      "sha256Gz": "06360c4b17a209c68437bef39196125e2430ad170e831854b10e8af23ba38ced",
+      "sha256": "099d6aa6740c110a3c7bd61de74534e2d24ddaed25b399cb0b5f4789b6077b3f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/md-ance-digital-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "es-murcia-auxiliar-administrativo-2027",
+      "appId": "es-murcia-auxiliar-administrativo-2027",
+      "packageId": "kr.workinvision.es-murcia-auxiliar-administrativo-2027",
+      "title": "무르시아시 행정보조원(C2) 마스터 — Ayuntamiento de Murcia, Auxiliar Administrativo (Grupo C, Subgrupo C2 · 20 plazas · OEP 2025 · BORM núm. 49 · 60 + 15문항 · 4지선다 · error −1/3)",
+      "subtitle": "Ayuntamiento de Murcia · Auxiliar Administrativo · Grupo C · Subgrupo C2 · Escala Administración General · Subescala Auxiliar · 20 plazas (18 turno libre + 2 reserva discapacidad) · OEP 2025 · BORM núm. 49, de 28 de febrero de 2026 (anuncio 901) · BOE núm. 62, de 11 de marzo de 2026 (BOE-A-2026-5663) · concurso-oposición · oposición: 60 preguntas (temario general, 0–20 puntos, mínimo 10) + 15 preguntas (supuesto práctico, temario específico, 0–40 puntos, mínimo 20) · 4 respuestas, error −1/3 · temario: 20 temas (BORM núm. 248, 26-10-2022)",
+      "tagline": "스페인 무르시아시(Ayuntamiento de Murcia)가 2025년 공공고용제안(OEP 2025)에 따라 행정보조원(Auxiliar Administrativo, Grupo C, Subgrupo C2) 20명(자유응시 18명 + 장애인 전형 2명)을 공개채용하는 시험입니다. 2026년 2월 28일자 BORM 제49호(제901호 고시)로 공고되고 3월 11일 BOE 제62호에 발췌가 실렸습니다. 오시험은 단일 시험을 두 부분으로 나눠 치릅니다: 제1부는 일반 테마(4개 테마)에서 60문항 4지선다(0~20점, 최소 10점), 제2부는 실무 사례 문제(특별 테마 16개 대상)로 15문항 4지선다(0~40점, 최소 20점)이며, 오답은 정답 1문항 값의 1/3을 감점합니다. 테마는 2022년 10월 26일자 BORM 제248호에 실린 일반 테마 4개와 행정보조원 특별 테마 16개 등 모두 20개입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar Administrativo (Grupo C, Subgrupo C2) — Ayuntamiento de Murcia — OEP 2025 — oposición: 60 + 15 preguntas tipo test"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:31:05+09:00",
+      "bytes": 3298566,
+      "bytesRaw": 29878113,
+      "encoding": "gzip",
+      "sha256Gz": "d31f9ed06043235b4c8f94c17bae134053d1147909ec638db3a802f6052f5bdb",
+      "sha256": "1b5cb6f03ee2e81cbd60c5e7931358da854ed50e704ad933f2292ea7e67d4643",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-murcia-auxiliar-administrativo-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-generalitat-valenciana-a1-01-2027",
+      "appId": "es-generalitat-valenciana-a1-01-2027",
+      "packageId": "kr.workinvision.es-generalitat-valenciana-a1-01-2027",
+      "title": "발렌시아주 상급행정관 A1-01 마스터 — Generalitat Valenciana Cuerpo Superior de Administración A1-01 (cuerpo general, turno libre · convocatoria 1/26 · 75 temas · 160문항+40문항 4지선다)",
+      "subtitle": "Comunitat Valenciana · Generalitat Valenciana · Conselleria de Economía, Hacienda y Administración Pública · Cuerpo Superior de Administración A1-01, cuerpo general, turno libre (convocatoria 1/26, Orden 35/2026, DOGV núm. 10400 de 08-07-2026) · 29 plazas (26 turno libre · 2 discapacidad · 1 enfermedad mental) · primer ejercicio: 160 preguntas (50 parte general + 110 parte especial) por la mañana y 40 preguntas teórico-prácticas por la tarde, 4 respuestas alternativas y solo una correcta · 0–50 puntos, mínimo 25; cada parte 0–25, mínimo 10 (40% de netas); netas = aciertos − errores/3 · segundo ejercicio: 2–3 supuestos prácticos · curso selectivo del IVAP",
+      "tagline": "발렌시아 자치정부(Generalitat Valenciana)가 시행하는 Cuerpo Superior de Administración A1-01(상급행정관, cuerpo general) 공개채용시험입니다. Orden 35/2026호(DOGV 10400, 2026-07-08)가 29개 직위를 공고했고 시험은 두 가지 필기시험과 IVAP 연수로 치릅니다. 첫째 날 오전에는 75개 테마(일반 15 + 특별 60) 전체에서 160문항(일반 50 + 특별 110), 오후에는 특별 부분에서 40문항의 이론·실무형 문제가 출제되며, 모두 4지선다 단일정답입니다. 오답은 정답 가치의 1/3을 감점하고, 각 부분에서 순정답 40% 이상을 받아야 첫째 시험을 통과합니다. 범위는 스페인 헌법·발렌시아 자치법·행정절차법(39/2015)·공공부문 법(40/2015)·공무원법(4/2021)·유럽연합법·지방재정과 예산입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Cuerpo Superior de Administración A1-01, cuerpo general, turno libre (Generalitat Valenciana) — convocatoria 1/26"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:28:10+09:00",
+      "bytes": 3062007,
+      "bytesRaw": 25558039,
+      "encoding": "gzip",
+      "sha256Gz": "950765e2560f952c3da28428736a16f72ca9e633003553696b07e73361ae238c",
+      "sha256": "93cb3281070d5016e19b156ce6567f254491249c1e9655d372e9cec16bb12bb0",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-generalitat-valenciana-a1-01-2027_pack.json.gz"
     },
     {
       "appSlug": "euro-baltics-adriatic-driving-2026",
@@ -1758,14 +2087,36 @@
       ],
       "subjectCount": 4,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T14:28:59+09:00",
-      "bytes": 171714,
-      "bytesRaw": 1634657,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 270609,
+      "bytesRaw": 3693874,
       "encoding": "gzip",
-      "sha256Gz": "d39901d80281b7ec1f9d19dcfe024b802321bb3c330a4e6fb22c50d806490034",
-      "sha256": "b4cbe9acfb4c11f1fc12183c44d7403de1a80b1fc8e80e0d000568fd813938ab",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-baltics-adriatic-driving-2026_pack.json.gz"
+      "sha256Gz": "52156d01b7c85e2908b340df87f047b0b2b106f13e624efb048bf6ade4c2c019",
+      "sha256": "97b4bdbc5388938c3307f1dc1acc4707e684d2776e7d00f4cce65e0d20281fe4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-baltics-adriatic-driving-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "es-ayuntamiento-benicassim-auxiliar-2027",
+      "appId": "es-ayuntamiento-benicassim-auxiliar-2027",
+      "packageId": "kr.workinvision.es-ayuntamiento-benicassim-auxiliar-2027",
+      "title": "베니카심 행정보조원 마스터 — Ayuntamiento de Benicàssim Auxiliar Administrativo/a (C2 · turno libre · BOP Alicante núm. 91 · 25+25문항 4지선다 · 20 temas)",
+      "subtitle": "Comunitat Valenciana · Ayuntamiento de Benicàssim (Castellón) · Escala de Administración General, Subescala Auxiliar, Grupo C, Subgrupo C2 · turno libre, oposición · OEP 2023/2025/2026 · 11 plazas (10 turno libre: 7 general + 3 discapacidad; 1 promoción interna) · 1.er ejercicio: 25 preguntas + 5 de reserva del ANEXO I, 60 minutos · 2.º ejercicio: 25 preguntas + 5 de reserva del ANEXO II, 60 minutos · cuatro respuestas alternativas, solo una cierta · 0–10 puntos (mínimo 5) y R = (A − E/(n−1))/N × 10 · 3.er ejercicio: dos supuestos teórico-prácticos, 2 horas, 0–20 puntos",
+      "tagline": "발렌시아주 카스테욘 지역 베니카심시가 행정보조원(Auxiliar Administrativo/a, C2)을 공개채용하는 시험입니다. 2026년 7월 30일 재정된 BOP 알리칸테 제91호(사무번호 03435-2026-U)가 OEP 2023·2025·2026분 11개 직위를 공고했습니다(자유응시 10명 중 7명 일반·3명 장애, 내부승진 1명). 자유응시는 3단계 시험입니다: 1차는 ANEXO I(10개 테마)에서 25문항(+예비 5문항)을 60분에, 2차는 ANEXO II(10개 테마)에서 25문항(+예비 5문항)을 60분에 풀며 모두 4지선다 단일정답입니다. 채점식은 R = (A − E/(n−1))/N × 10으로 오답은 정답의 1/3을 감점하고 각 10점 만점에 5점 이상이어야 합니다. 3차는 실무 사례형 2문제(2시간, 20점)입니다. 범위는 스페인 헌법·평등법·지방자치법(Ley 7/1985)·행정절차법(39/2015)·공공부문법(40/2015)·공무원기본법(TREBEP)·지방재정법(TRLRHL)·산업안전보건법(31/1995)·공공계약법(LCSP)·보조금기본법(LGS)입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar Administrativo/a (Escala de Administración General, Subescala Auxiliar, C2) — Ayuntamiento de Benicàssim, turno libre, oposición"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:30:38+09:00",
+      "bytes": 3202459,
+      "bytesRaw": 25558403,
+      "encoding": "gzip",
+      "sha256Gz": "5b29f1a0284e5cddc549c2bea459751e7a75bc15882f1ebf52cdbc455ddc19d7",
+      "sha256": "3c52b19b6cf6ebf8c7a21c6271fecd4c23de17e346b3e72954ad0c73781b6a1a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-ayuntamiento-benicassim-auxiliar-2027_pack.json.gz"
     },
     {
       "appSlug": "be-toelatingsexamen-arts-tandarts-2027",
@@ -1780,14 +2131,36 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:02+09:00",
-      "bytes": 652614,
-      "bytesRaw": 4800687,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:38+09:00",
+      "bytes": 914939,
+      "bytesRaw": 8166634,
       "encoding": "gzip",
-      "sha256Gz": "a73ae17f68232063b8936f4faf4003511c95adc4ccc87bc3b5ce748338db857e",
-      "sha256": "a79be438d97666321b0f3e3737b45d3742623db6dd9eb1a7eab81999269fd3b3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/be-toelatingsexamen-arts-tandarts-2027_pack.json.gz"
+      "sha256Gz": "7c8217129fd1cfeacc9c761df3dbed4238bfddc6a541beafcce10ddbad9cd626",
+      "sha256": "3c73195d3397c0747923392e3e95216517693bbc344199ad15a41b14eecc1cd5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/be-toelatingsexamen-arts-tandarts-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ba-tk-eksterna-matura-2027",
+      "appId": "ba-tk-eksterna-matura-2027",
+      "packageId": "kr.workinvision.ba-tk-eksterna-matura-2027",
+      "title": "보스니아 Tuzla kanton Eksterna matura 마스터 — 통합시험(integralni test) 4지선다 3과목 (Bosanski, hrvatski i srpski jezik i književnost · Matematika · Engleski jezik) 3,300문항",
+      "subtitle": "Pedagoški zavod Tuzlanskog kantona · Katalog maturskog ispita (Tuzla 2023) · Pravilnik (Sl. novine TK 2/24, 4/24, 9/24, 8/25) · 「obilježavanjem slova točnoga odgovora između četiriju ponuđenih」",
+      "tagline": "보스니아 헤르체고비나 Tuzla 주(州)의 외부 마투라(eksterna matura) 통합시험 문언 그대로 — 문항마다 «네 개의 보기 중 정답 하나의 글자를 표시»(između četiriju ponuđenih)하는 4지선다이며, BHS어·수학·영어 통합시험은 3시간입니다. 앱은 통합시험의 4지선다 문항만 수록합니다",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Eksterna matura Tuzlanskog kantona — Integralni test (Bosanski, hrvatski i srpski jezik i književnost · Matematika · Engleski jezik)"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:38+09:00",
+      "bytes": 501321,
+      "bytesRaw": 7399706,
+      "encoding": "gzip",
+      "sha256Gz": "6ed4cdf0423852f997fdf9c9d4e7ae86fc84a7b5e2638013614d206457be7a5a",
+      "sha256": "345eb80842703d45e4f811211a9e7c1bec8fce83ee6df21fde6d3779fcc8da60",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/ba-tk-eksterna-matura-2027_pack.json.gz"
     },
     {
       "appSlug": "nordic-no-dk-fi-driving-2026",
@@ -1804,14 +2177,58 @@
       ],
       "subjectCount": 3,
       "questionCount": 2115,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:32+09:00",
-      "bytes": 164611,
-      "bytesRaw": 1506922,
+      "version": "1.0.3",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 264404,
+      "bytesRaw": 3290613,
       "encoding": "gzip",
-      "sha256Gz": "c4d13ed04c4b0eb2e6df86e2d5a486873a5fb8f869fa1b0653cb4441a6beef2b",
-      "sha256": "764a9893a4d06478d21b242bbed5bb7b884389669b0844f011f95301ee4f0efb",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/nordic-no-dk-fi-driving-2026_pack.json.gz"
+      "sha256Gz": "59605a29a8df6001e435059db49b44644726986d880d9f8945f9681636c2e6eb",
+      "sha256": "ba7b9c441a06b105c8c41c7ce044dc8adc4541a11679d988e6faadf8ba4dc551",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/nordic-no-dk-fi-driving-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "es-zaragoza-diputacion-auxiliar-2027",
+      "appId": "es-zaragoza-diputacion-auxiliar-2027",
+      "packageId": "kr.workinvision.es-zaragoza-diputacion-auxiliar-2027",
+      "title": "사라고사 도의회 행정사무원 마스터 — Diputación Provincial de Zaragoza, Auxiliar de Administración General (C2) (26직 · 20개 테마: 일반 4 + 특화 16 · 1차 100문항 4지선다 90분 R=A−E/3 · 최소 5점 · 2차 실무형 · 최소 5점 · BOPZ 57/2026 · BOE-A-2026-6897)",
+      "subtitle": "Diputación Provincial de Zaragoza — Escala de Administración General, subescala Auxiliar, Grupo C, Subgrupo C2 — Auxiliar de Administración General, 26 plazas en turno libre (OEP 2023: 7; OEP 2024: 10; OEP 2025: 9), oposición libre — Decreto núm. 464, de 6 de marzo de 2026; BOPZ núm. 57, de 12 de marzo de 2026; BOE núm. 74, de 25 de marzo de 2026 (BOE-A-2026-6897) — Primer ejercicio: cuestionario tipo test de 100 preguntas con cuatro respuestas alternativas, 90 minutos, fórmula R = A − E/3, calificación 0 a 10 con mínimo 5,00; Segundo ejercicio: supuestos prácticos sobre el Anexo II, mínimo 5,00; Anexo II Temario: 20 temas (materias comunes 1–4, materias específicas 5–20); tasa 6,01 €; plazo de solicitudes 20 días hábiles desde el día siguiente a la publicación en el BOE",
+      "tagline": "스페인 사라고사 도의회(Diputación Provincial de Zaragoza)가 시행하는 일반행정 보조직(Auxiliar de Administración General, C2) 공개채용 시험입니다. 1차는 Anexo II의 20개 테마에서 100문항 4지선다(90분, R = A − E/3, 최소 5/10점)이고, 2차는 실무 사례형으로 최소 5/10점을 받아야 합니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar de Administración General (C2) — Diputación Provincial de Zaragoza: 26 plazas · oposición libre · 20 temas (Anexo II) · primer ejercicio 100 preguntas 4 alternativas 90 minutos R = A − E/3 · mínimo 5,00 puntos · segundo ejercicio supuestos prácticos · mínimo 5,00 puntos"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:29:39+09:00",
+      "bytes": 2893932,
+      "bytesRaw": 28785241,
+      "encoding": "gzip",
+      "sha256Gz": "11698e85eaa110f2501c7448bbb236af806dd762892787d9d56cbd3a49ff930a",
+      "sha256": "20da23a27fbeb777aec09ff52557fdf5bd5d45be804aada287efeb1dbc4cbf13",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-zaragoza-diputacion-auxiliar-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-sevilla-auxiliar-administrativo-2027",
+      "appId": "es-sevilla-auxiliar-administrativo-2027",
+      "packageId": "kr.workinvision.es-sevilla-auxiliar-administrativo-2027",
+      "title": "세비야 도의회 행정보조원 마스터 — Diputación Provincial de Sevilla Auxiliar Administrativo (Subgrupo C2) (24직 · 테스트 이론 30+실무 30문항 80분 · 4지선다 · 20개 테마 · LibreOffice 25.8.2+ · BOP Sevilla 155/2025, rectificado BOP 237/2025)",
+      "subtitle": "Diputación Provincial de Sevilla — Área del Empleado Público — Auxiliar Administrativo/Auxiliar Administrativa (Grupo C, Subgrupo C2), OEP 2023 y 2024 — 24 plazas (21 turno libre, 3 reserva de discapacidad física y/o sensorial) — oposición: primer ejercicio (80 minutos) test teórico de 30 preguntas (+5 reserva) y test práctico de 30 preguntas (+5 reserva), 4 respuestas alternativas, 0–10 puntos, mínimo 5, penalización 1 acierto por cada 3 errores, regla del tercio; segundo ejercicio práctico (máx. 2 horas) de preguntas cortas de desarrollo escrito — 20 temas (materias comunes 1–8, materias específicas 9–20) — BOP Sevilla núm. 155, 13-08-2025, rectificado BOP núm. 237, 10-12-2025; BOE núm. 22, 24-01-2026",
+      "tagline": "스페인 안달루시아 세비야 도의회(Diputación Provincial de Sevilla)가 공고한 행정보조원(Auxiliar Administrativo, Subgrupo C2) 공채 시험입니다. BOP Sevilla 155호(2025-08-13)와 237호(2025-12-10) 개정에 따르면 24개 직위(자유응시 21, 장애인 예비 3)를 뽑고, 1차 시험은 80분 동안 이론 테스트 30문항(+5 예비)와 실무 테스트 30문항(+5 예비)의 4지선다로 치러지며 각각 0~10점·5점 이상 합격이고 오답 3개당 정답 1개 감점입니다. 2차 시험은 최대 2시간의 서술형 단답 실무시험입니다. 출제 범위는 20개 테마(공통 1~8, 특별 9~20)이며 헌법·안달루시아 자치법률·지방제도·지방재정·행정절차·공공계약·지방공무원·예산·LibreOffice 25.8.2 이상·전자청구센터를 다룹니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar Administrativo/Auxiliar Administrativa (Grupo C, Subgrupo C2) — Diputación Provincial de Sevilla, OEP 2023–2024 — test teórico 30 + test práctico 30 (80 min) + prueba práctica de preguntas cortas — 4 respuestas, 0–10, mínimo 5"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:29:47+09:00",
+      "bytes": 3314079,
+      "bytesRaw": 30741975,
+      "encoding": "gzip",
+      "sha256Gz": "e7030f2c3746d703d1c19c44ea3560a04a846bd74288a0a131f1b421de616de8",
+      "sha256": "78c29ca7d6266ab1e8360ff760c5c08c1fe25b611168483c189691e45fb072ba",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-sevilla-auxiliar-administrativo-2027_pack.json.gz"
     },
     {
       "appSlug": "se-korkort-2026",
@@ -1826,14 +2243,102 @@
       ],
       "subjectCount": 43,
       "questionCount": 2005,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:19+09:00",
-      "bytes": 154923,
-      "bytesRaw": 1055841,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 237112,
+      "bytesRaw": 2761626,
       "encoding": "gzip",
-      "sha256Gz": "fa0c0108dab6f8697dd6974257ac4643ad18e0f37e170bad49d85c79e0117b31",
-      "sha256": "7f11443239c19b073dde998c37f54767aa9083fcd5ba727c25052a75942c2131",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/se-korkort-2026_pack.json.gz"
+      "sha256Gz": "0cf834acf93a36562d21a7b20ca37c913f06a1a80755d80d5b84adcee657df17",
+      "sha256": "fc02b6b68158625b099f6f66f3c517c891625e44ccdd2e53b4203b6418088b54",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/se-korkort-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "es-age-gestion-civil-2027",
+      "appId": "es-age-gestion-civil-2027",
+      "packageId": "kr.workinvision.es-age-gestion-civil-2027",
+      "title": "스페인 국가행정 일반관리직(GACE) — Cuerpo de Gestión de la Administración Civil del Estado (ingreso libre · 1.255 plazas · primer ejercicio 100문항·100분·4지선다·오답 ⅓ 감점 · segundo ejercicio supuesto práctico 5문항·150분 · 58 temas · seis bloques)",
+      "subtitle": "Secretaría de Estado de Función Pública — Resolución de 24 de noviembre de 2026 (BOE núm. 294, de 26 de noviembre de 2026, BOE-A-2026-24839), Anexo VII: ingreso libre en el Cuerpo de Gestión de la Administración Civil del Estado (código 1122), 1.255 plazas (122 reservadas a personas con discapacidad ≥ 33%); fase de oposición y curso selectivo; primer ejercicio: cuestionario de un máximo de 100 preguntas (+5 de reserva) con respuestas alternativas, 100 minutos, todas las preguntas con el mismo valor y cada contestación errónea penalizada con un tercio del valor de una correcta; segundo ejercicio: supuesto práctico de 5 preguntas a elegir entre dos, sobre los bloques IV, V y VI, 150 minutos; programa de 58 temas en seis bloques.",
+      "tagline": "스페인 재정·공공기능부 산하 공무원선발위원회(Comisión Permanente de Selección)가 시행하는 국가행정 일반관리직(Cuerpo de Gestión de la Administración Civil del Estado, A2, ingreso libre) 2026년 공고입니다. 2026년 11월 24일 결의(BOE-A-2026-24839)의 Anexo VII에 1,255개 직위, 58개 테마(6개 블록), 두 개의 의무·제거식 필기시험과 INAP의 2주 선택과정(curso selectivo)이 규정되어 있습니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Cuerpo de Gestión de la Administración Civil del Estado (ingreso libre, código 1122) — 1.255 plazas — primer ejercicio: máximo 100 preguntas (+5 de reserva), 4 respuestas alternativas, 100 minutos, cada error resta ⅓; segundo ejercicio: supuesto práctico de 5 preguntas (bloques IV, V y VI), 150 minutos; 58 temas en seis bloques"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:30+09:00",
+      "bytes": 2803616,
+      "bytesRaw": 25607813,
+      "encoding": "gzip",
+      "sha256Gz": "7cc47b8922b277980e4843fd9009765fbeaecf6f569c443ae3ca7bee0eed0187",
+      "sha256": "dca7448843a57b80a80ad322c543aa299d09dc4f6307f2b2da482627a1533e02",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-age-gestion-civil-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-ucm-auxiliar-administrativa-2027",
+      "appId": "es-ucm-auxiliar-administrativa-2027",
+      "packageId": "kr.workinvision.es-ucm-auxiliar-administrativa-2027",
+      "title": "스페인 마드리드 콤플루텐세 대학교 행정보조원 — Escala Auxiliar Administrativa (C2) (48 plazas · oposición libre · BOUC núm. 31, 17-11-2026 · BOE-A-2026-24676 · primer ejercicio 100문항+10 de reserva · 120분 · 4지선다 · 50/100점 · Anexo I 12 temas)",
+      "subtitle": "Universidad Complutense de Madrid — Resolución de 29 de octubre de 2026, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Auxiliar Administrativa, Grupo C, Subgrupo C2 — BOUC núm. 31, de 17 de noviembre de 2026; BOE núm. 292, de 24 de noviembre de 2026, BOE-A-2026-24676: cuarenta y ocho plazas por el sistema de oposición en turno libre (tres reservadas para personas con discapacidad de grado igual o superior al 33 por ciento); titulación Graduado en Educación Secundaria Obligatoria o equivalente; tasa 11,06 euros; plazo de solicitudes de veinte días hábiles. Oposición de dos ejercicios obligatorios y eliminatorios: 1) cuestionario de 100 preguntas con cuatro respuestas alternativas (una solo correcta), más 10 preguntas de reserva, 120 minutos, calificación de 0 a 100 puntos, mínimo 50 puntos; cada respuesta errónea o con respuestas múltiples resta ¼ del valor de una correcta y las no contestadas no penalizan; 2) tres supuestos teórico-prácticos, cada uno con 25 preguntas, más 5 de reserva, 120 minutos, cada supuesto de 0 a 25 puntos, mínimo 40 puntos en el conjunto y ningún 0. La calificación final es la suma de ambos ejercicios. Anexo I: 12 temas",
+      "tagline": "스페인 마드리드 콤플루텐세 대학교(Universidad Complutense de Madrid, UCM)가 2026년 10월 29일 결의(BOUC núm. 31, 17-11-2026 · BOE-A-2026-24676)로 공고한 Escala Auxiliar Administrativa (C2) 48직 oposición libre 시험입니다. 첫 번째 시험은 Anexo I의 12개 테마에서 100문항(+10 예비) 4지선다·120분이며, 0~100점 중 50점 이상이면 통과하고 오답은 1/4 감점됩니다. 두 번째 시험은 세 개의 실무 사례(각 25문항, 120분, 합계 40점 이상·각 0점 불가)입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Escala Auxiliar Administrativa (C2) — Universidad Complutense de Madrid — 48 plazas, oposición en turno libre — primer ejercicio: 100 preguntas (+10 de reserva), 4 respuestas alternativas, 120 minutos, 0–100 puntos, mínimo 50, cada error resta ¼; segundo ejercicio: 3 supuestos teórico-prácticos × 25 preguntas, 120 minutos, mínimo 40/75 y ningún 0; Anexo I: 12 temas"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:32+09:00",
+      "bytes": 2597506,
+      "bytesRaw": 28345116,
+      "encoding": "gzip",
+      "sha256Gz": "9a5948bc018d300258c1a87bc2131c19a865756bcf770faa12b876188c54cdba",
+      "sha256": "f804ff65d85853d7a5d062cee2e3e0c26058a8012a249071bcae4bcfcbce9051",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-ucm-auxiliar-administrativa-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-malaga-auxiliar-administrativo-2027",
+      "appId": "es-malaga-auxiliar-administrativo-2027",
+      "packageId": "kr.workinvision.es-malaga-auxiliar-administrativo-2027",
+      "title": "스페인 말라가시 행정보조원 마스터 — Ayuntamiento de Málaga Auxiliar de Administración General (Subgrupo C2) (60문항 공통 + 60문항 특별 + 실무 · 4지선다 · 27개 테마 · BOPMA núm. 119, 23-06-2026)",
+      "subtitle": "Ayuntamiento de Málaga — Área de Recursos Humanos y Calidad — Auxiliar de Administración General (Grupo C, Subgrupo C2), OEP 2024–2025 — 33 plazas (19 turno libre, 13 discapacidad, 1 enfermedad mental) + hasta 6 plazas adicionales — oposición: 60 preguntas materias comunes + 60 preguntas materias específicas (4 respuestas, máx. 70 min cada una, 0–10, mínimo 5) + supuesto práctico (máx. 90 min) — Temario 27 temas (comunes 1–15, específicas 16–27) — BOPMA núm. 119, 23-06-2026",
+      "tagline": "스페인 안달루시아주 말라가시(Ayuntamiento de Málaga)가 공고한 행정보조원(Auxiliar de Administración General, Subgrupo C2) 공채 시험입니다. BOPMA núm. 119(2026-06-23) 공고에 따르면 33개 직위(자유응시 19, 장애인 13, 정신질환 1)를 뽑고, 최대 6개 추가 직위를 더할 수 있습니다. 1차 시험은 공통 테마 60문항, 2차 시험은 특별 테마 60문항의 4지선다 테스트(각 최대 70분, 0~10점, 5점 이상 합격)이고 3차는 실무 사례(supuesto práctico, 최대 90분)입니다. 출제 범위는 27개 테마(공통 1~15, 특별 16~27)이며, 헌법·안달루시아 자치법률·지방자치기본법(LBRL)·지방재정법(TRLRHL)·행정절차법(LPAC)·공무원기본법(TREBEP)·공공계약법(LCSP)·산업안전보건법(LPRL)·개인정보보호법(LOPDGDD)·양성평등법(LO 3/2007)·젠더폭력법(LO 1/2004)·투명성법(Ley 19/2013)을 다룹니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar de Administración General (Grupo C, Subgrupo C2) — Ayuntamiento de Málaga, OEP 2024–2025 — 60 preguntas comunes + 60 preguntas específicas + supuesto práctico — 4 respuestas, mínimo 5/10"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:31:24+09:00",
+      "bytes": 3944231,
+      "bytesRaw": 34606191,
+      "encoding": "gzip",
+      "sha256Gz": "0ce68edd457929b6b404379dabaac6b8f212dde277ce058cc5120e4d3bd7f3c8",
+      "sha256": "364a2c17970a9b9ee8e31b24927b01c24547484d54e6b27100f7345eab33b2d8",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-malaga-auxiliar-administrativo-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-huesca-ayuntamiento-auxiliar-2027",
+      "appId": "es-huesca-ayuntamiento-auxiliar-2027",
+      "packageId": "kr.workinvision.es-huesca-ayuntamiento-auxiliar-2027",
+      "title": "스페인 우에스카시 행정사무원 — Auxiliar Administrativo/a (C2) (8 plazas · BOA núm. 110, 11-06-2026 · BOE-A-2026-13244 · primer ejercicio 100문항+5 de reserva · 60분 · 4지선다(선택지 수 미인쇄) · acierto 0,10 / error −0,033 · mínimo 5/10 · Anexo I 28 temas)",
+      "subtitle": "Ayuntamiento de Huesca — «Bases reguladoras de las pruebas selectivas para la cobertura en propiedad, por el sistema de oposición libre, de ocho plazas de Auxiliar Administrativo/a pertenecientes al Grupo C, Subgrupo C2» — Resolución de 25 de mayo de 2026 (BOA núm. 110, de 11 de junio de 2026, csv BOA20260611017); BOE núm. 148, de 18 de junio de 2026 (BOE-A-2026-13244): eight plazas incluidas en las ofertas de empleo público de 2024, 2025 y 2026; tasa 11 €; plazo de solicitudes de veinte días hábiles desde el día siguiente a la publicación del extracto en el BOE. Sexta: A) Primer ejercicio obligatorio y eliminatorio — ejercicio tipo test de cien preguntas más cinco de reserva, en un tiempo máximo de sesenta minutos, con respuestas alternativas de las que solo una será la correcta o más correcta, relacionadas con los temas del anexo I; acierto 0,10 puntos, error −0,033 puntos, en blanco sin puntuación; calificado de 0 a 10, mínimo 5 puntos para superarlo. B) Segundo ejercicio obligatorio y eliminatorio — resolución de preguntas cortas sobre supuestos relacionados con Microsoft Office 365 y con los procedimientos, tareas y funciones habituales de la plaza, sin equipos informáticos, 60 minutos, mínimo 5 puntos",
+      "tagline": "스페인 우에스카시(Ayuntamiento de Huesca)가 2026년 5월 25일 결의(Resolución 2944/2026)로 공고한 Auxiliar Administrativo/a (Grupo C, Subgrupo C2) 8직 공채 시험입니다. 첫 번째 필기시험은 Anexo I의 28개 테마에서 100문항(+5 예비) 4지선다·60분이며, 맞으면 0.10점, 틀리면 −0.033점, 최소 5/10점이면 통과입니다. 두 번째 시험은 Microsoft Office 365와 업무 절차에 관한 단답형(서술형) 60분입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar Administrativo/a (C2) — Ayuntamiento de Huesca — 8 plazas, OEP 2024–2026, turno libre, oposición — primer ejercicio: 100 preguntas tipo test (+5 de reserva), 60 minutos, respuestas alternativas, acierto 0,10, error −0,033, mínimo 5/10; segundo ejercicio: preguntas cortas sobre Office 365 y procedimientos, 60 minutos, mínimo 5/10"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:30+09:00",
+      "bytes": 3645445,
+      "bytesRaw": 30672736,
+      "encoding": "gzip",
+      "sha256Gz": "9f3280ba499379fae20f2636f915cb8b2d267e179701c7765e62c6002d8b0891",
+      "sha256": "1d0d45f76f8ce959ea40555489759cb09a526c18f60386116425afc0751f153c",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-huesca-ayuntamiento-auxiliar-2027_pack.json.gz"
     },
     {
       "appSlug": "18-ttalki-es-testdgt",
@@ -1848,14 +2353,124 @@
       ],
       "subjectCount": 1,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:19+09:00",
-      "bytes": 132849,
-      "bytesRaw": 934643,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 201717,
+      "bytesRaw": 2121117,
       "encoding": "gzip",
-      "sha256Gz": "ce17aa35a6c99c5038cad7094a14a2bd705922be09b512122dbd9b59454b79cc",
-      "sha256": "3eb08564d5f0cf0d72728e2baed54a21d231b60c302e2ae24eb6d85f29530d56",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/18-ttalki-es-testdgt_pack.json.gz"
+      "sha256Gz": "581897d4540d743bd3d851404bb386b9f92259f7b1487bafa7fa4abe77707829",
+      "sha256": "85ca2fb20e27a4387fd7b5973a3c6e3c1e14e9603b3fb4ac19df43aa4535b0f1",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/18-ttalki-es-testdgt_pack.json.gz"
+    },
+    {
+      "appSlug": "es-constantina-ayuntamiento-auxiliar-2027",
+      "appId": "es-constantina-ayuntamiento-auxiliar-2027",
+      "packageId": "kr.workinvision.es-constantina-ayuntamiento-auxiliar-2027",
+      "title": "스페인 콘스탄티나시 행정사무원 — Auxiliar Administrativo (C2) (2 plazas · BOP Sevilla núm. 203, 20-10-2026 · BOE-A-2026-25048 · primer ejercicio 60문항+5 de reserva · 80분 · 4지선다 · mínimo 35/60=5점 · Anexo I 25 temas)",
+      "subtitle": "Ayuntamiento de Constantina (Sevilla) — «Bases de la convocatoria para la provisión, en turno libre, de dos plazas de Auxiliar Administrativo, vacantes en la plantilla de personal funcionario (OEP 2023)» — Resolución de Alcaldía núm. 464/2026, de 14 de octubre — BOP de Sevilla núm. 203, de 20 de octubre de 2026 (CVE BOP-SE-2026-203012); corrección de errores en el BOP de Sevilla núm. 206, de 23 de octubre de 2026 (título de la base 10: personal funcionario de carrera); BOE núm. 296, de 28 de noviembre de 2026, BOE-A-2026-25048: dos plazas de Auxiliar Administrativo, Escala de Administración General, Subescala Auxiliar, Grupo C, Subgrupo C2, turno libre, oposición libre; titulación ESO, Graduado Escolar, FP I o equivalente; tasa 21,69 €; plazo de veinte días hábiles desde el día siguiente a la publicación en el BOE. Primer ejercicio tipo test: 60 preguntas con 4 respuestas alternativas más 5 de reserva, 80 minutos, 35 aciertos = 5 puntos y las 25 restantes a 0,2 puntos hasta un máximo de 10 (mínimo 5 puntos). Segundo ejercicio teórico-práctico: entre 2 y 5 supuestos prácticos, máximo 10 puntos, mínimo 5 puntos; la nota final es la suma de los dos ejercicios (máximo 20 puntos). Anexo I: 25 temas",
+      "tagline": "스페인 세비야주 콘스탄티나시(Ayuntamiento de Constantina)가 2026년 10월 14일 결의(Resolución de Alcaldía n.º 464/2026)로 공고한 Auxiliar Administrativo (C2) 2직 공채 시험입니다. 첫 번째 필기시험은 Anexo I의 25개 테마에서 60문항(+5 예비) 4지선다·80분이며, 35문항 정답이면 5점이고 나머지 25문항은 각 0,2점으로 최대 10점, 5점 이상이면 통과입니다. 두 번째 시험은 2~5개 실무 사례(teórico-práctico)입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar Administrativo (C2) — Ayuntamiento de Constantina — 2 plazas, OEP 2023, turno libre, oposición — primer ejercicio: 60 preguntas tipo test (+5 de reserva), 80 minutos, cuatro respuestas alternativas, 35/60 = 5 puntos, 25 restantes × 0,2 hasta 10, mínimo 5; segundo ejercicio: 2–5 supuestos prácticos, mínimo 5/10; Anexo I: 25 temas"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:30+09:00",
+      "bytes": 3320660,
+      "bytesRaw": 28619582,
+      "encoding": "gzip",
+      "sha256Gz": "e9f12695b31bb018878cb0561c526acdaa8e57ab1f19cc9d98136fd2bd958606",
+      "sha256": "ede376fc68b5655dd1db6d05e8565dfdf4e4649a354e4b47a251823db5234368",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-constantina-ayuntamiento-auxiliar-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-tardienta-ayuntamiento-auxiliar-2027",
+      "appId": "es-tardienta-ayuntamiento-auxiliar-2027",
+      "packageId": "kr.workinvision.es-tardienta-ayuntamiento-auxiliar-2027",
+      "title": "스페인 타르디엔타시 행정사무원 — Auxiliar Administrativo (C2) (1 plaza · BOA núm. 182, 18-09-2026 · BOE-A-2026-22481 · primer ejercicio 50문항+10 de reserva · 90분 · 4지선다 · error −1/4 · mínimo 25/50 · Anexo I 21 temas)",
+      "subtitle": "Ayuntamiento de Tardienta (Huesca) — «Bases de la convocatoria para proveer, mediante oposición libre, una plaza de Auxiliar Administrativo» — Resolución de Alcaldía n.º 210, de 4 de septiembre de 2026 (BOA núm. 182, de 18 de septiembre de 2026, csv BOA20260918007; BOP Huesca núm. 170, de 7 de septiembre de 2026; BOE núm. 266, de 27 de octubre de 2026, BOE-A-2026-22481): one plaza de Auxiliar Administrativo, Escala de Administración General, Subescala Auxiliar, Grupo C, Subgrupo C2, nivel 18, OEP 2025; turno libre, oposición; titulación Educación Secundaria Obligatoria o equivalente; tasa 10 €; plazo de solicitudes de veinte días hábiles desde el día siguiente a la publicación del extracto en el BOE. Primer ejercicio teórico: cuestionario de 50 preguntas tipo test y 10 de reserva, con cuatro respuestas alternativas, 90 minutos; respuesta errónea penalizada con la cuarta parte del valor de la correcta; 0 a 50 puntos, mínimo 25 puntos. Segundo ejercicio práctico: cuestionario de 25 preguntas tipo test y 5 de reserva, cuatro respuestas alternativas sobre supuestos prácticos, 60 minutos; 0 a 50 puntos, mínimo 25 puntos. La nota final es la suma de los dos ejercicios",
+      "tagline": "스페인 우에스카주 타르디엔타시(Ayuntamiento de Tardienta)가 2026년 9월 4일 결의(Resolución de Alcaldía n.º 210)로 공고한 Auxiliar Administrativo (C2) 1직 공채 시험입니다. 첫 번째 필기시험은 Anexo I의 21개 테마에서 50문항(+10 예비) 4지선다·90분이며, 틀리면 정답의 1/4을 감점하고 50점 만점에 25점 이상이면 통과입니다. 두 번째 실무시험은 25문항(+5 예비) 4지선다·60분입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar Administrativo (C2) — Ayuntamiento de Tardienta (Huesca) — 1 plaza, OEP 2025, turno libre, oposición — primer ejercicio: 50 preguntas tipo test (+10 de reserva), 90 minutos, cuatro respuestas alternativas, error −1/4, mínimo 25/50; segundo ejercicio: 25 preguntas tipo test (+5 de reserva) sobre supuestos prácticos, 60 minutos, mínimo 25/50 — Anexo I: 21 temas"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:32+09:00",
+      "bytes": 3333896,
+      "bytesRaw": 30298937,
+      "encoding": "gzip",
+      "sha256Gz": "dc84484cdbfe8ccc77d2dbe89939b42c725c3b2fd8459437b5c7404ba6141357",
+      "sha256": "4ba64847a883d7b247d15ce4bc304f4205cc9ebfa5e3e293788b6040a772ecfc",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-tardienta-ayuntamiento-auxiliar-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "az-cbar-sigorta-attestasiya-2026",
+      "appId": "az-cbar-sigorta-attestasiya-2026",
+      "packageId": "kr.workinvision.az-cbar-sigorta-attestasiya-2026",
+      "title": "아제르바이잔 중앙은행 보험 분야 자격평가 마스터 — Sığorta sahəsində attestasiya 4지선다 4영역 (Sığorta fəaliyyəti və sığorta qanunvericiliyi · Sığorta müqaviləsi və mülki hüquqi əsaslar · Korporativ idarəetmə, hesabatlılıq və mühasibat uçotu · Daxili nəzarət və audit) 3,300문항",
+      "subtitle": "Azərbaycan Respublikasının Mərkəzi Bankı Qərar № 55/3 (29.12.2020) · 100 qapalı test tapşırığı·3 saat·ən azı 70 bal · 「yalnız biri düzgün olan dörd cavab variantı」",
+      "tagline": "아제르바이잔 중앙은행(Mərkəzi Bank) Qaydası 문언 그대로 — 보험회사 임원·보험중개인 자격평가는 「Qapalı tipli test imtahanı yalnız biri düzgün olan dörd cavab variantlarından…」이라서 문항마다 네 개 보기 중 하나만 정답입니다. 시험은 100문항·3시간, 정답 1문항당 1점, 70점 이상이면 합격입니다",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Sığorta sahəsində attestasiya — qapalı tipli test imtahanı (sığortaçının rəhbər işçisi və fiziki şəxs olan sığorta vasitəçisi)"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:38+09:00",
+      "bytes": 546750,
+      "bytesRaw": 10116640,
+      "encoding": "gzip",
+      "sha256Gz": "0680bd02ce2e475486362cc139cb1533684f665f801603e19f887c8a05a6382c",
+      "sha256": "cd383eb80d248543142952a7ba37569f4333e815796900fe66eb0e37573f71f4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/az-cbar-sigorta-attestasiya-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "es-diputacion-alicante-auxiliar-2027",
+      "appId": "es-diputacion-alicante-auxiliar-2027",
+      "packageId": "kr.workinvision.es-diputacion-alicante-auxiliar-2027",
+      "title": "알리칸테 도의회 행정보조원 마스터 — Diputación Provincial de Alicante, Auxiliar de Administración General (C2 · turno libre · 33 plazas · BOP Alicante núm. 118 · 60문항 4지선다 · 20 temas)",
+      "subtitle": "Comunitat Valenciana · Diputación Provincial de Alicante · Escala de Administración General, Subescala Auxiliar, Subgrupo C2 · turno libre, oposición · 33 plazas (32 turno libre + 1 promoción interna) · OEP 2022–2025 · primer ejercicio: cuestionario teórico de 60 preguntas sobre el Anexo I (temas 1 a 20), cuatro respuestas alternativas, penalización 1/3, 0–10 puntos (mínimo 5) · segundo ejercicio: prueba teórico-práctica escrita (máximo 2 h 30 min) · bases BOP Alicante núm. 118, de 25-06-2025; BOE núm. 62, de 11-03-2026",
+      "tagline": "스페인 발렌시아주 알리칸테 도의회(Diputación Provincial de Alicante)가 행정보조원(Auxiliar de Administración General, C2) 33명(자유응시 32명·내부승진 1명)을 공개채용하는 시험입니다. 2025년 6월 25일자 BOP 알리칸테 제118호(사무번호 4574/2025)와 2026년 3월 11일자 BOE 제62호로 공고되었습니다. 자유응시 1차 시험은 ANEXO I의 20개 테마에서 60문항 4지선다 단일정답(오답 1/3 감점, 0~10점·5점 이상)이고, 2차 시험은 테마 5~20을 범위로 한 필기 실무형(최대 2시간 30분)입니다. 범위는 헌법·발렌시아 자치법·도의회·지방자치법(LBRL)·행정절차법(LPAC)·공무원기본법(TREBEP)·공공계약법(LCSP)·지방재정법(TRLRHL)·산업안전보건법(LPRL)·개인정보보호법(LOPDGDD·RGPD)·양성평등법(LO 3/2007)·정보공개법(Ley 19/2013)·이메일·Microsoft Word입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar de Administración General (Escala de Administración General, Subescala Auxiliar, C2) — Diputación Provincial de Alicante, turno libre, oposición"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:30:04+09:00",
+      "bytes": 2866068,
+      "bytesRaw": 26449009,
+      "encoding": "gzip",
+      "sha256Gz": "9f7e30580d5addcfeb4e8dd6b05cf3d2a31fa7a14ca6f8d1525f9768b046e677",
+      "sha256": "2074c6843dc04caa684065681e14fbcd419e15508cf3d3f2b4f1b31f6e438672",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-diputacion-alicante-auxiliar-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-albacete-auxiliar-administrativo-2027",
+      "appId": "es-albacete-auxiliar-administrativo-2027",
+      "packageId": "kr.workinvision.es-albacete-auxiliar-administrativo-2027",
+      "title": "알바세테 도의회 행정사무원 마스터 — Diputación Provincial de Albacete, Auxiliar Administrativo/a (C2) (10직 · 20개 테마: 일반 4 + 특화 16 · 1차 70문항 이상 4지선다 +1,00/−0,33 · 최소 5점 · 2차 실무형 · 최소 5점 · 총 20점 · BOP Albacete 143/2025)",
+      "subtitle": "Diputación Provincial de Albacete — Escala de Administración General, Subescala Auxiliar, Grupo C, Subgrupo C2 — Auxiliar Administrativo/a, 10 plazas (8 turno libre, 2 reservadas a personas con discapacidad), oposición libre — BOP de Albacete núm. 143, de 10 de diciembre de 2025 (Decreto 6107, de 3 de diciembre de 2025); extracto en DOCM núm. 62, de 31 de marzo de 2026; BOE núm. 254, de 13 de octubre de 2026 (BOE-A-2026-21268) — Primer ejercicio: cuestionario tipo test de un mínimo de 70 preguntas con cuatro respuestas alternativas, calificación 10 × (nº aciertos − 0,33 × nº fallos) / nº preguntas, mínimo 5 puntos; Segundo ejercicio: supuestos prácticos, mínimo 5 puntos; puntuación total máxima 20 puntos; Anexo I Temario: 20 temas (temario genérico Temas 1–4, temario específico Temas 5–20)",
+      "tagline": "스페인 알바세테 도의회(Diputación Provincial de Albacete)가 시행하는 일반행정 보조직(Auxiliar Administrativo/a, C2) 공개채용 시험입니다. 1차는 20개 테마에서 최소 70문항의 4지선다 시험(오답 0.33점 감점, 최소 5/10점)이고, 2차는 실무 사례형으로 최소 5/10점을 받아야 하며, 총점은 20점을 넘지 않습니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar Administrativo/a (Grupo C, Subgrupo C2) — Diputación Provincial de Albacete — BOP Albacete núm. 143, de 10 de diciembre de 2025 — BOE-A-2026-21268 — 10 plazas; 1er ejercicio test mínimo 70 preguntas 4 opciones (+1,00/−0,33; mínimo 5/10); 2do ejercicio supuestos prácticos (mínimo 5/10); total máximo 20 puntos; Anexo I 20 temas"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:28:34+09:00",
+      "bytes": 3155018,
+      "bytesRaw": 31169128,
+      "encoding": "gzip",
+      "sha256Gz": "bd54facf44a7ed202e2f403cea6938dbad88b8ce82dbcb8d9820db9980af46b8",
+      "sha256": "994d686389d0998324a4ce819921b461e7887a1804017db006a141654cfe58e2",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-albacete-auxiliar-administrativo-2027_pack.json.gz"
     },
     {
       "appSlug": "citb-hse-2026",
@@ -1870,14 +2485,14 @@
       ],
       "subjectCount": 1,
       "questionCount": 2014,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:29+09:00",
-      "bytes": 192844,
-      "bytesRaw": 1463343,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 271217,
+      "bytesRaw": 3232893,
       "encoding": "gzip",
-      "sha256Gz": "48aaaf9d20dda88f25be3e22f1f06d86af2bcf782e0760e7ba0b1f2d6aa6693b",
-      "sha256": "375f836fba279af78709b05dc6b42c8f391cdb7f459d6f39d3ee52ba0968abcb",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/citb-hse-2026_pack.json.gz"
+      "sha256Gz": "6226cb91cd8cf2473509994b8ee30c95d4a15821532d5d70629c91fbc095c983",
+      "sha256": "3fba1d2844a5e641cca022243755e3f563284c035a4e3175f38ad832370480ff",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/citb-hse-2026_pack.json.gz"
     },
     {
       "appSlug": "uk-lifeinuk-2026",
@@ -1899,7 +2514,7 @@
       "encoding": "gzip",
       "sha256Gz": "c7c6a866533f11095d6a1ffa7b9d3a6b106e45dba6454a57fb17b93214c7dec7",
       "sha256": "55a0359d8b4b87cbdb84b252d6387b552b8e107d0de1d034615f4ede00f8614e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/uk-lifeinuk-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/uk-lifeinuk-2026_pack.json.gz"
     },
     {
       "appSlug": "nmccbtpass",
@@ -1914,14 +2529,14 @@
       ],
       "subjectCount": 10,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T14:49:02+09:00",
-      "bytes": 578901,
-      "bytesRaw": 5014863,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:40+09:00",
+      "bytes": 951111,
+      "bytesRaw": 8559979,
       "encoding": "gzip",
-      "sha256Gz": "a767ff61b2bcc60b3a9d651d19296a566cb0279e356a86bb27bd4a8bc18bb75e",
-      "sha256": "e13175154b2c25e6848c52e67c77295bf86fdd1b93d93770226a9dc40d8aaae8",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/nmccbtpass_pack.json.gz"
+      "sha256Gz": "b58087fbb29657180d313c05193a06961bf4b832029c596a6f9f02cdaf7acfea",
+      "sha256": "13cc9edb3005e3f90739302bd8b45a40490b443716d7c21767d80c1ffdd1674a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/nmccbtpass_pack.json.gz"
     },
     {
       "appSlug": "siapass",
@@ -1936,14 +2551,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T12:52:52+09:00",
-      "bytes": 228165,
-      "bytesRaw": 2441703,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:40+09:00",
+      "bytes": 344947,
+      "bytesRaw": 4370016,
       "encoding": "gzip",
-      "sha256Gz": "a03840c4a395eb55d9abc8ee386d9129710d69a2983a0889b7ec1eb60924fe7d",
-      "sha256": "d25ec176ec7dd88cb16f3966db4dbe8a68942bb881053345da937da5c56089e3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/siapass_pack.json.gz"
+      "sha256Gz": "36f34e8ddf14133fb8400ae14717e9e9e67ab2afdf57249fb2786fdfe318280d",
+      "sha256": "5eea3b9411908a4ff0e25e15e3fc6e2b91a3dd0448ebcc7d11420a6823c44e57",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/siapass_pack.json.gz"
     },
     {
       "appSlug": "cemappass",
@@ -1965,7 +2580,7 @@
       "encoding": "gzip",
       "sha256Gz": "52d6da22a944ce1f95d7acf58fcf16170e7064ddb8f61c34b7123319626cc056",
       "sha256": "4ada068aabd65ce07f4380e08160af9ec4e9f4d5b1c51e30a0deb277d3207c9c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/cemappass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/cemappass_pack.json.gz"
     },
     {
       "appSlug": "ciiinsurpass",
@@ -1987,7 +2602,7 @@
       "encoding": "gzip",
       "sha256Gz": "bfabcaf7d2f51d0fc0c90fb668872fcdd91dec740b9e8034dc922153fa23960e",
       "sha256": "eae966781070b516aec6acd4afa28d678f70cabcec617f45d0f49aa1027342fa",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/ciiinsurpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/ciiinsurpass_pack.json.gz"
     },
     {
       "appSlug": "uk-driving-theory-2026",
@@ -2009,7 +2624,7 @@
       "encoding": "gzip",
       "sha256Gz": "3f3fe604ff8ac524f380f64efd777ade60d3b493aaabda7e60281e17bd950012",
       "sha256": "357031a323d077dbc8cb6b7a959faac9b868f437af1d1693a1eac1e75b9a60e3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/uk-driving-theory-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/uk-driving-theory-2026_pack.json.gz"
     },
     {
       "appSlug": "nmtpass",
@@ -2024,14 +2639,14 @@
       ],
       "subjectCount": 9,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T11:47:29+09:00",
-      "bytes": 459679,
-      "bytesRaw": 4183263,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:54+09:00",
+      "bytes": 694633,
+      "bytesRaw": 7279447,
       "encoding": "gzip",
-      "sha256Gz": "b797baf6a2b7a2e35ed4274a3c0a2c2c36cda067849177a58f8f739ea9c85ada",
-      "sha256": "c427d4c12cf62271c6d6b7b1ab93db769df484738c12bdf696010176c381dcf2",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/nmtpass_pack.json.gz"
+      "sha256Gz": "b94b04bbce2592ffb99bd2bf1aca89e26a98069b322bf9c2a405848adf49d8b3",
+      "sha256": "72e8669c788b49c822b6a04e9b9e00c96ce6471a7fedc83a4dc5618431e37ba1",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/nmtpass_pack.json.gz"
     },
     {
       "appSlug": "euro-drone-adr-gdpr-2026",
@@ -2049,14 +2664,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T15:11:56+09:00",
-      "bytes": 156288,
-      "bytesRaw": 1209590,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 247782,
+      "bytesRaw": 2816575,
       "encoding": "gzip",
-      "sha256Gz": "065db8bdad3cbdea6d0e1222ad96db7dc3c71beec3671a4c8fd49a4381bc86ed",
-      "sha256": "1fd3a20a3fa5bd097f30c44490bf150d83ba8e69bf0b32ec6fac51c5946fa0aa",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-drone-adr-gdpr-2026_pack.json.gz"
+      "sha256Gz": "26dc8d81bc57c3089d969128ca9ced6dd2e45d5f58e8088b4c67094903fa0505",
+      "sha256": "0343468270912bee8f21a7400f2205c94a2fb224bf9e14cbb6d131c8d4546758",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-drone-adr-gdpr-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-dataact-dsa-dma-dga-2026",
@@ -2082,7 +2697,7 @@
       "encoding": "gzip",
       "sha256Gz": "8322152bf5e7ad2fd41c7598516ba94bbd5cdffad6a1a642a6baecd928a02b35",
       "sha256": "1aefdc4c5e772238c11a7875f09b3a2d05c16e48e0ffe86f346f5460f4206c45",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-dataact-dsa-dma-dga-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-dataact-dsa-dma-dga-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-dora-nis2-cyber-2026",
@@ -2102,14 +2717,14 @@
       ],
       "subjectCount": 34,
       "questionCount": 2392,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:30+09:00",
-      "bytes": 162016,
-      "bytesRaw": 2367467,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 295386,
+      "bytesRaw": 5270120,
       "encoding": "gzip",
-      "sha256Gz": "f6f649192ec7aa2d14444251adc368ca536c9576233c55b503267d172f3162e5",
-      "sha256": "26b91f9e284a9d317e3bca4d0d448e4e32ee0ec49f13fa2df806d893668d6781",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-dora-nis2-cyber-2026_pack.json.gz"
+      "sha256Gz": "c6161aacb9e30a352e2afe8de5152cf5f6566b262110b1c48c32034b591d5f76",
+      "sha256": "5fe8e5b32d6ed5b627cb47215460ceae9b5e125b60386fbe59529c02a672918e",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-dora-nis2-cyber-2026_pack.json.gz"
     },
     {
       "appSlug": "part66pass",
@@ -2131,7 +2746,29 @@
       "encoding": "gzip",
       "sha256Gz": "4a2d228a2801ddc7f216fe0b6cf6766532a0b0d106f6806ea10c135e30c1ee05",
       "sha256": "26b2d9655c2ace77e4ad7e9c5b2e4ff4ffa981b5e1655f23211c5acd89e731b0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/part66pass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/part66pass_pack.json.gz"
+    },
+    {
+      "appSlug": "it-sfp-admission-2026",
+      "appId": "it-sfp-admission-2026",
+      "packageId": "kr.workinvision.it-sfp-admission-2026",
+      "title": "이탈리아 Scienze della Formazione Primaria 입학시험 마스터 — 유아·초등교원 양성 학과(LM-85 bis) 4지선다 3영역 (Competenza linguistica e ragionamento logico · Cultura letteraria, storico-sociale e geografica · Cultura matematico-scientifica) 3,300문항",
+      "subtitle": "Ministero dell'Università e della Ricerca — D.M. n. 931 del 03-07-2026 (a.a. 2026/2027) · Allegato A programmi · 「ottanta quesiti che presentano quattro opzioni di risposta, tra le quali il candidato deve individuare quella corretta」 · 80문항·150분·55/80",
+      "tagline": "이탈리아 대학·연구부 장관령(D.M. 931/2026) 문언 그대로 — «80개의 문항은 각각 네 개의 응답 선택지를 가지며, 응시자는 그중 정답 하나를 골라야 한다»(quattro opzioni di risposta)입니다. 문항 배분은 언어·논리 40, 문학·역사·사회·지리 20, 수학·과학 20이며 시험 시간은 150분입니다",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Prova di ammissione al corso di laurea magistrale a ciclo unico in Scienze della Formazione primaria (LM-85 bis) — 3 aree"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 506180,
+      "bytesRaw": 5865514,
+      "encoding": "gzip",
+      "sha256Gz": "da87433403e256729e0ce2a1298a6809b34aa7e3a10473ac3cbacf73872463bd",
+      "sha256": "28182ca3a24c1068a9f94ed08e3ae0cd31afe40c6bddcc82c2312ca8d800ab5c",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/it-sfp-admission-2026_pack.json.gz"
     },
     {
       "appSlug": "euro-central-east-driving-2026",
@@ -2149,14 +2786,36 @@
       ],
       "subjectCount": 4,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T12:52:33+09:00",
-      "bytes": 147689,
-      "bytesRaw": 1614385,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 246126,
+      "bytesRaw": 3751881,
       "encoding": "gzip",
-      "sha256Gz": "aa70fe403f94403f57be9bfaa33e79cd31362ad722cab56bd9d6c6490bf336fe",
-      "sha256": "bfcb5c1a9b3f17304da1a6b88f305bd7e1271525799b8d4608c80271c21a8f15",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/euro-central-east-driving-2026_pack.json.gz"
+      "sha256Gz": "8a8dd6ae8c0c25e6d1b5d7ab1217df4175364f224b0c46b7af2b3cd5bdd324d1",
+      "sha256": "bbdfce32412317485e8dc54133533f1a67db268f9062fcebbf1b55a06d176280",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/euro-central-east-driving-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "es-cadiz-auxiliar-administrativo-2027",
+      "appId": "es-cadiz-auxiliar-administrativo-2027",
+      "packageId": "kr.workinvision.es-cadiz-auxiliar-administrativo-2027",
+      "title": "카디스 도의회 행정보조원 마스터 — Diputación Provincial de Cádiz Auxiliar Administrativo/a (Subgrupo C2, 44직) (테스트 50+50문항 · 60분씩 · 4지선다 · 0.20점/오답 −0.075 · 24개 테마 · BOP Cádiz 28/2026, 72/2026)",
+      "subtitle": "Diputación Provincial de Cádiz — Área de Función Pública y Recursos Humanos — Auxiliar Administrativo/a (Grupo C, Subgrupo C2), 44 plazas (7 reservadas a personas con discapacidad), OEP 2023–2025 — oposición libre: 1.er ejercicio, test de 50 preguntas (+10 de reserva) sobre todo el temario (Materias Comunes y Específicas), 4 respuestas alternativas, 60 minutos; 2.º ejercicio, test de 50 preguntas (+10 de reserva) sobre Materias Específicas, 60 minutos; 3.er ejercicio, supuesto práctico (máx. 60 minutos) — 0,20 puntos por acierto, −0,075 por error, en blanco no penaliza; mínimo 5 puntos sobre 10 en cada ejercicio — Temario (Anexo I): 10 temas de Materias Comunes y 14 temas de Materias Específicas — Ley 39/2015 (LPAC); TREBEP (RDL 5/2015); Ley 7/1985 (LBRL); LOREG (LO 5/1985); Ley 9/2017 (LCSP); TRLRHL (RDL 2/2004); LO 3/2007; LO 3/2018 (LOPDGDD) y RGPD",
+      "tagline": "스페인 카디스 도의회(Diputación Provincial de Cádiz)가 뽑는 Auxiliar Administrativo/a(행정보조원, C2) 44명 공개채용 시험입니다. BOP Cádiz 28호(2026-02-11) 기초와 72호(2026-04-17) 개정, BOJA 102호(2026-05-29) 공고에 따르면 1차 시험은 24개 테마 전체에서 50문항(+10 예비), 2차 시험은 특별 테마 14개에서 50문항(+10 예비)이며 각 60분, 4지선다, 정답 0.20점·오답 −0.075점(무응답 감점 없음), 각 10점 만점에 5점 이상이면 합격입니다. 3차 시험은 실무형 문제(최대 60분)입니다. 출제 범위는 헌법·국가기구, 안달루시아 자치법, 지방자치제도(도·시), 시민 권리, 산업안전, 양성평등, 공무원제도, 행정절차·행정행위·행정구제, 지방의회·계약·재정·재산·데이터보호·사무자동화까지 24개 테마입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar Administrativo/a (Grupo C, Subgrupo C2) — Diputación Provincial de Cádiz, OEP 2023–2025, 44 plazas — oposición libre: test 50 (+10 reserva) sobre todo el temario y test 50 (+10 reserva) sobre Materias Específicas (60 minutos cada uno, 4 respuestas, 0,20 por acierto y −0,075 por error, mínimo 5 puntos) + supuesto práctico (máximo 60 minutos)"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:28:15+09:00",
+      "bytes": 3437525,
+      "bytesRaw": 29546570,
+      "encoding": "gzip",
+      "sha256Gz": "573ccabe7361e0ab83bd7c75cf03222d99dd5c06f6b05628e9b92ea60440b4d4",
+      "sha256": "b6291967e628d8ad4219038d3e7c6d1c7cddfc4e28cbb88e6a94f9a68898eb6d",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-cadiz-auxiliar-administrativo-2027_pack.json.gz"
     },
     {
       "appSlug": "civiquepass",
@@ -2171,14 +2830,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-11T13:06:55+09:00",
-      "bytes": 210484,
-      "bytesRaw": 2311877,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 288272,
+      "bytesRaw": 3785457,
       "encoding": "gzip",
-      "sha256Gz": "ad0296d90a6f2d71ca45c65ac500ddc298dc536eaa8d8ea269f5b7fc91bf44f1",
-      "sha256": "412ee4bcf87d47546412ecebc95753e75203633e1d50d4f201a580bf84664359",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/civiquepass_pack.json.gz"
+      "sha256Gz": "0be7d8b09848c5ee044aa980ecd50d8bcf7041f928855cced092465820805b21",
+      "sha256": "feb89d8762b40511caa38fd4475b5c9d0aba1fef64ac6a8ee7c69e5dd1b6a250",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/civiquepass_pack.json.gz"
     },
     {
       "appSlug": "19-ttalki-fr-codedelaroute",
@@ -2193,14 +2852,14 @@
       ],
       "subjectCount": 1,
       "questionCount": 2000,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:28+09:00",
-      "bytes": 146220,
-      "bytesRaw": 1056913,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 230778,
+      "bytesRaw": 2798181,
       "encoding": "gzip",
-      "sha256Gz": "3a418d8069af01933b98726fa603ad9259738fba86647e0609ce1693516185ab",
-      "sha256": "0b3a51c7ddf2fd6039a58095b6d52b63f813190544e4343154ab1bd09030da1f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/06_EuroCert_Master/packs/19-ttalki-fr-codedelaroute_pack.json.gz"
+      "sha256Gz": "d14977432edb3314c234d099b09f68093ac1d942e4f232ffdea12f10ca248d4a",
+      "sha256": "de1642fb1ad0d0ae5b596b672dd53fd1974a8b73db959bbe58024997ab683698",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/19-ttalki-fr-codedelaroute_pack.json.gz"
     }
   ]
 }

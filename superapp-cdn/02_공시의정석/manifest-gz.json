@@ -3,17 +3,16 @@
   "manifestType": "category_manifest",
   "category": "02_공시의정석",
   "displayName": "공시의 정석",
-  "bundleVersion": "3.25.0",
+  "bundleVersion": "3.30.1",
   "cdnProfile": "gzip",
   "packCount": 38,
   "questionCount": 74791,
   "subjectCount": 257,
   "basePath": "packs/",
-  "updatedAt": "2026-12-17T04:52:10+09:00",
-  "movedTo": "https://kwangmin88.github.io/superapp-cdn-b/manifest_part2.json",
-  "movedCategoryManifest": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/manifest-gz.json",
+  "updatedAt": "2026-12-23T09:37:55+09:00",
+  "movedTo": "https://kwangmin88.github.io/superapp-cdn-d/manifest_part4.json",
   "stub": true,
-  "note": "v3.25.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.30.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "psatpass",
@@ -36,7 +35,7 @@
       "encoding": "gzip",
       "sha256Gz": "55251084115f77c27dd364525215c9094ba2674069970770ad7f81f31a8b2bb2",
       "sha256": "21d5e636c20fc002de1c16d1aafc74d00739d02eab3fa5ecb1a3522ff1ffa2af",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/psatpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/psatpass_pack.json.gz"
     },
     {
       "appSlug": "app1-police",
@@ -58,7 +57,7 @@
       "encoding": "gzip",
       "sha256Gz": "dcd9ee539368abda0337f7255347bd2f1ebb3974dc2cb3a9d97f2784c2efb665",
       "sha256": "24a9b33ef0790391f2a452bf4cd7bf8404f6b97e0da6d1aaf58f61f8fad7488a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/app1-police_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/app1-police_pack.json.gz"
     },
     {
       "appSlug": "ncs-json",
@@ -80,7 +79,7 @@
       "encoding": "gzip",
       "sha256Gz": "74abbca72b7a95bf1e992d95fb809619b24fb45f82f7ab269f5b1c2036e45149",
       "sha256": "cd5c602627c1c0e4358d66204bc82662ac5d3e82d98267ec078c8ece29de4d99",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/ncs-json_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/ncs-json_pack.json.gz"
     },
     {
       "appSlug": "gongsi-seed",
@@ -102,7 +101,7 @@
       "encoding": "gzip",
       "sha256Gz": "5060e37558ab3adce7fef07a95b0905ac9ca1672c617e10a8ce6668d771e34ad",
       "sha256": "3c5f49eb3ab04db877b7db2ee7ecd85ed38fde7ff53f2d4382c211276cef33dc",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-seed_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-seed_pack.json.gz"
     },
     {
       "appSlug": "gongsi-5grade-diplomacy-2026",
@@ -126,7 +125,7 @@
       "encoding": "gzip",
       "sha256Gz": "15ff36949878d8a4635e079fdd10b528d53101935f780d35b8e8d5a5645349e1",
       "sha256": "db0483114040a8b7d37c9dfc24dd4afff15e1516f990f063d1a7f710e11cf265",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-5grade-diplomacy-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-5grade-diplomacy-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-5grade-2cha-essay-2026",
@@ -148,7 +147,7 @@
       "encoding": "gzip",
       "sha256Gz": "e84c1e44ba56f4326cd37594bd1c72789f7703f5ba9fcdfd429abe4946eb0184",
       "sha256": "046f0ca8179bb2929172615dc52072c65c1d26c245622fc21ea5e75ae8979020",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-5grade-2cha-essay-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-5grade-2cha-essay-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-env-chem-land-2026",
@@ -170,7 +169,7 @@
       "encoding": "gzip",
       "sha256Gz": "543da9fc7a31747578c17449e30cd264f2c78613a21c0b59e3421baa2363cf88",
       "sha256": "187f1c408633b43f0b6ceec89520f76394463324a0a5d482f933662b71c13ff2",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-env-chem-land-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-env-chem-land-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-audit-election-immig-2026",
@@ -192,7 +191,7 @@
       "encoding": "gzip",
       "sha256Gz": "c5e3431460037eda3d86f88cbf60ee2be10be9adc7cbbd6470fd7569860cfa30",
       "sha256": "4e6c99a0e4ec749aa226fdc720d41d61c3181540f343d3674f98a2f99fd78c0f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-audit-election-immig-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-audit-election-immig-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-audit-election-2026",
@@ -217,7 +216,7 @@
       "encoding": "gzip",
       "sha256Gz": "961ef2f5104bb9827e5b54b8a429072d3c00bdb1703c129c94d070430eaed6dd",
       "sha256": "f5684d03652987126c3aa3a29d939a0444e6fc83d7d6e011eb7aa48175619d51",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-audit-election-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-audit-election-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-police-fire-promo-2026",
@@ -242,7 +241,7 @@
       "encoding": "gzip",
       "sha256Gz": "09dde3a8496304d6caf7aee5f27ccaa3a1c0613a9a893f6a0f018cb04f9157a4",
       "sha256": "d99588f8150d9a4ca36096102a410d394ea20b343fb5968be65884b8e1806378",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-police-fire-promo-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-police-fire-promo-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-postal-court-2026",
@@ -266,7 +265,7 @@
       "encoding": "gzip",
       "sha256Gz": "50f896242647d2f1bea6fdcb7dfaa1e49c80506b4babb1bb5ecad6b0ee06b6bb",
       "sha256": "ac85992b8dc2b8d9ffa3f1a7d7299ac3391f23621b6d3b8d213d3f0d743e8628",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-postal-court-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-postal-court-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-labor-welfare-97-2026",
@@ -288,7 +287,7 @@
       "encoding": "gzip",
       "sha256Gz": "265826747a62c897fdcb76aaa94121dc11b3f14d6a952054003043472f76c470",
       "sha256": "85d1ed64090ca53bae532ed3c9671ead30263e9a12a5f16fd2caee18bf0c6bd6",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-labor-welfare-97-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-labor-welfare-97-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-public-enterprise-major-2026",
@@ -310,7 +309,7 @@
       "encoding": "gzip",
       "sha256Gz": "948ff6f87d28273e6ba6e8332f8b7fdc993bfb6856e8f8bbf7b669af5785b629",
       "sha256": "cf76b7a0083086e81ab2e45d84ad6f805aa4ef555f2219d62e65cd7363e0e81f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-public-enterprise-major-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-public-enterprise-major-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-teacher-imyoung-2026",
@@ -334,7 +333,7 @@
       "encoding": "gzip",
       "sha256Gz": "207c196e27ac6852f2ec6e9bb70166b5b0df9ce6e2752cecf78063bedba9b7b4",
       "sha256": "9d8eb30e28a5eb562d0738fe9249f7730b9c6d86f5f664e487eb85b612cb4f62",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-teacher-imyoung-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-teacher-imyoung-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-edu-health-2026",
@@ -358,7 +357,7 @@
       "encoding": "gzip",
       "sha256Gz": "1a2ed5b0d9ee6863c0f9047dbeaae57113ef6928739aa5f5af3c42bf510843c0",
       "sha256": "b651ba06ad25bb84c5efc73fb033dd1c3ae1030c0c4a2b6c4f46819e36a1819e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-edu-health-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-edu-health-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-correction-labor-2026",
@@ -382,7 +381,7 @@
       "encoding": "gzip",
       "sha256Gz": "4910b1e3176ca3645a20dbcfe90d1fcd8f813af2dc3fd86aa53f723762ce175e",
       "sha256": "1ebe8dc16e3c8032a5cf991297c2574debe5cf8ac9ea0a3265ba3d836467ef44",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-correction-labor-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-correction-labor-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-corrections-immig-2026",
@@ -407,7 +406,7 @@
       "encoding": "gzip",
       "sha256Gz": "e3e8ce7df0d82402451e6c1aa91696e528de09b529a991cc015aab0f45ec4968",
       "sha256": "5675a3ca041f2f5fa372c1483d5f8f88e145e72c3e501b5d3916ae6cb36d9962",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-corrections-immig-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-corrections-immig-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-9grade-common-2026",
@@ -431,7 +430,7 @@
       "encoding": "gzip",
       "sha256Gz": "f23a7fb85d5f1a8465abb68a40dc4d4275da9375bac9e40497c0bec8591aece6",
       "sha256": "12a88a58e445efae7e6c7fb28aaa0ce7900d46183880d560353d0d124d8c81f0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-9grade-common-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-9grade-common-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-tech-79-2026",
@@ -458,7 +457,7 @@
       "encoding": "gzip",
       "sha256Gz": "17b1898fb40f8d504222aa816d48ed8f43d6f798f98b8bdb8df546397584405c",
       "sha256": "cea2d9b6da06a1956dea98f93066d529ef4fb5452d6a88e331be6bd0b1590490",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-tech-79-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-tech-79-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-gunmuwon-2026",
@@ -485,7 +484,7 @@
       "encoding": "gzip",
       "sha256Gz": "b9f725c70ac6744eea8831a97532f3b3a1cdb8f9029461ee28dbdbeab1fb74fa",
       "sha256": "3d1895ff87cf37778264a8b6aed96eb5deca479b5f09edaf9bd4b728297d1bd0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-gunmuwon-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-gunmuwon-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-military-officer-2026",
@@ -508,7 +507,7 @@
       "encoding": "gzip",
       "sha256Gz": "6060ce1691f75c7fca65615458655e2d0928f37755ef4d94361d111b41c60184",
       "sha256": "4b68a4215e007c37fb13175f84aa47f6b72e2cde7c7f9abc95ed2d6b96a64136",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-military-officer-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-military-officer-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-tech-civil-2026",
@@ -533,7 +532,7 @@
       "encoding": "gzip",
       "sha256Gz": "9114dd1a308ab7fee50fcf723c0a4c2b3f4cfef2ad6a38a8d408a097e887d039",
       "sha256": "179a2216bfd35476b320734abe6dd34a059235308e02b7d64597a19a1443b1d9",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-tech-civil-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-tech-civil-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-agri-forest-2026",
@@ -555,7 +554,7 @@
       "encoding": "gzip",
       "sha256Gz": "abd4617d0dcb9ed1f55ab26a78a655caecdeb87484b039f7f9cdbe39a9df7655",
       "sha256": "8fef0c3aa788fd4eedb35ad2f0ad7670c975922a89ace0084082aa2ef0e6e190",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-agri-forest-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-agri-forest-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-bangjae-safety-2026",
@@ -577,7 +576,7 @@
       "encoding": "gzip",
       "sha256Gz": "21a92ecdc89b413eccf3d42dafae0d568b12e552fc8be8fdd7da8d8348383744",
       "sha256": "0a1b0db9e5a3715cce9329e31af1a4cf7eae8858b7367bcdd88972b380220fc0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-bangjae-safety-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-bangjae-safety-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-court-prosecution-2026",
@@ -602,7 +601,7 @@
       "encoding": "gzip",
       "sha256Gz": "970e5917f1c819691ea59f4e5bd9a1f08a898553cc5f9bd99313d6a0688f7e09",
       "sha256": "83fb673171f10c125ce838d36cb593be6c95701d8013f2927ef8b51cc6e1d653",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-court-prosecution-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-court-prosecution-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-public-health-nurse-2026",
@@ -624,7 +623,7 @@
       "encoding": "gzip",
       "sha256Gz": "85de28295132cf5d5b9ebe8115d16ad2715d4d0ae36540e3e57f30a23a6e4244",
       "sha256": "46733e1796edeb2b55ff07f8d8e8177e3b7ed65d01e2e2123444dade53ab3a0f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-public-health-nurse-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-public-health-nurse-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-tax-customs-acct-2026",
@@ -649,7 +648,7 @@
       "encoding": "gzip",
       "sha256Gz": "ff114bf2324a0ffdee74214bcba82bbb150b9054f0f5f9322b9347b481104862",
       "sha256": "8241b8084a7aa658a3680fa12ca88a10a7a494a0e97d18f3b367d4a41f8df5a4",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-tax-customs-acct-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-tax-customs-acct-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-tax-customs-2026",
@@ -673,7 +672,7 @@
       "encoding": "gzip",
       "sha256Gz": "5e9786c8d380b8033836efd23e91469224ef2f61206d84ce6d22080b0211a00f",
       "sha256": "bd7bc8df7c5c7e7a6dd658dd3d2d1af72c0c41e81129025732e1b77c7d35a334",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-tax-customs-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-tax-customs-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-diplomacy-immigration-2026",
@@ -698,7 +697,7 @@
       "encoding": "gzip",
       "sha256Gz": "cdc6437a65bc3f4817e553303a433b079c1aedfb15bb7bf2c7902b21c8152010",
       "sha256": "f3e03805ee93ebc9985090aec0c28466fb0e60cba0a71e71db76afbe4feeb465",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-diplomacy-immigration-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-diplomacy-immigration-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-localtax-customs-trade-2026",
@@ -720,7 +719,7 @@
       "encoding": "gzip",
       "sha256Gz": "e5f14c035fc586b5c04a050788caeab78231c2556ed2442b8c41cc0a89132684",
       "sha256": "2d685be47802db5c86a8d217d4808376a7f4b22d5a269ba624357510eb49d8af",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-localtax-customs-trade-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-localtax-customs-trade-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-urban-cadastral-2026",
@@ -743,7 +742,7 @@
       "encoding": "gzip",
       "sha256Gz": "a3aa6510daed78e6fed670e852c5108b683111fac76a940bbd73502a6f611c95",
       "sha256": "d4df3ff315bfd4eecdc11418b078934400d399557c3c17a7cd9ab3ae9de5cb02",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-urban-cadastral-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-urban-cadastral-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-region7-private-psat-2026",
@@ -765,7 +764,7 @@
       "encoding": "gzip",
       "sha256Gz": "834519020f6b35daeb47f48e4f3056cc9ae878507352a9d7e5635cdcb3b8da16",
       "sha256": "7d9b625f5028af6fb0e99dd681536add4725b159d88264437ad710b1ba8361a4",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-region7-private-psat-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-region7-private-psat-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-coastguard-driver-2026",
@@ -789,7 +788,7 @@
       "encoding": "gzip",
       "sha256Gz": "d30264c2fcd277470bb957581b8cca4276c5cfb3e66f312118141e6d3bf98eda",
       "sha256": "49c8ce6810fbbd51eaf89b3493595b9c976c08dcd38413e191f411739885441c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-coastguard-driver-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-coastguard-driver-2026_pack.json.gz"
     },
     {
       "appSlug": "gongsi-criminal-law-police-2026",
@@ -811,7 +810,7 @@
       "encoding": "gzip",
       "sha256Gz": "accf65f9f64d9ee5eddb8a15889fa2302bb6e520fa10c0ca0dd111570012d0e9",
       "sha256": "edb286e7083be573dda01232c7018a8265fb309eaf0887c6828eabe39309e242",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/gongsi-criminal-law-police-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/gongsi-criminal-law-police-2026_pack.json.gz"
     },
     {
       "appSlug": "app4-military-civil",
@@ -833,7 +832,7 @@
       "encoding": "gzip",
       "sha256Gz": "00d11a08be8ba509c1e7400b33970961020ad9301160bcf76cb3e2427a904e57",
       "sha256": "8e6ddbb433ed6c84d1bd0490de020ba3d011b9a980e88c8ec4a295d5dc1bfc86",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/app4-military-civil_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/app4-military-civil_pack.json.gz"
     },
     {
       "appSlug": "courtpass",
@@ -858,7 +857,7 @@
       "encoding": "gzip",
       "sha256Gz": "d81264b05da6083e6236d89973733cbe4ecd339abc82bb68f2775c1fea59b0ea",
       "sha256": "f959a43a5b0a026f602f6a7b3e4ef544741b1f200c5ed7106647cef77fda4758",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/courtpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/courtpass_pack.json.gz"
     },
     {
       "appSlug": "app2-fire",
@@ -880,7 +879,7 @@
       "encoding": "gzip",
       "sha256Gz": "74f8f9c85145138e65bea1f769203d8e241f507e4288bb26aeebbc2e5c388f41",
       "sha256": "dbd23925509c78583110bbc1d57d99d38f8a808731a0c1744f7d9d37249de247",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/app2-fire_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/app2-fire_pack.json.gz"
     },
     {
       "appSlug": "coastguardpass",
@@ -903,7 +902,7 @@
       "encoding": "gzip",
       "sha256Gz": "493f5e34cc6c96f883d97b8a955fbd011595b7d117a1e177c85f1f78d98fc687",
       "sha256": "4ca6a28a776804d299c43129ab0636436c35cd3d0e94558c2723c3f4c567e843",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/02_공시의정석/packs/coastguardpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/02_공시의정석/packs/coastguardpass_pack.json.gz"
     }
   ]
 }

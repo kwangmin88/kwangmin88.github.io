@@ -3,17 +3,16 @@
   "manifestType": "category_manifest",
   "category": "08_TechCert_Pro",
   "displayName": "TechCert Pro",
-  "bundleVersion": "3.25.0",
+  "bundleVersion": "3.30.1",
   "cdnProfile": "gzip",
   "packCount": 126,
   "questionCount": 334649,
   "subjectCount": 1476,
   "basePath": "packs/",
-  "updatedAt": "2026-12-17T04:52:10+09:00",
-  "movedTo": "https://kwangmin88.github.io/superapp-cdn-c/manifest_part3.json",
-  "movedCategoryManifest": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/manifest-gz.json",
+  "updatedAt": "2026-12-23T09:37:55+09:00",
+  "movedTo": "https://kwangmin88.github.io/superapp-cdn-d/manifest_part4.json",
   "stub": true,
-  "note": "v3.25.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.30.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "aws-pro-specialty-master",
@@ -35,7 +34,7 @@
       "encoding": "gzip",
       "sha256Gz": "49b8f2229436a771b06149e81301ece512c303dceb4c7c050ff65c6576a594ed",
       "sha256": "92eac48b537378ceb3eee28808daebcff46e4c46ae9cc9ee2e0cae98b4c53ff3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/aws-pro-specialty-master_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/aws-pro-specialty-master_pack.json.gz"
     },
     {
       "appSlug": "adobecppass",
@@ -50,14 +49,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:37+09:00",
-      "bytes": 668936,
-      "bytesRaw": 5001626,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-20T06:00:46+09:00",
+      "bytes": 1077533,
+      "bytesRaw": 8725990,
       "encoding": "gzip",
-      "sha256Gz": "bd87972aefed009a52618d63d2a8e681818f3c854aa03c7f9f54ce6b677f0756",
-      "sha256": "37aa2e05c9637e90423801b7433e1210a2f1bf2b4dd403dba88f442fa9f64c2b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/adobecppass_pack.json.gz"
+      "sha256Gz": "1d8eb44500949aff7454a3c90ba976ad7d3c70023c5b12884d90f1de15a81f9b",
+      "sha256": "75352d7009f3765a0be2caf5de0428423ba80d0dcbb92d6bf80b9fc9ab53dced",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/adobecppass_pack.json.gz"
     },
     {
       "appSlug": "global-ccsp-2027",
@@ -72,14 +71,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:42+09:00",
-      "bytes": 361204,
-      "bytesRaw": 5903932,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:46+09:00",
+      "bytes": 505660,
+      "bytesRaw": 10107644,
       "encoding": "gzip",
-      "sha256Gz": "8ad7079425b32c40e36aa8db28256504c6c04dd920dfa7c3310b8e23b15fb3fe",
-      "sha256": "479d41ef74af88fea530a9ffa88eebcde69b974735c99a8c4ab615b42d295e0f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-ccsp-2027_pack.json.gz"
+      "sha256Gz": "52e67e6f21e85386eef5eb69f7e5094edee48b26e71503c89cf3378bb16f7535",
+      "sha256": "169dc303a25dcd7e87d85252ad7ba58f829c2b96000f5eab11b082f36416f72f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-ccsp-2027_pack.json.gz"
     },
     {
       "appSlug": "global-cdpse-2027",
@@ -94,14 +93,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:43+09:00",
-      "bytes": 327286,
-      "bytesRaw": 5483837,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:46+09:00",
+      "bytes": 457282,
+      "bytesRaw": 9270500,
       "encoding": "gzip",
-      "sha256Gz": "121b5a7d63dada805d54bff9a11e626167524dba19a860226564d1706223f01f",
-      "sha256": "465e6bd59c12fa794557c26d6b31443c76487ba7a26c049526f26f70b16d1199",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-cdpse-2027_pack.json.gz"
+      "sha256Gz": "366dffab5cd7b9bf0f7b4e80cfb4b847fc6ffb373bbaed75cbd30fc98604a0e9",
+      "sha256": "9619e20afc2545ad9f8539b3c2bbfc120ae79d371ae4521775359537b2b71e57",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-cdpse-2027_pack.json.gz"
     },
     {
       "appSlug": "cehpass",
@@ -116,14 +115,14 @@
       ],
       "subjectCount": 9,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T12:52:26+09:00",
-      "bytes": 260880,
-      "bytesRaw": 2560079,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:55+09:00",
+      "bytes": 368065,
+      "bytesRaw": 4548573,
       "encoding": "gzip",
-      "sha256Gz": "d9badf28b0b992d44a1a44843ade10600afda77548fbfe1e940ba907b9ac5d09",
-      "sha256": "cf8e5fae0ce33aa69f9fd10c2bd9ed98372a73ba91225464e5732b2ef2c5c608",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/cehpass_pack.json.gz"
+      "sha256Gz": "58c8c989cc0937f07b6a10be240d9a5dbb464b93894772fc495c92fec0b78bbb",
+      "sha256": "9a50f3d7006fd8ee33b1543e999ef1c7fc9411293731a4de11fe6ab850986690",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/cehpass_pack.json.gz"
     },
     {
       "appSlug": "global-cgeit-2027",
@@ -138,14 +137,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:43+09:00",
-      "bytes": 314513,
-      "bytesRaw": 5273247,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:46+09:00",
+      "bytes": 456422,
+      "bytesRaw": 9035537,
       "encoding": "gzip",
-      "sha256Gz": "d4a62158fa7af4390d05ac83e5f0a15e587063c673e25ad437ae20c8e8116f7a",
-      "sha256": "e7624281c6ee5fe36334ee0ecdb06662ff3a7e5e4f0bab9d22c03f895a11b05a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-cgeit-2027_pack.json.gz"
+      "sha256Gz": "bee56686a8aeaccf0dbb7bd269a797dee51566b13a0d8cfad982100e94bad788",
+      "sha256": "7e2ac92fd96e5521150a0b6ae0fe495953611f0fb94dd0588fcb3a26ed2e200f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-cgeit-2027_pack.json.gz"
     },
     {
       "appSlug": "criscpass",
@@ -160,14 +159,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T09:17:39+09:00",
-      "bytes": 201664,
-      "bytesRaw": 3101861,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 271442,
+      "bytesRaw": 4377444,
       "encoding": "gzip",
-      "sha256Gz": "4861a1b3a01ac6de4d1e6dca4f3bf37fa1246049e4d86fa3724f597d64ba0650",
-      "sha256": "024548c53421dc5be6bf31a15c2f697f77d02fddfdf4361b3820d6b5c56c1e02",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/criscpass_pack.json.gz"
+      "sha256Gz": "5158331809603e433e5908469b7d1f80a36d4da8c82683aed62763613c6742b2",
+      "sha256": "6e192a67152cee10fb102dff7379507e0936eab6056d70805f12d6c3ca067e5a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/criscpass_pack.json.gz"
     },
     {
       "appSlug": "global-isc2-csslp-2027",
@@ -182,14 +181,14 @@
       ],
       "subjectCount": 8,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:10+09:00",
-      "bytes": 389650,
-      "bytesRaw": 6096830,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:47+09:00",
+      "bytes": 528623,
+      "bytesRaw": 9981041,
       "encoding": "gzip",
-      "sha256Gz": "47ae70df41c8aaf9be10ad89e88d1d59d1cfcc67cfa4e08bf46b7a2e9ae6b3b7",
-      "sha256": "1fb5b6201a392f76c6f557ebf7afd8b777afd0baab54233d7ca6a0c0bc9da84e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-isc2-csslp-2027_pack.json.gz"
+      "sha256Gz": "1c40bfd40426103823dc675442142b73cb5aa6da9913600763d63977a7b76954",
+      "sha256": "d35e32940933207898aff574257f224372b8d1b8b8650618f722ea81e4f855a6",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-isc2-csslp-2027_pack.json.gz"
     },
     {
       "appSlug": "cwnapass",
@@ -204,14 +203,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T07:31:55+09:00",
-      "bytes": 573113,
-      "bytesRaw": 4398954,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:46+09:00",
+      "bytes": 919002,
+      "bytesRaw": 7956739,
       "encoding": "gzip",
-      "sha256Gz": "a3924eff87f47e4bd0a5ab6728de0eacd97502a971787b9dfb32bf002cd1b224",
-      "sha256": "1c2015c936a6b00ba2270ff18db9cc60556ebb882d9eed6f0bd4c523b06b2a88",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/cwnapass_pack.json.gz"
+      "sha256Gz": "1ce50fbf33a88bec67a3910cfd5d05fd8ed7ce57c3d1e0ad610eebd0a61504c5",
+      "sha256": "d5e60090ebad5095bae3c25bc859ebdea08ee11e7060dc7789645b11aabecd08",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/cwnapass_pack.json.gz"
     },
     {
       "appSlug": "cisco-net-pro",
@@ -233,7 +232,7 @@
       "encoding": "gzip",
       "sha256Gz": "376ca91f7e9f04bd25853df22c8184dd32e34c5116528d0e9547e131d2877671",
       "sha256": "e360cfc2838b4ed887bf910a1f4c662516b4818b3cea68c0815d77775ba13ff3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/cisco-net-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/cisco-net-pro_pack.json.gz"
     },
     {
       "appSlug": "comptiaappass",
@@ -255,7 +254,7 @@
       "encoding": "gzip",
       "sha256Gz": "f494b762b850bb95a8c18d3f68da999d9be0839733ecf033d5ead80a0466704b",
       "sha256": "7724ce9b6b3b1fc3ef579892c5edeba1c26e85080ce6e9530faecc5c2da66e9c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/comptiaappass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/comptiaappass_pack.json.gz"
     },
     {
       "appSlug": "comptia-adv-cyber-pro",
@@ -277,7 +276,7 @@
       "encoding": "gzip",
       "sha256Gz": "f2b335154c71a433df331a643d6b2a2d2e406d146fe9e75d1c3f7a3cb4018e86",
       "sha256": "cf7da6eb613dca650a7eda41adda5df6dab212ca0679ba30379b85b37dc40dd4",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/comptia-adv-cyber-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/comptia-adv-cyber-pro_pack.json.gz"
     },
     {
       "appSlug": "databricks-ai-eng-pro",
@@ -292,14 +291,14 @@
       ],
       "subjectCount": 1,
       "questionCount": 2378,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-12T00:01:00+09:00",
-      "bytes": 189773,
-      "bytesRaw": 2221932,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:56+09:00",
+      "bytes": 318473,
+      "bytesRaw": 5337714,
       "encoding": "gzip",
-      "sha256Gz": "b6c7c7606ef781068d7d47c1cec05a9cc88534c9217345d57ce5eaf51e1f9ec2",
-      "sha256": "fa23eb6b595f6899ef0474c183927d5ed078105e6f17fdd179a668f990dc68e2",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/databricks-ai-eng-pro_pack.json.gz"
+      "sha256Gz": "cc3820f0b7a562369dca46818b6a48a175422f7c2cb6cba2f78891bedf15724e",
+      "sha256": "b82a8ce67f3c9f0ae1027574d9558d19662fccd46c8bd71b00e1db7ca18ced4a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/databricks-ai-eng-pro_pack.json.gz"
     },
     {
       "appSlug": "githubcertpro",
@@ -321,7 +320,7 @@
       "encoding": "gzip",
       "sha256Gz": "025b90e9f76d27d1af649ddc3ae04235662f4811faa7d6b3e3e0df3443739020",
       "sha256": "ade905e9bb947f83865ebd799391c9af66437c95185c93c658fa7db8f82ad455",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/githubcertpro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/githubcertpro_pack.json.gz"
     },
     {
       "appSlug": "gcpcloudpro",
@@ -344,7 +343,7 @@
       "encoding": "gzip",
       "sha256Gz": "f0ef233c43976e148e5792cc92db62ef5d45f3acf4c55f6fd97492548cbdbca5",
       "sha256": "86854a80c9467eb251a1ac1b211ec43c7dd2cadd9b84095583fc8fff75db6c50",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/gcpcloudpro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/gcpcloudpro_pack.json.gz"
     },
     {
       "appSlug": "jp-ipa-2027",
@@ -361,14 +360,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:43+09:00",
-      "bytes": 266870,
-      "bytesRaw": 7102473,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:47+09:00",
+      "bytes": 420714,
+      "bytesRaw": 13316938,
       "encoding": "gzip",
-      "sha256Gz": "2f8d5f98349be26a54f592a29a483eaaba2329343e3e6727fcfccee2471c73b6",
-      "sha256": "d03484e686d628219a8633ce34122d7923a76a5fa917f3988cad87522d782b03",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/jp-ipa-2027_pack.json.gz"
+      "sha256Gz": "b267fecb98454d03ad6eaf911ab537cbe11d8db9ced155659c2c61c133a06fb7",
+      "sha256": "d0d658579f432543f03a5372052e7b1c968991ef5be6cfc9d66b8db9fc3ea692",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/jp-ipa-2027_pack.json.gz"
     },
     {
       "appSlug": "global-isaca-ccs-2027",
@@ -383,14 +382,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:09+09:00",
-      "bytes": 573587,
-      "bytesRaw": 5320248,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:47+09:00",
+      "bytes": 738208,
+      "bytesRaw": 9393370,
       "encoding": "gzip",
-      "sha256Gz": "c7b4f17fa87790cfa1e2db40a927af14b299106377dda15d8c57e15ef161bf59",
-      "sha256": "866c9211446cbe8ff533bda3d4063563405f39903c7887d29324bad024952ffb",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-isaca-ccs-2027_pack.json.gz"
+      "sha256Gz": "2b7c4fbefbc1ec3f38cee2aad28d8915526d4df69bc2b9ba071b90a45d66ba73",
+      "sha256": "0c62641add3e6433fd37bcd9e8b7693aac1694fbcea0c2ffed1b25c23355b78c",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-isaca-ccs-2027_pack.json.gz"
     },
     {
       "appSlug": "global-isc2-cc-2027",
@@ -405,14 +404,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:09+09:00",
-      "bytes": 469114,
-      "bytesRaw": 5519044,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:47+09:00",
+      "bytes": 685984,
+      "bytesRaw": 9129692,
       "encoding": "gzip",
-      "sha256Gz": "449358297cb3f315b96dfdb48cb50b9f3483631b8fb4e552184326af853d6ddc",
-      "sha256": "6c0d4eadd86ef4d4911e573a0e370719e80cad38b76a6083e1fec78af4206260",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-isc2-cc-2027_pack.json.gz"
+      "sha256Gz": "4ed4cdd0e60fca2627a579150b5cb94f2ae5394c654f14139d79fddc98d772ed",
+      "sha256": "119164bd630cef61d3ac1ce26c890fe0d3ddb75760f26dae935e84f439c3f470",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-isc2-cc-2027_pack.json.gz"
     },
     {
       "appSlug": "global-isc2-cgrc-2027",
@@ -427,14 +426,14 @@
       ],
       "subjectCount": 7,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:09+09:00",
-      "bytes": 234571,
-      "bytesRaw": 5827621,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:47+09:00",
+      "bytes": 365196,
+      "bytesRaw": 9490811,
       "encoding": "gzip",
-      "sha256Gz": "4a2cf9a266fadbf91e3b1ab76195d333ec1d779fb5bdc67641b3329430dbf82c",
-      "sha256": "70ae79eb76d684f6866768fab9c87075ace6dc15dd44c7cf46cd1be54119a589",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-isc2-cgrc-2027_pack.json.gz"
+      "sha256Gz": "024dd829d41a5993e900dd76baadc7f52d46113bc3f42725597eb4db05e03773",
+      "sha256": "b8aded0dd6c7ef8aa14136f9028aaac6d71a272e42fc422dc4cc769626d168b3",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-isc2-cgrc-2027_pack.json.gz"
     },
     {
       "appSlug": "sscppass",
@@ -449,14 +448,14 @@
       ],
       "subjectCount": 7,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T22:02:20+09:00",
-      "bytes": 520595,
-      "bytesRaw": 5403785,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:48+09:00",
+      "bytes": 752529,
+      "bytesRaw": 9488655,
       "encoding": "gzip",
-      "sha256Gz": "887789ee3b1d7e157b0b7056b88ee2cbade250d29606afcd91a18d80622f35e1",
-      "sha256": "8e82dfcf659fa81d7b756f63a854f7493a8dc4f0c5ba209c77a0cbaa8f613cd3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/sscppass_pack.json.gz"
+      "sha256Gz": "14eb1297f064825a633913a220ef13985ccafb4d9a399a245a2d6013db87e171",
+      "sha256": "d5dfd4ccc680c6d70ef28b8e626108a4b8831d5d0117f35423d62ff319fc6b2a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/sscppass_pack.json.gz"
     },
     {
       "appSlug": "itil4pro",
@@ -478,7 +477,7 @@
       "encoding": "gzip",
       "sha256Gz": "1bed1bcfac79017758ff1f8d7209e165cedf04ec4f24245aaafc8dbaeeba3e9e",
       "sha256": "13eb0a6b38b5fd42f85a71df3062fccf81b7c15d27319d89766bb53030da8876",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/itil4pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/itil4pro_pack.json.gz"
     },
     {
       "appSlug": "jnciapass",
@@ -500,7 +499,7 @@
       "encoding": "gzip",
       "sha256Gz": "1fe2a62ab10935ef1f969f027387ce5196c507f8b584803c243e2968966a82e6",
       "sha256": "1dea30897b101114325c8ca3dbd205eca517c40128b16f4c578d0d845f83b14c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/jnciapass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/jnciapass_pack.json.gz"
     },
     {
       "appSlug": "k8s-cncf-master-2026",
@@ -518,14 +517,14 @@
       ],
       "subjectCount": 20,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T07:38:45+09:00",
-      "bytes": 184959,
-      "bytesRaw": 1820889,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 308012,
+      "bytesRaw": 4759357,
       "encoding": "gzip",
-      "sha256Gz": "6939f38b3731ff408d716613273946544b732e18c1969e103749149be08fef93",
-      "sha256": "a7924842e852506e0eb51a01991526c7a159439724d43d30e57d12974cab3b86",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/k8s-cncf-master-2026_pack.json.gz"
+      "sha256Gz": "61c9227b27099ac9cd0c016533d672ae072efeeac8d31a1d4dace09be88c679b",
+      "sha256": "8aca6c91090b123b4eba3d0a41d5c5dc8889d67d439e23bcbe623acc05c48b93",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/k8s-cncf-master-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-llmops-aigov-2026",
@@ -543,14 +542,14 @@
       ],
       "subjectCount": 25,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:40+09:00",
-      "bytes": 302596,
-      "bytesRaw": 2065187,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:56+09:00",
+      "bytes": 479211,
+      "bytesRaw": 4608846,
       "encoding": "gzip",
-      "sha256Gz": "5aad8fc4e3105c7b8fe42965022de63dbdf67facbe3f878f31acdfa0419f2949",
-      "sha256": "116851b4964b8c612d15c5305b43354791f8dd0d17a12b53e63cfc88d56bc8d3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-llmops-aigov-2026_pack.json.gz"
+      "sha256Gz": "3c68eef6978daad857fade8bccefb5ad317da6564b8621367e4bb50a7b82a05d",
+      "sha256": "ff64318d23aa375fd338d50f3592a966ef5d854495e622fe41b1d242fea69ddd",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-llmops-aigov-2026_pack.json.gz"
     },
     {
       "appSlug": "linux-infra-master-pro",
@@ -565,14 +564,14 @@
       ],
       "subjectCount": 25,
       "questionCount": 2989,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:20+09:00",
-      "bytes": 275552,
-      "bytesRaw": 2039949,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:56+09:00",
+      "bytes": 482219,
+      "bytesRaw": 5073863,
       "encoding": "gzip",
-      "sha256Gz": "83ac50fe558a2612c9c0d438635e27c86b520dbc4f958c1db10b58a5b8ae0d2a",
-      "sha256": "7bf3dfba30985ce7b2cac10da3245fcabd528567f2f2a9b7b5235ccb3effd865",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/linux-infra-master-pro_pack.json.gz"
+      "sha256Gz": "7e082967293677a684b48f4ddfa1d9bb8acf2712222e5fa711c804e6a2b61d42",
+      "sha256": "40216920e0cf8f38ddbb70328d1ae179d455fec713d249e141b1da4a98066fd1",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/linux-infra-master-pro_pack.json.gz"
     },
     {
       "appSlug": "globalazure",
@@ -594,7 +593,7 @@
       "encoding": "gzip",
       "sha256Gz": "ff534c1f4d176dc3cddaf1a835609fc967df8eb8d8d0cd1404f250f21e2c328f",
       "sha256": "d7f441a090d9b1fe66d35870addc8d66b8c905de7b2f9a4ebad4c58ce46e362a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/globalazure_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/globalazure_pack.json.gz"
     },
     {
       "appSlug": "sc300pass",
@@ -616,7 +615,7 @@
       "encoding": "gzip",
       "sha256Gz": "60c62119eb2c93f5dd1a07659eb2d9ab19bc0ddaf7d2b6968160b6bab517b68f",
       "sha256": "54071471a1518496c64d01358ecece94382c05cfb2f4359cabeec44ca9fa7127",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/sc300pass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/sc300pass_pack.json.gz"
     },
     {
       "appSlug": "mongodbadbapass",
@@ -638,7 +637,7 @@
       "encoding": "gzip",
       "sha256Gz": "a790b71d52e6c337a54a66fcd1b08ee0ddf32224c9dfa6b0317a3695215ec3ea",
       "sha256": "0c60f41ab153294e50d8ee18ba0f0754bb945eebdba906d02707015a22bf8219",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/mongodbadbapass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/mongodbadbapass_pack.json.gz"
     },
     {
       "appSlug": "oraclejavasql",
@@ -661,7 +660,7 @@
       "encoding": "gzip",
       "sha256Gz": "7dbe51636f1030beab0a15b5a0122ad6f43794f951f8eddbc195315531f90c93",
       "sha256": "c0a5eb579392ef8b62358c2b6421f07c15668fd866bf3cbfa588ede3710b20be",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/oraclejavasql_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/oraclejavasql_pack.json.gz"
     },
     {
       "appSlug": "tech-pmp-agile-sre-2026",
@@ -679,14 +678,14 @@
       ],
       "subjectCount": 20,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:40+09:00",
-      "bytes": 258939,
-      "bytesRaw": 1869011,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:57+09:00",
+      "bytes": 440717,
+      "bytesRaw": 4335029,
       "encoding": "gzip",
-      "sha256Gz": "767ac9a2d72be0a1cd18f095c1de515bd50a4df43c1685295539a4b3c870e85f",
-      "sha256": "7d95ed129e82a7b674ade19e9368c9799a265e5f9c377dae56b05544afa47efa",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-pmp-agile-sre-2026_pack.json.gz"
+      "sha256Gz": "d1e43a6b5339c7d86949bd7e00692371a9223cb482560f1b7ccbc2bfa9842051",
+      "sha256": "c617481e0f9bd6d3d833fa3641da906abb6d3375191b4b20540420c85ce998d5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-pmp-agile-sre-2026_pack.json.gz"
     },
     {
       "appSlug": "panwsecpro",
@@ -709,7 +708,7 @@
       "encoding": "gzip",
       "sha256Gz": "8cda5321a191c71c554e1eb7fe528172a314b5da78a5ddd326eb7af31db5b53e",
       "sha256": "2997b6896b372ad695e1ccb89cc4003a4437f6143d51b4a7775315dbd9d7449d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/panwsecpro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/panwsecpro_pack.json.gz"
     },
     {
       "appSlug": "powerbipass",
@@ -731,7 +730,7 @@
       "encoding": "gzip",
       "sha256Gz": "33de3e998bacede017b0f5e69d62491ce7d0be84a16411cc98f73fa6e7af51c0",
       "sha256": "f292d9fe94fd800cf94e1ac5787c7d58805f27d3ea3c2ac0479fc51bed42be70",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/powerbipass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/powerbipass_pack.json.gz"
     },
     {
       "appSlug": "enterprise-saas-pro",
@@ -746,14 +745,14 @@
       ],
       "subjectCount": 1,
       "questionCount": 2717,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-12T00:01:00+09:00",
-      "bytes": 181022,
-      "bytesRaw": 1890274,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:56+09:00",
+      "bytes": 360944,
+      "bytesRaw": 5228724,
       "encoding": "gzip",
-      "sha256Gz": "51dce79f12c32871c11748253356575660dc7399251bb0b459e48af9ab2da60c",
-      "sha256": "1ca5d653e714b75e31cc583bb03063f2130268866c71935c538744a3381c776f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/enterprise-saas-pro_pack.json.gz"
+      "sha256Gz": "d112298ecde1abba9d2c86a5949c3c6714296eb446f5e228ddff838785bc61f8",
+      "sha256": "5ed0c2cbb31c197ff27cc1060e48fbb05e5ac31e116533d72c622bff6a66ff1a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/enterprise-saas-pro_pack.json.gz"
     },
     {
       "appSlug": "salesforcepass",
@@ -768,14 +767,14 @@
       ],
       "subjectCount": 8,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T06:08:11+09:00",
-      "bytes": 497975,
-      "bytesRaw": 4494872,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:48+09:00",
+      "bytes": 852682,
+      "bytesRaw": 8020817,
       "encoding": "gzip",
-      "sha256Gz": "c72522f796b00c5165c918fc242d34d391b31ee3f8dce21d5edc34b695e93762",
-      "sha256": "fc654df678787b51767e9ae98e8b76a3d6124dddac0c5abd7c53979b9ca882db",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/salesforcepass_pack.json.gz"
+      "sha256Gz": "a41ce70f916fd3d4f55fea674075f652a3e9a8c9ec02311bb11d7fca4eff4761",
+      "sha256": "33b3d684ca55b92a89b51dc5b90347897148184cb83dc5f0e9c9d8085fd31c7f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/salesforcepass_pack.json.gz"
     },
     {
       "appSlug": "togafpass",
@@ -797,7 +796,7 @@
       "encoding": "gzip",
       "sha256Gz": "d8f5241135d6ac2fcdf48fcd3cea62885391df6fd0d701278563ba891ceb187a",
       "sha256": "c5cdd024e032f72a84651cc3b4746b444dca918be6a11577e43e87f55455c20b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/togafpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/togafpass_pack.json.gz"
     },
     {
       "appSlug": "tech-5g6g-core-ran-oran-2026",
@@ -817,14 +816,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2112,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T07:32:23+09:00",
-      "bytes": 252767,
-      "bytesRaw": 2566600,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:56+09:00",
+      "bytes": 402804,
+      "bytesRaw": 4746314,
       "encoding": "gzip",
-      "sha256Gz": "7301ef14c648e054a4a38fd9022f0a02337f0e0175de1775c9bedcc4023e751b",
-      "sha256": "d743d58a06f97164c8253ec1561f35829944a654f7e3add075ef2b04f2b8504f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-5g6g-core-ran-oran-2026_pack.json.gz"
+      "sha256Gz": "8da91ab46c98f9d5de053cbb631b6125ea60cbd75b1ef20f6d94de490a5bbdc8",
+      "sha256": "cbc82691f209decf9e1feeef4b595be5d87572abf73f26ce73870db657334326",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-5g6g-core-ran-oran-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-gpu-cuda-distributed-ai-2026",
@@ -839,14 +838,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T17:48:02+09:00",
-      "bytes": 217775,
-      "bytesRaw": 2074478,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:56+09:00",
+      "bytes": 391521,
+      "bytesRaw": 4588736,
       "encoding": "gzip",
-      "sha256Gz": "7f3011070a3206157c719d8965c8fc08857648c8dbeec8de4ecf1d6f71203a12",
-      "sha256": "6d9a236dfbae23ff03b15f3c2d16c3853dc9384d0407a196e8038d17bf2b86cf",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-gpu-cuda-distributed-ai-2026_pack.json.gz"
+      "sha256Gz": "580500d428b70cb7d0ae958973d960cc1f0d24bcb3c68205ee449b84e0df2a93",
+      "sha256": "eebf3d1d69ed4df3cf68cd6268427dd001960917ae9499157bdaa966cd58c294",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-gpu-cuda-distributed-ai-2026_pack.json.gz"
     },
     {
       "appSlug": "isaca-cisa-it-audit-2026",
@@ -872,7 +871,7 @@
       "encoding": "gzip",
       "sha256Gz": "4af1a4caf2e22f6cf66bfd51b5bb0949f5ab10f9c436132627c0ff1e1ba56608",
       "sha256": "08cf7f322efca8f3684d31e4f389d4aaaa3ffe4e9657a713ba812f14b157f692",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/isaca-cisa-it-audit-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/isaca-cisa-it-audit-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-ot-ics-scada-iec62443-2026",
@@ -892,14 +891,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2112,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T18:09:25+09:00",
-      "bytes": 323252,
-      "bytesRaw": 2847278,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:57+09:00",
+      "bytes": 518679,
+      "bytesRaw": 5479887,
       "encoding": "gzip",
-      "sha256Gz": "8f995e406d4e70a8e3403a8152ed9120b182650e670fd88dcb19952d288ad272",
-      "sha256": "8fc79dde4dd1411bc0b10d487ac002e84dd401a4653bc88a5c8eb88116345b9f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-ot-ics-scada-iec62443-2026_pack.json.gz"
+      "sha256Gz": "0740068ad3cd85dbccc24486a3e56992e53e969a2742101ac908ce32a4bc0c8f",
+      "sha256": "ee1d8ae47062a6d085c19b04919d79841dee1866c7f760b65071aca1cadb43ef",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-ot-ics-scada-iec62443-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-observability-otel-sre-2026",
@@ -919,14 +918,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2112,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T23:12:22+09:00",
-      "bytes": 242726,
-      "bytesRaw": 2498834,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 394605,
+      "bytesRaw": 4651680,
       "encoding": "gzip",
-      "sha256Gz": "d197a5bc055628bd7c19537f67b25daceb605876c28c2ea18300f5c2f152958b",
-      "sha256": "57af45ac80bda8925137b005a96af23313c228800c09b6b79b18913ff050df48",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-observability-otel-sre-2026_pack.json.gz"
+      "sha256Gz": "1409f1170e8d63e1081f49662a98f67fdbf01b388bd00e8849ccce166ea8a820",
+      "sha256": "d8fdff7c511772c3c3a6be50c1a220927aaec57ee509ef74638a589d477ac929",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-observability-otel-sre-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-pci-dss-v401-payment-security-2026",
@@ -952,7 +951,7 @@
       "encoding": "gzip",
       "sha256Gz": "8de9d5680c3deb6662952dd4a598c21c3e8b5bd669657580b8f1a7fc03377eb9",
       "sha256": "6346de4d9bca0b0c9357b5da3331351a31ae08b8d03e4606658a2e4ba4e607b9",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-pci-dss-v401-payment-security-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-pci-dss-v401-payment-security-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-sap-servicenow-splunk-2026",
@@ -972,14 +971,14 @@
       ],
       "subjectCount": 18,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T14:49:20+09:00",
-      "bytes": 209167,
-      "bytesRaw": 1914919,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:57+09:00",
+      "bytes": 382843,
+      "bytesRaw": 4190160,
       "encoding": "gzip",
-      "sha256Gz": "600104919082b7b2d80de2bc829c3ebe908a963ed24db8ca091af2a84cf7fa9e",
-      "sha256": "559c2600f9f8086ad410996327a88000612e22ba888acb051c84209e7b287f7e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-sap-servicenow-splunk-2026_pack.json.gz"
+      "sha256Gz": "bee48b5dcaba584e5e1741d8bacee661f04502c6ac2ede4280fa7aa2d7b2db63",
+      "sha256": "3ab73970941ed94a929b0a21581b5a7e556f27028f149722b75bdb3a9bd4ca4e",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-sap-servicenow-splunk-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-substation-protection-61850-2026",
@@ -1001,7 +1000,7 @@
       "encoding": "gzip",
       "sha256Gz": "f1a4e1f745b5d50a4b455b77046f1e6e8b8dedc4519e2d4aa798403c9f03c2ea",
       "sha256": "c84f8d6d9f3ba57fd5df8434bccf78e766f526cf7fe8905ca19f617a65ec70aa",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-substation-protection-61850-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-substation-protection-61850-2026_pack.json.gz"
     },
     {
       "appSlug": "global-aace-tcm-ccp-psp-evp-2026",
@@ -1032,7 +1031,7 @@
       "encoding": "gzip",
       "sha256Gz": "a532bc74a292f4f63035792b5b15819b76c452778e5cc24d0cddfb3008abe502",
       "sha256": "081e01d2b0c040442c9cf136f236cce00747026863d731982090398c3be94433",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-aace-tcm-ccp-psp-evp-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-aace-tcm-ccp-psp-evp-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-datacenter-tia942-uptime-2026",
@@ -1059,7 +1058,7 @@
       "encoding": "gzip",
       "sha256Gz": "0afc5971bb5990406fdb8eb88e259ea3e87613bfcaee806f8e9db00415793c98",
       "sha256": "7b310db3684a7cca358976c56801bebe303124c7131cb4f8140c745bc321bed4",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-datacenter-tia942-uptime-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-datacenter-tia942-uptime-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-bicsi-rcdd-ict-infrastructure-2026",
@@ -1081,7 +1080,7 @@
       "encoding": "gzip",
       "sha256Gz": "d67d1d2a547da964ed28d485c7e5b304390624676a50697cad793f49649dd3af",
       "sha256": "7d1f6ea95f01b520c288e54170ca5b4f8762ce013950aff3e8b700edfc0cc760",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-bicsi-rcdd-ict-infrastructure-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-bicsi-rcdd-ict-infrastructure-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-process-safety-sis-hazop-lopa-2026",
@@ -1107,7 +1106,7 @@
       "encoding": "gzip",
       "sha256Gz": "4bf1215ebbe34c08665f97e649557e9d6cdeb438938837608d19bb1d0a01e4f5",
       "sha256": "da61b284b917611156b01dac8a459a4bc838f2bf656d46359b8d8333c9363ec0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-process-safety-sis-hazop-lopa-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-process-safety-sis-hazop-lopa-2026_pack.json.gz"
     },
     {
       "appSlug": "global-seismic-asce7-asce41-2026",
@@ -1133,7 +1132,7 @@
       "encoding": "gzip",
       "sha256Gz": "c9ee8e355fb035b6bb13602505e9eb4b0a6b9b9f2d65f3f6d3848fa22dd0c421",
       "sha256": "a12c98a8910ccb8fa62fb6252737b2bd779c13556ff8bb6b036636865e6c05e5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-seismic-asce7-asce41-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-seismic-asce7-asce41-2026_pack.json.gz"
     },
     {
       "appSlug": "global-dam-hydropower-icold-usbr-2026",
@@ -1159,7 +1158,7 @@
       "encoding": "gzip",
       "sha256Gz": "f6e5646d19a2f5294a452ac2491cb090064d9015e958e40ee26e638b5c4f0abd",
       "sha256": "5032ae80478735e516d68b7c4536d8d4f184cb47c61b49e880c3c13d909169c5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-dam-hydropower-icold-usbr-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-dam-hydropower-icold-usbr-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-display-oled-fpd-process-2026",
@@ -1185,7 +1184,7 @@
       "encoding": "gzip",
       "sha256Gz": "1f2450fe912ad0de6f942927b7bf7db8c3dea2dbd62f80fa2847e2ef56d75a57",
       "sha256": "62722fad1254f74d6a761214c8a142df8f09b84f07327f3a3c47c0294534097b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-display-oled-fpd-process-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-display-oled-fpd-process-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-dfir-malware-forensics-2026",
@@ -1211,7 +1210,7 @@
       "encoding": "gzip",
       "sha256Gz": "664cfd6d4fda70c26613d9ae730d4a52a8e2c6028157a97ab17f2d4d3b6c5158",
       "sha256": "bb61f3d4660b364d7433bd08687ca3740017fa47479b202a75dec7e793b7916e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-dfir-malware-forensics-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-dfir-malware-forensics-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-laser-photonics-fiber-2026",
@@ -1237,7 +1236,7 @@
       "encoding": "gzip",
       "sha256Gz": "8da794be86fb1a36c4ad09aff51be1ee790f33fcde5fdf677b3eae3167cd887c",
       "sha256": "8a37a355bff02c718f533493d0528ab3ea08375e231048e1003dba15a800ace2",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-laser-photonics-fiber-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-laser-photonics-fiber-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-biopharma-cgt-mrna-cmc-2026",
@@ -1264,7 +1263,7 @@
       "encoding": "gzip",
       "sha256Gz": "51f4803dc5d616d678468f22101317f7a4260c4ca92cbfbdb94077475565a832",
       "sha256": "98faa4d487d5fca6c90bfd620c04e4a49cfb22f3d1c19b3cca82b4d9a848039a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-biopharma-cgt-mrna-cmc-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-biopharma-cgt-mrna-cmc-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-semi-s2-cleanroom-fab-ehs-2026",
@@ -1290,7 +1289,7 @@
       "encoding": "gzip",
       "sha256Gz": "927586be89c7c00a8aa64cfd7952b3d122ccb5354f5b2aa64b8c1b7dfa681523",
       "sha256": "e0526db85513a4ec637bec94b42d8b884f8cc3a715045444fbe3a45f736459f3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-semi-s2-cleanroom-fab-ehs-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-semi-s2-cleanroom-fab-ehs-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-semiconductor-fab-euv-etch-ald-2026",
@@ -1312,7 +1311,7 @@
       "encoding": "gzip",
       "sha256Gz": "953568a1b30704961c2ab11a64162492ea1a35ac99ab323538f73bb947e44960",
       "sha256": "53ba892f1d1d71ef13ac12148c7068c5445885ab246afb128c1be543b856c0fd",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-semiconductor-fab-euv-etch-ald-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-semiconductor-fab-euv-etch-ald-2026_pack.json.gz"
     },
     {
       "appSlug": "global-battery-safety-un383-ul2580-2026",
@@ -1338,7 +1337,7 @@
       "encoding": "gzip",
       "sha256Gz": "18b372e17c02a2bf670d0fe774895b9e89a855ef4ba6dc922dd55149b945ae50",
       "sha256": "1e6df0ab982090d8819d111a030e121072b48d8740c25c053e94029ab4452444",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-battery-safety-un383-ul2580-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-battery-safety-un383-ul2580-2026_pack.json.gz"
     },
     {
       "appSlug": "global-commercial-diving-hyperbaric-2026",
@@ -1364,7 +1363,7 @@
       "encoding": "gzip",
       "sha256Gz": "bcd255a4313686e224c6d9958faf21cee38a5b8b082dca568ea8739e6cd8a7d1",
       "sha256": "5dc511f5fe2c5bc493e75a4902193d4ba3183ac6c5ca67ea1a6debd676bcc62c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-commercial-diving-hyperbaric-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-commercial-diving-hyperbaric-2026_pack.json.gz"
     },
     {
       "appSlug": "global-oilgas-well-control-sems-2026",
@@ -1390,7 +1389,7 @@
       "encoding": "gzip",
       "sha256Gz": "0cf969cccd86dc3766528ba679a583189c773244079eebc6dff5f2c6ecab9da6",
       "sha256": "ff1289d5799d3875de633418769b1bf0290d69c5dd077475a3e832ad342ce7ef",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-oilgas-well-control-sems-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-oilgas-well-control-sems-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-subsea-rov-pipeline-cable-2026",
@@ -1412,7 +1411,7 @@
       "encoding": "gzip",
       "sha256Gz": "e204e0ff39d705c856e646963673ed64e6ea197cd111b731710012e3356cf8d8",
       "sha256": "8aae17fd3779073440a044b267065c3cf99a93b328319ebfa0ae82c89848be4d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-subsea-rov-pipeline-cable-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-subsea-rov-pipeline-cable-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-quantum-pqc-nist-qkd-2026",
@@ -1439,7 +1438,7 @@
       "encoding": "gzip",
       "sha256Gz": "fd1d4ac73b561af0333f2d8bd9069f2831c6d32934e7bd9abfba19805669d4a6",
       "sha256": "71bf9e9aeeb88cd36dcb4b068980bf406f95677b14280e1ce8dc3bb10354abac",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-quantum-pqc-nist-qkd-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-quantum-pqc-nist-qkd-2026_pack.json.gz"
     },
     {
       "appSlug": "global-acoustics-noise-control-ince-2026",
@@ -1465,7 +1464,7 @@
       "encoding": "gzip",
       "sha256Gz": "14c6bd1bb3babfc14a4d08a0365091c36e07a8be21777dba35af090610627a04",
       "sha256": "c70dc030af9acb1e388c7821124fdb8cc7470d3e89d32253188a6be31da1eecb",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-acoustics-noise-control-ince-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-acoustics-noise-control-ince-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-iatf16949-vda63-aspice-2026",
@@ -1487,7 +1486,7 @@
       "encoding": "gzip",
       "sha256Gz": "42218a4cf3d3d41d1c91b06cbd26d8acdca556c87485633b0bdb610d3999f143",
       "sha256": "e6abc012518e1d0188c08e2b8e7581685b27f885f3285918ee7f0aaea5843a1e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-iatf16949-vda63-aspice-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-iatf16949-vda63-aspice-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-am-gdt-cmm-metrology-2026",
@@ -1509,7 +1508,7 @@
       "encoding": "gzip",
       "sha256Gz": "16f11062b553c265c7b1e86a592603aefd083c39e5c167b5f6200cf7682ff10c",
       "sha256": "5016488b8a7499e5921112fd2c9e35f919f3eb07b90b9613563df80fafbdf68f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-am-gdt-cmm-metrology-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-am-gdt-cmm-metrology-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-ev-charging-ocpp-iso15118-2026",
@@ -1531,7 +1530,7 @@
       "encoding": "gzip",
       "sha256Gz": "b355b5fe2ba1d7851ee230a933b7e20a3c8b67ff96c74825cd61743115ef58f6",
       "sha256": "2bb15de992f91a936129cdc0585c221abddad8d625e4843dc63d8220fe0a5f62",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-ev-charging-ocpp-iso15118-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-ev-charging-ocpp-iso15118-2026_pack.json.gz"
     },
     {
       "appSlug": "global-geotech-tunnel-ec7-tbm-2026",
@@ -1557,7 +1556,7 @@
       "encoding": "gzip",
       "sha256Gz": "7235fbacf8a64c7a4dfb5055f740511fc8e1ae472d2f3dd786d659a3307e087d",
       "sha256": "3008a4a652db214750a76af91eea36d0688c9da68edd2093ef425a417c7f1bde",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-geotech-tunnel-ec7-tbm-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-geotech-tunnel-ec7-tbm-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-geothermal-hydro-ldes-2026",
@@ -1579,7 +1578,7 @@
       "encoding": "gzip",
       "sha256Gz": "6280e646fb8ffec41bc3afed3f6ecc47ea769c0dd3dd622512071b7f0735748e",
       "sha256": "157ef44c39366195795e6992f58049dbd0710c5049e0dedfecf2ee71fed344b1",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-geothermal-hydro-ldes-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-geothermal-hydro-ldes-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-grid-hvdc-ibr-ieee2800-2026",
@@ -1601,7 +1600,7 @@
       "encoding": "gzip",
       "sha256Gz": "e3b0417e481924f86f89aad3f57a6ccd4995a406db74357003e68df9585a41f6",
       "sha256": "822d592458de6d4dee78bca67bfc96b46bc7f16d80d0e59c7cee2e254e644904",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-grid-hvdc-ibr-ieee2800-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-grid-hvdc-ibr-ieee2800-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-marine-energy-iec62600-2026",
@@ -1627,7 +1626,7 @@
       "encoding": "gzip",
       "sha256Gz": "5a3156d5fc2e8b40afd9d4adc9688a90c14ec89534ebd135d45abfa318b001da",
       "sha256": "966c75fa69ea63f06a7c902ac0601b7c0795ff1ddde85d2878dbcbe8d661ba93",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-marine-energy-iec62600-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-marine-energy-iec62600-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-lakehouse-snowflake-dbt-2026",
@@ -1649,7 +1648,7 @@
       "encoding": "gzip",
       "sha256Gz": "5a562e2914a83c3af3a0f56c89b6fc19d4fdf2f39da6db403956ab1a25e6ec86",
       "sha256": "b9ea935dba5493559a80d7efe2befea0e10ec5cf50d801ceddc086335b199760",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-lakehouse-snowflake-dbt-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-lakehouse-snowflake-dbt-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-robotics-ros2-slam-control-2026",
@@ -1671,7 +1670,7 @@
       "encoding": "gzip",
       "sha256Gz": "9d823e9f9b6641860073b3642b22a344a85fbb951d76ba5c69333f04123d6f78",
       "sha256": "fcbdd38d6fc289aa1791993be14148ccb14c237b614a5dc6c7e12fc2db0eb819",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-robotics-ros2-slam-control-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-robotics-ros2-slam-control-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-cpp23-linux-ebpf-dpdk-2026",
@@ -1691,14 +1690,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2112,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:39+09:00",
-      "bytes": 263516,
-      "bytesRaw": 2676329,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:56+09:00",
+      "bytes": 418311,
+      "bytesRaw": 4918311,
       "encoding": "gzip",
-      "sha256Gz": "7eb5e1c07dcef750118b60a89f2fe88959dca0082289a83af79b09732a403731",
-      "sha256": "c60c1105eb449b41424800383a506d5d16a7403956ffaa595417b2b9b28cce37",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-cpp23-linux-ebpf-dpdk-2026_pack.json.gz"
+      "sha256Gz": "b8360640e69e756f5915d8a941d6c6d88ec852cb7a95c6caf05338b9255b6f2f",
+      "sha256": "d7dcffb2ec4a278438ab1523af669988dde9a5f58803587122d9ddadaafff05d",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-cpp23-linux-ebpf-dpdk-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-mobile-platform-internals-2026",
@@ -1713,14 +1712,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T06:18:40+09:00",
-      "bytes": 197000,
-      "bytesRaw": 1950185,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:57+09:00",
+      "bytes": 354350,
+      "bytesRaw": 4197746,
       "encoding": "gzip",
-      "sha256Gz": "663e851ed9fca5c9aa2c5ad4f6369350170a43979f813829eaa90c06a3653ffd",
-      "sha256": "6930427a8ba484650bb9666c6b90aaa56a3bf3c6fd36f674c1b90aa7d0edd934",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-mobile-platform-internals-2026_pack.json.gz"
+      "sha256Gz": "43ee0dbac7e24880b74651f971c5d36dc4f1c1b0536fb27a51ffa234eb43c732",
+      "sha256": "412caf6f5ecdd54483ce3cac2fb4b965ade65c37a421f7c45954d9e34c7a35ca",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-mobile-platform-internals-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-nbic-boiler-pv-inspector-2026",
@@ -1746,7 +1745,7 @@
       "encoding": "gzip",
       "sha256Gz": "38fc4aa225c5f22fc846906ea9469b04898a5ea46c284361823ab92021963ba8",
       "sha256": "16437974e630d99c6e1c1c850d9aaa795d41fc2e457e7ef85188988deee281b4",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-nbic-boiler-pv-inspector-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-nbic-boiler-pv-inspector-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-us-plumbing-design-aspe-cpd-2026",
@@ -1772,7 +1771,7 @@
       "encoding": "gzip",
       "sha256Gz": "640943ed8a54c65c03921d78faed3b2f024f9aa835f87f247cab7afa89a04a5e",
       "sha256": "f5d40a55572a9bcbb7c746b1629e71af30e38fd8ebde2cb988c78509a9e508c5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-us-plumbing-design-aspe-cpd-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-us-plumbing-design-aspe-cpd-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-semiconductor-vlsi-rtl-uvm-2026",
@@ -1792,14 +1791,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2112,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:41+09:00",
-      "bytes": 269693,
-      "bytesRaw": 2645471,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:57+09:00",
+      "bytes": 429640,
+      "bytesRaw": 4919411,
       "encoding": "gzip",
-      "sha256Gz": "9395d7faa568b29e675cacf1ac95c6a34981097b275cfed4c7c8c4bb0c6a2931",
-      "sha256": "1022a08aac9f2dbaf5bd6cbda3a832500b72a5fe9fb3d1b11ea0f209b5e43421",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-semiconductor-vlsi-rtl-uvm-2026_pack.json.gz"
+      "sha256Gz": "e219398aadb80070bfec2c4894d3cd51ec9e208e80933713c858e82ebd62bd08",
+      "sha256": "05b6bc2e16189a42d83eae307d160580c4ca20ac57f21aab6180546e5b3cb8d6",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-semiconductor-vlsi-rtl-uvm-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-semiconductor-pkg-hbm-ucie-2026",
@@ -1821,7 +1820,7 @@
       "encoding": "gzip",
       "sha256Gz": "6dcc9ff5d268dd2f990cdb612f1464e247835e57125681c4d369c27d4cb442e2",
       "sha256": "0a76379268e3467abae53ae68d0cf8fa225d554d5d076f65359284ec45953b2b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-semiconductor-pkg-hbm-ucie-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-semiconductor-pkg-hbm-ucie-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-distributed-db-consensus-2026",
@@ -1836,14 +1835,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T06:18:40+09:00",
-      "bytes": 189658,
-      "bytesRaw": 1923278,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:56+09:00",
+      "bytes": 341639,
+      "bytesRaw": 4156715,
       "encoding": "gzip",
-      "sha256Gz": "e4007dbb714adc5bfc8abfabddddb12ebdcc11824f26697bdb158e156dc2b92d",
-      "sha256": "bfd81f156b89cb5c5e678b97c53a17e0936f954ff171470564de00f8045191f0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-distributed-db-consensus-2026_pack.json.gz"
+      "sha256Gz": "6b344a09f2fd9f051599408edc49ad47ec6a8bb2bffbdeb0e90a3546d36fb6ca",
+      "sha256": "56c97d43e781cf858a4b06ef3e90e56ea36bffb4af343c78c9c7107d542f8fc6",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-distributed-db-consensus-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-gameengine-unreal-vulkan-2026",
@@ -1865,7 +1864,7 @@
       "encoding": "gzip",
       "sha256Gz": "de0c689330053a4d45788727f60c4f03bb20055ec38136c70a0d793fc3cdcbac",
       "sha256": "d602f816227074d6cf1c559a4105d2ebec200b652fa17418064dd6b788c48cb7",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-gameengine-unreal-vulkan-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-gameengine-unreal-vulkan-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-streaming-kafka-flink-2026",
@@ -1885,14 +1884,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:41+09:00",
-      "bytes": 279368,
-      "bytesRaw": 2689165,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:57+09:00",
+      "bytes": 436052,
+      "bytesRaw": 4937440,
       "encoding": "gzip",
-      "sha256Gz": "770e50bfee9278fa5130078bd1dc3ad76d4eabce66013573602863ebc6f6e11f",
-      "sha256": "068d9f4f91cd997d2af7cdcf9a4e5f1e6bc0b881d3577781faf5b87e9a9a374f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-streaming-kafka-flink-2026_pack.json.gz"
+      "sha256Gz": "27cf756fd2a9aa2dc634180e9597e2be771d0684b143160c5523470608588365",
+      "sha256": "cc8903dc5be404fca55ebbcf1980b6c64f1389b25a880108b2b1bb4ae82e107a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-streaming-kafka-flink-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-quantum-web3-rust-wasm-2026",
@@ -1912,14 +1911,14 @@
       ],
       "subjectCount": 18,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T16:27:05+09:00",
-      "bytes": 217154,
-      "bytesRaw": 2024463,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 395533,
+      "bytesRaw": 4409613,
       "encoding": "gzip",
-      "sha256Gz": "091fa7c9244da6e65a228e557b7250672a6129efe474233799b4c5da12667e33",
-      "sha256": "694a13283d699252da2c22d2c9c528522dccdc4fd72e4575348a01c578a35372",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-quantum-web3-rust-wasm-2026_pack.json.gz"
+      "sha256Gz": "63da3e8678c09f257980f2aa6bc27c2d0abb14da9a410f868ed8e6fabd11f4a4",
+      "sha256": "9282d108968b11310429cab843625f41a27f1832834fe1fde0d92339e32a8c59",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-quantum-web3-rust-wasm-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-nuclear-qa-nqa1-iso19443-2026",
@@ -1941,7 +1940,7 @@
       "encoding": "gzip",
       "sha256Gz": "199b9aa9d7afe88b99fe2102cb9c23f8b563e79313c0b34da57624ca8ca542e4",
       "sha256": "04e8f72e290444ea51e88762ccfb1f5156c26fe2fa84ba9d79ad106af7123187",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-nuclear-qa-nqa1-iso19443-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-nuclear-qa-nqa1-iso19443-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-sat-spectrum-orbit-debris-2026",
@@ -1967,7 +1966,7 @@
       "encoding": "gzip",
       "sha256Gz": "19cfbce9405d5c0f63eb2dd3c7312e2b92c2f2620e72d22b78fc1432fd57833d",
       "sha256": "66b477c247a5d42688a59c1f73687720d7fdc113e3c9c72295add05be52a0f26",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-sat-spectrum-orbit-debris-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-sat-spectrum-orbit-debris-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-infra-asset-its-v2x-2026",
@@ -1993,7 +1992,7 @@
       "encoding": "gzip",
       "sha256Gz": "e152e66e3def9f5362140467fce3e32625e08057855425fad8f91534cb9c29a7",
       "sha256": "ca80473d68f90f1392dddc717a46e9b21302c22cc58a08a811315eee4b296471",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-infra-asset-its-v2x-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-infra-asset-its-v2x-2026_pack.json.gz"
     },
     {
       "appSlug": "tfvaultpro",
@@ -2016,7 +2015,7 @@
       "encoding": "gzip",
       "sha256Gz": "c302633d8a0cfd9807d828645650acf7156f2cf67b27fbbe3dd795ed42853904",
       "sha256": "26084487f9ac713e6864ce4ef5a2d4b8c3593b68d6585bd61c3e7ff796e96c4d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tfvaultpro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tfvaultpro_pack.json.gz"
     },
     {
       "appSlug": "us-aami-cbet-cce-biomedical-clinical-engineering-pro",
@@ -2039,7 +2038,7 @@
       "encoding": "gzip",
       "sha256Gz": "edad552613346c3d10a8efb6dea00962e152132b663274efb1accc0a297f0af8",
       "sha256": "180a23e2dae5201b049462ced5fb9b788f58555fdb1a8aff2dd600fe37c30a7e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-aami-cbet-cce-biomedical-clinical-engineering-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-aami-cbet-cce-biomedical-clinical-engineering-pro_pack.json.gz"
     },
     {
       "appSlug": "usbrewingdistillingpro",
@@ -2056,14 +2055,14 @@
       ],
       "subjectCount": 12,
       "questionCount": 2150,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T09:17:51+09:00",
-      "bytes": 640923,
-      "bytesRaw": 5460358,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:57+09:00",
+      "bytes": 1020991,
+      "bytesRaw": 7663627,
       "encoding": "gzip",
-      "sha256Gz": "f64d083f34ebf84930f14730ff2601f3a14555fdbe02db2ea5b2dd6e93095a18",
-      "sha256": "1ba468e634a5a525cbda4a41507a010c16e0778d27c0617a399ad795ea428da7",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/usbrewingdistillingpro_pack.json.gz"
+      "sha256Gz": "7a3e43677ab943b8c7498c2819937002d1367b41845a5f8e7a6cb196230c46c1",
+      "sha256": "026ab6637d287b087ca8228d9008f1abf7b98a0a409226275b1287824ac8f277",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/usbrewingdistillingpro_pack.json.gz"
     },
     {
       "appSlug": "usbroadcastavpro",
@@ -2080,14 +2079,14 @@
       ],
       "subjectCount": 14,
       "questionCount": 2280,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T06:30:57+09:00",
-      "bytes": 482495,
-      "bytesRaw": 6320608,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:57+09:00",
+      "bytes": 580442,
+      "bytesRaw": 9122245,
       "encoding": "gzip",
-      "sha256Gz": "bc8f1b058b8c46f0fcf97739de3dfff819f3088fd3aa6faf1d3e044816b6a7b2",
-      "sha256": "f184de8c7e718e8236781a3b49ef25d8ae44ca288f144bc0c94dd1286d259e88",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/usbroadcastavpro_pack.json.gz"
+      "sha256Gz": "e2204ee5de85739c7318a5f8a1568c77a104c9890659556ebebd706f8264f6b5",
+      "sha256": "8ee4f1dd7f30d6b99f040963e13bdf647f047c756d22e8dad5c54749ec370280",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/usbroadcastavpro_pack.json.gz"
     },
     {
       "appSlug": "us-certified-construction-manager-pro",
@@ -2109,7 +2108,7 @@
       "encoding": "gzip",
       "sha256Gz": "107f7a18367079672a1c31b11d851b2997f004adeaa88ee4bb7909951c854b27",
       "sha256": "ab4277b985b7419758ad684b406cd6e03f100ffdaa508b8d3dbf0609123cac84",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-certified-construction-manager-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-certified-construction-manager-pro_pack.json.gz"
     },
     {
       "appSlug": "us-asa-cca-agronomist-pro",
@@ -2131,7 +2130,7 @@
       "encoding": "gzip",
       "sha256Gz": "96746b697c0ff0dc2c41ae78ee396106538398733daa95b0e8db570d0f15964c",
       "sha256": "f1c31910fa3fd846e7c4dbccd55e9ff27180eed969ed4305858bd7479fb0fbce",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-asa-cca-agronomist-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-asa-cca-agronomist-pro_pack.json.gz"
     },
     {
       "appSlug": "us-aee-cem-cem-pro",
@@ -2153,7 +2152,7 @@
       "encoding": "gzip",
       "sha256Gz": "02e0f3814c08ea40eb19c33baf3338cf3378de351c27b1e00f77e6aa65c30541",
       "sha256": "9553209374e4982cc7bc29a1ce0121d648b30f9891a3fb0af708a83275312985",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-aee-cem-cem-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-aee-cem-cem-pro_pack.json.gz"
     },
     {
       "appSlug": "us-ift-cfs-pro",
@@ -2175,7 +2174,7 @@
       "encoding": "gzip",
       "sha256Gz": "49d954759bf20902809592d5c236377a104d3a4e5353c440140845c5609f9ac2",
       "sha256": "1ef27aae460b6969be88c90dd2296104135a976695e18e09e8438a2a3863a167",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-ift-cfs-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-ift-cfs-pro_pack.json.gz"
     },
     {
       "appSlug": "us-ia-irrigation-pro",
@@ -2197,7 +2196,7 @@
       "encoding": "gzip",
       "sha256Gz": "1a57016178781f7cb655c88b69cda44487766985d2a12794c4a9327a9d919674",
       "sha256": "d5a1ffec0f54ee863b09b789f5d73af95904f1d9f1a3e9827c76491840369435",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-ia-irrigation-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-ia-irrigation-pro_pack.json.gz"
     },
     {
       "appSlug": "us-stle-cls-oma-pro",
@@ -2219,7 +2218,7 @@
       "encoding": "gzip",
       "sha256Gz": "4f4aba132e6d48dc99f3b29f73e421dfcdf92beb01f14353198b226bb1db29bc",
       "sha256": "0b5b66776d8dd2d4ab8bf0c47df0b3d7c822c1788997b98bf2fc82267243b129",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-stle-cls-oma-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-stle-cls-oma-pro_pack.json.gz"
     },
     {
       "appSlug": "us-asprs-cp-cms-pro",
@@ -2241,7 +2240,7 @@
       "encoding": "gzip",
       "sha256Gz": "a6175d01e0b8dd4255e8be27bd8f0d0b2fd21b10011a2cccc9bce3cc13489689",
       "sha256": "4960cc31a03a12143b669fdab3e3ce961a771994f3f59be3aa2961f37fe01235",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-asprs-cp-cms-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-asprs-cp-cms-pro_pack.json.gz"
     },
     {
       "appSlug": "us-aih-ph-professional-hydrologist-pro",
@@ -2263,7 +2262,7 @@
       "encoding": "gzip",
       "sha256Gz": "f50f0f3a17adbd19acfcdb775f97e094d32f2a21ce4f9b0795a9fe4e9e2ffb58",
       "sha256": "8fcf709329f5af41859d7ce6982d69b13de861621fe366bfd5bb4d2799a2307b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-aih-ph-professional-hydrologist-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-aih-ph-professional-hydrologist-pro_pack.json.gz"
     },
     {
       "appSlug": "us-savecvs-pro",
@@ -2285,7 +2284,7 @@
       "encoding": "gzip",
       "sha256Gz": "92c1b4e7ee230b7282bd98aa9d3593ac4a784c33fe6018fdfbc653ed398fc603",
       "sha256": "3a7542bd2349d85651d8a447592589b31e1def7ad0c93e40ff118194e5fa383d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-savecvs-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-savecvs-pro_pack.json.gz"
     },
     {
       "appSlug": "uscorrosioncoatingpro",
@@ -2302,14 +2301,14 @@
       ],
       "subjectCount": 13,
       "questionCount": 2196,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T11:09:41+09:00",
-      "bytes": 574720,
-      "bytesRaw": 5198811,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:57+09:00",
+      "bytes": 713533,
+      "bytesRaw": 7324638,
       "encoding": "gzip",
-      "sha256Gz": "8c459801ee9b69e2d7d91039c1492c18ac07e41cc2216e8030f215cb4e0f37c5",
-      "sha256": "6e8168084be3c0707fb42bba5a8e9c211e32e2d39671f6d96692caf665b2891a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/uscorrosioncoatingpro_pack.json.gz"
+      "sha256Gz": "64d0fd5669bb11d84ed45b2eeb568e7cfabc43bdff28cd85e0f14fec0c73db0b",
+      "sha256": "68274835322f3b4f3181793d5454046ef9c4df7bbc5e0776d59ca3cb51b2eba5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/uscorrosioncoatingpro_pack.json.gz"
     },
     {
       "appSlug": "us-healthcare-facility-management-pro",
@@ -2332,7 +2331,7 @@
       "encoding": "gzip",
       "sha256Gz": "0db6c529fa2858735ddf77be478937c134222945a4d91347c9f7199c71f67954",
       "sha256": "fbd00f7b0be8052d0d72e7bff672262fb31af2d625f4783db4994de1fe0b0312",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-healthcare-facility-management-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-healthcare-facility-management-pro_pack.json.gz"
     },
     {
       "appSlug": "us-healthcphims-pro",
@@ -2356,7 +2355,7 @@
       "encoding": "gzip",
       "sha256Gz": "c8ea617202cf9237fd3c8c11050daa74a08c84ee9a5a3130af25680f5d527bcd",
       "sha256": "0d8832afafb4b7fdfe0d85712ece3a35407e1c4501753c335e6834fe00817a49",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-healthcphims-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-healthcphims-pro_pack.json.gz"
     },
     {
       "appSlug": "us-incose-se-pro",
@@ -2380,7 +2379,7 @@
       "encoding": "gzip",
       "sha256Gz": "03e645dce78aba46e10d8dd192f97fcb6e8e5fd6ecb6366b6fcebd7757ec81a1",
       "sha256": "70888e9bc6bf2742db1798c9e59739766603435671d221aa5015d695b9a1912b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-incose-se-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-incose-se-pro_pack.json.gz"
     },
     {
       "appSlug": "usihergoradpro",
@@ -2397,14 +2396,14 @@
       ],
       "subjectCount": 14,
       "questionCount": 2271,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T07:38:53+09:00",
-      "bytes": 490614,
-      "bytesRaw": 6763080,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:58+09:00",
+      "bytes": 588828,
+      "bytesRaw": 9550406,
       "encoding": "gzip",
-      "sha256Gz": "21c7995e7ec6b729889a8188325fb1bd584c9211a7ec0a0e1d4d55599735d7e4",
-      "sha256": "98f5d3acc2f0b2de59a72f242340f207f8ab30ef6b27f2d0aa3b6faea137de8c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/usihergoradpro_pack.json.gz"
+      "sha256Gz": "87d2511716d20104a5ac06d1ab6d552164958475f976f47b8ae1c8e6e040e445",
+      "sha256": "8ffbd702a7f5b91ea7285c995e3df6350a5779f527413819ef0e3a61efed20a3",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/usihergoradpro_pack.json.gz"
     },
     {
       "appSlug": "us-clarb-lare-pro",
@@ -2426,7 +2425,7 @@
       "encoding": "gzip",
       "sha256Gz": "7157d7bffee5ea168d35a35e5ec46c237a917d1fdfcef5ffede4399a3d1deec3",
       "sha256": "f17c0d72dbd50006bc0414bc5ff6259023a5a7ad5632c8796ed064a32cf39e3b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-clarb-lare-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-clarb-lare-pro_pack.json.gz"
     },
     {
       "appSlug": "us-ncqlp-lc-pro",
@@ -2448,7 +2447,7 @@
       "encoding": "gzip",
       "sha256Gz": "6c7f0a301e2729c96903bafff9d2acf4eb9196418bef892612243b7914ef848d",
       "sha256": "11c2900c6989e1eb1109168a25c637db9a2e98f4431e11da22332774cfa5f04b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-ncqlp-lc-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-ncqlp-lc-pro_pack.json.gz"
     },
     {
       "appSlug": "uslocksmithpro",
@@ -2472,7 +2471,7 @@
       "encoding": "gzip",
       "sha256Gz": "89e00c424552887cba2f06efe7d7c6d7829a6ccc6e60eafb12e224be84379326",
       "sha256": "5cbdcfe82800b4fdd1c6137d5646f780381f09facd2af06833f9b139b57a174c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/uslocksmithpro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/uslocksmithpro_pack.json.gz"
     },
     {
       "appSlug": "us-smrp-cmrp-reliability-pro",
@@ -2495,7 +2494,7 @@
       "encoding": "gzip",
       "sha256Gz": "6fe026edf74912022fa1bf1b704c22ecd43371d7c51cbaeb0b8922253846d93b",
       "sha256": "fb403f6c6b27cf12e0e5867cc8fe1bb250a5875032219a9a888a05beb8982c17",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-smrp-cmrp-reliability-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-smrp-cmrp-reliability-pro_pack.json.gz"
     },
     {
       "appSlug": "us-nerc-system-operator-pro",
@@ -2518,7 +2517,7 @@
       "encoding": "gzip",
       "sha256Gz": "0e87fa75967910aa697c75fafd4352035c7a0792c231459b90b26b547cc48d38",
       "sha256": "f830a4a4dae53c049e816f30b86373d75d4210a044c5fe3f7617f7ef588ea7b9",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-nerc-system-operator-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-nerc-system-operator-pro_pack.json.gz"
     },
     {
       "appSlug": "uspesttermitepro",
@@ -2535,14 +2534,14 @@
       ],
       "subjectCount": 13,
       "questionCount": 2150,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T09:17:52+09:00",
-      "bytes": 593391,
-      "bytesRaw": 5349564,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:58+09:00",
+      "bytes": 859451,
+      "bytesRaw": 7542827,
       "encoding": "gzip",
-      "sha256Gz": "4f0dbdd459b26bb5477c06445f6b0c3b6ffc4ff438ae4758a0042714eab8d373",
-      "sha256": "152a0439a178d8a180aaaa04bb733583f6e61c622c4e64fd3b1a66529d7050e8",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/uspesttermitepro_pack.json.gz"
+      "sha256Gz": "d354937b0653a10af6736c6e09ddca07f82a35d15606365e145d7ad3527ea6f3",
+      "sha256": "c5916c6aa8f91c76eb925e7a7976c24b7780ad862adad5750e444633170cd878",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/uspesttermitepro_pack.json.gz"
     },
     {
       "appSlug": "us-privacy-ai-gov-pro",
@@ -2566,7 +2565,7 @@
       "encoding": "gzip",
       "sha256Gz": "aa4e6b9c6a52643dc75d929b4e2bde5ed250792709560c0b85e039a2b4ff8ac2",
       "sha256": "2e79559e4b8d051939f78ad5b56563598081fea094e2d623ced2a835b48b0ff3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-privacy-ai-gov-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-privacy-ai-gov-pro_pack.json.gz"
     },
     {
       "appSlug": "us-asbog-pg-professional-geologist-pro",
@@ -2588,7 +2587,7 @@
       "encoding": "gzip",
       "sha256Gz": "6660e84815608db2deb51a8147809a7691830f8def76e0b28f392bab9bbfc223",
       "sha256": "06fdf85c900a974083e2f22f31c398d3dd5e0eaa680b10e921bf307c77a5a457",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-asbog-pg-professional-geologist-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-asbog-pg-professional-geologist-pro_pack.json.gz"
     },
     {
       "appSlug": "us-quality-engineer-six-sigma-pro",
@@ -2611,7 +2610,7 @@
       "encoding": "gzip",
       "sha256Gz": "7a81492fda34480a3c4ea0d83f72cbb0c2ec5ee9a491fd242a4977b3f413f094",
       "sha256": "848e1187cd33381aff19443a60da4aa0562391c2c49ca14cbd1d9f96dd15df89",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-quality-engineer-six-sigma-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-quality-engineer-six-sigma-pro_pack.json.gz"
     },
     {
       "appSlug": "us-bcsp-csp-asp-pro",
@@ -2634,7 +2633,7 @@
       "encoding": "gzip",
       "sha256Gz": "3df6a757dac37afa53e3f00d8e68aefbf0d18e99e6858f04d7f969cf57e425ba",
       "sha256": "e595a3d253909cd4c7fbb444af7e3c4d23a2083aaa260a96e8069cf27819de7d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-bcsp-csp-asp-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-bcsp-csp-asp-pro_pack.json.gz"
     },
     {
       "appSlug": "ussolarenergypro",
@@ -2651,14 +2650,14 @@
       ],
       "subjectCount": 15,
       "questionCount": 2265,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T07:38:54+09:00",
-      "bytes": 493892,
-      "bytesRaw": 6818085,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:58+09:00",
+      "bytes": 593995,
+      "bytesRaw": 9694713,
       "encoding": "gzip",
-      "sha256Gz": "daf8bc7a32e34073e965b0e888e09fbcf33765bc5e1f6b4d5cb9b18d4167f0ee",
-      "sha256": "51dd3019e4eefd5ee37e73893e7f904ac949d270428635afb1541ebe24bcde02",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/ussolarenergypro_pack.json.gz"
+      "sha256Gz": "22b4aef8f2ec38ce518ebaa1d7da04fa2c2d41ad6523ec90ef62b602da37df35",
+      "sha256": "4b459417939405474058ada57e831f0923d4903eba89478ea64f3aee1ee2f2fc",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/ussolarenergypro_pack.json.gz"
     },
     {
       "appSlug": "usstationaryboilerpro",
@@ -2675,14 +2674,14 @@
       ],
       "subjectCount": 12,
       "questionCount": 2160,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T13:21:17+09:00",
-      "bytes": 1470432,
-      "bytesRaw": 11832867,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:58+09:00",
+      "bytes": 1881549,
+      "bytesRaw": 14275048,
       "encoding": "gzip",
-      "sha256Gz": "0dc40e7bfb21f829aa5989d255b43e6db91867132e567e966a131d37f020adc2",
-      "sha256": "a171fb4bb597a3f4604553ed6cc92dc2330799ee86c5fa46cdf1d2d732dbf987",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/usstationaryboilerpro_pack.json.gz"
+      "sha256Gz": "f6949ce957e7aaed6f42718a7ba04b4d73fd8d66257a10cc757e1eac85bd5aa0",
+      "sha256": "d650507cdaa6e39155261730796eba89a249f42c975c020b67cf190682edf7f0",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/usstationaryboilerpro_pack.json.gz"
     },
     {
       "appSlug": "us-cpesc-storm-pro",
@@ -2704,7 +2703,7 @@
       "encoding": "gzip",
       "sha256Gz": "154a70f230c37b11b70a9927ffaded32c57ec136606b4621f33c4e85f59b67fd",
       "sha256": "6ab5a2e63c566c85e4a7493a24f735829899f1b1a36cfa06871e9278b9bfdcaa",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-cpesc-storm-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-cpesc-storm-pro_pack.json.gz"
     },
     {
       "appSlug": "us-hazmat-dangerous-goods-pro",
@@ -2727,7 +2726,7 @@
       "encoding": "gzip",
       "sha256Gz": "96daed93a847de8960961f32d8ea16d9358cc4ea2202d9ed570251dceb674868",
       "sha256": "e82f36cc21370981286af89f6cd8586af1cdc32adf52a9bb92b5712c88ddf741",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-hazmat-dangerous-goods-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-hazmat-dangerous-goods-pro_pack.json.gz"
     },
     {
       "appSlug": "dbtpro",
@@ -2749,7 +2748,7 @@
       "encoding": "gzip",
       "sha256Gz": "c8d7c24aca1f4e9394bb53a1b627b1dc54743254522a2d817dedb411b6442cde",
       "sha256": "9edc40139e666dd2a1a1dc3e4cb92bfd7e3f609d6ac9199efa15a051a3bddf4f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/dbtpro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/dbtpro_pack.json.gz"
     },
     {
       "appSlug": "jp-shoubou-setsubishi-2026",
@@ -2771,7 +2770,7 @@
       "encoding": "gzip",
       "sha256Gz": "3abbd65b75a39d0b2da87c1dc7ff588603a3a9f627dca7a311ede2e4a80b62e2",
       "sha256": "cc50f8c3cbf302dcf3f18cdd2a62e97d7dfe994e9e4e2129cacb800ca8fc129d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/jp-shoubou-setsubishi-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/jp-shoubou-setsubishi-2026_pack.json.gz"
     },
     {
       "appSlug": "global-cissp-cism-2026",
@@ -2793,7 +2792,7 @@
       "encoding": "gzip",
       "sha256Gz": "de7cef116730a851227af0664e0e78176b33bdbea14657366ad917c4fa0c0a9c",
       "sha256": "67b2bd3f0c784bacda277faeb7706093fd16acf49092f6929a037e93ffffc0ea",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-cissp-cism-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-cissp-cism-2026_pack.json.gz"
     },
     {
       "appSlug": "global-cybersec-pro",
@@ -2808,14 +2807,14 @@
       ],
       "subjectCount": 1,
       "questionCount": 2631,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-12T00:01:00+09:00",
-      "bytes": 168792,
-      "bytesRaw": 1656754,
+      "version": "1.0.3",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 328195,
+      "bytesRaw": 4540627,
       "encoding": "gzip",
-      "sha256Gz": "c42f137603c5db29f88282a27929557125a62632a2a23d966d67ea3a90194979",
-      "sha256": "ecbd2f2b958676ede096e3f8d77cffa1b361dfdabff9f81749a973c9b4a179a6",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/global-cybersec-pro_pack.json.gz"
+      "sha256Gz": "2cecbcf357291fe232b864a97dfa926c9e36bfa9a50a1b0d30d4356e9c1d800a",
+      "sha256": "24edb57ccfc29b4bce60890529c10ee9453981cd438cdd08dec41edfcd949569",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/global-cybersec-pro_pack.json.gz"
     },
     {
       "appSlug": "tech-data-lakehouse-2026",
@@ -2833,14 +2832,14 @@
       ],
       "subjectCount": 28,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T14:29:13+09:00",
-      "bytes": 137292,
-      "bytesRaw": 1761880,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:56+09:00",
+      "bytes": 248641,
+      "bytesRaw": 4024980,
       "encoding": "gzip",
-      "sha256Gz": "bd86605345f85ea499d7d79ee76f22d8080a89ba217b5bdeeadb78140b6ef074",
-      "sha256": "96244d876d04650660cb39e11ba4688d8170ad55cbfd33346af6fb9b729afdb8",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-data-lakehouse-2026_pack.json.gz"
+      "sha256Gz": "f11578308d7f512252f387f0fe8f672fc03510ac7d9e288413833e4ef482d686",
+      "sha256": "83eb24f1c629db2fd0e85bf128b49f05f0483e4b77146c361c7a281adfa70287",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-data-lakehouse-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-cloud-redteam-secops-2026",
@@ -2862,7 +2861,7 @@
       "encoding": "gzip",
       "sha256Gz": "11f32badf7c0650bb7760ab074656cf4a0dd66d0ac0ddcb9b02b9d66630b4149",
       "sha256": "ca7630071342c32e5b9fcb0f93e05fbd2d190cda34dfaa58125a26d7e45c5990",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-cloud-redteam-secops-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-cloud-redteam-secops-2026_pack.json.gz"
     },
     {
       "appSlug": "us-icc-code-inspection-2027",
@@ -2877,14 +2876,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:11+09:00",
-      "bytes": 687143,
-      "bytesRaw": 5280237,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:48+09:00",
+      "bytes": 947102,
+      "bytesRaw": 8983513,
       "encoding": "gzip",
-      "sha256Gz": "52eca95f5c764781593cc1f8b5a7362bf7498fbe92ce38ee65686a4c68159eb3",
-      "sha256": "da37e50b709690cb594bba7d1f20699c4bf1f930686f7cedf13b71c166217a50",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/us-icc-code-inspection-2027_pack.json.gz"
+      "sha256Gz": "112edc9ad514a01eb3ebec2b3aee6dd6a9c8ea1a21d0d065a7a12f76ddbd7e17",
+      "sha256": "46b518fa9aa4c72757822ee1ef875e47273b49a176ecc891e3068cc4c8e6a0ca",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/us-icc-code-inspection-2027_pack.json.gz"
     },
     {
       "appSlug": "tech-embedded-autosar-ros-2026",
@@ -2903,14 +2902,14 @@
       ],
       "subjectCount": 27,
       "questionCount": 2364,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T08:42:10+09:00",
-      "bytes": 162582,
-      "bytesRaw": 2615994,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:56+09:00",
+      "bytes": 279604,
+      "bytesRaw": 5163569,
       "encoding": "gzip",
-      "sha256Gz": "75995df3ffb64720ef7461f33472bde501581a9af070143d33985a582f98fb33",
-      "sha256": "64dc755095460efd1c19bd9865964a2894b6317a240238dc97c4ba24e7897861",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-embedded-autosar-ros-2026_pack.json.gz"
+      "sha256Gz": "b591db62768165c2976eb30ccd85f6e6055819a9bd25e3e394bb080ce9ba6528",
+      "sha256": "09425b3765d05a36e700ea999edec591863cccfc1940dd23faee514c34e10ded",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-embedded-autosar-ros-2026_pack.json.gz"
     },
     {
       "appSlug": "tech-smr-fusion-solidstate-sic-2026",
@@ -2932,7 +2931,7 @@
       "encoding": "gzip",
       "sha256Gz": "e138de0fbe800893e22711bf85b39ed9a7c7b3d338114d3d7fef84ac5ec254aa",
       "sha256": "88e43fa3a16606cd97caad595f923fb0d35cec007840fe904ef637a48ae960c6",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tech-smr-fusion-solidstate-sic-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tech-smr-fusion-solidstate-sic-2026_pack.json.gz"
     },
     {
       "appSlug": "tableaupass",
@@ -2947,14 +2946,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T14:49:19+09:00",
-      "bytes": 586903,
-      "bytesRaw": 4468915,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:48+09:00",
+      "bytes": 956075,
+      "bytesRaw": 7999948,
       "encoding": "gzip",
-      "sha256Gz": "fb50908af68b28d5f4e01f086a6724eb41a982356f0602e7f0c0ca352608c45c",
-      "sha256": "8d89637e11791e37a70fba1e7a7788440218abb3898ce0d8ed3149737347a1c6",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/tableaupass_pack.json.gz"
+      "sha256Gz": "20822ae8f1c9f8fc5a21b62c8cb13b2b5b9fe4a02ca3ba258499f9cc6498a8ae",
+      "sha256": "dc34a0d755470287b2b882e991427142052ac564f0ccfb9189b1251106a805c9",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/tableaupass_pack.json.gz"
     },
     {
       "appSlug": "nse4pass",
@@ -2969,14 +2968,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T11:47:31+09:00",
-      "bytes": 874731,
-      "bytesRaw": 5609735,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:47+09:00",
+      "bytes": 1254091,
+      "bytesRaw": 10023696,
       "encoding": "gzip",
-      "sha256Gz": "1968d89c999329b28fc516551e769f3dcc1ff146fad9ff4b909e8d314e5bd1cb",
-      "sha256": "377008f16248add6262322a0abbf29718fea86dac2c2c07706b97e974e858c78",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/08_TechCert_Pro/packs/nse4pass_pack.json.gz"
+      "sha256Gz": "97232c2ad4bde1a55e440a3f6379b38e060ac7a7a60bf5a8acf26f450014b28f",
+      "sha256": "0aa5a60ddb75abf5ee6902434b9c7692676f34b2e0d945cebd2a155dc2224f62",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/08_TechCert_Pro/packs/nse4pass_pack.json.gz"
     }
   ]
 }

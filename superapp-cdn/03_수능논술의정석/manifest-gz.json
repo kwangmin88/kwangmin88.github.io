@@ -3,17 +3,16 @@
   "manifestType": "category_manifest",
   "category": "03_수능논술의정석",
   "displayName": "수능논술의 정석",
-  "bundleVersion": "3.25.0",
+  "bundleVersion": "3.30.1",
   "cdnProfile": "gzip",
   "packCount": 34,
   "questionCount": 70069,
   "subjectCount": 201,
   "basePath": "packs/",
-  "updatedAt": "2026-12-17T04:52:10+09:00",
-  "movedTo": "https://kwangmin88.github.io/superapp-cdn-b/manifest_part2.json",
-  "movedCategoryManifest": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/manifest-gz.json",
+  "updatedAt": "2026-12-23T09:37:55+09:00",
+  "movedTo": "https://kwangmin88.github.io/superapp-cdn-d/manifest_part4.json",
   "stub": true,
-  "note": "v3.25.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.30.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "suneung-2028-integrated-2026",
@@ -35,7 +34,7 @@
       "encoding": "gzip",
       "sha256Gz": "002b46dc3289e6a5f06598f08cdd70783959db4ac1da5094888086b64fd2a8a6",
       "sha256": "912074541c990f54a26ad6727d7ea90b4df0f8249ef5fad3f3a26e2f8dbb9742",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-2028-integrated-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-2028-integrated-2026_pack.json.gz"
     },
     {
       "appSlug": "leetpass",
@@ -57,7 +56,7 @@
       "encoding": "gzip",
       "sha256Gz": "725fd1d11e62a2a58c4461a80189158a8d3542d796998709e769818146428d92",
       "sha256": "fdf017f18fcf53aa5c68e2bbe30d6095e212d54b2c4df7823c4f5c695a34664d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/leetpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/leetpass_pack.json.gz"
     },
     {
       "appSlug": "kgedpass",
@@ -81,7 +80,7 @@
       "encoding": "gzip",
       "sha256Gz": "0d2a2ed943487e963b7429c7bb8ff17dd2671e975f07a1790caf3d5e1771c051",
       "sha256": "5c0af670f0cda932bec2e088ca26499a74016303489ff53a736c0d2ff52bd87e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/kgedpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/kgedpass_pack.json.gz"
     },
     {
       "appSlug": "goippass",
@@ -103,7 +102,7 @@
       "encoding": "gzip",
       "sha256Gz": "353e128ce2d48da93b2785ee02160acf9202a67f26981f4f4073e8ebed7b64c3",
       "sha256": "10fe13c6888e6997b5eef98c257c82581a7c6380abeca6150c478dd4920ee371",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/goippass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/goippass_pack.json.gz"
     },
     {
       "appSlug": "suneung-humanities-science-essay-2026",
@@ -125,7 +124,7 @@
       "encoding": "gzip",
       "sha256Gz": "f41663d0054a9e15699469535a7c5b5d495be6399b5145f208d34b8964b49f1c",
       "sha256": "07be910c379cbce69b98440947f3034488fedd49440679ea2671d5394687c62a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-humanities-science-essay-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-humanities-science-essay-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-interview-aptitude-2026",
@@ -147,7 +146,7 @@
       "encoding": "gzip",
       "sha256Gz": "1f92b6b37b0d440fee943b494bf6fef06372cd3aae84c489eca41d3756ea30db",
       "sha256": "67debc0068ef11e70d768db1031cdfe8fb2d69841d9a25a5de837d2bf2f0d3c3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-interview-aptitude-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-interview-aptitude-2026_pack.json.gz"
     },
     {
       "appSlug": "cadetpass",
@@ -170,7 +169,7 @@
       "encoding": "gzip",
       "sha256Gz": "8727439f363f99d85f520cb51cb6de8e108cef5a3c65e95b89991207cf6022b5",
       "sha256": "289d5c79f08a4cd155716cd8c576098c4d1322bdff573fa651f29144707cd83c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/cadetpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/cadetpass_pack.json.gz"
     },
     {
       "appSlug": "suneung-sci1-soc1-2026",
@@ -193,7 +192,7 @@
       "encoding": "gzip",
       "sha256Gz": "7647d4d7dd546fcf07363fc0746b82a2be24af802af780b48917813d7cbceb6d",
       "sha256": "cf1c8f3a6c785fa2bca91712dd8beb3bc1d0ff2ec4dc15130c8925fc74326706",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-sci1-soc1-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-sci1-soc1-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-sci2-lang-2026",
@@ -216,7 +215,7 @@
       "encoding": "gzip",
       "sha256Gz": "4dbd016b92c72ddd10215189892d4907c75e811bfa74e6a7d31abe421bcfa351",
       "sha256": "5a9a23eb63bc5c2a60590c2eeae2396f5bc7a6d26da53ea9be9ed7c2258fca56",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-sci2-lang-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-sci2-lang-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-sci2-soc2-2026",
@@ -239,7 +238,7 @@
       "encoding": "gzip",
       "sha256Gz": "d97eebbd5ec2923b9f019b558a23efa6a34d81ec62cb4cacd17823de07d00753",
       "sha256": "3a67aec8cd6aae6037643960bb4e56175a1fd7f2d08abed00a36537ecd8e48c5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-sci2-soc2-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-sci2-soc2-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-science-inquiry-2026",
@@ -261,7 +260,7 @@
       "encoding": "gzip",
       "sha256Gz": "bebda1a4c854a1da00838f81379e7e9304d67afcaa2436b6558c3cf8c13d0e4e",
       "sha256": "ce7793f097689fb0a55bd9f374ba790190be1c17a17539e22641c460684d0ece",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-science-inquiry-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-science-inquiry-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-final-mock-2026",
@@ -283,7 +282,7 @@
       "encoding": "gzip",
       "sha256Gz": "5cf3e92d8b9a3c3f1cf3e1794082546e09ef03b7d5a8ee9467929b2b96029bfb",
       "sha256": "5b57a0b4a16d4468b126689a014782be40dd71ff627877d4c6fd00dd22112c52",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-final-mock-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-final-mock-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-korean-2026",
@@ -307,7 +306,7 @@
       "encoding": "gzip",
       "sha256Gz": "e8174cfb80db13b48e7f5545adf206a022d9dc6c7af8f5a7eed50c7ee7eec494",
       "sha256": "5478c80bba4cd21694965fcecbd10d21b4775be06b0460269fc85d391c64ef41",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-korean-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-korean-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-killer-reading-2026",
@@ -329,7 +328,7 @@
       "encoding": "gzip",
       "sha256Gz": "17a5d5e5a0d73f234c05e6004f1c6fb02d4062f9d46d70e0d05f8ba0027b3987",
       "sha256": "caeec2ba69a0d61fa9780c33fd4af7d9c05fb3433c1db0109437b3ae1ff6bd73",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-killer-reading-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-killer-reading-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-seed",
@@ -351,7 +350,7 @@
       "encoding": "gzip",
       "sha256Gz": "4751bfb4ad60a78a1156bed38d0aa3826866790b41b9991ea812c81a7ee83cb9",
       "sha256": "995eeb0ae2ab1914df81662fdb534b5806db29fa6751fbc89853478a5b7fb4e3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-seed_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-seed_pack.json.gz"
     },
     {
       "appSlug": "suneung-soc-lang-2026",
@@ -374,7 +373,7 @@
       "encoding": "gzip",
       "sha256Gz": "ebff93fdb8b150b8e3eca1011def4a02c3c89fc45de5894807a6590d3607d02e",
       "sha256": "a28204b788e34152534011dc7f547ecfc9c396770d381b1c512da84506b23984",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-soc-lang-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-soc-lang-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-soc2-essay-2026",
@@ -396,7 +395,7 @@
       "encoding": "gzip",
       "sha256Gz": "7f7e95f40ddb80041b5f4ed2c757496616b3e51dfe25c7ceda30e0ad8d792f0b",
       "sha256": "a0745b734d2ee61fb17cb41c8416e0972715b4994c981d824416dc992e9839d3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-soc2-essay-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-soc2-essay-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-social-inquiry-2026",
@@ -418,7 +417,7 @@
       "encoding": "gzip",
       "sha256Gz": "7e0b22f59705141cb78b0c91bce0887d2c7f40d846ea8d9d3781889e82ff1f1f",
       "sha256": "777e3e94ae866010bab7750a5abc20f03ec4beae35be94ebe4b308dd7504b4bb",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-social-inquiry-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-social-inquiry-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-math-2026",
@@ -443,7 +442,7 @@
       "encoding": "gzip",
       "sha256Gz": "5d3f20103cd46b36ac31ace4741e2b47039bb723895a8181b7df9fbf864367d1",
       "sha256": "16e2f85e7264183e0ff64a5e5ff95bbe521a3dd1bace41919e44faa89177afce",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-math-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-math-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-english-essay-2026",
@@ -467,7 +466,7 @@
       "encoding": "gzip",
       "sha256Gz": "61f3c734b1e635862c0b62605e78232db9488adcf06863cd24eda9939df92320",
       "sha256": "0aee56593920b1a07267646728fdadc855b8aa10a753f80e83b94853def7b773",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-english-essay-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-english-essay-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-high-difficulty-2026",
@@ -489,7 +488,7 @@
       "encoding": "gzip",
       "sha256Gz": "e134d9572a181b19a162703ead816bd72ee80639c43667cd9cf2876c8d26f41a",
       "sha256": "42fa0adb137207d8eb9382f1070a3a691d057500d0c925ebb037dcb6551ce3b4",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-high-difficulty-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-high-difficulty-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-vocational-inquiry-2026",
@@ -516,7 +515,7 @@
       "encoding": "gzip",
       "sha256Gz": "f89031d3e12e9c9d42c51c78af00350a4f6242ba877491fd17eaca4f45fe39f6",
       "sha256": "dda44fa5d0970a08215b3f6d5eaa73b0f13efa6cca6dd67580c667ad8d35fea1",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-vocational-inquiry-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-vocational-inquiry-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-history-essay-2026",
@@ -540,7 +539,7 @@
       "encoding": "gzip",
       "sha256Gz": "9551f729ee125b7437b80ef392a105bab87c4cf2652d9f95cef894587537dacb",
       "sha256": "e8fb1c15ad36d865d40ef016ede049afb87c7dbd1b955692af20357d622b7c6d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-history-essay-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-history-essay-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-sci2-stem-deep-2026",
@@ -567,7 +566,7 @@
       "encoding": "gzip",
       "sha256Gz": "0590fa9e39553814ec0638573c82a6e138ee01351b0f0aae07bf508bd8f2aeaa",
       "sha256": "7862679693db9325af23d0535a0a0ed00e4d588e9fdd981cf23d7dca9926b790",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-sci2-stem-deep-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-sci2-stem-deep-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-korean-1grade-killer-2026",
@@ -589,7 +588,7 @@
       "encoding": "gzip",
       "sha256Gz": "0cc941428f3eeb470b0f9c0fd362c46640b0b521a1f930e6c9c66f6407f36f54",
       "sha256": "123a3b2ea9cae6f3f4d773a830f45eb025536a015b3cbdd96c86063444fac0b6",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-korean-1grade-killer-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-korean-1grade-killer-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-univ-essay-mmi-2026",
@@ -616,7 +615,7 @@
       "encoding": "gzip",
       "sha256Gz": "9145fe6f19822974ab6f1a100f987cf7d6f03e6ae7e1fdbc941f80877ab942c7",
       "sha256": "df4d9bb98a44c362a40ea4b53598da7ab0033608b47e27906b50975a431d9162",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-univ-essay-mmi-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-univ-essay-mmi-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-history-geo-1grade-2026",
@@ -638,7 +637,7 @@
       "encoding": "gzip",
       "sha256Gz": "ac9a939a3c0158e7db508fbf6ffd367eae340381bb50c5d4572a161a75b449a1",
       "sha256": "225289e0f11e57dbe9066a042d0b0eec34b34b5e1b01974acb60aa0339e8d14a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-history-geo-1grade-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-history-geo-1grade-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-english-grammar-syntax-2026",
@@ -660,7 +659,7 @@
       "encoding": "gzip",
       "sha256Gz": "4024ab1ae68bffc4bc361cd07e5a29f7aec064bcbc6384f7321400ed797e4fd4",
       "sha256": "55068762981ed212b6abf07b3ad5b0c24ed6689162bae2e8a502f5703290b3b8",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-english-grammar-syntax-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-english-grammar-syntax-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-second-lang-hanja-2026",
@@ -682,7 +681,7 @@
       "encoding": "gzip",
       "sha256Gz": "9271c180b3bc02ff6ba98260e0ae3593c8995f1b96c0711770a0a6de28896c6a",
       "sha256": "816415c32142f13eb1704bf371ac62bd767f7f9122b0018d68a3d994d9617f33",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-second-lang-hanja-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-second-lang-hanja-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-math-killer-2026",
@@ -704,7 +703,7 @@
       "encoding": "gzip",
       "sha256Gz": "dae2e89fa7d81bb3131d94ed761e5fc2d4ca7fff1de4bfee17a85f3c2d07a5fd",
       "sha256": "9217b97459a5f8c700a54579082d30a3602f721c232b6442ff475f0caea8ba91",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-math-killer-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-math-killer-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-english-1grade-killer-2026",
@@ -726,7 +725,7 @@
       "encoding": "gzip",
       "sha256Gz": "0e4a62bab6abdca044d6905637b88ccdb4fd8de31d105ac873b3ff4f1b347610",
       "sha256": "9ae13a610350ec5ea5bd1f516a30889a53d7369dee941f232c8eab0dda3ffda5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-english-1grade-killer-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-english-1grade-killer-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-nonsul-deep-2026",
@@ -748,7 +747,7 @@
       "encoding": "gzip",
       "sha256Gz": "85b297fdf189615abdbb6fa24b0e019a909cfc62cc4c992b57605037d2c2cc4a",
       "sha256": "53c40c0b0d661efe695a0c0e3b0a9bc35f59b32de3f2fc7040740b29c3da4a2b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-nonsul-deep-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-nonsul-deep-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-art-pe-music-2026",
@@ -770,7 +769,7 @@
       "encoding": "gzip",
       "sha256Gz": "2bcfd5d56fc8b20cf8f659153c1a77dc94ff2473f4f5ad044165d3dd62ee2d8e",
       "sha256": "bfc3bb67d22e8bfd65768176c6ccc3701b7ac91aac04875bfb5c1119dc2b31a3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-art-pe-music-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-art-pe-music-2026_pack.json.gz"
     },
     {
       "appSlug": "suneung-med-mmi-interview-2026",
@@ -792,7 +791,7 @@
       "encoding": "gzip",
       "sha256Gz": "52cbabec1461b49a807ac254f0053aec3047b23bf89cd42312aaf0a153a05277",
       "sha256": "8cd7d744dfe0710f13e2b0a028eef2f3590ac4c388cbbd27b08144389f6d02ca",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/03_수능논술의정석/packs/suneung-med-mmi-interview-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/03_수능논술의정석/packs/suneung-med-mmi-interview-2026_pack.json.gz"
     }
   ]
 }

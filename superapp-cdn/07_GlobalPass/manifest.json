@@ -3,17 +3,16 @@
   "manifestType": "category_manifest",
   "category": "07_GlobalPass",
   "displayName": "GlobalPass",
-  "bundleVersion": "3.25.0",
+  "bundleVersion": "3.30.1",
   "cdnProfile": "gzip",
-  "packCount": 129,
-  "questionCount": 343214,
-  "subjectCount": 1454,
+  "packCount": 156,
+  "questionCount": 432314,
+  "subjectCount": 1645,
   "basePath": "packs/",
-  "updatedAt": "2026-12-17T04:52:10+09:00",
-  "movedTo": "https://kwangmin88.github.io/superapp-cdn-c/manifest_part3.json",
-  "movedCategoryManifest": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/manifest-gz.json",
+  "updatedAt": "2026-12-23T09:37:55+09:00",
+  "movedTo": "https://kwangmin88.github.io/superapp-cdn-d/manifest_part4.json",
   "stub": true,
-  "note": "v3.25.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.30.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "asispass",
@@ -35,7 +34,7 @@
       "encoding": "gzip",
       "sha256Gz": "52389ebb17b3d7ffcd6c6bdec4be972923c69f152f9fc4ecbbdf041fb84cce0e",
       "sha256": "a2b0873a8e6077f93af4516c60183eec74b04ca59d2dce7e736ddad33c29bc71",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/asispass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/asispass_pack.json.gz"
     },
     {
       "appSlug": "audkt",
@@ -57,7 +56,7 @@
       "encoding": "gzip",
       "sha256Gz": "9768a708c4980d8da7fbb91c57c50ce443beabb0b2aee5aa31aa80f9bc3f7e67",
       "sha256": "5d92c4153f1226f15aafe5421f0a48abab8eb567618a90187aaab1446274e419",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/audkt_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/audkt_pack.json.gz"
     },
     {
       "appSlug": "es-age-auxiliar-2026",
@@ -79,7 +78,7 @@
       "encoding": "gzip",
       "sha256Gz": "f9716c4332668d81575ec32b0773fe2919594d7776ce418b32da4595a2193ca7",
       "sha256": "97c1ba7bed13a3a9ddea6c9e3bc46ea98bfa2ab8ea29c60c4621cc9480d486bc",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/es-age-auxiliar-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/es-age-auxiliar-2026_pack.json.gz"
     },
     {
       "appSlug": "bd-bcs-2026",
@@ -94,14 +93,14 @@
       ],
       "subjectCount": 10,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-14T12:10:49+09:00",
-      "bytes": 429551,
-      "bytesRaw": 5472057,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:40+09:00",
+      "bytes": 671884,
+      "bytesRaw": 10385493,
       "encoding": "gzip",
-      "sha256Gz": "b7845421757c8edf41085b9a456055963a925aeb24c46e3cb45bc7ffdf9b1bdc",
-      "sha256": "fd833fb2a7e62f1fe84a54ef21f3d9bf2e97294cc7aa7d5a8630d3a6e44c1a53",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/bd-bcs-2026_pack.json.gz"
+      "sha256Gz": "b0f74763872266544a2ac62d4a2025645bee7d7b94f3925b4d402e0f160a2dd8",
+      "sha256": "c99d5d48a1a662b1d70a40ddf926e842286f61123bc1010d69070c6bec0ee795",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/bd-bcs-2026_pack.json.gz"
     },
     {
       "appSlug": "bt-bcse-2027",
@@ -116,14 +115,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:41+09:00",
-      "bytes": 355344,
-      "bytesRaw": 4003685,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:41+09:00",
+      "bytes": 521609,
+      "bytesRaw": 7018091,
       "encoding": "gzip",
-      "sha256Gz": "eb1567cbf1c4c4af4250133581154c0452be1d67af5bf8cb5f1111d01fa0a84d",
-      "sha256": "78d8be4c17357eea494f02ac2d3afef02b74596dacf1e3e27996a2f243878347",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/bt-bcse-2027_pack.json.gz"
+      "sha256Gz": "9ac13f920da1ba8c82b16645598b265861eea018e6cd6ba531cf6cff5b842755",
+      "sha256": "41f4148a352a2c2c75190a4d6215bc907788164ccc7996b2e45ebb3a728124cf",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/bt-bcse-2027_pack.json.gz"
     },
     {
       "appSlug": "gh-bece-2026",
@@ -138,14 +137,14 @@
       ],
       "subjectCount": 9,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-14T18:03:33+09:00",
-      "bytes": 283046,
-      "bytesRaw": 4685984,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:42+09:00",
+      "bytes": 401340,
+      "bytesRaw": 7814852,
       "encoding": "gzip",
-      "sha256Gz": "d0e71a4017c847981c59f7c283b3683b28d6c14a11327e04530dc1ed76f4c2f2",
-      "sha256": "bddf20baed9cabb1240817c150bdcde80273de83e650000911c928e7190c9233",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/gh-bece-2026_pack.json.gz"
+      "sha256Gz": "a931e3092172ff9f27f8c08e2ef58d54008b684b0ba32e23707355210e2f282b",
+      "sha256": "f91c41398d5ce27519fa9a45ba2f62a5f22938ac2e5e4de6cdfed1ca92fbe84a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/gh-bece-2026_pack.json.gz"
     },
     {
       "appSlug": "bs-bgcse-paper1-2027",
@@ -160,14 +159,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:41+09:00",
-      "bytes": 421625,
-      "bytesRaw": 4552316,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:41+09:00",
+      "bytes": 628407,
+      "bytesRaw": 8058777,
       "encoding": "gzip",
-      "sha256Gz": "07a57a984054544b53d40488d315ff08a2bf24aea7272d28f122c46dfe1dfef1",
-      "sha256": "6613a0fdb1375974536f44f4d1fc65c014d300af0dadc9a0cde8ff14744a65be",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/bs-bgcse-paper1-2027_pack.json.gz"
+      "sha256Gz": "3f0cd45bdee78db9c10f57684cf72c768fecad94df1cf89bca54fdc90f2d29b1",
+      "sha256": "33b24971d00944986333493d725843c447efaaec7512428f3b3e21b8336686b7",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/bs-bgcse-paper1-2027_pack.json.gz"
     },
     {
       "appSlug": "bw-bgcse-2027",
@@ -182,14 +181,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T08:04:17+09:00",
-      "bytes": 265143,
-      "bytesRaw": 5847518,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:41+09:00",
+      "bytes": 381024,
+      "bytesRaw": 9707113,
       "encoding": "gzip",
-      "sha256Gz": "e61a221e51391cac9d2c8aaf70a6d5198e6747cb5039f6f16afc7f0fbea8794e",
-      "sha256": "d0f398a777adc4bd015fa8dff2cba0a20b1de623262e8de1798a31a7d7aeb8ac",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/bw-bgcse-2027_pack.json.gz"
+      "sha256Gz": "7276c4d2a9f7db90b37d7d60e9c3ced387513a7da4cdae236ff0d71188a19d83",
+      "sha256": "37f2a19688e6d5bdfde819400b5f67673f590db5a688475c6d578804da261fc2",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/bw-bgcse-2027_pack.json.gz"
     },
     {
       "appSlug": "global-aml-audit-treasury-2026",
@@ -208,14 +207,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:34+09:00",
-      "bytes": 232920,
-      "bytesRaw": 2031013,
+      "version": "1.0.3",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 327903,
+      "bytesRaw": 4342203,
       "encoding": "gzip",
-      "sha256Gz": "ab125c4cbb3c796cd75c2f8f9fe1bb834c6c68de6750ac961ef8cb342a482c21",
-      "sha256": "e818df506cc56e693d446257b2446e5553b58faadf15315d8803d1db75609020",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-aml-audit-treasury-2026_pack.json.gz"
+      "sha256Gz": "45828b4dee7ef55974ba26d5fbf9b0aa2c1772d3fd0e0f18f8ab2720a392d446",
+      "sha256": "1766a7c6edce0c98f03253df178cd8869b2b6829e4efe4407045b46f7bd6ddc9",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-aml-audit-treasury-2026_pack.json.gz"
     },
     {
       "appSlug": "carib-cape-unit2-2027",
@@ -230,14 +229,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:05+09:00",
-      "bytes": 360257,
-      "bytesRaw": 5120871,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:42+09:00",
+      "bytes": 496933,
+      "bytesRaw": 8782203,
       "encoding": "gzip",
-      "sha256Gz": "accb617cc74b4203dabcdf8ecca676dee4f1dbf993820e514d7b75952a0ceec3",
-      "sha256": "5e3a6989672cd3834d501f67311779cf0608706b36d19f7f0ea57c0ac4243a2b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/carib-cape-unit2-2027_pack.json.gz"
+      "sha256Gz": "fcd08718e805335c02c716da60fa62caaa07e9584cb3d4b322a3d169c0a4e504",
+      "sha256": "333037287f994ef67040afe0e559ea55fc75b8140d835f753e9898295ee9218b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/carib-cape-unit2-2027_pack.json.gz"
     },
     {
       "appSlug": "carib-cape-2027",
@@ -252,14 +251,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T08:04:17+09:00",
-      "bytes": 306935,
-      "bytesRaw": 5867826,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:41+09:00",
+      "bytes": 436694,
+      "bytesRaw": 9307796,
       "encoding": "gzip",
-      "sha256Gz": "15b18eef72f02f6076b879cc9c84d104b8f63dd26c42b1ec6472895f4b8ba0d0",
-      "sha256": "ba1be87248e9d69bcb118aaf8be6ed8695757f9a8ccbb9657b46cbd404ea1aab",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/carib-cape-2027_pack.json.gz"
+      "sha256Gz": "4ace2ca822a05a9f006315d1cea343509452c146a409e8d5564cf11a52dbf060",
+      "sha256": "c873793b2733558a7c2195894db7cd9b7ef9521d7d8e6ba0fd1080bcab268e2b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/carib-cape-2027_pack.json.gz"
     },
     {
       "appSlug": "cipmpass",
@@ -281,7 +280,7 @@
       "encoding": "gzip",
       "sha256Gz": "541b05eb1e2e8d32fadb256cd0bd27fcda94c5681357276c89d3974b1f097be8",
       "sha256": "a84e0d612210d39e0542e0b019e53d7726e5ba8007abe4a7dbd9734a683787ec",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/cipmpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/cipmpass_pack.json.gz"
     },
     {
       "appSlug": "global-cfa-frm-acca-2026",
@@ -299,14 +298,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:35+09:00",
-      "bytes": 191359,
-      "bytesRaw": 1921107,
+      "version": "1.0.3",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 280603,
+      "bytesRaw": 3961240,
       "encoding": "gzip",
-      "sha256Gz": "cf598d32ed0ddefcab0f0e9ec589a7fac301b462593c73c831fa40c11bb68f4a",
-      "sha256": "caab49971501423791045b31a56455c296afaebcc53d2d58e374afd98eb7e0d1",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-cfa-frm-acca-2026_pack.json.gz"
+      "sha256Gz": "5a334d824896e21c7246e8ff642b5de4af66126362264da3143455e7ecd948d5",
+      "sha256": "95f666b3b7dee7ff778deb7d0f7d1cabd3b923eac9157451d1a61aba12e63b58",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-cfa-frm-acca-2026_pack.json.gz"
     },
     {
       "appSlug": "cipsl4pass",
@@ -328,7 +327,7 @@
       "encoding": "gzip",
       "sha256Gz": "9552d9273f7ccecda6dd9d63530302b692f9365fe607766188cea42d700d748c",
       "sha256": "cb297e323e407f8acfde0ebbf06c15ab1e47b07383742c84ec55b425f01dd72d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/cipsl4pass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/cipsl4pass_pack.json.gz"
     },
     {
       "appSlug": "cltdpass",
@@ -350,7 +349,7 @@
       "encoding": "gzip",
       "sha256Gz": "50698da22c4483626ce2d0b78e7edb647beb43ca3147af1f736f19f81b3af593",
       "sha256": "aee51c21b280e7ee96edbd0af88c577cfdf149655c714b9515d8a992b56e780d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/cltdpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/cltdpass_pack.json.gz"
     },
     {
       "appSlug": "ph-cpale-2026",
@@ -365,14 +364,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-14T12:11:33+09:00",
-      "bytes": 855479,
-      "bytesRaw": 6275848,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:44+09:00",
+      "bytes": 1172651,
+      "bytesRaw": 10726376,
       "encoding": "gzip",
-      "sha256Gz": "6ccbe5f270e7c250940df11aa5e95834da8424f690c991b48fd52b712e1a3bc6",
-      "sha256": "cf496a774341be844c877ee42fd06263056ffacb18593f71ca79f42b79924e5b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/ph-cpale-2026_pack.json.gz"
+      "sha256Gz": "5c1fee06967dba3d900cc74773d0614b4627fa5f4ba69a76dd514d75ca5a9e34",
+      "sha256": "3145d213e2a05be54781410d853341d65d4720894ad238cb38860a10f9fc3672",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ph-cpale-2026_pack.json.gz"
     },
     {
       "appSlug": "csecpass",
@@ -387,14 +386,14 @@
       ],
       "subjectCount": 10,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T18:44:59+09:00",
-      "bytes": 322635,
-      "bytesRaw": 3993687,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:42+09:00",
+      "bytes": 472439,
+      "bytesRaw": 7206749,
       "encoding": "gzip",
-      "sha256Gz": "2d14887afbc5944c669ca932b649e1fd1f30602cda80acd80aaf80ef1886370a",
-      "sha256": "c34a02ce42cbbf99b7ce9e11ef4ffe8fac53f61cca6943654e1ff6a8a91c8726",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/csecpass_pack.json.gz"
+      "sha256Gz": "660684ace502a7d76e3dbc4a184915f07a0146346e862544fe44bf9cb787d363",
+      "sha256": "b0e9b73e9d0022db46d09ba5a741a425b950b2b7b77bde49b6e4587c70ff19fe",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/csecpass_pack.json.gz"
     },
     {
       "appSlug": "global-cambridge-igcse-sciences-2027",
@@ -409,14 +408,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:07+09:00",
-      "bytes": 845291,
-      "bytesRaw": 4791502,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:43+09:00",
+      "bytes": 1102434,
+      "bytesRaw": 8278508,
       "encoding": "gzip",
-      "sha256Gz": "def4a5c0d0ba3144223816dbf462581f7355dce5fba59eea4ce72635443462a8",
-      "sha256": "5c15805f9bb262199eee4e049d35269457f0885a762a7ad69ee01659424a4231",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-cambridge-igcse-sciences-2027_pack.json.gz"
+      "sha256Gz": "40cf93831d052b3d240610a6a4a5d6ca6a5352db2983f0b1b7947aa445c7de3a",
+      "sha256": "03737a3b6ad5ac31f0892a570dc1cd672b440bb19132d3b5a81f66e0f616aaff",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-cambridge-igcse-sciences-2027_pack.json.gz"
     },
     {
       "appSlug": "global-cambridge-as-level-2028",
@@ -431,14 +430,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:06+09:00",
-      "bytes": 821715,
-      "bytesRaw": 5135141,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:43+09:00",
+      "bytes": 1093889,
+      "bytesRaw": 8783822,
       "encoding": "gzip",
-      "sha256Gz": "08a787d6b21e614aa97fbd51d063df653764da9193f8c54f3fdde5cf7ca7ed66",
-      "sha256": "44c10c0d185211dffc9e050f92219a7f64950befad1c436db6ac8411754707ba",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-cambridge-as-level-2028_pack.json.gz"
+      "sha256Gz": "099ffc9c3a4489f961b838a4b01057f3e8207dca55595b366b50072e6f96de51",
+      "sha256": "bc3b0f1221024d84afe584d31ac79804aaa9eba944ebfcddf4f786d17999e3cc",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-cambridge-as-level-2028_pack.json.gz"
     },
     {
       "appSlug": "it-concorso-docenti-2026",
@@ -460,7 +459,7 @@
       "encoding": "gzip",
       "sha256Gz": "67805326bd816f493861bf4ffc8b3e533df37d1d406cc3e09d73806036efe820",
       "sha256": "3ed148a769186f3f721a8d75d4c821d445031925fdea82cffae53dc2dab03410",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/it-concorso-docenti-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/it-concorso-docenti-2026_pack.json.gz"
     },
     {
       "appSlug": "pt-contabilista-certificado-2026",
@@ -475,14 +474,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-14T10:04:18+09:00",
-      "bytes": 702322,
-      "bytesRaw": 5647807,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:44+09:00",
+      "bytes": 1059274,
+      "bytesRaw": 9981699,
       "encoding": "gzip",
-      "sha256Gz": "dcb904334bd34842cc1342e2df03661dcef6bb7f64fed56da05cf46bb47cfa0c",
-      "sha256": "52ca2b8e077c326bede311381c77d695d7b4368b3af38b2dbad1bd68ad8db261",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/pt-contabilista-certificado-2026_pack.json.gz"
+      "sha256Gz": "322583d85bd1a30061285cfd6552f49f3fd169ad6cd7fc12a3b26e2f4be812c3",
+      "sha256": "83f48883350a4c01495d2252671a93b673e46bf06024195c5dbb8bff2ebe06c6",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/pt-contabilista-certificado-2026_pack.json.gz"
     },
     {
       "appSlug": "fr-controleur-douanes-2026",
@@ -504,7 +503,7 @@
       "encoding": "gzip",
       "sha256Gz": "31d77d616a29552aeff81be700cd787b5001e68fa551ae26e8f1236e4ecd1c60",
       "sha256": "2f71bae9752bdd89d8df5237adcc0f830a05d77fe3159d23deb35de5cd1b635f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/fr-controleur-douanes-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/fr-controleur-douanes-2026_pack.json.gz"
     },
     {
       "appSlug": "it-dsga-2026",
@@ -526,7 +525,7 @@
       "encoding": "gzip",
       "sha256Gz": "e331e36c8969edec4a37eae4b88d170ab25e421c610141fa91d6ed94fb20ecaf",
       "sha256": "477fa8c9705e511822eb98d9acb6fabf22207b88dfb4c5112c5461fdab624b9e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/it-dsga-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/it-dsga-2026_pack.json.gz"
     },
     {
       "appSlug": "mx-enarm-2026",
@@ -548,7 +547,7 @@
       "encoding": "gzip",
       "sha256Gz": "6c4e033a05ef71cc39de4d3efdb7b82bcf924579ac91ae6428d3892c6ccaa31b",
       "sha256": "1bbb16fd4c2751480ba98078063909f72b4d4b2aed9573a6402cb0b951375d64",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/mx-enarm-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/mx-enarm-2026_pack.json.gz"
     },
     {
       "appSlug": "enem16anos",
@@ -570,7 +569,7 @@
       "encoding": "gzip",
       "sha256Gz": "c2ca6e248b0e3adb7fa28324986edd326079093656fd279eb25d460a1d5b84ab",
       "sha256": "f40627ffc59ca0dff4dda764374d039e8f68ce8dfeaed5bbc2a8d6f1522174ce",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/enem16anos_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/enem16anos_pack.json.gz"
     },
     {
       "appSlug": "mx-exani-driving-2026",
@@ -586,14 +585,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T09:17:45+09:00",
-      "bytes": 128332,
-      "bytesRaw": 1374599,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 230272,
+      "bytesRaw": 2984817,
       "encoding": "gzip",
-      "sha256Gz": "52e37dba82f8fad0ba87c4185f018acfa23e983e9dff7cba47c83fb9ba3f5894",
-      "sha256": "70327c811aeebca52062ce220df4767192050645773384b8f6953a87e36c4374",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/mx-exani-driving-2026_pack.json.gz"
+      "sha256Gz": "3ac92200f20a6f22f8320a700bccaaf9f216948c25594fe24384fa051a195b34",
+      "sha256": "c1314e542ea84e0786783490346fe53304f15892ccb41fcc78b6ec24c1e759f4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/mx-exani-driving-2026_pack.json.gz"
     },
     {
       "appSlug": "es-aeat-administracion-tributaria-2026",
@@ -615,7 +614,7 @@
       "encoding": "gzip",
       "sha256Gz": "a9a21b0f45b218920f9b9038e186ca3638f100f13a7f907cb177c21c12fe1773",
       "sha256": "53955537d531aac99e4803a882d1b0f03b88fd911d4f7eb53ee2f921a1742446",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/es-aeat-administracion-tributaria-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/es-aeat-administracion-tributaria-2026_pack.json.gz"
     },
     {
       "appSlug": "cm-gce-olevel-2027",
@@ -630,14 +629,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T08:04:19+09:00",
-      "bytes": 229690,
-      "bytesRaw": 5050841,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:42+09:00",
+      "bytes": 338452,
+      "bytesRaw": 8678396,
       "encoding": "gzip",
-      "sha256Gz": "049f9ba30d9b07afd596c1d8305486fed3163fc44b65d494cd121e41389c79bd",
-      "sha256": "7b34634cca4466ee2c6f7ca5a7a2bd90c6b426a32189ea6355c51005982437fa",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/cm-gce-olevel-2027_pack.json.gz"
+      "sha256Gz": "c644d4feb34fac776e1f94afab365b6f4f4650d96805eb65ac6c3b95c29c6f54",
+      "sha256": "56205ceb615c35ae6ba6d2ec401c4eb1f3cd14ecfa2e77d0ffae2d97e1acdb12",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/cm-gce-olevel-2027_pack.json.gz"
     },
     {
       "appSlug": "acca-strategic-professional-2026",
@@ -664,7 +663,7 @@
       "encoding": "gzip",
       "sha256Gz": "e30fd0d685703308f6a1d53aca236856ca885ed41f7494beff72ce2954d21e26",
       "sha256": "08a0e2e806afdaa3cf9db872633282372f05a7133244718acd047cb8523fb9ba",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/acca-strategic-professional-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/acca-strategic-professional-2026_pack.json.gz"
     },
     {
       "appSlug": "caia-alternative-investments-2026",
@@ -693,7 +692,7 @@
       "encoding": "gzip",
       "sha256Gz": "99689c359d2552d333f54f6452b53226710ce792ef613408d10e10197636afe8",
       "sha256": "2314b871be2f173104681bebec7ce514a008ac92ee2d91fabf9674d22a5fd1e7",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/caia-alternative-investments-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/caia-alternative-investments-2026_pack.json.gz"
     },
     {
       "appSlug": "cmt-chartered-market-technician-2026",
@@ -719,7 +718,7 @@
       "encoding": "gzip",
       "sha256Gz": "01127adc618d54d157ebb2416d3fb3b535a2d1b8cad0fffcf279d5800cabe270",
       "sha256": "a939e26f8fa2c7908cb104521ced3ae315dbb973d00da41a3936eb209c7aec44",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/cmt-chartered-market-technician-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/cmt-chartered-market-technician-2026_pack.json.gz"
     },
     {
       "appSlug": "coffee-qgrader-sca-specialty-2026",
@@ -746,7 +745,7 @@
       "encoding": "gzip",
       "sha256Gz": "d52d5bba18bdd8e2589c83c346ce43bd73cb83e5a490734ccec0fd17661244d4",
       "sha256": "a4213d166cb4354be4a583997b3052044979bed67191623dc8974d58417252ce",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/coffee-qgrader-sca-specialty-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/coffee-qgrader-sca-specialty-2026_pack.json.gz"
     },
     {
       "appSlug": "global-gcc-islamic-finance-tax-2026",
@@ -774,7 +773,7 @@
       "encoding": "gzip",
       "sha256Gz": "1b6e4e86c7fa889eb89d2c176cc4bb23fc45d9d2ffd383051a0128a89290242e",
       "sha256": "7f7f9165c6702b7e1d0b13b36fe639b8ba686d43a46d6d37fcadccd3f2937870",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-gcc-islamic-finance-tax-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-gcc-islamic-finance-tax-2026_pack.json.gz"
     },
     {
       "appSlug": "global-wipo-pct-madrid-hague-ops-2026",
@@ -800,7 +799,7 @@
       "encoding": "gzip",
       "sha256Gz": "83e3099c98c5fb11b4b323d814e1f977463e02e5498ee6c96c69aee6251f5032",
       "sha256": "3f8a0c1e8f4a44f38bcd17fea21c5bafc792a3390059ff72ac3f32acd7f827e8",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-wipo-pct-madrid-hague-ops-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-wipo-pct-madrid-hague-ops-2026_pack.json.gz"
     },
     {
       "appSlug": "global-apmg-cp3p-ppp-2026",
@@ -822,7 +821,7 @@
       "encoding": "gzip",
       "sha256Gz": "3755771216548fc5e3887fb1451bfc4aee7da813e29a28ac65d5458e6987d8d9",
       "sha256": "59b5721aed936feccece890d35896c57595ed7d763552253d6d7b756c8f3bd9a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-apmg-cp3p-ppp-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-apmg-cp3p-ppp-2026_pack.json.gz"
     },
     {
       "appSlug": "stcw-f-fishing-vessel-safety-2026",
@@ -848,7 +847,7 @@
       "encoding": "gzip",
       "sha256Gz": "4c6c5e6ea4877b6fe6122c740f95f93d45a053a96deb2f850acb792f0993ac58",
       "sha256": "c6b5a635a6b96a47bf4b21c0836b74341b754675fc183ecf5eee946a4c392435",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/stcw-f-fishing-vessel-safety-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/stcw-f-fishing-vessel-safety-2026_pack.json.gz"
     },
     {
       "appSlug": "global-nuclear-radiation-iaea-2026",
@@ -875,7 +874,7 @@
       "encoding": "gzip",
       "sha256Gz": "83d22c47c36b85f05a6e8482018f31c846cc0f7dfd45d5aa193b220838014400",
       "sha256": "827bd551783d6c66d650ade208d1a30f9905e7ab4797041d18227b0cd222c813",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-nuclear-radiation-iaea-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-nuclear-radiation-iaea-2026_pack.json.gz"
     },
     {
       "appSlug": "global-jci-iso15189-patient-safety-2026",
@@ -897,7 +896,7 @@
       "encoding": "gzip",
       "sha256Gz": "6d9582e40aa25b0dcd6aa64a61e05d62a103cac6281d4c0cc3c5f9edb6697e31",
       "sha256": "2abfe56b30017a853e7866d074974babc64c22bf30a61fa161282ecbedddcbb2",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-jci-iso15189-patient-safety-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-jci-iso15189-patient-safety-2026_pack.json.gz"
     },
     {
       "appSlug": "global-rail-safety-signalling-2026",
@@ -917,14 +916,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T05:30:23+09:00",
-      "bytes": 203326,
-      "bytesRaw": 3362885,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:55+09:00",
+      "bytes": 308909,
+      "bytesRaw": 6863000,
       "encoding": "gzip",
-      "sha256Gz": "94c5d077bbf11f8c49dfae789500ecf70c1dc68a94b4694de84674ade8fd5d15",
-      "sha256": "d2b0736b33e1ee7a10d2810deb8211d27de0f93cef97587bed84dc681bdf757b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-rail-safety-signalling-2026_pack.json.gz"
+      "sha256Gz": "997841bc770c91e36ef7e958d0ac9d06677bcc29f9edfd7031ca414ca9130751",
+      "sha256": "104efb7e0f9d9b870e8a88a904c88098d3ccd2e569503b2365bf04ee5191dc50",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-rail-safety-signalling-2026_pack.json.gz"
     },
     {
       "appSlug": "global-easa-part145-camo-as9110-2026",
@@ -946,7 +945,7 @@
       "encoding": "gzip",
       "sha256Gz": "34bb35c9c13a76a5dd7268580d863d34ab41a907e3c3c50b0cbcb3943ab96f7a",
       "sha256": "ffea2c1d19705f949fdf023b01792b63361ffcea15d8a31c2b921069d40a88d1",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-easa-part145-camo-as9110-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-easa-part145-camo-as9110-2026_pack.json.gz"
     },
     {
       "appSlug": "global-atc-atm-icao-2026",
@@ -966,14 +965,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2112,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T06:18:32+09:00",
-      "bytes": 292687,
-      "bytesRaw": 2851757,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:54+09:00",
+      "bytes": 485135,
+      "bytesRaw": 5632902,
       "encoding": "gzip",
-      "sha256Gz": "67b73ad8f6ee82b922e7189b7856644af421a7c80b78de5520c2ab5eaa5fec3e",
-      "sha256": "3e5c537a85c7f3396d0c9095107e43f9619abd0a8c1193ab4c3e06ce0240743d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-atc-atm-icao-2026_pack.json.gz"
+      "sha256Gz": "f6e9cb1d4af24d9b4910605c93de18c72f9b679cbc7cc254e963a504efa977a9",
+      "sha256": "c4ca931478df7f2f51583d1aa26d966a8ffb149bb998848457c51527007afd73",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-atc-atm-icao-2026_pack.json.gz"
     },
     {
       "appSlug": "global-fiata-iata-dgr-ics-cips-2026",
@@ -995,7 +994,7 @@
       "encoding": "gzip",
       "sha256Gz": "b7b7bb5576446ce83038d3ec8c98f8b778e2ab11debc21f9dff51a70472151e0",
       "sha256": "b57451dce656e1e9ff588d820dd4f9d7e82c3128648e40c92c220f0297c919d6",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-fiata-iata-dgr-ics-cips-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-fiata-iata-dgr-ics-cips-2026_pack.json.gz"
     },
     {
       "appSlug": "global-trade-shipping-iata-2026",
@@ -1015,14 +1014,14 @@
       ],
       "subjectCount": 18,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T17:07:12+09:00",
-      "bytes": 246439,
-      "bytesRaw": 2292673,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:55+09:00",
+      "bytes": 424616,
+      "bytesRaw": 4785172,
       "encoding": "gzip",
-      "sha256Gz": "03426b93aa8fe69455cae79381ba97d63f9796939e0ee2afe086105c4e7855c1",
-      "sha256": "4ee8467924ab52a2ea59ec94d837611f45f0ed192bb622bc45c463d4bb973df2",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-trade-shipping-iata-2026_pack.json.gz"
+      "sha256Gz": "4fbf2f3d23b2c1b0106e9d846acade29b947a0a23c9b4b8fc3a082aa4077b248",
+      "sha256": "e506c5107d67fdffd4bc401387b823d0aeba1a20988657ac04e3995cfbb85146",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-trade-shipping-iata-2026_pack.json.gz"
     },
     {
       "appSlug": "global-intl-law-icc-geneva-2026",
@@ -1042,14 +1041,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T22:04:42+09:00",
-      "bytes": 268139,
-      "bytesRaw": 4282000,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:55+09:00",
+      "bytes": 388039,
+      "bytesRaw": 8394269,
       "encoding": "gzip",
-      "sha256Gz": "e43b44829771ca7157cc938a205b8da42050d17cdea883bcbafd5e26f4748ab4",
-      "sha256": "f6467849afb9b60f96ae9aed66e06cd08576266f0dffedf44097fae54766fb30",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-intl-law-icc-geneva-2026_pack.json.gz"
+      "sha256Gz": "53860e3e65264d065887bb92a777151b5f294118d6ea8d70cf4064011fc0ecd8",
+      "sha256": "ead93678896a1d13bc19f4a5d16490f1f7a722b7725d93375475b8b8a6d5ebb5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-intl-law-icc-geneva-2026_pack.json.gz"
     },
     {
       "appSlug": "intl-arbitration-isds-ciarb-2026",
@@ -1075,7 +1074,7 @@
       "encoding": "gzip",
       "sha256Gz": "66c74afa77461b6967189bc67828746edb6b436d33a6a1cb4954e570ed7745d2",
       "sha256": "44b5a798fb2c0c130b047314c62ce062cd0b6e8efc9c852dcb66e66c6c572b1f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/intl-arbitration-isds-ciarb-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/intl-arbitration-isds-ciarb-2026_pack.json.gz"
     },
     {
       "appSlug": "global-cbam-steel-alu-pcf-2026",
@@ -1090,14 +1089,14 @@
       ],
       "subjectCount": 11,
       "questionCount": 2299,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-14T10:16:52+09:00",
-      "bytes": 231743,
-      "bytesRaw": 3503775,
+      "version": "1.0.3",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 269501,
+      "bytesRaw": 4808312,
       "encoding": "gzip",
-      "sha256Gz": "855da7c458638a6529c0d1cf298a9a8f6c4663a14b920dbbba9835aa283c9c2d",
-      "sha256": "e1f09cafcd8d2a9cdd4ac8fbbf3a14e5e5aca6c471f442ed1146f8c2875fcf24",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-cbam-steel-alu-pcf-2026_pack.json.gz"
+      "sha256Gz": "dd5401a352406aa95a22462ab0d0e4c6f245fbd36e2540117053bc48a3da23e7",
+      "sha256": "1adfcb2177589c1b3db3490931da8a02277cfee64dae784309c24bf661499cf4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-cbam-steel-alu-pcf-2026_pack.json.gz"
     },
     {
       "appSlug": "global-ccus-process-decarb-2026",
@@ -1122,7 +1121,7 @@
       "encoding": "gzip",
       "sha256Gz": "2afdb2a1964e51c25b2a4735b9539ae40cac8c6678866c981005e1bf202a8299",
       "sha256": "ef30b4f292be257c70abf9f94ef632eb410aa5ee99409a084213788f26f9d03f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-ccus-process-decarb-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-ccus-process-decarb-2026_pack.json.gz"
     },
     {
       "appSlug": "global-glp-oecd-tsca-ghs-chemical-2026",
@@ -1148,7 +1147,7 @@
       "encoding": "gzip",
       "sha256Gz": "e557626adf25f2e2ec92e4f478d223ad11738cc4c250c3983fabccf6608c57ba",
       "sha256": "d05a645d986cd22f05b474c67a99ef11254a147db6a01ba02063599f155b151a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-glp-oecd-tsca-ghs-chemical-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-glp-oecd-tsca-ghs-chemical-2026_pack.json.gz"
     },
     {
       "appSlug": "global-iso-lead-auditor-2026",
@@ -1175,7 +1174,7 @@
       "encoding": "gzip",
       "sha256Gz": "52a024572c6bef39ea5e567b8ddfd0f307b01407580756f8f3e3a3b207162f35",
       "sha256": "2de80fb325dc0c4ccee6cd2557c78501aaee01f89c5be370bb536c25cd5fe09f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-iso-lead-auditor-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-iso-lead-auditor-2026_pack.json.gz"
     },
     {
       "appSlug": "global-supply-quality-safety-2026",
@@ -1195,14 +1194,14 @@
       ],
       "subjectCount": 18,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T16:26:52+09:00",
-      "bytes": 230707,
-      "bytesRaw": 1970606,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:55+09:00",
+      "bytes": 400292,
+      "bytesRaw": 4157611,
       "encoding": "gzip",
-      "sha256Gz": "56de252c49a2c053ccbaa8bfb98b61372d83fb4b096591f29e09592b3229d50b",
-      "sha256": "a62fc07c183c7e07d260b2a5400d670ae96063bbdfac0b187859c760783ba030",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-supply-quality-safety-2026_pack.json.gz"
+      "sha256Gz": "21e2ec70c46231fe64482c3341adf3527d03f8fb885b668f37892aa68d685148",
+      "sha256": "cce5e3d1fe0ecefbf9eb7aa4392fddaa1558aead6fde461f07f4138848beef89",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-supply-quality-safety-2026_pack.json.gz"
     },
     {
       "appSlug": "global-airport-uam-avsec-icao-2026",
@@ -1226,7 +1225,7 @@
       "encoding": "gzip",
       "sha256Gz": "5794532063c163fe9b48e090e2b34f586fa45e75637a37bcaec866d19e096333",
       "sha256": "844b163fa9449903b03bc1d6aeaa9a4fb62fbf39c9c728c247f1718ec014a52b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-airport-uam-avsec-icao-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-airport-uam-avsec-icao-2026_pack.json.gz"
     },
     {
       "appSlug": "global-gap-msc-asc-coldchain-gdp-2026",
@@ -1253,7 +1252,7 @@
       "encoding": "gzip",
       "sha256Gz": "7e81c2bd0a18a90e9fafca680c4d970098c5db755b3bf4dfbfc8e30f781dce69",
       "sha256": "d022aef2fa5a4f8e315f10b9b9927c20907f2f0393ee9b45bb9262f5c8434a07",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-gap-msc-asc-coldchain-gdp-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-gap-msc-asc-coldchain-gdp-2026_pack.json.gz"
     },
     {
       "appSlug": "global-wada-anti-doping-code-ist-tue-2027",
@@ -1279,7 +1278,7 @@
       "encoding": "gzip",
       "sha256Gz": "6d669d3252919bc496ec73386872ccc29300a402d3924f8d9a413aa4f644dc89",
       "sha256": "a982a6aac19b813bf7d291323ae282983dfd188646b48d83fbe8d2b19a4691cc",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-wada-anti-doping-code-ist-tue-2027_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-wada-anti-doping-code-ist-tue-2027_pack.json.gz"
     },
     {
       "appSlug": "global-animal-health-woah-onehealth-2026",
@@ -1305,7 +1304,7 @@
       "encoding": "gzip",
       "sha256Gz": "ae0d0ea8fb808f32b4a5d953591b7a3fa2172499d2c69ae14c480f26a20607c8",
       "sha256": "6bcca076a0b0a092c9046f97018a56b547bb12aedbbbeacabcca4e35de93982b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-animal-health-woah-onehealth-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-animal-health-woah-onehealth-2026_pack.json.gz"
     },
     {
       "appSlug": "global-cdcs-csdg-trade-finance-2026",
@@ -1331,7 +1330,7 @@
       "encoding": "gzip",
       "sha256Gz": "922e831b251d4ff67497bd3fdc3dcd0ab453805bb10fd458e9d434521b2d2e4b",
       "sha256": "5ad967a8537a13226fc61634dfb861df03b4f9a5c3c8d6f29f39a7a86f1a163a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-cdcs-csdg-trade-finance-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-cdcs-csdg-trade-finance-2026_pack.json.gz"
     },
     {
       "appSlug": "global-actuarial-pension-2026",
@@ -1351,14 +1350,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2148,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T14:48:10+09:00",
-      "bytes": 187078,
-      "bytesRaw": 1938299,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:54+09:00",
+      "bytes": 273868,
+      "bytesRaw": 3731398,
       "encoding": "gzip",
-      "sha256Gz": "daf58f2fc77d275b096fdbf4f2f7b444c18bc44e8922869196232f15b994d6a9",
-      "sha256": "047d0384f9a708f2947781b182a7bec64034e1c5d5865eff4fcbaaaf3b7873a2",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-actuarial-pension-2026_pack.json.gz"
+      "sha256Gz": "51e9532ecc07cdf2062a1915019fcd293795ad12869f3ffee8a8596bc2a73cd8",
+      "sha256": "b7c74e229284464adacd1b7ab6ac4eb048ba21044e195c31feb17709a1ac116f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-actuarial-pension-2026_pack.json.gz"
     },
     {
       "appSlug": "global-realestate-esg-rics-2026",
@@ -1378,14 +1377,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T17:07:11+09:00",
-      "bytes": 200540,
-      "bytesRaw": 3361038,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:55+09:00",
+      "bytes": 317827,
+      "bytesRaw": 7209004,
       "encoding": "gzip",
-      "sha256Gz": "78d0e5da5aaa0a76026c1c7baa3f8199674d969a0937177ec53e8c0e1f587c26",
-      "sha256": "0e1adce785cc346b258680c94665aac5be3e5157294c2d7983bcec83f5ec7636",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-realestate-esg-rics-2026_pack.json.gz"
+      "sha256Gz": "be865936e29d4cd76361e5bfb83a938bb87cd8903c4cbbd2e8bdf59fe6b97ec3",
+      "sha256": "8f79f55b862de1921bf77880aa6e69f7257478d89b86595499a7d06e30de7d94",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-realestate-esg-rics-2026_pack.json.gz"
     },
     {
       "appSlug": "global-redd-vcm-article6-2026",
@@ -1411,7 +1410,7 @@
       "encoding": "gzip",
       "sha256Gz": "ea5df4fc3086713e1905f075af3f0420ba1120e106553578ca5301ac1b0f43ca",
       "sha256": "f4bd664f5eddaf2762a457c7e7731f549fe9670a6892f23b9f4f218803b51bc5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-redd-vcm-article6-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-redd-vcm-article6-2026_pack.json.gz"
     },
     {
       "appSlug": "global-biodiversity-cites-nagoya-iucn",
@@ -1437,7 +1436,7 @@
       "encoding": "gzip",
       "sha256Gz": "2f9b47704a8a3d33811c21cb51f5cb02f023990bcdabce59c9bac849d24091bb",
       "sha256": "e72c0373f3297fd8a26963e8bf2ac0860dbb3e54bfe71f11c03b028478073bef",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-biodiversity-cites-nagoya-iucn_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-biodiversity-cites-nagoya-iucn_pack.json.gz"
     },
     {
       "appSlug": "global-biosafety-ifba-absa-2026",
@@ -1463,7 +1462,7 @@
       "encoding": "gzip",
       "sha256Gz": "b494159da7f35b29c6671f3695c5be365a84816c69aab3ccc580fee2f739b0e3",
       "sha256": "d8d8d0c2f45221772bbc79d2e82e212294dfa347571991a63d5f86ea0cc5dc0c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-biosafety-ifba-absa-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-biosafety-ifba-absa-2026_pack.json.gz"
     },
     {
       "appSlug": "global-iacs-class-lng-fpso-marine-2026",
@@ -1485,7 +1484,7 @@
       "encoding": "gzip",
       "sha256Gz": "1520b10dbb1402b79217fecdfd6186ab202dbf96c89b67d927a6084f22246306",
       "sha256": "08441d5e3c993065d1986b3f9ce689b09bfe05dac07025315256c88771f3d3e9",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-iacs-class-lng-fpso-marine-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-iacs-class-lng-fpso-marine-2026_pack.json.gz"
     },
     {
       "appSlug": "global-water-desalination-awwa-iwa-2026",
@@ -1511,7 +1510,7 @@
       "encoding": "gzip",
       "sha256Gz": "0fa33f43d5e38077f5fbc47eb14e187614bc3537cdbce23931bb0a332b537e29",
       "sha256": "ad0a090a2e112a6d88e95d343d2957eb1e51c33f7411f067c6a9c471889ebb06",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-water-desalination-awwa-iwa-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-water-desalination-awwa-iwa-2026_pack.json.gz"
     },
     {
       "appSlug": "global-export-control-sanctions-2026",
@@ -1537,7 +1536,7 @@
       "encoding": "gzip",
       "sha256Gz": "7aa433b080e1e1785f67c95e084b846f0e2a20f703e095c4117fc59bfbc9718f",
       "sha256": "984bce255be53839b25835c0e967e0d2a143ac21865f225d51c5cce3685283e2",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-export-control-sanctions-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-export-control-sanctions-2026_pack.json.gz"
     },
     {
       "appSlug": "global-port-terminal-maritime-ops-2026",
@@ -1561,7 +1560,7 @@
       "encoding": "gzip",
       "sha256Gz": "10cd10a688889f5abc2b1098fa396b8db0faff5ac25db7ccba27d7cd135e5006",
       "sha256": "11899c33d2c961d916fa738b0667f5e65fddbb34bc01000dd91f43434c1b78b3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-port-terminal-maritime-ops-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-port-terminal-maritime-ops-2026_pack.json.gz"
     },
     {
       "appSlug": "global-iso17025-17020-ilac-metrology-2026",
@@ -1588,7 +1587,7 @@
       "encoding": "gzip",
       "sha256Gz": "3dd800e551f7acdd0d1a6661541eb0f8851e67b2776dd1a304deddf6665ce4d5",
       "sha256": "7a07058bd1d30d53d256acd33a51cf3a1ecee39ca43964be0a9f83c3e8dcba0e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-iso17025-17020-ilac-metrology-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-iso17025-17020-ilac-metrology-2026_pack.json.gz"
     },
     {
       "appSlug": "global-sqf-fsma-pcqi-haccp-2026",
@@ -1614,7 +1613,7 @@
       "encoding": "gzip",
       "sha256Gz": "f012698bce1d1baaf1494ccd9a55eb2fe981c4bf5127ee1928d39c5126cd4235",
       "sha256": "2fa383445f262771a7026df12eb2b0106c6534977d49456515f485d39dba2773",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-sqf-fsma-pcqi-haccp-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-sqf-fsma-pcqi-haccp-2026_pack.json.gz"
     },
     {
       "appSlug": "global-pv-ich-e2-gvp-rems-2026",
@@ -1640,7 +1639,7 @@
       "encoding": "gzip",
       "sha256Gz": "0305f0c934a4706ff74c187309060621a1ebfd092572c5e775ee5efd60b4b881",
       "sha256": "98457c202883e7a12e8bdd1ffb03628d426d96c2fea2512e4403e96630e00152",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-pv-ich-e2-gvp-rems-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-pv-ich-e2-gvp-rems-2026_pack.json.gz"
     },
     {
       "appSlug": "global-energy-grid-hydrogen-2026",
@@ -1660,14 +1659,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T17:47:55+09:00",
-      "bytes": 223734,
-      "bytesRaw": 2168250,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:54+09:00",
+      "bytes": 397190,
+      "bytesRaw": 4646703,
       "encoding": "gzip",
-      "sha256Gz": "603211d245666f8e671d59de4ce3c466d06ad315fada9a27130e4a855e2a979b",
-      "sha256": "ed38f1609557d9a48412ca377e74a557ecd46dc45d2c66ac558ea2124c74c45e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-energy-grid-hydrogen-2026_pack.json.gz"
+      "sha256Gz": "dc956834afe20ebb8c675201637f1484aac830c02d186985f0c52bebc9445935",
+      "sha256": "7325c6cbfedfaa40f924bce1306591b9cc9dd05d72ab0b9779332b8423c97e4e",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-energy-grid-hydrogen-2026_pack.json.gz"
     },
     {
       "appSlug": "global-ghg-inventory-verification-2026",
@@ -1693,7 +1692,7 @@
       "encoding": "gzip",
       "sha256Gz": "cd05ec1d6282af7cf4aa1aa3831f2dbcedc3316eda5da0048137240cb7d4187a",
       "sha256": "122c8d59a4db6ff4455d6dbb81b3e0346e8f959d770cf5ff9b411926e1e998d3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-ghg-inventory-verification-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-ghg-inventory-verification-2026_pack.json.gz"
     },
     {
       "appSlug": "global-wine-spirits-wset-2026",
@@ -1719,7 +1718,7 @@
       "encoding": "gzip",
       "sha256Gz": "0d024e1904bab20e7390c30bb046b2cf0143a5e25255f8ebc18f42647adc039d",
       "sha256": "01c1665f513cfe424b4a17588a32aebf9a5c24b14c5f859d46fbaaefd306f2bb",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-wine-spirits-wset-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-wine-spirits-wset-2026_pack.json.gz"
     },
     {
       "appSlug": "global-ich-q10-gvp-alcoa-2026",
@@ -1748,7 +1747,7 @@
       "encoding": "gzip",
       "sha256Gz": "d9758d7a2b23a39235ff1358f224a7985645c1649656acd9652ba774a4ebebc6",
       "sha256": "c8cf3bbc8a0da274c6987d57e6a731a02bf6a508b1454ae2ce1f283ba7e5a16c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-ich-q10-gvp-alcoa-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-ich-q10-gvp-alcoa-2026_pack.json.gz"
     },
     {
       "appSlug": "global-humanitarian-oda-me-2026",
@@ -1774,7 +1773,7 @@
       "encoding": "gzip",
       "sha256Gz": "dd5e7bf0a03038c8b450ed22af6743478974ca7e279d2998fba4195a9aaa8a30",
       "sha256": "8338ca6a8a27fd9657729e99f68cda2a69ddea04e8487f34eeb34cf333e94f61",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-humanitarian-oda-me-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-humanitarian-oda-me-2026_pack.json.gz"
     },
     {
       "appSlug": "clinical-data-biostat-cdisc-ccdm-2026",
@@ -1800,7 +1799,7 @@
       "encoding": "gzip",
       "sha256Gz": "843121c45c23f6701a582b1d06f44b0ac211129b2fe4d88a484b02f5b2b006e9",
       "sha256": "dfb14d275b7095e0ad66180d4528604af95ee332e869cb176066dccd6105f732",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/clinical-data-biostat-cdisc-ccdm-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/clinical-data-biostat-cdisc-ccdm-2026_pack.json.gz"
     },
     {
       "appSlug": "global-tnfd-fsc-pefc-nature-2026",
@@ -1822,7 +1821,7 @@
       "encoding": "gzip",
       "sha256Gz": "5a36eddf38f46a80727af350e4f837d3b0de41704481aa0deb471d5f173631cd",
       "sha256": "5b96e53223dbfd5006943f0ca977abddf6d4b4d1be9e9b48fb4277af5f40c44a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-tnfd-fsc-pefc-nature-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-tnfd-fsc-pefc-nature-2026_pack.json.gz"
     },
     {
       "appSlug": "global-mining-icmm-gistm-metallurgy-2026",
@@ -1844,7 +1843,7 @@
       "encoding": "gzip",
       "sha256Gz": "5fc3ee10541d761fd8913fbd42fdba0ad1248db6f5c32e182a9a33933dbde59a",
       "sha256": "76c26d50e9e0fb5134f4c2266d3a803203f242434c939b0496530edd8482b676",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-mining-icmm-gistm-metallurgy-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-mining-icmm-gistm-metallurgy-2026_pack.json.gz"
     },
     {
       "appSlug": "global-steel-cement-kiln-refractory-2026",
@@ -1870,7 +1869,7 @@
       "encoding": "gzip",
       "sha256Gz": "44be83a3c931af0578698755de266d74b2a697a073a132ebc381450216270d27",
       "sha256": "9db29d16a3fd030b28f755c7272a2b1d44cac8b69d687fea1398162b1d51371e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-steel-cement-kiln-refractory-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-steel-cement-kiln-refractory-2026_pack.json.gz"
     },
     {
       "appSlug": "global-asme9-api653-b313-2026",
@@ -1896,7 +1895,7 @@
       "encoding": "gzip",
       "sha256Gz": "5942867417da7d8d669b001a2a136ee0e63bc5fab995fad58764820751aae224",
       "sha256": "79195fa2d0bf98bc7f0dcddbd0d74f4357f724a9b434218b437813b5fcde06d5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-asme9-api653-b313-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-asme9-api653-b313-2026_pack.json.gz"
     },
     {
       "appSlug": "global-saf-fueleu-imo-ets-2026",
@@ -1922,7 +1921,7 @@
       "encoding": "gzip",
       "sha256Gz": "3656785476c1f5ddc02edcd1ce5c8da8bd8868aed2296ccf09abaa030836dd87",
       "sha256": "9a038ed231f6038c3db7f8c323d7ad115949ecbf4e3996ddbb4826c91a51eb4d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-saf-fueleu-imo-ets-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-saf-fueleu-imo-ets-2026_pack.json.gz"
     },
     {
       "appSlug": "global-flight-dispatch-icao121-etops-2026",
@@ -1951,7 +1950,7 @@
       "encoding": "gzip",
       "sha256Gz": "cf2e58f49c39ed739768032bab29a3fcb692c1e5c5fb3d29ed2f7022145df400",
       "sha256": "d9c235e0b8e4747b1f995b6d2649619434dd9c96612c6e69e2ed85deac6149af",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-flight-dispatch-icao121-etops-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-flight-dispatch-icao121-etops-2026_pack.json.gz"
     },
     {
       "appSlug": "global-bwm-polar-hkc-marine-2026",
@@ -1973,7 +1972,7 @@
       "encoding": "gzip",
       "sha256Gz": "638b5f90292261e1583866d955148ebcbee8fcd3d584f3dd4ea7b95f9fa321fb",
       "sha256": "d9e173c3c499b2013d4487ccd21702bb74d07ec57a1bad89159dfcd3dd88732f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-bwm-polar-hkc-marine-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-bwm-polar-hkc-marine-2026_pack.json.gz"
     },
     {
       "appSlug": "global-cosmetics-food-tox-safety-2026",
@@ -1999,7 +1998,7 @@
       "encoding": "gzip",
       "sha256Gz": "17707e97ac77ee263a84ea07f77d0779738cdeae7eeba286c57472f4a9b886fc",
       "sha256": "cc7795a73210e12e0f70b4b6ce39b0a2529179579785677041f69d4ad26149ce",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-cosmetics-food-tox-safety-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-cosmetics-food-tox-safety-2026_pack.json.gz"
     },
     {
       "appSlug": "global-ras-aquaculture-fishery-2026",
@@ -2025,7 +2024,7 @@
       "encoding": "gzip",
       "sha256Gz": "23b816d2c270ef2362488cfb7794d1497f473f311b4967617e2920df33f40669",
       "sha256": "be89f012e80b0f968c02db168d1b2773caf8f2598b6e2430fc0d4cbe58157898",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-ras-aquaculture-fishery-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-ras-aquaculture-fishery-2026_pack.json.gz"
     },
     {
       "appSlug": "global-us-ip-trademark-copyright-2026",
@@ -2051,7 +2050,7 @@
       "encoding": "gzip",
       "sha256Gz": "d74c5bb21e30d9003c866d12523f8cce462d54a9c9e07ac1876ecf87b7ce45d1",
       "sha256": "5a780afa239990b607c3db87c396a9164aba496c2de5831876c4d28b306983eb",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-us-ip-trademark-copyright-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-us-ip-trademark-copyright-2026_pack.json.gz"
     },
     {
       "appSlug": "global-aerospace-satellite-as9100-2026",
@@ -2071,14 +2070,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2112,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:34+09:00",
-      "bytes": 266536,
-      "bytesRaw": 2673832,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:54+09:00",
+      "bytes": 428564,
+      "bytesRaw": 5087448,
       "encoding": "gzip",
-      "sha256Gz": "c19beda79533fb4e40710ccda2a9d5b274c041f08dd52520a1d9a440e8553b9f",
-      "sha256": "f2279285182df899aa4cd54f66001340680ba504a6b1dd859e1a9bf47ceca9eb",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-aerospace-satellite-as9100-2026_pack.json.gz"
+      "sha256Gz": "4d74007b6e0af140ba689531dcb7ce01af47cd3997121840929b30c5137dba27",
+      "sha256": "0523b0d4ff3ec5da452e142142d8b1d0c569edb2a94db20eaf20d89a6e264064",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-aerospace-satellite-as9100-2026_pack.json.gz"
     },
     {
       "appSlug": "latam-tax-customs-labor-2026",
@@ -2104,7 +2103,7 @@
       "encoding": "gzip",
       "sha256Gz": "bcf2bef5bde4d5c700f57a3f4ca3fef4f5edf1e2073dbcb242fd83a66883e452",
       "sha256": "f6d2e2b047609e4c66f8d20ce825b4bd00a04cfea10181fd2571f4a64a7fb370",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/latam-tax-customs-labor-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/latam-tax-customs-labor-2026_pack.json.gz"
     },
     {
       "appSlug": "ca-au-nz-cpa-ca-anz-immigration-2026",
@@ -2129,7 +2128,7 @@
       "encoding": "gzip",
       "sha256Gz": "63e7bffff7a20568340777f10faff1be5f0f820a8125d97fed053f5185148d89",
       "sha256": "0a69339994509ee13f0aa51b382049bf74492749b487ee450cf28456f40c0472",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/ca-au-nz-cpa-ca-anz-immigration-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-au-nz-cpa-ca-anz-immigration-2026_pack.json.gz"
     },
     {
       "appSlug": "es-guardia-civil-2026",
@@ -2151,7 +2150,7 @@
       "encoding": "gzip",
       "sha256Gz": "1b5573194e7d15d9f9cf284129304d24781e72a484ef2fe63141bfeecc6911a0",
       "sha256": "097e956c5d33daede0591b2cff95bec8664335e7490a97300fca7cb758d9c1ba",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/es-guardia-civil-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/es-guardia-civil-2026_pack.json.gz"
     },
     {
       "appSlug": "jambpass",
@@ -2166,14 +2165,14 @@
       ],
       "subjectCount": 11,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T12:52:39+09:00",
-      "bytes": 208774,
-      "bytesRaw": 2027675,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:43+09:00",
+      "bytes": 294375,
+      "bytesRaw": 3764142,
       "encoding": "gzip",
-      "sha256Gz": "db7a4a4b3879c7d2f572c90a8fe0d85c0932ca3a19dd061cd43f270885cd16b9",
-      "sha256": "18f1d304f5e6988b2b31d3e4350fdb35d21ecd6bdf46251be36bbacb503c352e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/jambpass_pack.json.gz"
+      "sha256Gz": "b4caff86f461b8eb380cae063ce7e10f86a9ed2a8f1be3ecc1c78a6cd55504c6",
+      "sha256": "6ed2e645e34654e6952a8c37a677a2762470ceb77ffc22635f9bc1593095a8ab",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/jambpass_pack.json.gz"
     },
     {
       "appSlug": "kcsepass",
@@ -2188,14 +2187,14 @@
       ],
       "subjectCount": 11,
       "questionCount": 3000,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T18:45:05+09:00",
-      "bytes": 258930,
-      "bytesRaw": 3231105,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:43+09:00",
+      "bytes": 392577,
+      "bytesRaw": 5932278,
       "encoding": "gzip",
-      "sha256Gz": "94314648ed8f6ab763714fbcef95f6dbd96f73dd25a87d1ab97deaa89c06373f",
-      "sha256": "9cde7f502bb6ab6402dcc4d08e394899c56cc931d69e2d7ed29909cee9b802ac",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/kcsepass_pack.json.gz"
+      "sha256Gz": "d83c8223c47a0b1829510303dcdf3582173f2b7e82d513389c6c405c2cba7d15",
+      "sha256": "9a2659c4c51d7de000a125a502612468a637559f9080e64b5c901d9837e2fd62",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/kcsepass_pack.json.gz"
     },
     {
       "appSlug": "ls-lgcse-sciences-2027",
@@ -2210,14 +2209,14 @@
       ],
       "subjectCount": 2,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:07+09:00",
-      "bytes": 869182,
-      "bytesRaw": 4708214,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:43+09:00",
+      "bytes": 1112737,
+      "bytesRaw": 8187334,
       "encoding": "gzip",
-      "sha256Gz": "c1e1336d4603e7b4b824990b7cc6d509fa9474517e6dff47377043e7fd190e69",
-      "sha256": "0809e6bbc5f2a65fccbd52cd00c9ef620c641acd653b4d26d4cc9a32548be723",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/ls-lgcse-sciences-2027_pack.json.gz"
+      "sha256Gz": "42e7be53f0097e18b312625a416e9c12279643e43206628e95a0288c8e355ae4",
+      "sha256": "1987b5c4fe8ecd087e621a1ea00802c194d74f44b6ba6e6f135bd0b21a8d33cd",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ls-lgcse-sciences-2027_pack.json.gz"
     },
     {
       "appSlug": "tr-lgs-2027",
@@ -2232,14 +2231,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T08:04:20+09:00",
-      "bytes": 247582,
-      "bytesRaw": 4650445,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:45+09:00",
+      "bytes": 362452,
+      "bytesRaw": 8136393,
       "encoding": "gzip",
-      "sha256Gz": "4caaa57e5870a30debf99873242a65fd6304901c4fdb901e5c78038765a0d612",
-      "sha256": "54bde93bf334d75ac1c63084bbedc97aa7a5890810f3c4cb7d214e9f1536932c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/tr-lgs-2027_pack.json.gz"
+      "sha256Gz": "32628fb73cfadc3c3226555d22741cdbf7b1017ade9273ea16cb389568d83f30",
+      "sha256": "7bd72facee241d4945abb384cbb40811b93de395cd79e7c9e2cc1346016727fc",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/tr-lgs-2027_pack.json.gz"
     },
     {
       "appSlug": "it-magistratura-tributaria-2026",
@@ -2261,7 +2260,7 @@
       "encoding": "gzip",
       "sha256Gz": "1a229e0081086b4fe6afde82a96ad331af49a0dbfa9770d9e09f3471e23f1fe1",
       "sha256": "f958c14b6aa2643d946af1fa4d6128ade368987481c97af964ee4d7dfe09dae9",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/it-magistratura-tributaria-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/it-magistratura-tributaria-2026_pack.json.gz"
     },
     {
       "appSlug": "nectapass",
@@ -2276,14 +2275,14 @@
       ],
       "subjectCount": 9,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T07:17:56+09:00",
-      "bytes": 320163,
-      "bytesRaw": 4058124,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:44+09:00",
+      "bytes": 503529,
+      "bytesRaw": 7355318,
       "encoding": "gzip",
-      "sha256Gz": "e0d6526b263d656b7edcd0b0ccc08fb579eb70d027aee165adaba87e1d147a6a",
-      "sha256": "f66e9f96687ea837bdd082ab1f24793dc2061669d277dce7725910cb5737347e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/nectapass_pack.json.gz"
+      "sha256Gz": "241a5e88358487c2f8dd447d7f7f2161f787f83ee0b38986fa9c1a62c601064a",
+      "sha256": "f3a31156211143aa133dbbc3db068860cceb2c3ad62ef58ec610851fd2a2d2d5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/nectapass_pack.json.gz"
     },
     {
       "appSlug": "na-nssco-2027",
@@ -2298,14 +2297,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T08:04:20+09:00",
-      "bytes": 230593,
-      "bytesRaw": 5472009,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:44+09:00",
+      "bytes": 325345,
+      "bytesRaw": 9144945,
       "encoding": "gzip",
-      "sha256Gz": "be3a1d0d4a01246607fadb4c4dff75258d5a70776f373120f2c0dfcd753bf04b",
-      "sha256": "c8a32fb0017f83211005bdbef994bf1503f6ccc39da9c0b33cac73d227bfd1c5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/na-nssco-2027_pack.json.gz"
+      "sha256Gz": "eb2ebf4ae49dac5bddaafcf3ba4dead872784e6c201b676f1ae2a2bda61b01e9",
+      "sha256": "aedf9431f2535da45b8e8e3ebd8dff644b267960ca7d842e04746ab20e75cffc",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/na-nssco-2027_pack.json.gz"
     },
     {
       "appSlug": "nzroadcode",
@@ -2327,7 +2326,7 @@
       "encoding": "gzip",
       "sha256Gz": "d9801707e57be19d0f8f0e692e824c2bc0761acc20d137ebbad35bb7c224ed77",
       "sha256": "7ad80467f90b7fd791703ed67b508f3480afc98880858935e80035a5909cefb2",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/nzroadcode_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/nzroadcode_pack.json.gz"
     },
     {
       "appSlug": "cr-paa-2026",
@@ -2349,7 +2348,7 @@
       "encoding": "gzip",
       "sha256Gz": "b9200e34679c1d22f5879111d2810b8e678713a3b61cb4877796da63fef4bc68",
       "sha256": "d10a5151e9357eff33fed9886c038ab1e78a218fe326b153b1c154f2cb43fd01",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/cr-paa-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/cr-paa-2026_pack.json.gz"
     },
     {
       "appSlug": "hn-phuma-2027",
@@ -2371,7 +2370,7 @@
       "encoding": "gzip",
       "sha256Gz": "00060dfb007489e9bdcf7ddea9b0aaf39bd808b2ecf213568ed04e0475b4c63d",
       "sha256": "36ffd3d6788c3dec4e45981bcbb6cb7cfb62546c6cd1261005a3eb8526efbd3f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/hn-phuma-2027_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/hn-phuma-2027_pack.json.gz"
     },
     {
       "appSlug": "cr-pnee-bachillerato-2027",
@@ -2386,14 +2385,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:06+09:00",
-      "bytes": 641858,
-      "bytesRaw": 4580260,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:42+09:00",
+      "bytes": 858724,
+      "bytesRaw": 7736299,
       "encoding": "gzip",
-      "sha256Gz": "863b2f1503a95f1a0ecdfe88c91ce947eaf5054d3d420eb61e46d4e5366569b2",
-      "sha256": "1620cc383a737f5cb2fe11a673e42f9d4d553cf6f3fdbe66be02d6c454990609",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/cr-pnee-bachillerato-2027_pack.json.gz"
+      "sha256Gz": "1f91dba3917adaa6e53646d0102b7660582dd1d62f3e259e56751cc66b5a575a",
+      "sha256": "7f85add4cd1bf08bcaf9c4d57d76b478466ca7789c5dcf30b0e946533e73fe50",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/cr-pnee-bachillerato-2027_pack.json.gz"
     },
     {
       "appSlug": "prmpass",
@@ -2409,14 +2408,14 @@
       ],
       "subjectCount": 9,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T22:02:04+09:00",
-      "bytes": 461376,
-      "bytesRaw": 6211055,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:44+09:00",
+      "bytes": 704132,
+      "bytesRaw": 10781015,
       "encoding": "gzip",
-      "sha256Gz": "8c9a263b6059ddddada71f1aa1a4b947c11e7646421ae1c986d7cfa24693653a",
-      "sha256": "13c408e78805e19fb5144dfa7f7f66875c46bbdb4f6babfd2d0f52eca2f3a3cd",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/prmpass_pack.json.gz"
+      "sha256Gz": "57f0158a0a2da5b678e1f9e47d12ce9dafaf2c575401a1f340597f4391020793",
+      "sha256": "1f316b9dfe8599b31aefa6974f486aa88e0dd5ee4b20b9f1aef51f6b97c66ec8",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/prmpass_pack.json.gz"
     },
     {
       "appSlug": "do-pruebas-nacionales-2026",
@@ -2438,7 +2437,7 @@
       "encoding": "gzip",
       "sha256Gz": "865dea8813fb0f5770085bf4921bdd922c8882cf55edf2d908d9bd17bbf53700",
       "sha256": "0a84db4882edf2d44bb0f6ab9cf1968a2770bc5c7c20d0fa2e0e20b0d157f0cf",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/do-pruebas-nacionales-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/do-pruebas-nacionales-2026_pack.json.gz"
     },
     {
       "appSlug": "uaerta",
@@ -2460,7 +2459,7 @@
       "encoding": "gzip",
       "sha256Gz": "a369c8e28a91fa6882c71887a67ca2b9fd9e63d0e8dfb0b713cb61f49c5f62c4",
       "sha256": "ed491f8d42c8d2c6c94a3db6bb052c2dd22ebd7331df0beb56f6b1909e7de865",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/uaerta_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/uaerta_pack.json.gz"
     },
     {
       "appSlug": "scrpass",
@@ -2482,7 +2481,7 @@
       "encoding": "gzip",
       "sha256Gz": "6450e0b0db7553b971b6d2b18057383b70e8ffd3a8cc4898b0996e8dfa970c76",
       "sha256": "442db84a0cd62cff3e57de2352ba8d4f81a2405d215044b9b51d94ef067035dd",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/scrpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/scrpass_pack.json.gz"
     },
     {
       "appSlug": "my-spm-2027",
@@ -2497,14 +2496,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T08:04:20+09:00",
-      "bytes": 221166,
-      "bytesRaw": 5366809,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:43+09:00",
+      "bytes": 328293,
+      "bytesRaw": 9287891,
       "encoding": "gzip",
-      "sha256Gz": "5f4a2d9cfeb9bc177f8b11fc8bfc97703792112f2cd1581bef1ffcee89fdde90",
-      "sha256": "8cfcc3c0e55e2fb5a344c249842433ab68ae588f60577e135c7234e9cb8cd1a0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/my-spm-2027_pack.json.gz"
+      "sha256Gz": "d2bb1d5c1592ee102837ed4ef818e1c544ca44f131817b0cdde2b43b3c939667",
+      "sha256": "546d0b44391dd581d166c45a230a9e2a6ba5f0d97a95573925c3bcead46ee38b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/my-spm-2027_pack.json.gz"
     },
     {
       "appSlug": "mx-unam-2026",
@@ -2526,7 +2525,7 @@
       "encoding": "gzip",
       "sha256Gz": "07f21726a77b44b8d3ecf4eb56212b9cc8e663b3e6b895a3d4cde97ba2cdb7a2",
       "sha256": "54a04435904aa53430449ec4bd6990b2ce6b959fcc3550dbd140f007c06be00e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/mx-unam-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/mx-unam-2026_pack.json.gz"
     },
     {
       "appSlug": "wasscepass",
@@ -2541,14 +2540,14 @@
       ],
       "subjectCount": 12,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-11T13:07:09+09:00",
-      "bytes": 194687,
-      "bytesRaw": 2186729,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-20T06:00:45+09:00",
+      "bytes": 279091,
+      "bytesRaw": 4109740,
       "encoding": "gzip",
-      "sha256Gz": "41a6aa0a2bb3390ff0a71babf0843657072ce74bda7dd7077dfc66e270c099e6",
-      "sha256": "5e0bc987c70f2e0b78b62087ceb66448d5e10be1d5df30cd58d6b57ba7541290",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/wasscepass_pack.json.gz"
+      "sha256Gz": "e93cd6085288f03754c9652ec982f64e17e35d1cd19eb494a071d6092ebe611d",
+      "sha256": "10ead4d7ba646bd849162f468a920740e5c827f192a1d44133802facc28686d9",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/wasscepass_pack.json.gz"
     },
     {
       "appSlug": "ykspass",
@@ -2564,14 +2563,14 @@
       ],
       "subjectCount": 20,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T09:17:53+09:00",
-      "bytes": 147577,
-      "bytesRaw": 1493268,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:55+09:00",
+      "bytes": 229076,
+      "bytesRaw": 3127295,
       "encoding": "gzip",
-      "sha256Gz": "4b53fc5cd27db02dd267024b67732722eb352d2d3a987e7baffe1a3e65ae7c9e",
-      "sha256": "0f61d12465c29cc8c90352424e31c845651081a17d6b17dd3e4989d5f76c9560",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/ykspass_pack.json.gz"
+      "sha256Gz": "c4b49b8e04252e3c4ab822f74e2d3fa67e9782d84846f391d986a63f25145fb7",
+      "sha256": "2122af37ec6f67d408311b1f7a09b3462e0f4928eb7272c1dc14cd9df7765f25",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ykspass_pack.json.gz"
     },
     {
       "appSlug": "zw-zimsec-olevel-2027",
@@ -2586,14 +2585,14 @@
       ],
       "subjectCount": 7,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T08:04:20+09:00",
-      "bytes": 249519,
-      "bytesRaw": 5210019,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:46+09:00",
+      "bytes": 354969,
+      "bytesRaw": 8888730,
       "encoding": "gzip",
-      "sha256Gz": "5e6043fe18c20035fdc7d81e4aeb4f731b9de5fde4a4e189a180b3e761a696ff",
-      "sha256": "869b6f353a9edb062e6d4c0e48c655e1aea5e1b313dec043ffeab8db5baa8303",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/zw-zimsec-olevel-2027_pack.json.gz"
+      "sha256Gz": "8a3faee00e210a1949e358937ee83972820c04cb6193fdbb399a50feb108bb87",
+      "sha256": "95f12cd1382fbc11a6e4e4653349f087b802021581dba0d4db23a837c20884f3",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/zw-zimsec-olevel-2027_pack.json.gz"
     },
     {
       "appSlug": "eg-thanaweya-2027",
@@ -2608,14 +2607,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T10:12:41+09:00",
-      "bytes": 255506,
-      "bytesRaw": 6222706,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:42+09:00",
+      "bytes": 359309,
+      "bytesRaw": 9809680,
       "encoding": "gzip",
-      "sha256Gz": "7671daf956f972a612857120e7e5fa52c8a7352ca4a20c76876da0182df4065d",
-      "sha256": "d4f08a6d0f68a8da41bc60b565b86baf090322e1c09a198a7d4113bbd5247162",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/eg-thanaweya-2027_pack.json.gz"
+      "sha256Gz": "fe08538ff3c09caed1b5f7c2ecfc7a37e01830a66dff67cea93e95b583c7af35",
+      "sha256": "3b86dd92a8d3b69b004a37d800fd6dc997b853653056503b8abf3c10957541c5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/eg-thanaweya-2027_pack.json.gz"
     },
     {
       "appSlug": "th-ocsc-phakk-2026",
@@ -2630,14 +2629,36 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T04:37:28+09:00",
-      "bytes": 392053,
-      "bytesRaw": 7181072,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:45+09:00",
+      "bytes": 556083,
+      "bytesRaw": 13368389,
       "encoding": "gzip",
-      "sha256Gz": "5c9ef135a2b8dc8fdc287d633978ca509feb205bdc414135ebe530ec78224177",
-      "sha256": "eecca17e6b8cd34c143d397a720a335fe80be7b3788152e98b7019cea1d5e030",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/th-ocsc-phakk-2026_pack.json.gz"
+      "sha256Gz": "e4c700083aaff60b2b6c80e5060dbfe567cc1381f1e4e6ba893e48bc50012196",
+      "sha256": "1f80ac5b7b210f097d71c132f9da5330e56d1ac8ed7905ca083b18794117b6f7",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/th-ocsc-phakk-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "gt-usac-economicas-2026",
+      "appId": "gt-usac-economicas-2026",
+      "packageId": "kr.workinvision.gt-usac-economicas-2026",
+      "title": "과테말라 산카를로스대 경제학부 전공지식시험 마스터 — USAC Prueba de Conocimientos Específicos 4지선다 3영역 (Contabilidad · Administración · Economía) 3,300문항",
+      "subtitle": "USAC Facultad de Ciencias Económicas · 30문항(행정 10·회계 10·경제 10)·60분·61점 이상 만족 · Para cada pregunta hay 4 opciones de respuesta, de las cuales solo una es la correcta",
+      "tagline": "과테말라 산카를로스 국립대학교(USAC) 경제학부 공식 안내서 문언 그대로 — 「para las tres carreras es un solo examen de 30 preguntas, de las cuales, 10 corresponden al área de administración, 10 a la de contabilidad y 10 a la de economía」이며 「La prueba no es de velocidad, tiene un tiempo límite de una hora」입니다. 「Para cada pregunta hay 4 opciones de respuesta, de las cuales solo una es la correcta」라서 문항마다 네 개 선택지 중 하나만 정답입니다. 61점 이상이면 만족(satisfactorio)으로 2년간 유효하고, 주말과정(Plan Fin de Semana) 지원자는 75점 이상이어야 합니다",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "USAC Prueba de Conocimientos Específicos — Facultad de Ciencias Económicas (Contabilidad · Administración · Economía)"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:43+09:00",
+      "bytes": 813265,
+      "bytesRaw": 9112214,
+      "encoding": "gzip",
+      "sha256Gz": "fbadafe5ec089b8dea4c409b63630f9058335e39b818b966b03ee46c666a3532",
+      "sha256": "d315c51973a341cc631f930d2ec3e0cc192eca98d248b93a5f76c995c54f532a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/gt-usac-economicas-2026_pack.json.gz"
     },
     {
       "appSlug": "es-prisiones-ayudante-2026",
@@ -2659,7 +2680,7 @@
       "encoding": "gzip",
       "sha256Gz": "611f6a8ddccf0a8b4dfe811fb6276b2befba4fd6dfe45977f508a1fbdfed8a80",
       "sha256": "01beb3ecd5a44f6f7914277ac9063fd2f318b0cc27a108710a57341ebf568e4c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/es-prisiones-ayudante-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/es-prisiones-ayudante-2026_pack.json.gz"
     },
     {
       "appSlug": "cbappass",
@@ -2681,7 +2702,29 @@
       "encoding": "gzip",
       "sha256Gz": "06a0d4d5370ede3aa2d77175814c32184eeb37abdf071c0985225789f0f499fc",
       "sha256": "1feac561298fc8b30329acd24c270a340cc055beb7d903c4f5c21837b9bcd7ed",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/cbappass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/cbappass_pack.json.gz"
+    },
+    {
+      "appSlug": "za-fsca-re1-2027",
+      "appId": "za-fsca-re1-2027",
+      "packageId": "kr.workinvision.za-fsca-re1-2027",
+      "title": "남아공 FSCA RE1 마스터 — Regulatory Examination: FSPs and Key Individuals in all Categories of FSPs (16 Tasks · 4지선다 · FAIS Act · BN 194 of 2017 · General Code of Conduct)",
+      "subtitle": "South Africa · Financial Sector Conduct Authority (FSCA) · Regulatory Examination: FSPs and Key Individuals in all Categories of FSPs (RE 1) · 80 multiple-choice questions · four options (one correct answer) · 2 hours 30 minutes · pass mark 65% · 16 tasks (BN 105 of 2008 as amended) · question levels: Level 1 27% (21 Q) / Level 2 39% (32 Q) / Level 3 22% (18 Q) / Level 4 12% (9 Q)",
+      "tagline": "남아프리카공화국 금융부문행태감독청(FSCA)이 시행하는 규제시험 RE1은 FAIS법(Financial Advisory and Intermediary Services Act, 2002)에 따라 금융서비스제공자(FSP)와 개인핵심인력(Key Individual), 준법감시인의 자격을 검증하는 국가 규제시험입니다. 80문항·4지선다(정답 1개)·시험시간 2시간 30분·합격선 65%이며, 출제 범위는 16개 Task와 그 적격기준(qualifying criteria)으로 정해집니다. FAIS법·적합성요건(BN 194 of 2017)·일반행동강령(GCOC)·FIC법·대리인 임명과 debarment까지 다룹니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Regulatory Examination: FSPs and Key Individuals in all Categories of FSPs (RE 1) — 16 tasks (FSCA, South Africa)"
+      ],
+      "subjectCount": 16,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:30:28+09:00",
+      "bytes": 1595851,
+      "bytesRaw": 19360768,
+      "encoding": "gzip",
+      "sha256Gz": "30d9ab7bf92aed12cc03dba35127fb4329c2b8b79d957dd5dd3b494c61685770",
+      "sha256": "21b9c25b27d6505bc7da2a7460b90c19c4c8356f671613558a61f0788d514af1",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/za-fsca-re1-2027_pack.json.gz"
     },
     {
       "appSlug": "nscpass",
@@ -2696,14 +2739,14 @@
       ],
       "subjectCount": 11,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-11T14:29:07+09:00",
-      "bytes": 202789,
-      "bytesRaw": 2137434,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-20T06:00:44+09:00",
+      "bytes": 296805,
+      "bytesRaw": 4059305,
       "encoding": "gzip",
-      "sha256Gz": "e5ba255ab7f5d5747e4d1846cd1d45cdb6c749021376dd8cde1f7fbd41cd3643",
-      "sha256": "f184a655ca102f51ba3243c2ed96a8a32e3e048eb212cf90c633e2c5fc065d4f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/nscpass_pack.json.gz"
+      "sha256Gz": "a41104b88f5e099554c87a140249db8738af1517cc2fd19d1702ac7bbb8e9acb",
+      "sha256": "07567454795169e636d96c51c25d7ad8f392f233b3d9f2fc57ca13b8827a4fe6",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/nscpass_pack.json.gz"
     },
     {
       "appSlug": "za-sapc-pharmacy-assistant-2027",
@@ -2718,14 +2761,58 @@
       ],
       "subjectCount": 5,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:08+09:00",
-      "bytes": 723194,
-      "bytesRaw": 5636140,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:45+09:00",
+      "bytes": 982719,
+      "bytesRaw": 9414395,
       "encoding": "gzip",
-      "sha256Gz": "920274baf7b6af689d48b562ecbb348c800ce1c210cc9cdfe3a017993caff94e",
-      "sha256": "6cfa1bf3cb540431671531cab0980b2427f9ac6e604bf451f1b1f274387cfe69",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/za-sapc-pharmacy-assistant-2027_pack.json.gz"
+      "sha256Gz": "515349944459e03f8e370653a20be1955a1cf910abb36b7990f12eb2c341887e",
+      "sha256": "ac0c8bde679ce65c181fb98f511fb431d15b41f1d136f84b7830951e4dade4e2",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/za-sapc-pharmacy-assistant-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "za-fsca-re3-2027",
+      "appId": "za-fsca-re3-2027",
+      "packageId": "kr.workinvision.za-fsca-re3-2027",
+      "title": "남아프리카공화국 FSCA RE3 마스터 — Regulatory Examination: FSPs and Key Individuals in Categories II and IIA (11 Tasks · 30문항 · 4지선다 · Discretionary FSP Code of Conduct · BN 194 of 2017)",
+      "subtitle": "Republic of South Africa · Financial Sector Conduct Authority (FSCA) · Regulatory Examination RE3 — FSPs and Key Individuals in Categories II and IIA · 30 questions · 1 hour 30 minutes · 4 options with one right answer · closed book · no negative marking · pass mark 66.6% · 11 tasks (every task covered at least once) · FAIS Act 37 of 2002, Code of Conduct for Discretionary FSPs (BN 79 of 2003 Ch. II), General Code of Conduct (BN 80 of 2003), BN 194 of 2017, BN 63 of 2007",
+      "tagline": "남아프리카공화국 금융부문행동청(FSCA)이 주관하는 Regulatory Examination RE3는 Category II/IIA의 FSP(금융서비스제공자)와 Key Individual을 위한 규제시험이며, Category II/IIA에 적용되는 행동준칙(Code of Conduct for Discretionary FSPs)에 초점을 맞춥니다. 30문항·1시간 30분·4지선다·폐쇄도서로 치르고 합격선은 66.6%이며, 오답 감점은 없습니다. 출제 범위는 FSCA 준비가이드(2026-01-17, Version 1) Appendix A의 11개 Task — Category II/IIA 사업모형, 명의회사(nominee), 고객 위임장(mandate), 일상 거래, 공시, BN 194의 재무건전성(유동성·추가자산·자본), 기록보관, 고객 보고, 개인계좌 매매정책, 중개인 허가, 리베이트 — 이고 모든 Task가 최소 1문항씩 출제됩니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Regulatory Examination: FSPs and Key Individuals in Categories II and IIA (RE3) — 11 tasks (FSCA, South Africa)"
+      ],
+      "subjectCount": 11,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:30:12+09:00",
+      "bytes": 1933947,
+      "bytesRaw": 22177746,
+      "encoding": "gzip",
+      "sha256Gz": "77f2d2e0375ba4cfe9cb5dfa9e885503b4424b5a35e5225f982938ed06359c3a",
+      "sha256": "e67f9fe9ac8e2be1c647106bd90149d5246ffcee2fecc2b4274f53a4936d8b99",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/za-fsca-re3-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "za-fsca-re5-2027",
+      "appId": "za-fsca-re5-2027",
+      "packageId": "kr.workinvision.za-fsca-re5-2027",
+      "title": "남아프리카공화국 FSCA 규제시험 RE5(대리인) 마스터 — 8개 Task 4지선다 (FAIS Act·General Code of Conduct·FIC Act)",
+      "subtitle": "Financial Sector Conduct Authority (FSCA) · Regulatory Examination: Representatives in all Categories of FSPs (RE 5) · 50문항 · 65% 합격(50문항 중 33문항) · 2시간 · 4지선다 단일정답 · 폐쇄도서 · 오답 감점 없음 · Preparation Guide 17 January 2026 (Version 1, Appendix A 8 Tasks·47 QCs)",
+      "tagline": "남아프리카공화국의 금융서비스 대리인(Representative)은 FSCA 규제시험 RE5를 통과해야 합니다. 50문항 4지선다 단일정답, 2시간, 65% 이상(33문항 이상) 합격이며, FAIS Act·General Code of Conduct·FIC Act의 8개 Task에서 출제됩니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Regulatory Examination: Representatives in all Categories of FSPs (RE 5)"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:45+09:00",
+      "bytes": 1509058,
+      "bytesRaw": 14357710,
+      "encoding": "gzip",
+      "sha256Gz": "4ceeccf79ecd048d4133c58898f748f02acecebebce06af360944c721980daaa",
+      "sha256": "ce692cfc17160871aaaffa4a2cee6065e0d3ce9be9a3f0082bec6de49dc6463f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/za-fsca-re5-2027_pack.json.gz"
     },
     {
       "appSlug": "br-anbima-cpa20-2027",
@@ -2740,14 +2827,14 @@
       ],
       "subjectCount": 7,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:05+09:00",
-      "bytes": 773638,
-      "bytesRaw": 6020041,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:40+09:00",
+      "bytes": 1053367,
+      "bytesRaw": 10365652,
       "encoding": "gzip",
-      "sha256Gz": "0790a55b62b1c26b9cf8aa3541020fe66ca7bdded02e9b0a194a4eec83e2f96b",
-      "sha256": "670d3f6afddc3afb62dfb48d640b8c403ed10b2bf8e5f2d5a9c05b29e6194ae0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/br-anbima-cpa20-2027_pack.json.gz"
+      "sha256Gz": "94af3a33af20a161cfa0dc88b35fc452cf4e9f96a4503864597e0cd9bedf9286",
+      "sha256": "da40087205eab6870081ef661e728a0b2353f8db5b6913c276e9520158c0676f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/br-anbima-cpa20-2027_pack.json.gz"
     },
     {
       "appSlug": "latam-br-oab-crc-concursos-pro",
@@ -2762,14 +2849,14 @@
       ],
       "subjectCount": 27,
       "questionCount": 2478,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:20+09:00",
-      "bytes": 241698,
-      "bytesRaw": 2339025,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:55+09:00",
+      "bytes": 409152,
+      "bytesRaw": 5740207,
       "encoding": "gzip",
-      "sha256Gz": "08ee8e19b6c7ae90ef2b8b12f5e851ca512b33bfa5dceecdfc65a7b3ef1b4c2a",
-      "sha256": "48e66639e16041f3828f82f45d1c9153e28a26e720b3317854cb49608beab625",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/latam-br-oab-crc-concursos-pro_pack.json.gz"
+      "sha256Gz": "9e60b84b6c80efb233e17f0d38e67c0074596c120cc79dfd6091e1ee519ffd87",
+      "sha256": "10255036d412573c31774bf98a8caf640516ff938c4eda8e077a0031f6135679",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/latam-br-oab-crc-concursos-pro_pack.json.gz"
     },
     {
       "appSlug": "br-oab-2026",
@@ -2791,7 +2878,73 @@
       "encoding": "gzip",
       "sha256Gz": "e703b9dd9ad885c1c2744ae8a32f9c13ed6d38a4d4c0ac5613bbed9ce037e023",
       "sha256": "33684199c09b1d9c3394b8ba53701227755f69fb4969115ac947a6f30dc389ad",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/br-oab-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/br-oab-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "sc-s5-national-paper1-2027",
+      "appId": "sc-s5-national-paper1-2027",
+      "packageId": "kr.workinvision.sc-s5-national-paper1-2027",
+      "title": "세이셸 S5 National Examinations Paper 1(객관식) 마스터 — Secondary Five National Examinations 4지선다 4과목 (Biology · Chemistry · Physics · General Science) 3,300문항",
+      "subtitle": "Republic of Seychelles Ministry of Education · Biology S531/01 · Chemistry S532/01 · Physics S533/01 40문항·45분 / General Science G530/01 30문항·30분 · each with four possible answers (A, B, C and D)",
+      "tagline": "세이셸 교육부 Secondary Five(S5) National Examinations 공식 기출 문언 그대로 — Biology·Chemistry·Physics는 각 40문항·45분, General Science는 30문항·30분이며, 문항마다 네 개의 답(A, B, C, D) 가운데 하나를 고릅니다(「each with four possible answers (A, B, C and D)」). 앱은 S5 Paper 1 객관식(다중선택) 파트만 수록하고, Paper 2·실기·프로젝트·답안지 작성 행정은 범위에서 제외합니다",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Secondary Five National Examinations — Paper 1 Multiple Choice (Biology S531/01 · Chemistry S532/01 · Physics S533/01 · General Science G530/01)"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:44+09:00",
+      "bytes": 679479,
+      "bytesRaw": 9448625,
+      "encoding": "gzip",
+      "sha256Gz": "0b28fac55e32a849bfd13b08c603efa82efb47ec459f7b65ab6cc04e2113793d",
+      "sha256": "4eb1ee593e0faf0bd7a74b936b05ad44f1c3a0ebeb91a945fb1a090d6dfeefdd",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/sc-s5-national-paper1-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "sz-jc-paper1-2027",
+      "appId": "sz-jc-paper1-2027",
+      "packageId": "kr.workinvision.sz-jc-paper1-2027",
+      "title": "에스와티니 Junior Certificate Examination Paper 1(객관식) 마스터 — ECESWA 4지선다 3과목 (Science · Agriculture · Religious Education) 3,300문항",
+      "subtitle": "Examinations Council of Eswatini (ECESWA) · Science 414/01 · Agriculture 516/01 · Religious Education 533/01 — 과목별 40문항·1시간·40점 · four possible answers A, B, C and D",
+      "tagline": "에스와티니 시험위원회(ECESWA) Junior Certificate Examination 공식 기출 문언 그대로 — 「There are forty questions on this paper … For each question there are four possible answers A, B, C and D. Choose the one you consider correct」이며, 과목별 Paper 1은 40문항·1시간·40점(정답 1문항당 1점, 오답 감점 없음)입니다. 앱은 Paper 1 객관식 파트만 수록합니다",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Junior Certificate Examination — Paper 1 Multiple Choice (Science 414/01 · Agriculture 516/01 · Religious Education 533/01)"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:45+09:00",
+      "bytes": 579370,
+      "bytesRaw": 9462337,
+      "encoding": "gzip",
+      "sha256Gz": "f004d72b3601c927405422952c55d686ef6b574fad7ff7cd19f85d6acff4f12a",
+      "sha256": "22f453a5e77eb33afd9fdbb5949cb6513dcabae3bde41dc7fd7ce53951bc7042",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/sz-jc-paper1-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ec-epn-admision-2026",
+      "appId": "ec-epn-admision-2026",
+      "packageId": "kr.workinvision.ec-epn-admision-2026",
+      "title": "에콰도르 EPN 국립공과대 입학평가 마스터 — Escuela Politécnica Nacional 4지선다 4영역 (Matemática · Física · Química · Lenguaje) 3,300문항",
+      "subtitle": "EPN Examen de Admisión a Carreras de Tercer Nivel · 90문항·최대 210분·수학 40% 가중 1,000점 환산 · Cada pregunta debe tener 4 (cuatro) opciones de respuesta, donde solo una es la correcta",
+      "tagline": "에콰도르 국립공과대학(EPN) 공식 입학 지침 문언 그대로 — 「Cada pregunta debe tener 4 (cuatro) opciones de respuesta, donde solo una es la correcta.」 시험은 Matemática 30문항(90분)·Física 20문항(40분)·Química 20문항(40분)·Lenguaje 20문항(40분), 합계 90문항이며 최대 210분이 주어집니다. 문항당 1점이고 틀려도 0점 처리되어 감점이 없으며, 최종 점수는 수학 40%·물리 20%·화학 20%·언어 20%로 가중해 1,000점 만점으로 환산합니다. 수학은 이수 조건(habilitante)이지만 최소 점수는 문서에 수치가 없어 이 앱은 합격선을 단정하지 않고 passNote에 그 사실을 밝힙니다",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "EPN Examen de Admisión a Carreras de Tercer Nivel — Matemática · Física · Química · Lenguaje"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:42+09:00",
+      "bytes": 718035,
+      "bytesRaw": 8648751,
+      "encoding": "gzip",
+      "sha256Gz": "0be0cc1faf2b1f236abc9e38b2ed86d179751657dec5f8aea872bffd60b74dd2",
+      "sha256": "fefa43b6f38ab4718668266c61911900dca565dd7b42f0519c49cd1c88d76bb5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ec-epn-admision-2026_pack.json.gz"
     },
     {
       "appSlug": "eueepass",
@@ -2806,14 +2959,58 @@
       ],
       "subjectCount": 9,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T18:45:01+09:00",
-      "bytes": 237541,
-      "bytesRaw": 3252435,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:42+09:00",
+      "bytes": 360495,
+      "bytesRaw": 5977932,
       "encoding": "gzip",
-      "sha256Gz": "66c0852246feae0024d03864e5c84d77aaddf057711a6c50a97116d2825a034f",
-      "sha256": "6db91b3dc79eebc94f670b6c6907021f3755df1ddffa22b8b99707c80d0fd1d5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/eueepass_pack.json.gz"
+      "sha256Gz": "06d4010afe99b17e3739febdaa3e819ac6d14e4d9a6f7cdbe47eb35e799feb86",
+      "sha256": "f86d13286951b5187307c79745b1b57ed3462e81a91eb8d5e46fcbef8e2d1a60",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/eueepass_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-ontario-private-investigator-2027",
+      "appId": "ca-ontario-private-investigator-2027",
+      "packageId": "kr.workinvision.ca-ontario-private-investigator-2027",
+      "title": "온타리오 민간조사원 마스터 — Ontario Private Investigator Licence Basic Ministry Test (60문항 · 75분 · 77% 합격 · PSISA 2005 · O. Reg. 363/07 Code of Conduct · 8개 교육 섹션 · Criminal Code §§25·26·27·184·423·494 · PIPEDA)",
+      "subtitle": "Ontario Ministry of the Solicitor General — Private Investigator Licence Basic Test: written, 60 multiple-choice questions, 75 minutes of the two-hour test appointment, minimum passing score 77%, results within five business days — aligned with the Training Syllabus for Private Investigators (8 sections, minimum 50 in-class hours: 1 Introduction to the private investigation industry · 2 The Private Security and Investigative Services Act, 2005 · 3 Provincial and federal statutes · 4 Criminal and civil law · 5 Investigative techniques · 6 Principles of ethical reasoning/decision-making · 7 Key principles of communication and interaction · 8 Self-management skills) — PSISA 2005 (S.O. 2005, c. 34); O. Reg. 26/10; O. Reg. 363/07 (Code of Conduct); Criminal Code ss. 25, 26, 27, 184, 423, 494; Trespass to Property Act s. 2(1); PIPEDA; FIPPA; MFIPPA; SOR/2001-6",
+      "tagline": "캐나다 온타리오주 검찰·공안부(Ministry of the Solicitor General)가 시행하는 민간조사원(Private Investigator) 면허 기본시험입니다. 공식 학습안내서에 따르면 60문항 객관식·시험시간 75분(예약 2시간 중)·최소 합격 77%이며, 8개 교육 섹션(최소 50시간: 업계 개요, PSISA 2005, 주·연방 법령, 형사·민사법, 조사 기법, 윤리적 의사결정, 의사소통, 자기관리)이 출제 범위입니다. PSISA 제34조(면허 소지·제시), 제40조(금지 명칭), 제45조(벌칙), 행동강령(O. Reg. 363/07), 형법 제494조(시민체포), 제25·26조(무력), 제184조(사적 대화 녹음), 토지침입금지법, PIPEDA·FIPPA·MFIPPA, 증거 유형과 보고서·진술서 작성법까지 다룹니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Ontario Private Investigator Licence — Basic Ministry Test — written, 60 multiple-choice questions, 75 minutes (two-hour appointment), minimum passing score 77% — Private Security and Investigative Services Act, 2005, S.O. 2005, c. 34; O. Reg. 26/10 (Training and Testing); O. Reg. 363/07 (Code of Conduct); Criminal Code ss. 25, 26, 27, 184, 423, 494; Trespass to Property Act s. 2(1); PIPEDA; FIPPA; MFIPPA"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:30:15+09:00",
+      "bytes": 3262682,
+      "bytesRaw": 27552496,
+      "encoding": "gzip",
+      "sha256Gz": "f5823d20c3b7af04e9660a795c48cb125e685d767396c2ef73733ec99ba12257",
+      "sha256": "6b403ed2eb63faf54088c7ec35f00fdb42cd4e50f0700145c5ceb376766fb7a4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-ontario-private-investigator-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-ontario-security-guard-2027",
+      "appId": "ca-ontario-security-guard-2027",
+      "packageId": "kr.workinvision.ca-ontario-security-guard-2027",
+      "title": "온타리오 보안요원 마스터 — Ontario Security Guard Licence Basic Ministry Test (60문항 · 75분 · 62% 합격 · PSISA 2005 · Code of Conduct · 12개 교육 섹션)",
+      "subtitle": "Ontario Ministry of the Solicitor General — Security Guard Licence Basic Test: 60 multiple-choice questions, 75 minutes, minimum passing score 62%, licence test fee $40 plus 13% HST ($45.20) — aligned with the Training Syllabus for Security Guards (12 sections, 40 in-class hours with Emergency Level First Aid): 1 Introduction to the Security Industry · 2 Private Security and Investigative Services Act, 2005 and Ministry Code of Conduct · 3 Basic Security Procedures · 4 Report Writing · 5 Health and Safety · 6 Emergency Response Preparation · 7 Canadian Legal System · 8 Legal Authorities · 9 Effective Communications · 10 Sensitivity Training · 11 Use of Force Theory · 12 Emergency Level First Aid — PSISA 2005 (S.O. 2005, c. 34); O. Reg. 363/07 Code of Conduct; Criminal Code ss. 25, 26, 494; Trespass to Property Act s. 2(1)",
+      "tagline": "캐나다 온타리오주 법무부(Ministry of the Solicitor General)가 시행하는 보안요원 면허 기본시험(Security Guard Licence Basic Test)입니다. 공식 안내에 따르면 60문항 4지선다, 시험시간 75분, 최소 합격점수 62%이며 시험료는 $40에 13% HST를 더한 $45.20입니다. 출제 범위는 보안요원 교육과정 12개 섹션(산업 개요, PSISA 2005와 행동강령, 기본 경비절차, 보고서 작성, 건강·안전, 비상대응, 캐나다 법체계, 법적 권한, 효과적 의사소통, 감수성 훈련, 무력사용 이론, 응급처치)에 맞춰져 있습니다. 보안요원은 경찰·평화집행관 권한이 없고 형법 제494조에 따른 일반 시민 수준의 체포권만 가지며, PSISA와 행동강령·인권법·접근성법을 준수해야 합니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Ontario Security Guard Licence — Basic Ministry Test (60 multiple-choice questions, 75 minutes, minimum passing score 62%) — PSISA 2005, Code of Conduct and 12-section Training Syllabus"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:29:27+09:00",
+      "bytes": 3780258,
+      "bytesRaw": 24180927,
+      "encoding": "gzip",
+      "sha256Gz": "6e1d3e3473455c4083764f1b8d7483c81f5fffe28779c8a29888d8850bfa8eef",
+      "sha256": "4ef9a51f9ebed608727e94d20222ea5acbaf95dfa7baa98c02ba4c45c7c549dd",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-ontario-security-guard-2027_pack.json.gz"
     },
     {
       "appSlug": "uzbdtmpass",
@@ -2828,14 +3025,14 @@
       ],
       "subjectCount": 11,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T11:47:50+09:00",
-      "bytes": 246140,
-      "bytesRaw": 2925965,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 443948,
+      "bytesRaw": 5085915,
       "encoding": "gzip",
-      "sha256Gz": "a7356ab5ef2180e3c20592192fcb6ccffb2f746562f6ea63c9c0620e12a3978e",
-      "sha256": "cad77bfaa1ccf7da8bf0afdcf47c94fabe4aa603be2cba2eaf7cabfd0d04b07e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/uzbdtmpass_pack.json.gz"
+      "sha256Gz": "4b71ac284ff6ef26f6cd4d11e1d33393ee637a651d23fda0e68d9f773f8a9c63",
+      "sha256": "15303fe982da97cfe29663179bd27fc765df30914cfcf8532ca3b22a82e7797c",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/uzbdtmpass_pack.json.gz"
     },
     {
       "appSlug": "zm-ecz-grade12-2027",
@@ -2850,14 +3047,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:08+09:00",
-      "bytes": 260144,
-      "bytesRaw": 5066833,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:46+09:00",
+      "bytes": 370789,
+      "bytesRaw": 8536212,
       "encoding": "gzip",
-      "sha256Gz": "ed5d2146d1e6ec8132a9106b84f24d11c4119369ea80c1a2591724ffc73b7819",
-      "sha256": "e5c8fbac60d58ffaab32a15a00bbb460bfdd63fc904272f6a3ad157c90e10993",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/zm-ecz-grade12-2027_pack.json.gz"
+      "sha256Gz": "246c7b10df42df3f8405889f88c0d515563171d5ff488fda5c4a451179318218",
+      "sha256": "0cbbc6c1c34c4389c8b3d607b678494f120c01642d96cd43b08e16632bd2406d",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/zm-ecz-grade12-2027_pack.json.gz"
     },
     {
       "appSlug": "global-latam-za-driving-2026",
@@ -2874,14 +3071,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T13:06:58+09:00",
-      "bytes": 139097,
-      "bytesRaw": 1994984,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:55+09:00",
+      "bytes": 278920,
+      "bytesRaw": 4943557,
       "encoding": "gzip",
-      "sha256Gz": "bd2262ec5dd350e93b6df7cdec3858bafe600e616f016379657a9a21b70b3662",
-      "sha256": "5b77b913f4e5c7fded239fc11c7282911a0623bf178167e9d26e0c9b4e818a9b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-latam-za-driving-2026_pack.json.gz"
+      "sha256Gz": "f314bf0e5fbab91858a132a6096cf50073fffce2e1ef61e05100e213b1ca1946",
+      "sha256": "52e5208e2f0167ba6818154af593daefad30977db7a4278c04a117732fbf34a4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-latam-za-driving-2026_pack.json.gz"
     },
     {
       "appSlug": "global-latam-cis-citizenship-2026",
@@ -2898,14 +3095,14 @@
       ],
       "subjectCount": 12,
       "questionCount": 2160,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T07:17:33+09:00",
-      "bytes": 239832,
-      "bytesRaw": 3410709,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 347963,
+      "bytesRaw": 4796392,
       "encoding": "gzip",
-      "sha256Gz": "3f6dd6231dbc53c55e6037b092a50fd9a3c36ff2cbff14e0de9ad2f06208ed44",
-      "sha256": "50028b96ccbfc1b65ff349a9ecbdcae98f02a5fb431b04ecdf6168a890a0bbd6",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-latam-cis-citizenship-2026_pack.json.gz"
+      "sha256Gz": "8389a38b1fd0c6df8b8e1e7830259b8713a2a8865a5e76e8bdea1bd50dbbde33",
+      "sha256": "23ec31c587b51f4a72f2f6dd55a868be6a7aeb6bcdefd8e3989928124d325d51",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-latam-cis-citizenship-2026_pack.json.gz"
     },
     {
       "appSlug": "global-mena-africa-citizenship-2026",
@@ -2923,14 +3120,14 @@
       ],
       "subjectCount": 16,
       "questionCount": 2145,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T06:07:50+09:00",
-      "bytes": 238882,
-      "bytesRaw": 3344199,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:17+09:00",
+      "bytes": 347619,
+      "bytesRaw": 4905915,
       "encoding": "gzip",
-      "sha256Gz": "607e13f372f8248b02cf295c3f473e6edeaf3b728f8e9060b69e02a9db735e69",
-      "sha256": "e0a00c12987cae024b63eef3489818eb07bf62a5845ad29d26ad64463254d9df",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/global-mena-africa-citizenship-2026_pack.json.gz"
+      "sha256Gz": "20c593a1cbcc1d3d5a151b80cd7f4e43c783c68e2c490d3cb42562ffcee1b78a",
+      "sha256": "bc64f7466c4c4e07cb15bbb598f83634b7e985d91a739e99a63266f1d9862262",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/global-mena-africa-citizenship-2026_pack.json.gz"
     },
     {
       "appSlug": "칠레-paes-psu",
@@ -2945,14 +3142,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 2037,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:20+09:00",
-      "bytes": 143578,
-      "bytesRaw": 1075155,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:55+09:00",
+      "bytes": 219515,
+      "bytesRaw": 2531015,
       "encoding": "gzip",
-      "sha256Gz": "990eb38f3bd65ba2b38245785653ef3ec8868a80f0ba4dbd321636558df17909",
-      "sha256": "e227a09864bf1f8204eab72a23667d30b1532a0debef80160a8b54ecbe8ac51d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/칠레-paes-psu_pack.json.gz"
+      "sha256Gz": "fa2a3ef0cb0af2c56b22eecac5bdd41d3c770642d6ef6bf7312f2bbeb6963091",
+      "sha256": "9700d87f80da4f4191901403eb70e85d14002f912cdadc564e30ec44d85fb732",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/칠레-paes-psu_pack.json.gz"
     },
     {
       "appSlug": "kazakhuntpass",
@@ -2967,14 +3164,14 @@
       ],
       "subjectCount": 13,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T11:47:03+09:00",
-      "bytes": 288742,
-      "bytesRaw": 3742808,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:43+09:00",
+      "bytes": 561705,
+      "bytesRaw": 8249412,
       "encoding": "gzip",
-      "sha256Gz": "50a1901429c951dbe34096fdf7ac88d7ed51480945168e58d81bc8b9a5488a1c",
-      "sha256": "429f024af0c767d25410d005cebc2a25917bfd74affe4d2aa2ae36afd231ee05",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/kazakhuntpass_pack.json.gz"
+      "sha256Gz": "d42675f6dc319e0ac2a88a5235d2a36286e2aca4a625df58444d7c1b361399c4",
+      "sha256": "708dfe6023591708ea49647de7bb2ada849edc0669c7591f66ed3a8816c5c17b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/kazakhuntpass_pack.json.gz"
     },
     {
       "appSlug": "ca-g1-citizenship-2026",
@@ -3000,7 +3197,403 @@
       "encoding": "gzip",
       "sha256Gz": "4b1e18a81aacac4ea9e9a9526a46c2ff6c9793ecb14e13f6f4e108f40810958a",
       "sha256": "0f4e8df975d7d509decd05b49949c765549a3093d194ba742ab2c8b7a6e75661",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/ca-g1-citizenship-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-g1-citizenship-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-agri-equipment-tech-2027",
+      "appId": "ca-red-seal-agri-equipment-tech-2027",
+      "packageId": "kr.workinvision.ca-red-seal-agri-equipment-tech-2027",
+      "title": "캐나다 Red Seal 농업기계정비기술자 — Agricultural Equipment Technician (125문항: A Performs Common Occupational Skills 6 · B Diagnoses and Repairs Engines and Engine Support Systems 18 · C Diagnoses and Repairs Drive Trains 16 · D Diagnoses and Repairs Hydraulic, Hydrostatic and Pneumatic Systems 22 · E Diagnoses and Repairs Electrical and Electronic Systems 24 · F Diagnoses and Repairs Steering, Brakes and Suspensions 13 · G Diagnoses and Repairs Structural Components and Operator Stations 8 · H Diagnoses and Repairs Agricultural Equipment 18 — 4지선다 A–D · 4시간 · 합격 70% · RSOS © 2021)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Occupational Standard — Agricultural Equipment Technician (© Her Majesty the Queen in Right of Canada, 2021; Cat. No. Em15-3/33-2021E-PDF; ISBN 978-0-660-41456-0; 189 pages). Exam Information: 125 questions — MWA A Performs common occupational skills 6; B Diagnoses and repairs engines and engine support systems 18; C Diagnoses and repairs drive trains 16; D Diagnoses and repairs hydraulic, hydrostatic and pneumatic systems 22; E Diagnoses and repairs electrical and electronic systems 24; F Diagnoses and repairs steering, brakes and suspensions 13; G Diagnoses and repairs structural components and operator stations 8; H Diagnoses and repairs agricultural equipment 18. Examination Weightings: A 5% · B 14% · C 13% · D 17% · E 19% · F 11% · G 6% · H 15%. All questions are four-choice (A, B, C, D); 4 hours; pass mark 70% (Red Seal Exam Preparation Guide).",
+      "tagline": "캐나다 Red Seal(주간 표준) 프로그램이 시행하는 농업기계정비기술자(Agricultural Equipment Technician) 자격시험입니다. 125문항을 8개 Major Work Activity(A 6 · B 18 · C 16 · D 22 · E 24 · F 13 · G 8 · H 18)로 나누며, 모두 4지선다(A–D, 정답 1·오답 3) · 4시간 · 합격 70%입니다. 표준은 «Red Seal Occupational Standard — Agricultural Equipment Technician»(© 2021, Cat. No. Em15-3/33-2021E-PDF, 189쪽)이며 엔진·구동계·유압·전기·조향·제동·현가·구조·공조·정밀농업·경운·파종·수확·살포·관개 장비를 다룹니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Agricultural Equipment Technician — Exam Information — Agricultural Equipment Technician: 125 questions — A 6 · B 18 · C 16 · D 22 · E 24 · F 13 · G 8 · H 18 (A-1 1 · A-2 2 · A-3 1 · A-4 2 · A-5 0 · B-6 11 · B-7 7 · C-8 9 · C-9 7 · D-10 13 · D-11 9 · E-12 15 · E-13 9 · F-14 3 · F-15 4 · F-16 3 · F-17 3 · G-18 1 · G-19 2 · G-20 3 · G-21 2 · H-22 2 · H-23 2 · H-24 1 · H-25 2 · H-26 2 · H-27 3 · H-28 2 · H-29 2 · H-30 2) — 4지선다(A–D) · 4 hours · 70% to pass — RSOS Agricultural Equipment Technician © 2021"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:48+09:00",
+      "bytes": 4142365,
+      "bytesRaw": 27090808,
+      "encoding": "gzip",
+      "sha256Gz": "76b02a9709179108efe005939a9fd383ffad721544c7184582c723e3c2bf8780",
+      "sha256": "ccdf02c3839c5cdaf4957c2e170887eead521ae0a7f35afedae464660e129ff5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-agri-equipment-tech-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-rv-service-tech-2027",
+      "appId": "ca-red-seal-rv-service-tech-2027",
+      "packageId": "kr.workinvision.ca-red-seal-rv-service-tech-2027",
+      "title": "캐나다 Red Seal 레저차량정비기술자 — Recreation Vehicle Service Technician (120문항: A Common Occupational Skills 10 · B Plumbing Systems 17 · C Electrical Systems 22 · D LP Gas Systems 18 · E Appliances and Consumer Products 18 · F Interior and Exterior Components 15 · G Frames and Mechanical Components 12 · H Towing Systems 8 — 4지선다 A–D · 4시간 · 합격 70% · RSOS © 2022)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Occupational Standard — Recreation Vehicle Service Technician (© Her Majesty the Queen in Right of Canada, 2022; Cat. No. Em15-3/38-2022E-PDF; ISBN 978-0-660-44673-8; 204 pages). Exam Information: 120 questions — Block A Common occupational skills 10 (Task 1 2 · 2 3 · 3 3 · 4 2); B Plumbing systems 17 (Task 5 7 · 6 5 · 7 5); C Electrical systems 22 (Task 8 8 · 9 6 · 10 6 · 11 2); D LP gas systems 18 (Task 12 10 · 13 8); E Appliances and consumer products 18 (Task 14 5 · 15 2 · 16 3 · 17 2 · 18 3 · 19 2 · 20 1); F Interior and exterior components 15 (Task 21 7 · 22 4 · 23 4); G Frames and mechanical components 12 (Task 24 4 · 25 1 · 26 2 · 27 2 · 28 2 · 29 1); H Towing systems 8 (Task 30 4 · 31 2 · 32 2). All questions are four-choice (A, B, C, D); 4 hours; pass mark 70%.",
+      "tagline": "캐나다 Red Seal(주간 표준) 프로그램이 시행하는 레저차량정비기술자(Recreation Vehicle Service Technician) 자격시험입니다. 120문항을 8개 Block(A 10 · B 17 · C 22 · D 18 · E 18 · F 15 · G 12 · H 8)과 32개 Task로 나누며, 모두 4지선다(A–D, 정답 1·오답 3) · 4시간 · 합격 70%입니다. 표준은 «Red Seal Occupational Standard — Recreation Vehicle Service Technician»(© 2022, Cat. No. Em15-3/38-2022E-PDF, 204쪽)이며 배관·전기 AC/DC·발전기·LP가스·가전·내외장·프레임·견인장치를 다룹니다(엔진·구동계는 제외).",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Recreation Vehicle Service Technician — Exam Information — Recreation Vehicle Service Technician: 120 questions — A 10 · B 17 · C 22 · D 18 · E 18 · F 15 · G 12 · H 8 (A-1 2 · A-2 3 · A-3 3 · A-4 2 · B-5 7 · B-6 5 · B-7 5 · C-8 8 · C-9 6 · C-10 6 · C-11 2 · D-12 10 · D-13 8 · E-14 5 · E-15 2 · E-16 3 · E-17 2 · E-18 3 · E-19 2 · E-20 1 · F-21 7 · F-22 4 · F-23 4 · G-24 4 · G-25 1 · G-26 2 · G-27 2 · G-28 2 · G-29 1 · H-30 4 · H-31 2 · H-32 2) — 4지선다(A–D) · 4 hours · 70% to pass — RSOS Recreation Vehicle Service Technician © 2022"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:51+09:00",
+      "bytes": 3071124,
+      "bytesRaw": 21357296,
+      "encoding": "gzip",
+      "sha256Gz": "92f23eab3bd38aca028db22ed2adb96f697fa19aeb55975030b944f960acee3f",
+      "sha256": "d7815f744f4eba9714cbc1fcc76a2a959d22a0363cea9066e626c957c3ebb743",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-rv-service-tech-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-parts-technician-2027",
+      "appId": "ca-red-seal-parts-technician-2027",
+      "packageId": "kr.workinvision.ca-red-seal-parts-technician-2027",
+      "title": "캐나다 Red Seal 부품기술자 — Parts Technician (120문항: A Common Occupational Skills 19 · B Customer Service 26 · C Parts Acquisition 29 · D Warehousing and Inventory 30 · E Business Practices 16 · 4지선다 A–D · 4시간 · 합격 70% · RSOS © 2020)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — «Exam Information — Parts Technician»: 120 questions — A Performs common occupational skills 19 (Task 1 safety 4 · Task 2 tools and equipment 6 · Task 3 organizes work 5 · Task 4 communicates with others 4); B Performs customer service 26 (Task 5 retail customers 6 · Task 6 wholesale customers 6 · Task 7 internal customers 5 · Task 8 general customer service and support 9); C Performs parts acquisition 29 (Task 9 identifies parts 16 · Task 10 sources parts 13); D Performs warehousing and inventory 30 (Task 11 handles parts and materials 12 · Task 12 inventory control 10 · Task 13 shipping and receiving 8); E Applies business practices 16 (Task 14 promotes products and services 4 · Task 15 implements pricing formula 5 · Task 16 processes financial transactions 7) — four-choice multiple-choice (A–D), one correct and three incorrect; 4 hours; pass mark 70%. Red Seal Occupational Standard — Parts Technician © 2020 (Cat. No. Em15-3/27-2020E-PDF; ISBN 978-0-660-36621-0): Major Work Activity weightings A 16% · B 22% · C 24% · D 25% · E 13%.",
+      "tagline": "캐나다 Red Seal 프로그램(CCDA)이 시행하는 부품기술자(Parts Technician) 자격시험입니다. 120문항을 5개 Major Work Activity(Block A 19 · B 26 · C 29 · D 30 · E 16)와 16개 Task로 나누고, 4지선다(A–D, 정답 1·오답 3) · 4시간 · 합격 70%입니다. 부품의 식별과 조달, 고객 서비스, 창고와 재고 관리, 운송·입고, 가격 산정과 거래 처리를 다룹니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Parts Technician — Interprovincial Standards Red Seal Program (CCDA): 120 questions — A 19 · B 26 · C 29 · D 30 · E 16 (Tasks 1–16) — four-choice A–D · 4 hours · 70% to pass — RSOS Parts Technician © 2020"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:51+09:00",
+      "bytes": 3024299,
+      "bytesRaw": 21263658,
+      "encoding": "gzip",
+      "sha256Gz": "7b020258362a5a3106b4942fd8541c1472b3e303d44d00808ff8e3a3546e0623",
+      "sha256": "0351fdb51389492e047b467188b63d9df80babd7753d98232163999ecd3fa839",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-parts-technician-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-motorcycle-tech-2027",
+      "appId": "ca-red-seal-motorcycle-tech-2027",
+      "packageId": "kr.workinvision.ca-red-seal-motorcycle-tech-2027",
+      "title": "캐나다 Red Seal 오토바이 정비사 — Motorcycle Technician (RSOS © 2020, 130문항: A Performs Common Occupational Skills 8 · B Maintains Chassis and Suspension 13 · C Maintains Wheels and Tires 11 · D Maintains Brakes 13 · E Maintains Engines 18 · F Maintains Power Transfer 16 · G Maintains Electrical Systems 20 · H Maintains Vehicle Management Systems 16 · I Maintains Fuel and Exhaust Systems 15 · 4지선다 A–D · 4시간 · 합격 70%)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — Red Seal Occupational Standard — Motorcycle Technician (© Her Majesty the Queen in Right of Canada, 2020; Cat. No. Em15-3/29-2021E-PDF; ISBN 978-0-660-37967-8): the Red Seal exam has 130 questions — Major Work Activity A Performs common occupational skills 8 (A-1 safety-related functions 2, A-2 routine work practices 2, A-3 tools, equipment and documentation 2, A-4 communication and mentoring 2); B Maintains chassis and suspension 13 (B-5 3, B-6 3, B-7 4, B-8 3); C Maintains wheels and tires 11 (C-9 5, C-10 6); D Maintains brakes 13 (D-11 6, D-12 7); E Maintains engines 18 (E-13 9, E-14 9); F Maintains power transfer 16 (F-15 2, F-16 3, F-17 2, F-18 4, F-19 2, F-20 3); G Maintains electrical systems 20 (G-21 14, G-22 6); H Maintains vehicle management systems 16 (H-23 11, H-24 5); I Maintains fuel and exhaust systems 15 (I-25 9, I-26 6). All questions are four-choice (A–D, one correct, three incorrect); writing time 4 hours; pass mark 70% (Red Seal Exam Preparation Guide). Weightings: A 7% · B 10% · C 8% · D 10% · E 14% · F 12% · G 15% · H 14% · I 10%. Question types: Knowledge and Recall 5–15%, Procedural and Application 45–55%, Critical Thinking 35–45%.",
+      "tagline": "캐나다 레드실(Red Seal) 프로그램의 오토바이 정비사(Motorcycle Technician) 자격시험입니다. RSOS(© 2020) 기준으로 130문항 — Major Work Activity A(공통 직업기술, 8문항) · B(섀시·서스펜션, 13) · C(휠·타이어, 11) · D(브레이크, 13) · E(엔진, 18) · F(동력 전달, 16) · G(전기 시스템, 20) · H(차량 관리 시스템, 16) · I(연료·배기 시스템, 15) — 이며 4지선다(A–D, 정답 1·오답 3) · 4시간 · 합격 70%입니다. 도구·문서와 정밀 측정, 2행정·4행정 엔진, 클러치·변속기·최종 구동, 충전·점화·시동, ECU 고장코드·CAN 버스, 연료 분사·배기까지 오토바이 정비 전반을 다룹니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Motorcycle Technician — Exam Information — Motorcycle Technician: 130 questions — A 8 · B 13 · C 11 · D 13 · E 18 · F 16 · G 20 · H 16 · I 15 (A-1 2 · A-2 2 · A-3 2 · A-4 2 · B-5 3 · B-6 3 · B-7 4 · B-8 3 · C-9 5 · C-10 6 · D-11 6 · D-12 7 · E-13 9 · E-14 9 · F-15 2 · F-16 3 · F-17 2 · F-18 4 · F-19 2 · F-20 3 · G-21 14 · G-22 6 · H-23 11 · H-24 5 · I-25 9 · I-26 6) — 4지선다(A–D) · 4 hours · 70% to pass — RSOS Motorcycle Technician © 2020"
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:50+09:00",
+      "bytes": 3689153,
+      "bytesRaw": 25823433,
+      "encoding": "gzip",
+      "sha256Gz": "4e5e68eb00786b4b5318b21a185ac9e71ec23e66ab81afb93e31921d611c85ca",
+      "sha256": "cb17069995fb4a611d9047796768a85d0787420dfd214f38b66174dae79552a4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-motorcycle-tech-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-transport-trailer-tech-2027",
+      "appId": "ca-red-seal-transport-trailer-tech-2027",
+      "packageId": "kr.workinvision.ca-red-seal-transport-trailer-tech-2027",
+      "title": "캐나다 Red Seal 운송트레일러정비기술자 — Transport Trailer Technician (100문항: A Common Occupational Skills 6 · B Suspension Systems 14 · C Brake Systems 18 · D Axles and Wheel End Assemblies 15 · E Trailer Chassis, Bodies, and Coupling Devices 17 · F Electric and Electronic Systems 14 · G Hydraulic Systems 6 · H Temperature Control Systems 10 · 4지선다 A–D · 4시간 · 합격 70% · RSOS © 2022)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — «Exam Information — Transport Trailer Technician»: 100 questions — A Performs common occupational skills 6; B Diagnoses and services suspension systems 14; C Diagnoses and services brake systems 18; D Diagnoses and services axles and wheel end assemblies 15; E Diagnoses and services trailer chassis, bodies and coupling devices 17; F Diagnoses and services electric and electronic systems 14; G Diagnoses and services hydraulic systems 6; H Diagnoses and services temperature control systems 10 — Tasks A-1 to H-21; four-choice multiple-choice (A–D), one correct and three incorrect; 4 hours; pass mark 70%. Red Seal Occupational Standard — Transport Trailer Technician © 2022 (Cat. No. Em15-3/35-2022E-PDF; ISBN 978-0-660-42895-6; 165 pages): Major Work Activity weightings A 6% · B 14% · C 18% · D 15% · E 17% · F 14% · G 6% · H 10%.",
+      "tagline": "캐나다 Red Seal 프로그램(CCDA)이 시행하는 운송트레일러정비기술자(Transport Trailer Technician) 자격시험입니다. 100문항을 8개 Major Work Activity(Block A 6 · B 14 · C 18 · D 15 · E 17 · F 14 · G 6 · H 10)와 21개 Task(A-1~H-21)로 나누고, 4지선다(A–D, 정답 1·오답 3) · 4시간 · 합격 70%입니다. 트레일러의 서스펜션·브레이크·차축과 휠엔드·차대와 차체·커플링 장치·전기·유압·온도제어(냉동·연료·충전·고전압) 계통을 다룹니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Transport Trailer Technician — Exam Information — Transport Trailer Technician: 100 questions — A 6 · B 14 · C 18 · D 15 · E 17 · F 14 · G 6 · H 10 (A-1 2 · A-2 2 · A-3 1 · A-4 1 · A-5 0 · B-6 7 · B-7 7 · C-8 9 · C-9 9 · D-10 8 · D-11 7 · E-12 5 · E-13 5 · E-14 4 · E-15 3 · F-16 8 · F-17 6 · G-18 3 · G-19 3 · H-20 4 · H-21 6) — 4지선다(A–D) · 4 hours · 70% to pass — RSOS Transport Trailer Technician © 2022"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:52+09:00",
+      "bytes": 3345630,
+      "bytesRaw": 23630700,
+      "encoding": "gzip",
+      "sha256Gz": "f016fc91c0a8947c1525fe96bfa40710e249d872eb552e14956bd061040df3cd",
+      "sha256": "ab26ad2c4c9e246d87c2c96d018dafcdf1b86960611f4b902f389b1c51dbb8aa",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-transport-trailer-tech-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-concrete-finisher-2027",
+      "appId": "ca-red-seal-concrete-finisher-2027",
+      "packageId": "kr.workinvision.ca-red-seal-concrete-finisher-2027",
+      "title": "캐나다 Red Seal 콘크리트 마감 기술자 — Concrete Finisher (100문항: A Common Occupational Skills 14 · B Site Preparation 9 · C Places and Levels Concrete 18 · D Finishes Plastic Concrete 25 · E Cures and Protects Concrete 15 · F Modifies and Repairs Concrete and Performs Grouting 19 · 4지선다 A–D · 4시간 · 합격 70% · RSOS © 2017)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — «Exam Information — Concrete Finisher»: 100 questions — A Performs common occupational skills 14 (Task A-1 safety-related functions 3 · Task A-2 uses tools and equipment 5 · Task A-3 organizes work 4 · Task A-4 uses communication and mentoring techniques 2); B Performs site preparation 9 (Task B-5 prepares site 5 · Task B-6 uses formwork 4); C Places and levels concrete 18 (Task C-7 places concrete 8 · Task C-8 levels concrete 10); D Finishes plastic concrete 25 (Task D-9 floats concrete 6 · Task D-10 hand-tools concrete 6 · Task D-11 trowels concrete 7 · Task D-12 applies surface treatments to concrete 6); E Cures and protects concrete 15 (Task E-13 cures concrete 5 · Task E-14 creates contraction joints 6 · Task E-15 protects concrete 4); F Modifies and repairs concrete and performs grouting 19 (Task F-16 repairs and restores concrete 7 · Task F-17 applies surface treatment to hardened concrete 5 · Task F-18 grouts 5 · Task F-19 performs cutting and coring 2) — four-choice multiple choice (A–D), one correct and three incorrect; 4 hours; pass mark 70%. Red Seal Occupational Standard — Concrete Finisher © 2017 (Cat. No. Em15-3/11-2017E-PDF; ISBN 978-0-660-09767-1): MWA weightings A 14% · B 9% · C 18% · D 25% · E 15% · F 19%.",
+      "tagline": "캐나다 Red Seal 프로그램(CCDA)이 시행하는 콘크리트 마감 기술자(Concrete Finisher) 자격시험입니다. 100문항을 6개 Major Work Activity(Block A 14 · B 9 · C 18 · D 25 · E 15 · F 19)와 19개 Task로 나누고, 4지선다(A–D, 정답 1·오답 3) · 4시간 · 합격 70%입니다. 현장 준비와 거푸집, 타설·고르기, 소성 콘크리트 마감, 양생·보호, 줄눈, 보수·그라우트·코어링을 다룹니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Concrete Finisher — Interprovincial Standards Red Seal Program (CCDA): 100 questions — A 14 · B 9 · C 18 · D 25 · E 15 · F 19 (Tasks A-1 to F-19) — four-choice A–D · 4 hours · 70% to pass — RSOS Concrete Finisher © 2017"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:49+09:00",
+      "bytes": 3708408,
+      "bytesRaw": 23563424,
+      "encoding": "gzip",
+      "sha256Gz": "c85c671a0ce632460dd703e43eba13f62493b6d00550843904b3201679414ae4",
+      "sha256": "ac5c3d8894e6860d1b756b4aa1bf0667cd995dd1eeaf17b63f3e786557db0416",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-concrete-finisher-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-notce-occupational-therapy-2027",
+      "appId": "ca-notce-occupational-therapy-2027",
+      "packageId": "kr.workinvision.ca-notce-occupational-therapy-2027",
+      "title": "캐나다 국가 작업치료사 등록시험(NOTCE) 마스터 — National Occupational Therapy Certification Examination 4지선다 6개 역량영역 (OT Expertise · Communication and Collaboration · Culture, Equity, and Justice · Excellence in Practice · Professional Responsibility · Engagement with the Profession) 3,300문항",
+      "subtitle": "Canadian Association of Occupational Therapists (CAOT) · NOTCE Resource Manual (Blueprint September 2026) · 「Each question is followed by four possible answers, of which ONE is the best answer」 · 200문항·약 40개 케이스·2부 각 100문항 2시간·통과 scaled 290 (100~450 척도, 약 70% 기준참조)",
+      "tagline": "캐나다 작업치료사협회(CAOT) NOTCE 안내서 문언 그대로 — «문항마다 네 개의 가능한 답이 있고, 그중 하나가 가장 좋은 답»(four possible answers, of which ONE is the best answer)입니다. 200문항이 약 40개의 케이스에 붙어 출제되고, 6개 역량영역의 출제 비중 범위가 공시되어 있습니다. 3,300문항은 6개 역량영역 15개 단원(COTC 2021 역량 코드)에 맞춰 새로 집필했습니다",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "National Occupational Therapy Certification Examination (NOTCE) — 6 competency domains (OT Expertise · Communication and Collaboration · Culture, Equity, and Justice · Excellence in Practice · Professional Responsibility · Engagement with the Profession)"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:41+09:00",
+      "bytes": 1118750,
+      "bytesRaw": 11597409,
+      "encoding": "gzip",
+      "sha256Gz": "dd9bf345561ac959d48a5fe18ce3b75c132bcba366969941c6191c754c053be2",
+      "sha256": "b0f64120aee7fddd4289db697106d2038de49c89f059a9dc814946f0ab008022",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-notce-occupational-therapy-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-instrumentation-tech-2027",
+      "appId": "ca-red-seal-instrumentation-tech-2027",
+      "packageId": "kr.workinvision.ca-red-seal-instrumentation-tech-2027",
+      "title": "캐나다 레드실 계장·제어기술자 — Red Seal Instrumentation and Control Technician (125문항: A 12 · B 30 · C 11 · D 14 · E 25 · F 12 · G 21 · 4지선다 · 4시간 · 합격 70% · RSOS © 2020)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — Red Seal Instrumentation and Control Technician. Exam Information — Instrumentation and Control Technician: 125 questions distributed as Major Work Activity A Performs common occupational skills 12 (Task 1 3 · 2 4 · 3 3 · 4 2), B Installs and services process measuring and indicating devices 30 (Task 5 9 · 6 4 · 7 4 · 8 4 · 9 5 · 10 4), C Installs and services safety and security systems and devices 11 (Task 11 6 · 12 0 · 13 5), D Installs and services hydraulic, pneumatic and electrical systems 14 (Task 14 3 · 15 5 · 16 6), E Installs, configures and services final control elements 25 (Task 17 6 · 18 7 · 19 8 · 20 4), F Installs and services communication systems and devices 12 (Task 21 5 · 22 4 · 23 3), G Installs and services control systems and process control 21 (Task 24 5 · 25 2 · 26 5 · 27 4 · 28 3 · 29 2). All Red Seal exam questions are multiple-choice with four possible responses (A–D), one correct answer and three incorrect options; writing time four hours; pass mark 70%. Question types: Knowledge and Recall 25–30%, Procedural and Application 40–45%, Critical Thinking 25–30%. MWA weightings: A 9% · B 24% · C 9% · D 11% · E 20% · F 10% · G 17%.",
+      "tagline": "캐나다 주간표준 레드실 프로그램(CCDA)의 Instrumentation and Control Technician(계장·제어기술자) 종목입니다. 「Exam Information」은 125문항을 7개 Major Work Activity(A 12 · B 30 · C 11 · D 14 · E 25 · F 12 · G 21)와 29개 Task로 배분하며, «Red Seal Occupational Standard»(© 2020, 251쪽)이 출제 기준입니다. 모든 문항은 4지선다(A–D), 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Instrumentation and Control Technician — Exam Information — Instrumentation and Control Technician: 125 questions — A 12 · B 30 · C 11 · D 14 · E 25 · F 12 · G 21 (Task 1 3 · 2 4 · 3 3 · 4 2 · 5 9 · 6 4 · 7 4 · 8 4 · 9 5 · 10 4 · 11 6 · 12 0 · 13 5 · 14 3 · 15 5 · 16 6 · 17 6 · 18 7 · 19 8 · 20 4 · 21 5 · 22 4 · 23 3 · 24 5 · 25 2 · 26 5 · 27 4 · 28 3 · 29 2) — 4지선다(A–D) · 4 hours · 70% to pass — RSOS Instrumentation and Control Technician © 2020"
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:50+09:00",
+      "bytes": 4507982,
+      "bytesRaw": 28844589,
+      "encoding": "gzip",
+      "sha256Gz": "b81c51ee08c4137b8e92e1c5d358a5fbf4b5b6d2081a0cdec62f9708a8f2f4f7",
+      "sha256": "602b862744792d9292f13178fc14002337971c1e708e6237ebca8bdf9fcce7a9",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-instrumentation-tech-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-machinist-2027",
+      "appId": "ca-red-seal-machinist-2027",
+      "packageId": "kr.workinvision.ca-red-seal-machinist-2027",
+      "title": "캐나다 레드실 마시니스트 — Red Seal Machinist (135문항: A 13 · B 11 · C 8 · D 9 · E 28 · F 28 · G 11 · H 27 · 4지선다 · 4시간 · 합격 70% · Red Seal Occupational Standard — Machinist 2018)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — Exam Information — Machinist. The Red Seal Machinist examination has 135 questions distributed as follows: Major Work Activity A Performs Common Occupational Skills 13 (Task A-1 2, A-2 3, A-3 2, A-4 4, A-5 2); B Performs Benchwork 11 (B-6 8, B-7 3); C Machines Using Power Saws 8 (C-8 5, C-9 3); D Machines Using Drill Presses 9 (D-10 5, D-11 4); E Machines Using Conventional Lathes 28 (E-12 14, E-13 14); F Machines Using Conventional Milling Machines 28 (F-14 15, F-15 13); G Machines Using Precision Grinding Machines 11 (G-16 6, G-17 5); H Machines Using Computer Numerical Control (CNC) Machines 27 (H-18 12, H-19 8, H-20 7). All questions are multiple choice with four possible responses (one correct and three incorrect), 4 hours, 70% to pass, written in English or French.",
+      "tagline": "캐나다 주간표준 레드실 프로그램(CCDA)의 Red Seal Machinist(마시니스트) 국가 간시험입니다. «Exam Information — Machinist»는 135문항을 8개 Major Work Activity(A 13 · B 11 · C 8 · D 9 · E 28 · F 28 · G 11 · H 27)로배분하고, 4지선다·4시간·합격 70%를 명시합니다. 출제는 «Red Seal Occupational Standard — Machinist»(2018)의 과제(Task)에 따릅니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Machinist — Exam Information — Machinist: 135 questions (A Performs Common Occupational Skills 13 · B Performs Benchwork 11 · C Machines Using Power Saws 8 · D Machines Using Drill Presses 9 · E Machines Using Conventional Lathes 28 · F Machines Using Conventional Milling Machines 28 · G Machines Using Precision Grinding Machines 11 · H Machines Using Computer Numerical Control (CNC) Machines 27) · four choices · 4 hours · 70% pass — Red Seal Occupational Standard — Machinist (2018)"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:47+09:00",
+      "bytes": 4620806,
+      "bytesRaw": 23549744,
+      "encoding": "gzip",
+      "sha256Gz": "7e76d8be5b47af5dfa49232e90cf4c3d0b5c11dde38e85e14a12e25c4c927d07",
+      "sha256": "dc1f5c1e18b1d42ba6ab13503ea08320c9e897a9575353b66f71005d40b045ee",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-machinist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-hairstylist-2027",
+      "appId": "ca-red-seal-hairstylist-2027",
+      "packageId": "kr.workinvision.ca-red-seal-hairstylist-2027",
+      "title": "캐나다 레드실 미용사 — Red Seal Hairstylist (120문항: A 14 · B 11 · C 24 · D 16 · E 17 · F 25 · G 6 · H 7 · 4지선다 · 4시간 · 합격 70% · RSOS Hairstylist 2019)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — Red Seal Hairstylist. Exam Information — Hairstylist: 120 questions distributed as Major Work Activity A Performs Common Occupational Skills 14 (Task A-1 4 · A-2 4 · A-3 3 · A-4 3), B Performs Hair and Scalp Care 11 (B-5 6 · B-6 5), C Cuts Hair 24 (C-7 19 · C-8 5), D Styles Hair 16 (D-9 8 · D-10 8), E Performs Chemical Texture Services on Hair 17 (E-11 10 · E-12 7), F Alters Hair Colour 25 (F-13 9 · F-14 7 · F-15 9), G Performs Specialized Services 6 (G-16 4 · G-17 2), H Performs Salon Operations 7 (H-18 4 · H-19 3). All Red Seal exam questions are multiple-choice with four possible responses (A–D), one correct answer and three incorrect options; writing time four hours; pass mark 70%.",
+      "tagline": "캐나다 주간표준 레드실 프로그램(CCDA)의 Hairstylist(미용사) 종목입니다. 「Exam Information — Hairstylist」는 120문항을 8개 Major Work Activity(A 14 · B 11 · C 24 · D 16 · E 17 · F 25 · G 6 · H 7)와 19개 Task로 배분하며, 「Red Seal Occupational Standard — Hairstylist」(2019)가 Task·Sub-task별 지식·기술 기준을 정합니다. 모든 문항은 4지선다(A–D), 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Hairstylist — Exam Information — Hairstylist: 120 questions (A Performs Common Occupational Skills 14 · B Performs Hair and Scalp Care 11 · C Cuts Hair 24 · D Styles Hair 16 · E Performs Chemical Texture Services on Hair 17 · F Alters Hair Colour 25 · G Performs Specialized Services 6 · H Performs Salon Operations 7) · four choices (A–D) · 4 hours · 70% pass — Red Seal Occupational Standard — Hairstylist (2019)"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:47+09:00",
+      "bytes": 4579523,
+      "bytesRaw": 26906548,
+      "encoding": "gzip",
+      "sha256Gz": "f2c26c86e0a2ae3bfff908841a78c67b4552c525dc75c6fad99bff1937254e64",
+      "sha256": "f323cb9f0d1ea6c7c7ff4d903f2e0c5f2657d31508c28b88d3ce38f205a9ffb5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-hairstylist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-bricklayer-2027",
+      "appId": "ca-red-seal-bricklayer-2027",
+      "packageId": "kr.workinvision.ca-red-seal-bricklayer-2027",
+      "title": "캐나다 레드실 벽돌공 — Red Seal Bricklayer (125문항: A 14 · B 24 · C 27 · D 13 · E 13 · F 10 · G 14 · H 10 · 4지선다 · 4시간 · 합격 70% · RSOS Bricklayer 2021)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — Red Seal Bricklayer. Exam Information — Bricklayer: 125 questions distributed as Block A Performs Common Occupational Skills 14 (Task 1 safety-related 3 · Task 2 tools and equipment 3 · Task 3 scaffolding 3 · Task 4 organizes work 3 · Task 5 communication and mentoring 2), B Performs General Masonry Practices 24 (Task 6 substrate preparation 7 · Task 7 fundamental masonry tasks 10 · Task 8 mortars, grouts and adhesives 7), C Builds Masonry Systems 27 (Task 9 masonry walls 12 · Task 10 horizontal masonry surfaces 6 · Task 11 prefabricated masonry 3 · Task 12 surface-bonded masonry units 6), D Builds Natural Stone Systems 13 (Task 13 natural stone walls 7 · Task 14 mechanically-fastened natural stone cladding 6), E Builds Chimneys and Fireplaces 13 (Task 15 chimneys 7 · Task 16 fireplaces 6), F Installs Refractories and Corrosion Resistant Materials 10 (Task 17 refractories 6 · Task 18 corrosion resistant materials 4), G Performs Restoration 14 (Task 19 rebuilds masonry work 8 · Task 20 repairs and cleans existing masonry work 6), H Performs Additional Masonry 10 (Task 21 glass blocks 2 · Task 22 ornamental and sculpted masonry 2 · Task 23 arches 6). All Red Seal exam questions are multiple-choice with four possible responses (A–D), one correct answer and three incorrect options; writing time four hours; pass mark 70%.",
+      "tagline": "캐나다 주간표준 레드실 프로그램(CCDA)의 Bricklayer(벽돌공) 종목입니다. 「Exam Information — Bricklayer」는 125문항을 8개 Block(A 14 · B 24 · C 27 · D 13 · E 13 · F 10 · G 14 · H 10)과 23개 Task로 배분하며, 「Red Seal Occupational Standard — Bricklayer」(2021)가 Task·Sub-task별 지식·기술 기준을 정합니다. 모든 문항은 4지선다(A–D), 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Bricklayer — Exam Information — Bricklayer: 125 questions (A Performs Common Occupational Skills 14 · B Performs General Masonry Practices 24 · C Builds Masonry Systems 27 · D Builds Natural Stone Systems 13 · E Builds Chimneys and Fireplaces 13 · F Installs Refractories and Corrosion Resistant Materials 10 · G Performs Restoration 14 · H Performs Additional Masonry 10) · four choices (A–D) · 4 hours · 70% pass — Red Seal Occupational Standard — Bricklayer (2021)"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:48+09:00",
+      "bytes": 4892788,
+      "bytesRaw": 28953357,
+      "encoding": "gzip",
+      "sha256Gz": "868b889916f21e8babb45a2898f79c9e7a941191f08a155f4a9e01debeea9397",
+      "sha256": "42de10900864305ccac3c07b541fdfb5d4312bf3425866af01b176661c471c31",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-bricklayer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-millwright-2027",
+      "appId": "ca-red-seal-millwright-2027",
+      "packageId": "kr.workinvision.ca-red-seal-millwright-2027",
+      "title": "캐나다 레드실 산업정비사(밀라이트) — Red Seal Industrial Mechanic (Millwright) (135문항: A 25 · B 17 · C 32 · D 24 · E 21 · F 16 · 4지선다 · 4시간 · 합격 70% · RSOS Industrial Mechanic (Millwright) 2017)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — Red Seal Industrial Mechanic (Millwright). Exam Information — Industrial Mechanic (Millwright): 135 questions distributed as MWA A Performs common occupational skills 25 (Task A-1 4 · A-2 5 · A-3 7 · A-4 3 · A-5 4 · A-6 2), B Performs rigging, hoisting/lifting and moving 17 (Task B-7 8 · B-8 9), C Services mechanical power transmission components and systems 32 (Task C-9 5 · C-10 6 · C-11 5 · C-12 5 · C-13 5 · C-14 6), D Services material handling/process systems 24 (Task D-15 1 · D-16 4 · D-17 5 · D-18 5 · D-19 4 · D-20 5), E Services fluid power systems 21 (Task E-21 12 · E-22 9), F Performs preventative and predictive maintenance, commissioning and decommissioning 16 (Task F-23 11 · F-24 5). All Red Seal exam questions are multiple-choice with four possible responses (A–D), one correct answer and three incorrect options; writing time four hours; pass mark 70%.",
+      "tagline": "캐나다 주간표준 레드실 프로그램(CCDA)의 Industrial Mechanic (Millwright, 산업정비사) 종목입니다. 「Exam Information — Industrial Mechanic (Millwright)」는 135문항을 6개 Major Work Activity(A 25 · B 17 · C 32 · D 24 · E 21 · F 16)와 24개 Task로 배분하며, 현재 시험은 2017년 «Red Seal Occupational Standard — Industrial Mechanic (Millwright)»를 기준으로 합니다(2026년 신판 RSOS는 개발 중). 모든 문항은 4지선다(A–D), 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Industrial Mechanic (Millwright) — Exam Information — Industrial Mechanic (Millwright): 135 questions (A Performs common occupational skills 25 · B Performs rigging, hoisting/lifting and moving 17 · C Services mechanical power transmission components and systems 32 · D Services material handling/process systems 24 · E Services fluid power systems 21 · F Performs preventative and predictive maintenance, commissioning and decommissioning 16) · four choices (A–D) · 4 hours · 70% pass — RSOS Industrial Mechanic (Millwright) (2017)"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:50+09:00",
+      "bytes": 5680515,
+      "bytesRaw": 35073448,
+      "encoding": "gzip",
+      "sha256Gz": "abee5ba30c05a3508251a11926b23dafd590e176af73efe6aae7a1af5bae5935",
+      "sha256": "0dc6212a5a2031cf0e67d130390b568e4d0e99f6e56ccab539fc9fc05d7273a3",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-millwright-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-powerline-technician-2027",
+      "appId": "ca-red-seal-powerline-technician-2027",
+      "packageId": "kr.workinvision.ca-red-seal-powerline-technician-2027",
+      "title": "캐나다 레드실 송배전선로기술자 — Red Seal Powerline Technician (125문항: A 32 · B 16 · C 19 · D 26 · E 32 · 4지선다 · 4시간 · 합격 70% · RSOS © 2019)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — Red Seal Powerline Technician. Exam Information — Powerline Technician: 125 questions distributed as Major Work Activity A Performs common occupational skills 32 (A-1 8 · A-2 6 · A-3 5 · A-4 4 · A-5 7 · A-6 2), B Installs structures 16 (B-7 13 · B-8 3), C Installs conductor systems 19 (C-9 13 · C-10 6), D Installs auxiliary equipment 26 (D-11 3 · D-12 9 · D-13 8 · D-14 4 · D-15 2), E Performs operation, maintenance and repair 32 (E-16 8 · E-17 9 · E-18 9 · E-19 6). All Red Seal exam questions are multiple-choice with four possible responses (A–D), one correct answer and three incorrect options; writing time four hours; pass mark 70%. Question types: Knowledge and Recall 15–25%, Procedural and Application 60–70%, Critical Thinking 10–20%. MWA weightings: A 26% · B 13% · C 15% · D 21% · E 25%.",
+      "tagline": "캐나다 주간표준 레드실 프로그램(CCDA)의 Powerline Technician(송배전선로기술자) 종목입니다. 「Exam Information」은 125문항을 5개 Major Work Activity(A 32 · B 16 · C 19 · D 26 · E 32)와 19개 Task로 배분하며, «Red Seal Occupational Standard»(© 2019, Cat. No. Em15-3/23-2020E-PDF)이 출제 기준입니다. 모든 문항은 4지선다(A–D), 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Powerline Technician — Exam Information — Powerline Technician: 125 questions — A 32 · B 16 · C 19 · D 26 · E 32 (A-1 8 · A-2 6 · A-3 5 · A-4 4 · A-5 7 · A-6 2 · B-7 13 · B-8 3 · C-9 13 · C-10 6 · D-11 3 · D-12 9 · D-13 8 · D-14 4 · D-15 2 · E-16 8 · E-17 9 · E-18 9 · E-19 6) — 4지선다(A–D) · 4 hours · 70% to pass — RSOS Powerline Technician © 2019"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:52+09:00",
+      "bytes": 4042559,
+      "bytesRaw": 27007102,
+      "encoding": "gzip",
+      "sha256Gz": "59c317ea1af17b385f5e19724b0c79c5e5eccf1ad3ff2cd58e97eac6f6a07737",
+      "sha256": "f3edf7c3d3451bffcdb4bb4a865ea3d1846e7f15f75c3d1256fbbd4adc386c7a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-powerline-technician-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-welder-2027",
+      "appId": "ca-red-seal-welder-2027",
+      "packageId": "kr.workinvision.ca-red-seal-welder-2027",
+      "title": "캐나다 레드실 용접사 마스터 — Red Seal Welder (125문항·4시간·4지선다, 합격 70% · A 공통직업기술 20 · B 배치·제작 28 · C 절단·고우징 23 · D 용접공정 54)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Welder: the Red Seal exam for the Welder trade has 125 questions, distributed as Major Work Activity A Performs Common Occupational Skills 20 (Task 1 Maintains tools and equipment 4; Task 2 Uses access and material handling equipment 3; Task 3 Performs safety-related activities 4; Task 4 Organizes work 3; Task 5 Performs routine trade activities 6; Task 6 Uses communications and mentoring techniques 0), MWA B Performs Layout and Fabrication of Components for Welding 28 (Task 7 Performs layout 12; Task 8 Fabricates components 16), MWA C Performs Cutting and Gouging 23 (Task 9 Uses tools and equipment for non-thermal cutting and grinding 6; Task 10 Uses oxy-fuel gas cutting process for cutting and gouging 7; Task 11 Uses plasma arc cutting process 6; Task 12 Uses air carbon arc cutting process 4), MWA D Welding Processes 54 (Task 13 Welds using shielded metal arc welding 18; Task 14 Welds using flux cored arc welding, metal cored arc welding and gas metal arc welding 18; Task 15 Welds using gas tungsten arc welding 13; Task 16 Welds using submerged arc welding 5). All questions are multiple choice with four possible responses (one correct answer and three incorrect options), 4 hours writing time, pass mark 70%",
+      "tagline": "캐나다 레드실 프로그램(CCDA)의 용접사(Welder) 종목 간시험입니다. «Exam Information — Welder»에 따르면 125문항이 A 공통직업기술 20, B 배치·제작 28, C 절단·고우징 23, D 용접공정 54로 배분되며, 4지선다, 4시간, 합격 70%입니다. 출제 범위는 «Red Seal Occupational Standard — Welder»(2023)의 4개 Major Work Activity와 16개 Task입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Welder — 125 questions (A 20 · B 28 · C 23 · D 54) · 4-choice single best answer · 4 hours · 70% pass — Red Seal Occupational Standard (2023)"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:32:35+09:00",
+      "bytes": 2298670,
+      "bytesRaw": 20515670,
+      "encoding": "gzip",
+      "sha256Gz": "dc125e7710632eb440adc577e52023c68247251990920fd4ce862fd91dcbcfc8",
+      "sha256": "9430b20315fdf32ba13bdd3c1416016778ae8ef2f9ab024934e8886751cecf74",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-welder-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-automotive-service-tech-2027",
+      "appId": "ca-red-seal-automotive-service-tech-2027",
+      "packageId": "kr.workinvision.ca-red-seal-automotive-service-tech-2027",
+      "title": "캐나다 레드실 자동차정비기술자 — Red Seal Automotive Service Technician (125문항: A Performs Common Occupational Skills 9 · B Diagnoses and Repairs Engine and Engine Support Systems 22 · C Diagnoses and Repairs Vehicle Module Communications Systems 12 · D Diagnoses and Repairs Driveline Systems 17 · E Diagnoses and Repairs Electrical and Comfort Control Systems 23 · F Diagnoses and Repairs Steering and Suspension, Braking, Control Systems, Tires, Hubs and Wheel Bearings 23 · G Diagnoses and Repairs Restraint Systems, Body Components, Accessories and Trim 10 · H Diagnoses and Repairs Hybrid and Electric Vehicle Systems 9 · 4지선다 A–D · 4시간 · 합격 70%)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — Red Seal Occupational Standard — Automotive Service Technician (© His Majesty the King in Right of Canada, 2023; Cat. No. Em15-3/10-2023E-PDF; ISBN 978-0-660-68197-9): each Red Seal exam's questions are developed to assess the activities laid out in the Red Seal Occupational Standard. This trade's Red Seal exam has 125 questions: MWA A 9; B 22; C 12; D 17; E 23; F 23; G 10; H 9. All Red Seal exam questions are multiple-choice with four responses (A–D), one correct answer and three incorrect options. The Red Seal Exam has a pass mark of 70%; the writing time is four hours. Question types: Knowledge and Recall 5–15%, Procedural and Application 40–50%, Critical Thinking 40–50%. Examination weightings: A 7%, B 17%, C 10%, D 14%, E 18%, F 19%, G 8%, H 7%.",
+      "tagline": "캐나다 주간상호표준 레드실 프로그램(CCDA)이 시행하는 자동차정비기술자(Automotive Service Technician) 자격시험입니다. 「Exam Information — Automotive Service Technician」은 125문항을 8개 대활동(Major Work Activity)에 A 9 · B 22 · C 12 · D 17 · E 23 · F 23 · G 10 · H 9로 배분하며, 모든 문항은 4지선다(A–D), 시험 시간은 4시간, 합격선은 70%입니다. 출제 근거는 2023년판 「Red Seal Occupational Standard — Automotive Service Technician」입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Automotive Service Technician — Exam Information — Automotive Service Technician: 125 questions — A 9 · B 22 · C 12 · D 17 · E 23 · F 23 · G 10 · H 9 (A-1 4 · A-2 5 · A-3 0 · B-4 4 · B-5 4 · B-6 5 · B-7 4 · B-8 3 · B-9 2 · C-10 8 · C-11 4 · D-12 10 · D-13 7 · E-14 8 · E-15 6 · E-16 5 · E-17 4 · F-18 13 · F-19 10 · G-20 6 · G-21 4 · H-22 5 · H-23 4) — 4지선다(A–D) · 4 hours · 70% to pass — RSOS Automotive Service Technician © 2023"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:49+09:00",
+      "bytes": 5204314,
+      "bytesRaw": 33059878,
+      "encoding": "gzip",
+      "sha256Gz": "b6310e452cfd052ca22b287d7e7054fbecef6783f3a4a94a3b479686c5424d04",
+      "sha256": "13f97cad27cd01834fcc23a4c91993f6f6b57e55c3583c5ad099795b0bce5eaf",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-automotive-service-tech-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-heavy-duty-technician-2027",
+      "appId": "ca-red-seal-heavy-duty-technician-2027",
+      "packageId": "kr.workinvision.ca-red-seal-heavy-duty-technician-2027",
+      "title": "캐나다 레드실 중장비정비기술자 — Red Seal Heavy Duty Equipment Technician (135문항: A 10 · B 20 · C 16 · D 25 · E 17 · F 9 · G 25 · H 9 · I 4 · 4지선다 · 4시간 · 합격 70% · RSOS Heavy Duty Equipment Technician)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — Red Seal Heavy Duty Equipment Technician. Exam Information — Heavy Duty Equipment Technician: 135 questions distributed as MWA A Performs common occupational skills 10 (Task 1 3 · Task 2 4 · Task 3 3 · Task 4 0), B Services, diagnoses and repairs engines and supporting systems 20 (Task 5 3 · 6 2 · 7 2 · 8 2 · 9 3 · 10 3 · 11 3 · 12 2), C Services, diagnoses and repairs steering, suspension, brake and undercarriage systems, and wheel assemblies 16 (Task 13 4 · 14 3 · 15 4 · 16 3 · 17 2), D Services, diagnoses and repairs electrical and electronic systems 25 (Task 18 5 · 19 4 · 20 4 · 21 6 · 22 6), E Services, diagnoses and repairs drivetrain systems 17 (Task 23 1 · 24 2 · 25 2 · 26 4 · 27 2 · 28 3 · 29 3), F Services, diagnoses and repairs environmental control systems 9 (Task 30 3 · 31 2 · 32 3 · 33 1), G Services, diagnoses and repairs hydraulic, hydrostatic and pneumatic systems 25 (Task 34 11 · 35 9 · 36 5), H Services, diagnoses and repairs structural components, operator stations, attachments and accessories 9 (Task 37 3 · 38 3 · 39 3), I Services, diagnoses and repairs hybrid and all-electric equipment 4 (Task 40 2 · 41 2). All Red Seal exam questions are multiple-choice with four possible responses (A–D), one correct answer and three incorrect options; writing time four hours; pass mark 70%.",
+      "tagline": "캐나다 주간표준 레드실 프로그램(CCDA)의 Heavy Duty Equipment Technician(중장비정비기술자) 종목입니다. 「Exam Information — Heavy Duty Equipment Technician」는 135문항을 9개 Major Work Activity(A 10 · B 20 · C 16 · D 25 · E 17 · F 9 · G 25 · H 9 · I 4)와 41개 Task로 배분하며, «Red Seal Occupational Standard — Heavy Duty Equipment Technician»(407쪽)이 출제 기준입니다. 모든 문항은 4지선다(A–D), 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Heavy Duty Equipment Technician — Exam Information — Heavy Duty Equipment Technician: 135 questions (A Performs common occupational skills 10 · B Services, diagnoses and repairs engines and supporting systems 20 · C Services, diagnoses and repairs steering, suspension, brake and undercarriage systems, and wheel assemblies 16 · D Services, diagnoses and repairs electrical and electronic systems 25 · E Services, diagnoses and repairs drivetrain systems 17 · F Services, diagnoses and repairs environmental control systems 9 · G Services, diagnoses and repairs hydraulic, hydrostatic and pneumatic systems 25 · H Services, diagnoses and repairs structural components, operator stations, attachments and accessories 9 · I Services, diagnoses and repairs hybrid and all-electric equipment 4) · four choices (A–D) · 4 hours · 70% pass — RSOS Heavy Duty Equipment Technician (2023)"
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:48+09:00",
+      "bytes": 6213565,
+      "bytesRaw": 37159645,
+      "encoding": "gzip",
+      "sha256Gz": "7fe2588e792b8d6e4350c6fd870ba223ad702b1676bd78c52c9ecbef2e73ec3e",
+      "sha256": "6bbf10bf1c68c5fde8cd5da4869d78a0177d88378657a3744f66e305a10c8458",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-heavy-duty-technician-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-cabinetmaker-2027",
+      "appId": "ca-red-seal-cabinetmaker-2027",
+      "packageId": "kr.workinvision.ca-red-seal-cabinetmaker-2027",
+      "title": "캐나다 레드실 캐비닛메이커 — Red Seal Cabinetmaker (120문항: A 16 · B 19 · C 13 · D 14 · E 20 · F 14 · G 15 · H 9 · 4지선다 · 4시간 · 합격 70% · RSOS Cabinetmaker © 2021)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — Red Seal Cabinetmaker. Exam Information — Cabinetmaker: 120 questions distributed as Block A Common Occupational Skills 16 (Task 1 2 · Task 2 4 · Task 3 4 · Task 4 4 · Task 5 2), B Performs Machining 19 (Task 6 14 · Task 7 5), C Performs Forming and Laminating 13 (Task 8 6 · Task 9 7), D Installs Veneers and Laminates 14 (Task 10 7 · Task 11 7), E Performs Shop Assembly 20 (Task 12 11 · Task 13 9), F Performs Finishing 14 (Task 14 7 · Task 15 7), G Performs On-Site Assembly and Installation 15 (Task 16 4 · Task 17 6 · Task 18 5), H Performs Specialized Operations 9 (Task 19 3 · Task 20 3 · Task 21 1 · Task 22 2). All Red Seal exam questions are multiple-choice with four possible responses (A–D), one correct answer and three incorrect options; writing time four hours; pass mark 70%. Question types: Knowledge and Recall 5–15%, Procedural and Application 80–90%, Critical Thinking less than 10%. MWA weightings: A 12% · B 17% · C 11% · D 11% · E 17% · F 11% · G 13% · H 8%.",
+      "tagline": "캐나다 주간표준 레드실 프로그램(CCDA)의 Cabinetmaker(캐비닛메이커) 종목입니다. 「Exam Information — Cabinetmaker」는 120문항을 8개 Block(A 16 · B 19 · C 13 · D 14 · E 20 · F 14 · G 15 · H 9)과 22개 Task로 배분하며, «Red Seal Occupational Standard — Cabinetmaker»(© 2021)이 출제 기준입니다. 모든 문항은 4지선다(A–D), 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Cabinetmaker — Exam Information — Cabinetmaker: 120 questions (A Performs common occupational skills 16 · B Performs machining 19 · C Performs forming and laminating 13 · D Installs veneers and laminates 14 · E Performs shop assembly 20 · F Performs finishing 14 · G Performs on-site assembly and installation 15 · H Performs specialized operations 9) · four choices (A–D) · 4 hours · 70% pass — RSOS Cabinetmaker (2021)"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:50+09:00",
+      "bytes": 5415556,
+      "bytesRaw": 31693324,
+      "encoding": "gzip",
+      "sha256Gz": "91e1489cd12134993e3b60d256bb86d4781828790ef3d1a8b15e4b86b65f9bbc",
+      "sha256": "c028f2f8f9b16d0c11e203728f27cd110d701fba51572c9186a2d63c379d8cfa",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-cabinetmaker-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-truck-transport-mechanic-2027",
+      "appId": "ca-red-seal-truck-transport-mechanic-2027",
+      "packageId": "kr.workinvision.ca-red-seal-truck-transport-mechanic-2027",
+      "title": "캐나다 레드실 트럭·운송 정비기술자 — Red Seal Truck and Transport Mechanic (135문항: A 8 · B 21 · C 17 · D 22 · E 17 · F 18 · G 5 · H 8 · I 7 · J 8 · K 4 · 4지선다 · 4시간 · 합격 70% · RSOS Truck and Transport Mechanic)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — Red Seal Truck and Transport Mechanic. Exam Information — Truck and Transport Mechanic: 135 questions distributed as Block A Common Occupational Skills 8 (Task 1 2 · Task 2 3 · Task 3 2 · Task 4 1), B Engines and Supporting Systems 21 (Task 5 3 · 6 2 · 7 2 · 8 3 · 9 4 · 10 3 · 11 2 · 12 2), C Air Systems and Brake Systems 17 (Task 13 9 · 14 8), D Electrical and Electronic Systems 22 (Task 15 3 · 16 4 · 17 2 · 18 4 · 19 5 · 20 4), E Drive Trains 17 (Task 21 2 · 22 3 · 23 2 · 24 4 · 25 2 · 26 3 · 27 1), F Steering, Chassis/Frames, Suspensions, Tires, Wheels and Hubs 18 (Task 28 5 · 29 2 · 30 4 · 31 3 · 32 4), G Cabs 5 (Task 33 3 · 34 2), H Trailers 8 (Task 35 5 · 36 3), I Climate Control Systems 7 (Task 37 3 · 38 4), J Hydraulic Systems 8 (Task 39 8), K Hybrid and Electric Vehicles (EV) 4 (Task 40 2 · 41 2). All Red Seal exam questions are multiple-choice with four possible responses (A–D), one correct answer and three incorrect options; writing time four hours; pass mark 70%.",
+      "tagline": "캐나다 주간표준 레드실 프로그램(CCDA)의 Truck and Transport Mechanic(트럭·운송 정비기술자) 종목입니다. 「Exam Information — Truck and Transport Mechanic」은 135문항을 11개 Block(A 8 · B 21 · C 17 · D 22 · E 17 · F 18 · G 5 · H 8 · I 7 · J 8 · K 4)과 41개 Task로 배분하며, «Red Seal Occupational Standard — Truck and Transport Mechanic»(© 2022)이 출제 기준입니다. 모든 문항은 4지선다(A–D), 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Truck and Transport Mechanic — Exam Information — Truck and Transport Mechanic: 135 questions (A Performs common occupational skills 8 · B Services, diagnoses and repairs engines and supporting systems 21 · C Services, diagnoses and repairs air systems and brake systems 17 · D Services, diagnoses and repairs electrical and electronic systems 22 · E Services, diagnoses and repairs drive trains 17 · F Services, diagnoses and repairs steering, chassis/frames, suspensions, tires, wheels and hubs 18 · G Services, diagnoses and repairs cabs 5 · H Services, diagnoses and repairs trailers 8 · I Services, diagnoses and repairs climate control systems 7 · J Services, diagnoses and repairs hydraulic systems 8 · K Services, diagnoses and repairs hybrid and electric vehicles (EV) 4) · four choices (A–D) · 4 hours · 70% pass — RSOS Truck and Transport Mechanic (2022)"
+      ],
+      "subjectCount": 11,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:52+09:00",
+      "bytes": 4305040,
+      "bytesRaw": 30176627,
+      "encoding": "gzip",
+      "sha256Gz": "fc642f7e16b30a13c74db75bb4b41e8a5d99b73c0765f0cf2f12de25bb71edae",
+      "sha256": "0377890db3477cb751fca66d7aab5d8bb05fb8e5e2bcdfa3cb3f14552cba98fa",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-truck-transport-mechanic-2027_pack.json.gz"
     },
     {
       "appSlug": "ca-aset-ethics-2027",
@@ -3015,14 +3608,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:05+09:00",
-      "bytes": 1072831,
-      "bytesRaw": 6994079,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:41+09:00",
+      "bytes": 1352585,
+      "bytesRaw": 11322575,
       "encoding": "gzip",
-      "sha256Gz": "f5da18b4527efe191c9e3306f1f725ec2acc429ce58934ba52b01a69efc7bfdc",
-      "sha256": "7a75d5b1eb920f110358e6e49fe6b50c5b152d8366df45c527e6fc6cf702bd2c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/ca-aset-ethics-2027_pack.json.gz"
+      "sha256Gz": "dd7b85b7d09080af232e1e6fc6949c0dea67527576de48e4e6c847ba2bb409bb",
+      "sha256": "b6b382ae6d4cf632a46d743910ad3a105a599eb48cf4cf3d7764cfe834a4c7c8",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-aset-ethics-2027_pack.json.gz"
     },
     {
       "appSlug": "col-icfes-2026",
@@ -3037,14 +3630,14 @@
       ],
       "subjectCount": 76,
       "questionCount": 2436,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:33+09:00",
-      "bytes": 180490,
-      "bytesRaw": 1299384,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:54+09:00",
+      "bytes": 263392,
+      "bytesRaw": 2915856,
       "encoding": "gzip",
-      "sha256Gz": "9707389aab98594433ed61f75b3defff26699630776572dc1f0ad9aa822322d9",
-      "sha256": "202cdd3ccd1524da387d4483f2a4b1e7eb8c2b56fb44b80c175ef634ee8355c0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/col-icfes-2026_pack.json.gz"
+      "sha256Gz": "fce6c25e59caf73bf5d6614bd430ad61a103df6cf373c27a58fb477d5251f1cf",
+      "sha256": "0d1272cf67dbf710aa96589f4128fcfb8d9c26201df5b899b371561403001c7c",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/col-icfes-2026_pack.json.gz"
     },
     {
       "appSlug": "pe-enam-2026",
@@ -3066,7 +3659,7 @@
       "encoding": "gzip",
       "sha256Gz": "6f416d1515de36fa87d29f23d3d34a8a2da7b7176a8a568202432607b54c9130",
       "sha256": "7c696457e2a6de10888df6fb20bb97a15e89ca94b25a321656b25be16de1b6fc",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/pe-enam-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/pe-enam-2026_pack.json.gz"
     },
     {
       "appSlug": "pe-unmsm-deco-2027",
@@ -3081,14 +3674,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:08+09:00",
-      "bytes": 520850,
-      "bytesRaw": 4588537,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:44+09:00",
+      "bytes": 722584,
+      "bytesRaw": 7384321,
       "encoding": "gzip",
-      "sha256Gz": "64cad915782c4f03eef8dc5490bdedbb2a52a381cbf64cf6fa505f2b34366e13",
-      "sha256": "b42c0aae823b8b603e9c8964df10ec4bab92e332dba7ea55ced3df4eaeee18a7",
-      "file": "https://kwangmin88.github.io/superapp-cdn-c/07_GlobalPass/packs/pe-unmsm-deco-2027_pack.json.gz"
+      "sha256Gz": "7c29a1014e2a64b6f0d059329c3bfa991183f8711878d8765c613cdbfde07382",
+      "sha256": "7d38e53660269526c79fad34e4b8aedf8e2b19f885c6f991fbd266bec7011365",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/pe-unmsm-deco-2027_pack.json.gz"
     }
   ]
 }

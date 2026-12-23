@@ -3,17 +3,16 @@
   "manifestType": "category_manifest",
   "category": "05_ExamPass_Asia",
   "displayName": "ExamPass Asia",
-  "bundleVersion": "3.25.0",
+  "bundleVersion": "3.30.1",
   "cdnProfile": "gzip",
-  "packCount": 96,
-  "questionCount": 314018,
-  "subjectCount": 735,
+  "packCount": 147,
+  "questionCount": 482318,
+  "subjectCount": 973,
   "basePath": "packs/",
-  "updatedAt": "2026-12-17T04:52:10+09:00",
-  "movedTo": "https://kwangmin88.github.io/superapp-cdn-b/manifest_part2.json",
-  "movedCategoryManifest": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/manifest-gz.json",
+  "updatedAt": "2026-12-23T09:37:55+09:00",
+  "movedTo": "https://kwangmin88.github.io/superapp-cdn-d/manifest_part4.json",
   "stub": true,
-  "note": "v3.25.0 3분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.30.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "in-upsc-cds-2027",
@@ -28,14 +27,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:39+09:00",
-      "bytes": 374833,
-      "bytesRaw": 3734541,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:36+09:00",
+      "bytes": 543633,
+      "bytesRaw": 6494471,
       "encoding": "gzip",
-      "sha256Gz": "32db6fdad1c1523e1a49723433643036ed0bf68f9e9861c685d0abc63876621b",
-      "sha256": "99fb4deecac859459b81de9a1d101253ccc5106731fcf3d6f0a5d92fb7a83e77",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/in-upsc-cds-2027_pack.json.gz"
+      "sha256Gz": "6af7a4449d90832b31cfae47dbf7235727eed6d7a10c0a1442178198487d70fb",
+      "sha256": "89f96ce367ac871430b2a30f629785c24a15df3ade986e79228730539d330c48",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-upsc-cds-2027_pack.json.gz"
     },
     {
       "appSlug": "clatpass",
@@ -57,7 +56,7 @@
       "encoding": "gzip",
       "sha256Gz": "2bd5671d92eee4a695a5249b21b79a6cd891cc0e26f170621d7ea4b6966cc488",
       "sha256": "b8a35250be4748aa7128d51e398a08f7a7c00d861382a54ae8efc6ec85966f82",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/clatpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/clatpass_pack.json.gz"
     },
     {
       "appSlug": "cscpass",
@@ -72,14 +71,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T06:18:28+09:00",
-      "bytes": 423285,
-      "bytesRaw": 4082548,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:36+09:00",
+      "bytes": 603352,
+      "bytesRaw": 6958526,
       "encoding": "gzip",
-      "sha256Gz": "5fd806100edd86fdfdf101adcf4e23fdda87408f9a4d1ac95d151347878960a5",
-      "sha256": "607305fc1e08a5e9772669859b53302e55233a2ff222a920bf29ea7fb243fa78",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/cscpass_pack.json.gz"
+      "sha256Gz": "b65c18fda92cca2d475a891a0be052f0de8ebc2115e6bab8a00abf0f4dec681a",
+      "sha256": "d8efd667bc87165592e6868ce6c9180ed14ffda7cb3ba729d292c252ab52cd52",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/cscpass_pack.json.gz"
     },
     {
       "appSlug": "in-csir-net-2027",
@@ -94,14 +93,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:39+09:00",
-      "bytes": 948595,
-      "bytesRaw": 6017574,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:36+09:00",
+      "bytes": 1237408,
+      "bytesRaw": 10068357,
       "encoding": "gzip",
-      "sha256Gz": "ab946ede08657f3af720ba38e6a170aa265ce9726be50602a89c1e8e7de9ed0c",
-      "sha256": "d2293ab1ccb497971d50aaa2732c5c75267a7e88c9a369bee85678f338e41b58",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/in-csir-net-2027_pack.json.gz"
+      "sha256Gz": "c7d81fbfe998d8da12063476a20e8e83df2dd0f0907b59febefd2bfd7bc170a6",
+      "sha256": "36935e1acda0e530e287f789acdcb3f34677eb8ac0f3f0e1e9ea47d712347c30",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-csir-net-2027_pack.json.gz"
     },
     {
       "appSlug": "ctetpass",
@@ -116,14 +115,14 @@
       ],
       "subjectCount": 7,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T13:43:45+09:00",
-      "bytes": 178557,
-      "bytesRaw": 2146559,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:36+09:00",
+      "bytes": 271136,
+      "bytesRaw": 4068491,
       "encoding": "gzip",
-      "sha256Gz": "b4ae4142782f32df99f4aa20819a0cdf4b685d13c2c515558b32159149b92625",
-      "sha256": "a125c935d35e6feb9a37f79807931d1f0617c651d83d7803ec1648dc329bea91",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/ctetpass_pack.json.gz"
+      "sha256Gz": "ba707f552e7218611d7f17b33c0283ce0157bfc81be8fb8b7013021fae6d6ff1",
+      "sha256": "4d630bead27bc3f3f5d4afc81106e14c2de1f3982978a4e5b91fe5504988952f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ctetpass_pack.json.gz"
     },
     {
       "appSlug": "asia-tw-hk-sg-labor-tax-2026",
@@ -143,14 +142,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T23:18:09+09:00",
-      "bytes": 186284,
-      "bytesRaw": 3034662,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:50+09:00",
+      "bytes": 297910,
+      "bytesRaw": 6432728,
       "encoding": "gzip",
-      "sha256Gz": "2c11e646103abcb478dad8b4901bfab0739587d04142f17d15d7ff64f27ac308",
-      "sha256": "b591ab38ecf3281d2e719974699d5220b5274c8339d739a6e56db203523decaf",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-tw-hk-sg-labor-tax-2026_pack.json.gz"
+      "sha256Gz": "d419af19bffe35d2d9c22267ca94eb1008d1dd3fd342ad9bcb54516cc40a7d6f",
+      "sha256": "3c561f079cacd2b1cf9fb6c4092113984b772238b333e5072d1e7aa9e5845a5a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-tw-hk-sg-labor-tax-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-th-ph-tax-investment-2026",
@@ -180,7 +179,7 @@
       "encoding": "gzip",
       "sha256Gz": "f011d2a9ca9b4a68685701e2872b33617b758e175fa6059220b4ba7ab758c6e8",
       "sha256": "168c3cbe3b3602c5e0b26d7d94cc5682f35a7b7c47caf5858e3e687311f91bfb",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-th-ph-tax-investment-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-th-ph-tax-investment-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-sg-hk-tw-surveying-arch-2026",
@@ -207,7 +206,7 @@
       "encoding": "gzip",
       "sha256Gz": "781870d5d69a8abf952c77b0ff9c6e11d796bae53e06947d0869ff2d35560c24",
       "sha256": "e42d061d82431be37fb8e57594c38070e34a69a2b447202e9fcdf6ce2b20c9c8",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-sg-hk-tw-surveying-arch-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-sg-hk-tw-surveying-arch-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-india-asean-ca-tax-law-2026",
@@ -227,14 +226,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T18:39:29+09:00",
-      "bytes": 196785,
-      "bytesRaw": 3228158,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:50+09:00",
+      "bytes": 310708,
+      "bytesRaw": 6898969,
       "encoding": "gzip",
-      "sha256Gz": "e489efd05159bf63e1f93f1248bc587c1448fc8f07ddb87ea9a58b151e890369",
-      "sha256": "6d0d872fa5f2a8ff23277bc7768bb3d5e846cedbf0f7ac696eb1204c49116fe0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-india-asean-ca-tax-law-2026_pack.json.gz"
+      "sha256Gz": "aebf1d7296ce757c18140b8118f3d8e9ff37e52726ab2c8b208021cd471e13f8",
+      "sha256": "6651f98eca938301ea17922869224e32e104192472a8d5fb4f2b8a53d80d092b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-india-asean-ca-tax-law-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-in-icsi-cs-icmai-cma-iibf-2026",
@@ -254,14 +253,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-14T06:58:27+09:00",
-      "bytes": 177798,
-      "bytesRaw": 2873326,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:49+09:00",
+      "bytes": 280821,
+      "bytesRaw": 6317595,
       "encoding": "gzip",
-      "sha256Gz": "2f5b2d4c1ec8b31181c66ab75e19ff3849442287f2e4c9195328697127e68aef",
-      "sha256": "fa7f804871e66f0468f8a659e345abbbe975366b639f88c905a7e94747624cf6",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-in-icsi-cs-icmai-cma-iibf-2026_pack.json.gz"
+      "sha256Gz": "60bbbe5a6f4d873ed99f1e2c5d527043f10417ac3261e5f5d2d076e2267f9f2f",
+      "sha256": "5f8e9fb884fb0909440dd35f65470efaa88f7641393a096dff230f238c131320",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-in-icsi-cs-icmai-cma-iibf-2026_pack.json.gz"
     },
     {
       "appSlug": "in-jee-neet-2026",
@@ -277,14 +276,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T07:38:44+09:00",
-      "bytes": 103338,
-      "bytesRaw": 1093377,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:50+09:00",
+      "bytes": 190239,
+      "bytesRaw": 2560881,
       "encoding": "gzip",
-      "sha256Gz": "9436b8d15860fe0ecb0140b244adeb887e68ee2f9dbd4fa88518f365f2442108",
-      "sha256": "4901554232cb43a9ed6067bed1b2dbeda977c95c4c141aabec3a7a7a171b733f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/in-jee-neet-2026_pack.json.gz"
+      "sha256Gz": "bb195b355b798a957307497153daa0932687b1fc97597c0900cd8a7b7a14c005",
+      "sha256": "2a4e0968ae985b4b7e1b77ed88c2cdd10a2c12aa396d15cebaca6959219cc344",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-jee-neet-2026_pack.json.gz"
     },
     {
       "appSlug": "jp-hoikushi-2026",
@@ -306,7 +305,7 @@
       "encoding": "gzip",
       "sha256Gz": "751b5d0e3093ad9c8a004753ea3ada71cef8b6c41c1fdf519695c3006561e35a",
       "sha256": "7e08d5c054a8b8ea898fb8855b386eb7ec155760c3e318176fee58f9e977c92f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jp-hoikushi-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/jp-hoikushi-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-jp-shoshi-kantei-cma-2026",
@@ -330,7 +329,7 @@
       "encoding": "gzip",
       "sha256Gz": "93bce97a80ce7b629c55475939977f4e56ddbb915277ba73ec26b4d108226efd",
       "sha256": "70a23da14c1f7ca56022b1d685d59ea953da87fe8ad3c566c4ab76105294b292",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-jp-shoshi-kantei-cma-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-jp-shoshi-kantei-cma-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-jp-zeirishi-2026",
@@ -352,7 +351,7 @@
       "encoding": "gzip",
       "sha256Gz": "bb58a9d514ccd534db619c5cd1bfca7a99081611305c7594ad916c8f5e9b8c7c",
       "sha256": "18537953c4dcbda6c436ee347142974e7f8a92d305fe716881f9dc00207f5de2",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-jp-zeirishi-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-jp-zeirishi-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-jp-medical-pharma-nurse-2026",
@@ -369,14 +368,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2160,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T16:26:35+09:00",
-      "bytes": 178682,
-      "bytesRaw": 2357717,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:50+09:00",
+      "bytes": 274663,
+      "bytesRaw": 5701352,
       "encoding": "gzip",
-      "sha256Gz": "e6f3380df8722785b9cfb776a8f3a8133f48033658d5dec800845e0b8fba8b7e",
-      "sha256": "82c5352b82013ba5ec12426c682a3cf3b11cd7b59ca358912bb4bb876556f06d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-jp-medical-pharma-nurse-2026_pack.json.gz"
+      "sha256Gz": "73f84a5fda5003de3c3381994fb32193ce524d5d4e1e4c776c0ae1b8c7be1b66",
+      "sha256": "af1a76d7ee6bcf5d436d7957582e15e4cfa5dcaa26f504188edae91b2aa62a76",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-jp-medical-pharma-nurse-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-jp-denken-energy-gijutsushi-2026",
@@ -401,7 +400,7 @@
       "encoding": "gzip",
       "sha256Gz": "9441e363c24b0c79b19652cee7e4256ee6f130703ca3c4b9d511fb8ce9f978ac",
       "sha256": "643693303c870423c2daa4cdb1a292af0b46b7da0ac0e55e82480fd286b74f68",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-jp-denken-energy-gijutsushi-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-jp-denken-energy-gijutsushi-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-jp-it-sec-nw-2026",
@@ -420,14 +419,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2191,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T14:47:51+09:00",
-      "bytes": 186198,
-      "bytesRaw": 2466775,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:14+09:00",
+      "bytes": 281775,
+      "bytesRaw": 5955026,
       "encoding": "gzip",
-      "sha256Gz": "e1b3efbf8eccfe389ab9642329d24dec1ebc6041d212877a3c11d6ea406d0ed5",
-      "sha256": "3e4948fa23ad3b202167486a3d341e276129afef844b519c53e127e690d026ab",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-jp-it-sec-nw-2026_pack.json.gz"
+      "sha256Gz": "5b4f3f0a55103fd59edfb93e92fde10c1b9dcf7da4672657b85ae926d910b37d",
+      "sha256": "1559457d3475d342288f5d6becd1b33b2af7177f0f2fb2bb8837dcc336b3071c",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-jp-it-sec-nw-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-cn-hk-sg-finance-cpa-2026",
@@ -447,14 +446,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2160,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T17:07:09+09:00",
-      "bytes": 201204,
-      "bytesRaw": 3029408,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:49+09:00",
+      "bytes": 309428,
+      "bytesRaw": 6870776,
       "encoding": "gzip",
-      "sha256Gz": "e8a90d282992e9bfe6185c7278b2b8726feea532b61321ea3027d3141d8a8f0b",
-      "sha256": "1c49e977c55939f9ebffd77aa9415012ff67a7d61795b0867583c16178b16e28",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-cn-hk-sg-finance-cpa-2026_pack.json.gz"
+      "sha256Gz": "877a61e0610e5efad6bc13c24e2d6001a752b91d0e7ed975af09808ecaabf8e8",
+      "sha256": "84c5552d3c0de0c4b1bf72e5786b3eb3c93d3d38b51fbb19c4913f5777d76f80",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-cn-hk-sg-finance-cpa-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-rcep-customs-trade-2026",
@@ -474,14 +473,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-14T10:16:43+09:00",
-      "bytes": 202878,
-      "bytesRaw": 3572837,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:50+09:00",
+      "bytes": 262627,
+      "bytesRaw": 6121448,
       "encoding": "gzip",
-      "sha256Gz": "0593c7a585457be222674b855cf26353768653580c63c64252656aa90369998b",
-      "sha256": "a60af072d500d388f16df34482aa18fbffb1da7dba34db5afb0d7cf8cd8ab7de",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-rcep-customs-trade-2026_pack.json.gz"
+      "sha256Gz": "ff499cda926f62f38e36698749ff24538aba6b465019126e251662fbdb8f9880",
+      "sha256": "92590bd06892b856f73e75a10b65765ffc3a78faa6e5deabe5ab3e98ec589b36",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-rcep-customs-trade-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-kr-jp-cn-ip-patent-2026",
@@ -501,14 +500,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2142,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T17:47:49+09:00",
-      "bytes": 172644,
-      "bytesRaw": 2590891,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:14+09:00",
+      "bytes": 267041,
+      "bytesRaw": 6158582,
       "encoding": "gzip",
-      "sha256Gz": "509c43b18bf0bc2e7b5e2294c4e183e059349943afd098b6520a5835374ceb0c",
-      "sha256": "1d408744402d4f4cb800633087eea723efa24e0d8446f99064e08807f6b8aa38",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-kr-jp-cn-ip-patent-2026_pack.json.gz"
+      "sha256Gz": "77aacf9c4529e00484ac7bb8dd84aafb2f3e6ea8667cfede03742cdb41cde242",
+      "sha256": "1bc405fd6dea52f0a83dcdeb64fae957e9233b659bccece3b1dbf2ecc0df77d5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-kr-jp-cn-ip-patent-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-hk-my-cpa-company-secretary-2026",
@@ -535,7 +534,7 @@
       "encoding": "gzip",
       "sha256Gz": "4c570ba58cf89b2ff67d204e3a536e8e19bce89d8ff095dbe44e5360d7c35ca7",
       "sha256": "1a9745417b5bad884a2f4b75f919909118fbdc7d4f2a298fffcefb6b5e132729",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-hk-my-cpa-company-secretary-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-hk-my-cpa-company-secretary-2026_pack.json.gz"
     },
     {
       "appSlug": "lk-ol-2027",
@@ -550,14 +549,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T10:12:40+09:00",
-      "bytes": 274335,
-      "bytesRaw": 5583734,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:37+09:00",
+      "bytes": 397830,
+      "bytesRaw": 9674721,
       "encoding": "gzip",
-      "sha256Gz": "da984ff4396015c65f8977de533c819cd05ad034ff9c936ca700107e31ecf4cb",
-      "sha256": "4c72317eb0b92d23b175a00c9f293297ccbd74fe8e7fa22c5693243c9a3c5657",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/lk-ol-2027_pack.json.gz"
+      "sha256Gz": "32951f7d25fe19fd063e8bb1829a808b7f2467b36645fd71b1b1ef97bee41a8c",
+      "sha256": "1e4e4e76dca3f2fd525fe51a6ae7b1a4aa15f280cb4edf554d0aca4371fd96d7",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/lk-ol-2027_pack.json.gz"
     },
     {
       "appSlug": "hk-hkdse-2027",
@@ -572,14 +571,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T08:04:14+09:00",
-      "bytes": 242157,
-      "bytesRaw": 5115299,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:36+09:00",
+      "bytes": 367716,
+      "bytesRaw": 8300661,
       "encoding": "gzip",
-      "sha256Gz": "46b31ab47ab64936b7a7ae149452e8cdaa1a2557cba20f6aa4b303f9ccd461cd",
-      "sha256": "8b25c1cc19e2868206a1ef0ed01fe96fdc389d2c909f4b102a1109831d1a291d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/hk-hkdse-2027_pack.json.gz"
+      "sha256Gz": "26fbce73de8a66de467022446471c1f145e544ba7de6f492d56dbea1c3a7e3f4",
+      "sha256": "6c7b044a9e361ef87b866303564079293bc73830c412d04d41e9257be7ce5b65",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/hk-hkdse-2027_pack.json.gz"
     },
     {
       "appSlug": "bdhscpass",
@@ -594,14 +593,14 @@
       ],
       "subjectCount": 12,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T18:44:55+09:00",
-      "bytes": 421791,
-      "bytesRaw": 5210277,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:35+09:00",
+      "bytes": 649798,
+      "bytesRaw": 9579311,
       "encoding": "gzip",
-      "sha256Gz": "056da76804e44b188202e72da370955bef0672438ee8e4ada0a736ddb97e6098",
-      "sha256": "0d025b3dfe269a2366515e21a4c99631a110f7c139b9202d3ebc19d2a7a7e014",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/bdhscpass_pack.json.gz"
+      "sha256Gz": "c664031c6951b19ebc709857258c68573c0443550eee246ee9fd8776f09877da",
+      "sha256": "c228e8219cdb6d404612f9108aaac80edcddf7098f68b12543f1bf339bb19394",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/bdhscpass_pack.json.gz"
     },
     {
       "appSlug": "iiqepass",
@@ -623,7 +622,7 @@
       "encoding": "gzip",
       "sha256Gz": "78726cb262db58a17013741cf2e58c351fa68482ae3ae88f0a65f85287dbeae3",
       "sha256": "fe7b43b382ac3d98adf0d70ac25555ad024bc3120e352eb550f6a3b03354810b",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/iiqepass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/iiqepass_pack.json.gz"
     },
     {
       "appSlug": "mdcatpass",
@@ -638,14 +637,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 3000,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T18:45:16+09:00",
-      "bytes": 216389,
-      "bytesRaw": 3307088,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:37+09:00",
+      "bytes": 336676,
+      "bytesRaw": 6264907,
       "encoding": "gzip",
-      "sha256Gz": "802e698baefefcd938d250b1490550087bbd778afdcc74a9065786f7df167508",
-      "sha256": "0557bddb7b5c093540307cc6a4bb788ff9cc57da5f7fadec23acfa99f438a071",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/mdcatpass_pack.json.gz"
+      "sha256Gz": "8b189167cd6de06602beb5b76edce8a3d1ffd49c97ba0099ed78f13b632e4142",
+      "sha256": "907e7208235b7aaf32c401c8b2cbb9dbf9bae4c8e5db459d5d0c591f1b74a3cb",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/mdcatpass_pack.json.gz"
     },
     {
       "appSlug": "nismvapass",
@@ -660,14 +659,14 @@
       ],
       "subjectCount": 12,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T22:01:54+09:00",
-      "bytes": 473768,
-      "bytesRaw": 5900200,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:37+09:00",
+      "bytes": 721553,
+      "bytesRaw": 10446714,
       "encoding": "gzip",
-      "sha256Gz": "37dda1cc95ce616e9161addd6db3e96977c184a137f325832184b53b91b09e9b",
-      "sha256": "b94710e4dd6681cc4da3a2890bcb1142f7562425be1927630d7d51f4fe07907d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/nismvapass_pack.json.gz"
+      "sha256Gz": "bb82d9c79165d5ad25647960da3e5b78a9b2444133479a9424d9371706a3ac2b",
+      "sha256": "ab5aebe0a733e90882a64a0d7f9de8e4e46f3c1236a564e21d7d7cc78ff34848",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/nismvapass_pack.json.gz"
     },
     {
       "appSlug": "nepalseepass",
@@ -682,14 +681,14 @@
       ],
       "subjectCount": 8,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T07:17:56+09:00",
-      "bytes": 372973,
-      "bytesRaw": 3298434,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:37+09:00",
+      "bytes": 569508,
+      "bytesRaw": 5908146,
       "encoding": "gzip",
-      "sha256Gz": "d8271ea6229f5360beeb989ff601b407de3fc31a7e8889a8356adbc5c1b72690",
-      "sha256": "952c0540bffd04d8cc60056e2b033e8e4e279ac1d3fe957426539a16bf00dffe",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/nepalseepass_pack.json.gz"
+      "sha256Gz": "408858425152dc739c450e843dbcefdba0525c96f9afc78d8b8521bc99fbf503",
+      "sha256": "cf7a04fb50cc507236c3ba3d9820428574ff8e9b1bd972f9630024f236958fe2",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/nepalseepass_pack.json.gz"
     },
     {
       "appSlug": "criminologistpass",
@@ -704,14 +703,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T09:47:13+09:00",
-      "bytes": 955695,
-      "bytesRaw": 6052944,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:36+09:00",
+      "bytes": 1365484,
+      "bytesRaw": 10437105,
       "encoding": "gzip",
-      "sha256Gz": "eda257983adf36dbb4bf50a0360024d99be73514be3e5b5b91105e674d2f6e44",
-      "sha256": "8d35b248add9c738cbfd85987a754262db4244baf0e12071e6d128611d45b9fc",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/criminologistpass_pack.json.gz"
+      "sha256Gz": "3836e8e78c5e3ca6b696bb63cb313a19e388abfae6696af0a0220dd4833c9631",
+      "sha256": "2169271cc5ba01f6b3feb2ca2ee3555224fa5a1f810e55ed42a5944c6204f0fe",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/criminologistpass_pack.json.gz"
     },
     {
       "appSlug": "letpass",
@@ -733,7 +732,7 @@
       "encoding": "gzip",
       "sha256Gz": "0a00bc92cf67420050ae96ea5a6fc5567def929f56773e08ce450509c9445763",
       "sha256": "cd117ac5206d5802cd8230b71ac06d90f6aefec7f838d3dff9d7470d8b392b42",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/letpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/letpass_pack.json.gz"
     },
     {
       "appSlug": "rrbntpcpass",
@@ -748,14 +747,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-14T10:16:45+09:00",
-      "bytes": 420593,
-      "bytesRaw": 2992661,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:51+09:00",
+      "bytes": 420793,
+      "bytesRaw": 2993177,
       "encoding": "gzip",
-      "sha256Gz": "9da34b631a6e8e173fdfb975371cb709916d25065f89d13455cae9a813d631c5",
-      "sha256": "95a8be11ac720a8aa723bb0665f6c24214901ba54703d9038ababf82111472b1",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/rrbntpcpass_pack.json.gz"
+      "sha256Gz": "9baa2bec5a0db72cd2ec1140b376daa43882cf4724561b4e0070e86da331b16b",
+      "sha256": "1e106112a73e6c7771ab12afed4ffae0084d76178483bf7e82b3d2921bc42f05",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/rrbntpcpass_pack.json.gz"
     },
     {
       "appSlug": "sg-sec-g3-2027",
@@ -770,14 +769,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T08:04:15+09:00",
-      "bytes": 244501,
-      "bytesRaw": 5099620,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:38+09:00",
+      "bytes": 360284,
+      "bytesRaw": 8529865,
       "encoding": "gzip",
-      "sha256Gz": "74cb1b7a53772cac1262f44c2076ad9e65fa6ce882845f92a351ef7cd2f5e35e",
-      "sha256": "5733b53404f9081838c01590eefa1b294f7742f5d3628634c9d170041c4c675f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/sg-sec-g3-2027_pack.json.gz"
+      "sha256Gz": "ed1269d5624f82173d857a23e74a6fe57c47233d6d8988feddeb918efe06ab78",
+      "sha256": "7eb280589de0a4a5b5c8736413b57d84787a1e08d8d10ee1062022fb213c2349",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/sg-sec-g3-2027_pack.json.gz"
     },
     {
       "appSlug": "in-ssc-cgl-2027",
@@ -792,14 +791,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:39+09:00",
-      "bytes": 307250,
-      "bytesRaw": 3406899,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:36+09:00",
+      "bytes": 443051,
+      "bytesRaw": 5653712,
       "encoding": "gzip",
-      "sha256Gz": "a8106e13305d6a5941388112796896a9c8a3ede450035f998dd12c2f44b8e3e5",
-      "sha256": "8c9353ec26850682c3f1d3b30fd19e23271a5fb3d21e0fe2e6752ef18fceac4e",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/in-ssc-cgl-2027_pack.json.gz"
+      "sha256Gz": "fa1422890df99489b68fe51becc618cef0fd1b3013939c45ae913a28540072ec",
+      "sha256": "af1db30410e796617b2a7f87bd2f2a7ad3f468cc999ae7c942c02299e9d3f4fa",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-ssc-cgl-2027_pack.json.gz"
     },
     {
       "appSlug": "sa-tahsili-2027",
@@ -814,14 +813,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:40+09:00",
-      "bytes": 586706,
-      "bytesRaw": 4244078,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:38+09:00",
+      "bytes": 805012,
+      "bytesRaw": 7473811,
       "encoding": "gzip",
-      "sha256Gz": "369fca8af4f5efc31cbcac8fdf42c30f6822d30fbb885b23a60bb3e80e4bbed6",
-      "sha256": "93dad604065c188cfaa6bf98aff5a7acb632f2bb04da76d72646428648f48fed",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/sa-tahsili-2027_pack.json.gz"
+      "sha256Gz": "2b8d55177aa7754c42a860d28f7c57d1516582c2de3491f6454566a5f5af89d8",
+      "sha256": "5867ba9a8e258ca0ab6e731a6a3086479c3ce1e5360107f217a2e66afde088d5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/sa-tahsili-2027_pack.json.gz"
     },
     {
       "appSlug": "vn-vnuhcm-dgnl-2026",
@@ -843,7 +842,7 @@
       "encoding": "gzip",
       "sha256Gz": "66457bad6d23c00cd3a66d4a2cd557381e3e738d7d823acf7ffcf169955bd516",
       "sha256": "44ccf291407c24b337f6a5cabe4e821b6e81951e5c0eaddb4fee5c7327efab35",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/vn-vnuhcm-dgnl-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/vn-vnuhcm-dgnl-2026_pack.json.gz"
     },
     {
       "appSlug": "il-pet-2027",
@@ -858,14 +857,14 @@
       ],
       "subjectCount": 2,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:39+09:00",
-      "bytes": 200131,
-      "bytesRaw": 3615408,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:50+09:00",
+      "bytes": 347699,
+      "bytesRaw": 7908036,
       "encoding": "gzip",
-      "sha256Gz": "06d01ed1253e77a003cbe571c7d7df586914d880c4853a00cd0d023f30d86aa0",
-      "sha256": "38645382366f2aee9ae546b71cf7d3e251c5ab8d4658a3f63e1d679dd95b296a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/il-pet-2027_pack.json.gz"
+      "sha256Gz": "7e5f73c5f3e39fe882fa2f9f0045ae6bdb3b686111fef89f018e346f1655585d",
+      "sha256": "37db0342b2c6f3ed4ec84585ff5cabf10c639daf94b891ebb80c6f9754ccba24",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/il-pet-2027_pack.json.gz"
     },
     {
       "appSlug": "jo-tawjihi-2027",
@@ -880,14 +879,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T10:12:40+09:00",
-      "bytes": 309603,
-      "bytesRaw": 6603456,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:37+09:00",
+      "bytes": 428021,
+      "bytesRaw": 10259450,
       "encoding": "gzip",
-      "sha256Gz": "971a067b6d2e6209fd7476c7945232499e57e4982c236fc7c5bbad69c9876eab",
-      "sha256": "192c5668b29fdb031779c140010b117687f8343fce1af62ff791a892a7c00248",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jo-tawjihi-2027_pack.json.gz"
+      "sha256Gz": "591c7a1760e314065e3ff38007af390edb649d15c4d1a9ba59f94257e3af3d7d",
+      "sha256": "c0a872add82a696f7e5589fd68355a0e8ca30002c3cb8462baae803171cd9081",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/jo-tawjihi-2027_pack.json.gz"
     },
     {
       "appSlug": "ir-konkur-tajrobi-2027",
@@ -902,14 +901,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-15T08:04:14+09:00",
-      "bytes": 233506,
-      "bytesRaw": 4634950,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:36+09:00",
+      "bytes": 350369,
+      "bytesRaw": 7871966,
       "encoding": "gzip",
-      "sha256Gz": "bd39a7ac83f149ac90df6be9273ebdc1179f708909bc1b4e4cae05d0bd631eff",
-      "sha256": "0fba9938b027c18b1726fa3caaefb782745af8b350ac136f2cd4701446a9d6a9",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/ir-konkur-tajrobi-2027_pack.json.gz"
+      "sha256Gz": "16e7e39d4ce8fa61b434adc6d9a305072ff11dc2d62fe4fde9ee38b5ed46588b",
+      "sha256": "e4a7785fbd9cc69ff1a1a755e548ee91f54131f683b36f091475764da7d8acd2",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ir-konkur-tajrobi-2027_pack.json.gz"
     },
     {
       "appSlug": "np-loksewa-2083",
@@ -924,14 +923,14 @@
       ],
       "subjectCount": 2,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-16T05:22:40+09:00",
-      "bytes": 358820,
-      "bytesRaw": 9831024,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:38+09:00",
+      "bytes": 580830,
+      "bytesRaw": 16961491,
       "encoding": "gzip",
-      "sha256Gz": "ef5d486fe057631009faa60aa2dea8c7b33588ba5067f0ae82b9a6bbba5401c4",
-      "sha256": "8aefed1aed09e00fb768fc04fa9dbf55ca3f38722143e475640e4043ae9b7b2f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/np-loksewa-2083_pack.json.gz"
+      "sha256Gz": "7a8dd6fe94b33bcbe422dd4751e511e125851a195ef8e0462d6f8be2b32e7b83",
+      "sha256": "02f6da1950eb428ac14aebcba0ac5adb2370eb981f7a04c980e21f935ce3aa7a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/np-loksewa-2083_pack.json.gz"
     },
     {
       "appSlug": "mentalhealthpass",
@@ -953,7 +952,7 @@
       "encoding": "gzip",
       "sha256Gz": "ac71932ba943217feabb950396aa6bcf187d52f076c8318c9db575ef67486fd9",
       "sha256": "144bfb3a2dd573ea42dd36687df1d8f9985d21fc136be392fa21d71bb4ea95f1",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/mentalhealthpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/mentalhealthpass_pack.json.gz"
     },
     {
       "appSlug": "kojinhogopass",
@@ -975,7 +974,7 @@
       "encoding": "gzip",
       "sha256Gz": "0ae19e5a8c90cb161d6a0506f2dad174dce6d2bde86934cdf994046be9fbb6ff",
       "sha256": "d39a83a7100472626f115ef4e6f77872b825582f438f150e09167142921a7ad1",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kojinhogopass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/kojinhogopass_pack.json.gz"
     },
     {
       "appSlug": "twcreditpass",
@@ -997,7 +996,7 @@
       "encoding": "gzip",
       "sha256Gz": "8dc73a72c9a6db1a5efebb63f8efb06700687b7a0387fe0c23a224ca322e0c54",
       "sha256": "35dc5334c99201082ba7e1deb4824a9c6ea266185993d661b9d4aa1d95caf17c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twcreditpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twcreditpass_pack.json.gz"
     },
     {
       "appSlug": "jpkikenbutsu4",
@@ -1019,7 +1018,7 @@
       "encoding": "gzip",
       "sha256Gz": "1a2ad5edf77f27273ffab0285f8ded3999d6404a8888b89bf53637763d889970",
       "sha256": "ced12797884b700a4a304264f02713ca7840ed25349db3d3071a6850767431a4",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jpkikenbutsu4_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/jpkikenbutsu4_pack.json.gz"
     },
     {
       "appSlug": "jp-takken-fp-pro",
@@ -1041,7 +1040,7 @@
       "encoding": "gzip",
       "sha256Gz": "0f9806a565e454473d63cfcfa56ba7418ad5efe364759da13aa48858172069d9",
       "sha256": "4b99b56f786d85e6dda32c00510bd3fce10a62817c4d6d5b4464c8159346802a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jp-takken-fp-pro_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/jp-takken-fp-pro_pack.json.gz"
     },
     {
       "appSlug": "12-ttalki-jp-nisshoboki-3000",
@@ -1063,7 +1062,7 @@
       "encoding": "gzip",
       "sha256Gz": "7ef612a26cf6fdfd7fc787aab18575553982ec34a5727e24b26984bc1329badb",
       "sha256": "77b9eb6f4f5666cdb8f99a39816aa3c3255e1d7d12cb628867f9f688b07c6d18",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/12-ttalki-jp-nisshoboki-3000_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/12-ttalki-jp-nisshoboki-3000_pack.json.gz"
     },
     {
       "appSlug": "jpfutsumenkyo",
@@ -1085,7 +1084,7 @@
       "encoding": "gzip",
       "sha256Gz": "7ad77b15813b3c4b7cb5eb608103e9234691562677c6070fb2667bb63e731fb9",
       "sha256": "77648308cf819966366343da5ce58db2663c0a078b10c5d24adb84ed0a01f880",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jpfutsumenkyo_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/jpfutsumenkyo_pack.json.gz"
     },
     {
       "appSlug": "twaccountingpass",
@@ -1107,7 +1106,7 @@
       "encoding": "gzip",
       "sha256Gz": "04b9fa485d17e5e891d5f09bef3b420f73eeac29d48607dcac7a4c1923e22c4e",
       "sha256": "bde86563b27e481c784bdfacbe4de7f0008735f77443812a8c04743272493e75",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twaccountingpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twaccountingpass_pack.json.gz"
     },
     {
       "appSlug": "twbakerypass",
@@ -1129,7 +1128,7 @@
       "encoding": "gzip",
       "sha256Gz": "b503827e6297021fa78e8ab550a27ac54d6f878d69220870bebaab9be341d7c1",
       "sha256": "226f80fc716439e907afe91b61da8e564ee1e9ddd1774dfc49d7cc008b3761d0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twbakerypass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twbakerypass_pack.json.gz"
     },
     {
       "appSlug": "tw-physical-therapist-2026",
@@ -1151,7 +1150,7 @@
       "encoding": "gzip",
       "sha256Gz": "ab02f5c14f71be2967aa293c004c5f8fbeaba8accbdadd4adbf4429a313a1806",
       "sha256": "5ad46eac00623b2b366648fba62a74ac7205029c6b1019134bf5db0db2324358",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-physical-therapist-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-physical-therapist-2026_pack.json.gz"
     },
     {
       "appSlug": "tw-veterinarian-2026",
@@ -1173,7 +1172,7 @@
       "encoding": "gzip",
       "sha256Gz": "afb22ddc61b03d8764adb485a1595d5a39a55ddfd7df6a01696dd420b70e319c",
       "sha256": "a52c4c0577e3fbe5500aec54b34d9d57e82b28ed6f7f1b99ed56301ec9dc3949",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-veterinarian-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-veterinarian-2026_pack.json.gz"
     },
     {
       "appSlug": "twwealthpass",
@@ -1195,7 +1194,7 @@
       "encoding": "gzip",
       "sha256Gz": "d999c7de4851c2e5c18ad01cd3f35d76cffa86817179d24dfa24570c316b7a99",
       "sha256": "f3ed45a4346a0ebebe248b78408658a6a47824d53534392d81f9519a9ded66ab",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twwealthpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twwealthpass_pack.json.gz"
     },
     {
       "appSlug": "china-question-bank",
@@ -1210,14 +1209,14 @@
       ],
       "subjectCount": 20,
       "questionCount": 44969,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:19+09:00",
-      "bytes": 5268940,
-      "bytesRaw": 39347063,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 7568357,
+      "bytesRaw": 71467105,
       "encoding": "gzip",
-      "sha256Gz": "236cd81169aef346b1a6c834d478ede5732f5fad7a4c448f3c324ae0c2ab8738",
-      "sha256": "d94d4d54e9fc47544231bc3e49ce696596b43cbb5db28023b7a8a4b73bc01d99",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/china-question-bank_pack.json.gz"
+      "sha256Gz": "de238c2366c1d18daa915afc89841febd1d1ffee74d7e1dd3d2ded1986a99220",
+      "sha256": "d5fe463f85f25a3f16cefbb4e6cd1c6f6acbac9e9b4edc2f0ed48e81476c1c6b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/china-question-bank_pack.json.gz"
     },
     {
       "appSlug": "jpdenki2",
@@ -1239,7 +1238,7 @@
       "encoding": "gzip",
       "sha256Gz": "a5f43d71823f1ec89f82a31e3a81e0a949910157e3410e3a5460e5575bb0e783",
       "sha256": "8ae19b35b1b867596098a07a282b03f75f9882b8ca30f2005042c2647085e88c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jpdenki2_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/jpdenki2_pack.json.gz"
     },
     {
       "appSlug": "tw-tve-business-2027",
@@ -1261,7 +1260,7 @@
       "encoding": "gzip",
       "sha256Gz": "1c775f69ca88a63629e168472f87bb3842e6796e40a75e46bf6578c34cb44a70",
       "sha256": "e89b0b1d0d2686a3767f48e5ce44b05108576269420159874b16ba684a751157",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-tve-business-2027_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-tve-business-2027_pack.json.gz"
     },
     {
       "appSlug": "tw-tve-electrical-2027",
@@ -1283,7 +1282,7 @@
       "encoding": "gzip",
       "sha256Gz": "c154a4da7447f32b1d8b9ec345cb86450fdbe20ac7b5d9ea8196178156ef2c88",
       "sha256": "9217d7e89eefdea46669fe7f587016b2c2f7c9909298b29612275dd1f2f4aad6",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-tve-electrical-2027_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-tve-electrical-2027_pack.json.gz"
     },
     {
       "appSlug": "twotpass",
@@ -1305,7 +1304,7 @@
       "encoding": "gzip",
       "sha256Gz": "367ade2ede05e227f5ec0363203d5acd1440f2b856a462adce4270eba54cf691",
       "sha256": "225c171b7480dacf0d1d441d929cb83138bc65bd471e955d90240c10715659b3",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twotpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twotpass_pack.json.gz"
     },
     {
       "appSlug": "twcguidepass",
@@ -1327,7 +1326,7 @@
       "encoding": "gzip",
       "sha256Gz": "1a36328acdd3f434e7e27f43aa9120e6fbe30390ef49c721b850e1194087c32d",
       "sha256": "934e6f56ca0618dcd2885db9fd045355f0557a32a44bffe5c8de8bb8ae728bda",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twcguidepass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twcguidepass_pack.json.gz"
     },
     {
       "appSlug": "twcleaderpass",
@@ -1349,7 +1348,7 @@
       "encoding": "gzip",
       "sha256Gz": "77262410f652803220a308901b3bc63fa5f11015d51e4a0001a61a2ada4608d1",
       "sha256": "0cb9afa4e952ad99e773278856dae61d014023ec5eb3cbcaffa3a7ecc53c780c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twcleaderpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twcleaderpass_pack.json.gz"
     },
     {
       "appSlug": "tw-pharmacist-2026",
@@ -1371,7 +1370,7 @@
       "encoding": "gzip",
       "sha256Gz": "cc3c11a97c73b574ba904dbd7f31db4c5664f2b714bb3e669c643d5472324a53",
       "sha256": "edc549a1ff3978bd5c5111618f09c04f8232a9598bfeb04e309248b6258d8fdc",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-pharmacist-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-pharmacist-2026_pack.json.gz"
     },
     {
       "appSlug": "tw-nurse-2026",
@@ -1393,7 +1392,7 @@
       "encoding": "gzip",
       "sha256Gz": "173fe2b6d2e27dfa8ecf3a0122a2dca194ab2a0928268fadc462a6c4e6ce6e03",
       "sha256": "b5580a873b8f55e619f33dca7b80bf7c82741986f076af69c63b0b9507c7c2fa",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-nurse-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-nurse-2026_pack.json.gz"
     },
     {
       "appSlug": "kashikinpass",
@@ -1408,14 +1407,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13T12:39:39+09:00",
-      "bytes": 250158,
-      "bytesRaw": 6366042,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:37+09:00",
+      "bytes": 399033,
+      "bytesRaw": 11054936,
       "encoding": "gzip",
-      "sha256Gz": "15757e2eb43e72586442025d04a8241cc07882b15e748ec523d5c81a98496195",
-      "sha256": "203ba4697e251ed3ef032f046ead4821ac6d1c640b142dd3f497ce49f26f8f71",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kashikinpass_pack.json.gz"
+      "sha256Gz": "69e6acc55690dd863f38b8fea5656e9993a0a4c9dbdf23a0c50496f8bd17dd26",
+      "sha256": "e54f6dda02aa4262fc7a655a322e68a975dbcb5554052ecef69e51635ad31b70",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/kashikinpass_pack.json.gz"
     },
     {
       "appSlug": "chintaipass",
@@ -1430,14 +1429,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 3300,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-14T10:16:44+09:00",
-      "bytes": 746753,
-      "bytesRaw": 5558277,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:50+09:00",
+      "bytes": 752383,
+      "bytesRaw": 5620294,
       "encoding": "gzip",
-      "sha256Gz": "e9525da3f10368cbbe8f0aa8b51d1cf691997c66ba999ab2542baef5a9e12040",
-      "sha256": "7de840e83536aa61f24efdce1008bf91eab1087ecd75f692c4d1cb6cf8f781e0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/chintaipass_pack.json.gz"
+      "sha256Gz": "80f737b70514fedc48f448b20cf478a5133023c37c070a3b8c1712698602ae3d",
+      "sha256": "092e86d7540160f5591f291132f5c3aa75b5bdd2da8e7161580e09ac29d5c824",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/chintaipass_pack.json.gz"
     },
     {
       "appSlug": "twfleaderpass",
@@ -1459,7 +1458,7 @@
       "encoding": "gzip",
       "sha256Gz": "28c8ae440016c9c7b4af68a28ea1bb17f291c0778b8ff7290af8a1abb0f710fb",
       "sha256": "b6a6e330a52eb2ebb7886ec514edbb1f821614d2b846c91207875616d9afe60f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twfleaderpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twfleaderpass_pack.json.gz"
     },
     {
       "appSlug": "unkanpass",
@@ -1481,7 +1480,7 @@
       "encoding": "gzip",
       "sha256Gz": "5cc7ba0414f83a1dda46c8d43b98c0c005914df0a54fedb3242149a3949e6d63",
       "sha256": "da68594cd7f81b1ad8bb61c0437a4b41eb942ff650be0a56d4e3711baade10bd",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/unkanpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/unkanpass_pack.json.gz"
     },
     {
       "appSlug": "twradtechpass",
@@ -1503,7 +1502,7 @@
       "encoding": "gzip",
       "sha256Gz": "6152f3d061eb3b0f91a8d4436465202e21246864e78f80539026f73b8a451390",
       "sha256": "daa77a724af69a4682448ade7c82321b411e041006aad5b0c0bfd0ede5236941",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twradtechpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twradtechpass_pack.json.gz"
     },
     {
       "appSlug": "twmedtechpass",
@@ -1525,7 +1524,7 @@
       "encoding": "gzip",
       "sha256Gz": "798fa75d1120bf0d808ca1c75893e84245beec971f4cb9f1132396d293beba30",
       "sha256": "39c5079d81393808d6cd1d08599b8dd5e6840f303d0e382ecd8d1615a77a44ec",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twmedtechpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twmedtechpass_pack.json.gz"
     },
     {
       "appSlug": "twbankicpass",
@@ -1547,7 +1546,7 @@
       "encoding": "gzip",
       "sha256Gz": "57b32247e8865fab616612d4f322b7dc9e66905260970cb7240a2c8e191d3353",
       "sha256": "ad79e86c895a72d04a2bcf5186bd19aff1fe83c0f970e5f3f4800a53a2713455",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twbankicpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twbankicpass_pack.json.gz"
     },
     {
       "appSlug": "twofficeapppass",
@@ -1569,7 +1568,7 @@
       "encoding": "gzip",
       "sha256Gz": "1a71f8fa1c1d490d5c05e8f3729e693ccc8820f8b56dd4fadc79afd4285f4048",
       "sha256": "6cc423ff24f24af619a8be4465baac9d7f7d5213658854a560aaf1d96be4e201",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/twofficeapppass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/twofficeapppass_pack.json.gz"
     },
     {
       "appSlug": "denken3pass",
@@ -1584,14 +1583,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T09:17:39+09:00",
-      "bytes": 201186,
-      "bytesRaw": 3410891,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 263134,
+      "bytesRaw": 4760957,
       "encoding": "gzip",
-      "sha256Gz": "8f927d7e11a04772c5eb20e18823268dc693715ddcdface3dd0dbb69507ff094",
-      "sha256": "e829c25638bfc33003e93627bafcc673957909b8daf1cbcb473b63ab0216a23c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/denken3pass_pack.json.gz"
+      "sha256Gz": "b828b8d8de9e3cf6d15a8282b252e8413632859372011e31394de8de2b56c09c",
+      "sha256": "8056f9326f54006d515f62c0bf0e044c9ef5a287cb0641760aa196c50a38b816",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/denken3pass_pack.json.gz"
     },
     {
       "appSlug": "asia-gcc-id-driving-2026",
@@ -1609,14 +1608,168 @@
       ],
       "subjectCount": 4,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T13:43:43+09:00",
-      "bytes": 138459,
-      "bytesRaw": 2228588,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:49+09:00",
+      "bytes": 273403,
+      "bytesRaw": 5161441,
       "encoding": "gzip",
-      "sha256Gz": "aeecc01ec4fed14a3b2640407e5d67544508a8bab1a136b31d7318d8985594e8",
-      "sha256": "8b5ad17c591e0fa75b42ba35a4f00c370e86fcc55755e8f06a74451deba13c51",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-gcc-id-driving-2026_pack.json.gz"
+      "sha256Gz": "5dee62751c1b87d47f45cb0ea0ace5bf59530fe55af931be17f19971277d6cc1",
+      "sha256": "52f93c79c7b3699c7696cdea6a1355963b3b57e5ad3e8c2a8a024823216dfdae",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-gcc-id-driving-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "tw-tcm-physician-2027",
+      "appId": "tw-tcm-physician-2027",
+      "packageId": "kr.workinvision.tw-tcm-physician-2027",
+      "title": "대만 中醫師(한의사) 국가시험 마스터 — 6과목 4지선다 3,300문항 (中醫基礎醫學(一)(二)·中醫臨床醫學(一)~(四))",
+      "subtitle": "考選部 專門職業及技術人員高等考試中醫師考試分階段考試 · 6과목 전부 測驗式(4지선다 단일정답) · 각 과목 80문항·每題 1.25점·90분 · 第一·二階段 각각 總成績 60점 이상 합격(한 과목 0점 불합격) · 電腦化測驗",
+      "tagline": "대만 中醫師 국가고시는 第一階段(中醫基礎醫學(一)(二))과 第二階段(中醫臨床醫學(一)~(四))으로 나뉘며 6과목 모두 4지선다 단일선택(測驗式)입니다. 과목마다 80문항·90분이며, 각 단계 전 과목 평균 60점 이상이면 합격하고 한 과목이라도 0점이면 불합격입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "專門職業及技術人員高等考試中醫師考試分階段考試"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:32:47+09:00",
+      "bytes": 1167684,
+      "bytesRaw": 10674833,
+      "encoding": "gzip",
+      "sha256Gz": "af170427a69749e6f104e8f2604af320d3e6059a3903955757e379463057252f",
+      "sha256": "6f8767992f40385c8f3d88a0de14742d0d97afd3dad8492526e69fe98688d3e4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-tcm-physician-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "tw-respiratory-therapist-2027",
+      "appId": "tw-respiratory-therapist-2027",
+      "packageId": "kr.workinvision.tw-respiratory-therapist-2027",
+      "title": "대만 呼吸治療師(호흡치료사) 국가시험 마스터 — 6과목 4지선다 3,300문항 (心肺基礎醫學 · 基礎呼吸治療學 · 呼吸治療儀器設備學 · 呼吸器原理及應用 · 重症呼吸治療學 · 呼吸疾病學)",
+      "subtitle": "考選部 專門職業及技術人員高等考試呼吸治療師考試 · 6과목 전부 測驗式(4지선다 단일정답) · 각 과목 80문항·每題 1.25점·60분 · 總成績 60점 이상 합격(한 과목 0점 불합격) · 115年(2026) 2차 시험 컴퓨터화 시험(CBT)",
+      "tagline": "대만 呼吸治療師 국가고시는 6과목 모두 4지선다 단일선택(測驗式)이며 과목마다 80문항·60분입니다. 전 과목 평균 60점 이상이면 합격하고, 한 과목이라도 0점이면 불합격입니다. 생명 유지 장치인 인공호흡기와 산소 치료, 중환자 호흡 관리를 평가합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "專門職業及技術人員高等考試呼吸治療師考試"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:27:44+09:00",
+      "bytes": 1606043,
+      "bytesRaw": 12291287,
+      "encoding": "gzip",
+      "sha256Gz": "e0efd25aa36e25c5adc40e5c435c5a4522edf7a2ad56a6b1d530961153910dff",
+      "sha256": "3915585df1a6c047cad4a428091980d45b11a80553c05e3f9b082e1c671e7715",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-respiratory-therapist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "tw-dentist-2027",
+      "appId": "tw-dentist-2027",
+      "packageId": "kr.workinvision.tw-dentist-2027",
+      "title": "대만 牙醫師(치과의사) 국가시험 마스터 — 6과목 4지선다 3,300문항 (牙醫學(一)·牙醫學(二)·牙醫學(三)·牙醫學(四)·牙醫學(五)·牙醫學(六))",
+      "subtitle": "考選部 專門職業及技術人員高等考試牙醫師考試分階段考試 · 6과목 전부 測驗式(4지선다 단일정답) · 각 과목 80문항·每題 1.25점·60분 · 第一·二階段 각각 總成績 60점 이상 합격(한 과목 0점 불합격) · 電腦化測驗",
+      "tagline": "대만 牙醫師 국가고시는 第一階段(牙醫學(一)(二))과 第二階段(牙醫學(三)~(六))으로 나뉘며 6과목 모두 4지선다 단일선택(測驗式)입니다. 과목마다 80문항·60분이며, 각 단계 전 과목 평균 60점 이상이면 합격하고 한 과목이라도 0점이면 불합격입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "專門職業及技術人員高等考試牙醫師考試分階段考試"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:32:49+09:00",
+      "bytes": 1057673,
+      "bytesRaw": 11145017,
+      "encoding": "gzip",
+      "sha256Gz": "018bf12ff341e8b1ea572109aa3ccf4e389ab30157386468f7c72d4e6ec33e21",
+      "sha256": "077411ab1cab717a8439ce7e907471e1861e1c4b277783c4aca551ba06a5c8b5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-dentist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "tw-audiologist-2027",
+      "appId": "tw-audiologist-2027",
+      "packageId": "kr.workinvision.tw-audiologist-2027",
+      "title": "대만 聽力師(청각사) 국가시험 마스터 — 6과목 4지선다 3,300문항 (基礎聽力科學 · 行為聽力學 · 電生理聽力學 · 聽覺輔具原理與實務學 · 聽覺與平衡系統之創健與復健學 · 聽語溝通障礙科學（包括專業倫理）)",
+      "subtitle": "考選部 專門職業及技術人員高等考試聽力師考試 · 6과목 전부 測驗式(4지선다 단일정답) · 각 과목 50문항·每題 2.0점·60분 · 總成績 60점 이상 합격(한 과목 0점 불합격) · 115年(2026) 시험은 컴퓨터화 시험(CBT) 시행",
+      "tagline": "대만 聽力師 국가고시는 6과목 모두 4지선다 단일선택(測驗式)이며 과목마다 50문항·60분입니다. 전 과목 평균 60점 이상이면 합격하고, 한 과목이라도 0점이면 불합격입니다. 115年(2026) 시험은 6과목 각 50문항·每題 2.0점으로 치러졌습니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "專門職業及技術人員高等考試聽力師考試"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:32:15+09:00",
+      "bytes": 893336,
+      "bytesRaw": 8570202,
+      "encoding": "gzip",
+      "sha256Gz": "99668d76ed714598cec871513e3bf1e0cc3d692385da3cf0a89fc14a195f3dd4",
+      "sha256": "784275d637faa8c8fa376fe70bf74b25e0cb8880e5c20cee4817d02f2c1b30ee",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-audiologist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "tw-physician-2027",
+      "appId": "tw-physician-2027",
+      "packageId": "kr.workinvision.tw-physician-2027",
+      "title": "대만 醫師(의사) 국가시험 마스터 — 6과목 4지선다 3,300문항 (醫學(一)·醫學(二)·醫學(三)·醫學(四)·醫學(五)·醫學(六))",
+      "subtitle": "考選部 專門職業及技術人員高等考試醫師考試分階段考試 · 6과목 전부 測驗式(4지선다 단일정답) · 醫師(一) 醫學(一)(二) 각 100문항·每題 1.0점 / 醫師(二) 醫學(三)~(六) 각 80문항·每題 1.25점 · 각 과목 2시간 · 第一·二階段 각각 總成績 60점 이상 합격(한 과목 0점 불합격) · 電腦化測驗",
+      "tagline": "대만 醫師 국가고시는 醫師(一) 2과목(醫學(一)(二))과 醫師(二) 4과목(醫學(三)~(六))으로 나뉘며 6과목 모두 4지선다 단일선택(測驗式)입니다. 각 과목 2시간이며, 각 단계 전 과목 평균 60점 이상이면 합격하고 한 과목이라도 0점이면 불합격입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "專門職業及技術人員高等考試醫師考試分階段考試"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:27:59+09:00",
+      "bytes": 1642113,
+      "bytesRaw": 10972524,
+      "encoding": "gzip",
+      "sha256Gz": "2493d44cc494c41b7bea06538b71e34b8cdfd05047c86a7f870115b99366806e",
+      "sha256": "41750297805f9163767c9dee46fbe873271570dbab7aeb6ecdea90f38ed80c63",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-physician-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "tw-optometrist-2027",
+      "appId": "tw-optometrist-2027",
+      "packageId": "kr.workinvision.tw-optometrist-2027",
+      "title": "대만 驗光師(안경사) 국가시험 마스터 — 5과목 4지선다 (眼球解剖生理學與倫理法規·視覺光學·視光學·隱形眼鏡學與配鏡學·低視力學)",
+      "subtitle": "考選部 專門職業及技術人員高等暨普通考試驗光人員考試規則 (112-07-20 修正) · 驗光師 5과목 전부 測驗式(4지선다 단일정답) · 각 과목 50문항·每題 2.0점·60분 · 總成績 60점 이상 합격(한 과목 0점 불합격) · 115年(2026)부터 컴퓨터화 시험(CBT)",
+      "tagline": "대만 驗光師 국가고시는 5과목 모두 4지선다 단일선택(測驗式)이며 과목마다 50문항·60분입니다. 전 과목 평균 60점 이상이면 합격하고, 한 과목이라도 0점이면 불합격입니다. 驗光人員法상 6세 미만 아동의 驗光은 할 수 없고 15세 미만은 안과의사 지도하에 시행합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "專門職業及技術人員高等考試驗光師考試"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 894375,
+      "bytesRaw": 5877621,
+      "encoding": "gzip",
+      "sha256Gz": "259ba030b57cada17a82ed97d2656651846c69146248b595542dabbf922e981e",
+      "sha256": "9d0d333f1fd7a8938a35462b376fe03cb3e52b49586f73026dd57b86734d4822",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-optometrist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "tw-slp-2027",
+      "appId": "tw-slp-2027",
+      "packageId": "kr.workinvision.tw-slp-2027",
+      "title": "대만 언어치료사(語言治療師) 국가시험 마스터 — 6과목 4지선다 3,300문항 (基礎言語科學 · 神經性溝通障礙學 · 兒童語言障礙學 · 嗓音與吞嚥障礙學 · 構音與語暢障礙學 · 溝通障礙總論)",
+      "subtitle": "考選部 專門職業及技術人員高等考試語言治療師考試 · 6과목 전부 測驗式(4지선다 단일정답) · 각 과목 50문항·每題 2.0점·60분 · 總成績 60점 이상 합격(한 과목 0점 불합격) · 115年(2026) 2차 시험부터 컴퓨터화 시험(CBT) 시행",
+      "tagline": "대만 언어치료사 국가고시는 6과목 모두 4지선다 단일선택(測驗式)이며 과목마다 50문항·60분입니다. 전 과목 평균 60점 이상이면 합격하고, 한 과목이라도 0점이면 불합격입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "專門職業及技術人員高等考試語言治療師考試"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-19T05:16:21+09:00",
+      "bytes": 807574,
+      "bytesRaw": 6614462,
+      "encoding": "gzip",
+      "sha256Gz": "511109bb344c351acde265b0fba2db80ef7901a85763faf8fd1a0cd2ba5fd11c",
+      "sha256": "ff6cb1fc79e40973c439656076d285010baa6722c1ddb3d91bf92155b8337c73",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-slp-2027_pack.json.gz"
     },
     {
       "appSlug": "tw-driving-gsat-2026",
@@ -1632,14 +1785,58 @@
       ],
       "subjectCount": 3,
       "questionCount": 2142,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T09:17:50+09:00",
-      "bytes": 114293,
-      "bytesRaw": 1796569,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:51+09:00",
+      "bytes": 216580,
+      "bytesRaw": 3873818,
       "encoding": "gzip",
-      "sha256Gz": "3ad8664511a9fdff1553d5d3bb4292795e440fb17839fdf5fd176c3ba82eb9ab",
-      "sha256": "b6eecc7ee3ca17939a3e2a3279f4d3e030ccb95140f14ef0c780e7672048b757",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/tw-driving-gsat-2026_pack.json.gz"
+      "sha256Gz": "136935644c020f816506983890d67c683b37a6bf4c82857c71fe4b902440ae89",
+      "sha256": "5a9ab552f519cb382585f2096b15f6ddac5daf86c35724550d9bd450cb662e6a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-driving-gsat-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "tw-midwife-2027",
+      "appId": "tw-midwife-2027",
+      "packageId": "kr.workinvision.tw-midwife-2027",
+      "title": "대만 조산사(助產師) 국가시험 마스터 — 5과목 4지선다 (基礎醫學·基本護理學與護理行政·各科護理學·助產學(一)·助產學(二) · 310문항 · 과목별 50/50/50/80/80문항 · 60분)",
+      "subtitle": "考選部 專門職業及技術人員高等考試醫事人員考試 助產師 · 5과목 전부 測驗式(單一選擇題, 4지선다 단일정답) · 각 과목 60분 · 基礎醫學 50문항(每題 2.0점) · 基本護理學與護理行政 50문항(2.0점) · 各科護理學 50문항(2.0점) · 助產學(一) 80문항(1.25점) · 助產學(二) 80문항(1.25점) · 總成績 60점 이상 합격(한 과목 0점 불합격, 결시 과목은 0점)",
+      "tagline": "대만 조산사 국가고시는 5과목 모두 4지선다 단일선택(測驗式)이며, 基礎醫學·基本護理學與護理行政·各科護理學은 각 50문항(每題 2.0점), 助產學(一)·助產學(二)는 각 80문항(每題 1.25점), 과목마다 60분입니다. 5과목 평균 60점 이상이면 합격하고, 한 과목이라도 0점이면 불합격입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "專門職業及技術人員高等考試醫事人員考試 助產師 — 基礎醫學 50 · 基本護理學與護理行政 50 · 各科護理學 50 · 助產學(一) 80 · 助產學(二) 80 = 310문항, 각 과목 60분, 전 과목 測驗式 4지선다, 總成績 60점 이상 합격(한 과목 0점 불합격)"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:44+09:00",
+      "bytes": 1360056,
+      "bytesRaw": 12392617,
+      "encoding": "gzip",
+      "sha256Gz": "5085343c02e7e01437e747c208752f2f9b8a1bb688b941fc47974f74cb8d8415",
+      "sha256": "134c74065912b1dd58932eebddac1d5790b116af15b8769689718949abe8c80a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-midwife-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "tw-dental-technologist-2027",
+      "appId": "tw-dental-technologist-2027",
+      "packageId": "kr.workinvision.tw-dental-technologist-2027",
+      "title": "대만 치과기공사(牙體技術師) 국가시험 마스터 — 필기 4과목 4지선다 (牙體技術學(一)~(四) · 각 50문항 · 60분 · 每題 2.00점 · 총 200문항)",
+      "subtitle": "考選部 專門職業及技術人員高等考試牙體技術師 · 筆試 4과목 전부 測驗式(單一選擇題, 4지선다 단일정답) · 각 과목 50문항(每題 2.00점)·60분 · 牙體技術學(一) 口腔解剖生理學·牙體形態學·牙科材料學 · 牙體技術學(二) 固定義齒技術學 · 牙體技術學(三) 全口活動義齒技術學·活動局部義齒技術學 · 牙體技術學(四) 牙科矯正技術學·兒童牙科技術學·牙技法規與倫理學 · 총 200문항 + 實地測驗 4시간 · 總成績 60점 이상 합격(한 과목 0점 또는 實地測驗 평균 60점 미만 불합격)",
+      "tagline": "대만 치과기공사(牙體技術師) 국가고시는 필기 4과목 모두 4지선다 단일선택(測驗式)이며, 각 과목 50문항(每題 2.00점)·60분입니다. 牙體技術學(一)은 口腔解剖生理學·牙體形態學·牙科材料學, (二)는 固定義齒技術學, (三)은 全口活動義齒技術學·活動局部義齒技術學, (四)는 牙科矯正技術學·兒童牙科技術學·牙技法規與倫理學을 다룹니다. 별도로 4시간의 實地測驗(牙體解剖形態雕刻·全口活動義齒排列)이 있으며, 總成績 60점 이상이면 합격하지만 한 과목 0점이거나 實地測驗 평균이 60점 미만이면 불합격입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "專門職業及技術人員高等考試牙體技術師 — 牙體技術學(一)~(四) 각 50문항 = 200문항, 과목당 60분, 전 과목 測驗式 4지선다, 總成績 60점 이상 합격(한 과목 0점·實地測驗 60점 미만 불합격)"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:44+09:00",
+      "bytes": 1694462,
+      "bytesRaw": 13549507,
+      "encoding": "gzip",
+      "sha256Gz": "9027809ba80bbdf78270e2e8e931cc183c493d77a18a155207f651f55f6c29cc",
+      "sha256": "c6016429efe400eac4b3c7a4ca877e4fc5db6dfef3473ada0fffaff22f410c80",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/tw-dental-technologist-2027_pack.json.gz"
     },
     {
       "appSlug": "sea-sg-hk-my-driving-2026",
@@ -1656,14 +1853,14 @@
       ],
       "subjectCount": 3,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T11:09:39+09:00",
-      "bytes": 134534,
-      "bytesRaw": 1573064,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 249546,
+      "bytesRaw": 3626273,
       "encoding": "gzip",
-      "sha256Gz": "ccc383fae16a468a97c8d3cc09861f94b82872edde8d782083b73d685b59b02b",
-      "sha256": "3d4bb5d1ebb7c63d5ae94c314a7143a3771b336165e1899822caecde2772ea6d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/sea-sg-hk-my-driving-2026_pack.json.gz"
+      "sha256Gz": "022a4c3a1b47c0245aeed21a52fd9890927ed414abb88f13ffe7df24a50b77b4",
+      "sha256": "07ea3945bf02c62ceb786b729b5b8ff20d9c4a19adaeabaf2f582e5c8ab7dfa8",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/sea-sg-hk-my-driving-2026_pack.json.gz"
     },
     {
       "appSlug": "thptpass",
@@ -1678,14 +1875,14 @@
       ],
       "subjectCount": 10,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T18:45:26+09:00",
-      "bytes": 214456,
-      "bytesRaw": 2534104,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 341634,
+      "bytesRaw": 5073266,
       "encoding": "gzip",
-      "sha256Gz": "e03c140f37b9b86bdc745b1c4fdd3adc0632f22f8c827725bb86700067fe45d0",
-      "sha256": "07d1992ea9038ef9044da040ffa3d55909ad769fedcbb1a949b290b77a217926",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/thptpass_pack.json.gz"
+      "sha256Gz": "c9b52094961dbe9adaedc62d3a76f6a6ebbb44ea5a553306e504f660158e073d",
+      "sha256": "09c71a1e4270264cc729422b6aaae00d70624907588b1bdd2ab3e902a3d7d40f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/thptpass_pack.json.gz"
     },
     {
       "appSlug": "quduratpass",
@@ -1700,14 +1897,36 @@
       ],
       "subjectCount": 8,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T11:47:36+09:00",
-      "bytes": 382985,
-      "bytesRaw": 4154975,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 477032,
+      "bytesRaw": 5743150,
       "encoding": "gzip",
-      "sha256Gz": "2f7dc81208cbc3302188be3648b6907f5252edae2af92966cf0c3207061cd04d",
-      "sha256": "6cbc17f3422334dae10b666036413ad67b246564af498cf2c70dd5358e393e25",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/quduratpass_pack.json.gz"
+      "sha256Gz": "20761dbfc58a98d43567944d927c8bb395fa9192402afd1c6eccb64108326ebd",
+      "sha256": "12a2ef57d40e16952660c2d6d339a75035bddfd0f915f5b77a4d8e90551b54a5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/quduratpass_pack.json.gz"
+    },
+    {
+      "appSlug": "sa-smle-2027",
+      "appId": "sa-smle-2027",
+      "packageId": "kr.workinvision.sa-smle-2027",
+      "title": "사우디 의사면허시험(SMLE) 마스터 — Saudi Medical Licensure Examination 4과목 37단원 4지선다 3,300문항 (Medicine · Obstetrics and Gynecology · Pediatrics · Surgery)",
+      "subtitle": "Saudi Commission for Health Specialties (SCFHS) · Saudi Medical Licensure Examination (SMLE) · 2 blocks × 100 questions = 200 MCQs (up to 10% pilot) · 120 minutes per block · four options, one best answer · passing score 560 on the 200–800 scale · blueprint Medicine 30% / Obstetrics and Gynecology 25% / Pediatrics 25% / Surgery 20% · no negative marking",
+      "tagline": "사우디보건전문직위원회(SCFHS)가 주관하는 Saudi Medical Licensure Examination(SMLE)은 100문항씩 2개 블록(블록당 120분, 총 4시간)으로 치르는 컴퓨터 기반 4지선다 단일최선답 시험입니다. 문항은 네 개 선택지 중 하나의 최선답을 고르며, 출제 비율은 Medicine 30% · Obstetrics and Gynecology 25% · Pediatrics 25% · Surgery 20%(±5%)입니다. 합격 기준은 200~800 점수 척도에서 560점입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Saudi Medical Licensure Examination (SMLE) — Medicine · Obstetrics and Gynecology · Pediatrics · Surgery (SCFHS Examination Content Guideline, 2026 Blueprint)"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:31:32+09:00",
+      "bytes": 2370733,
+      "bytesRaw": 18721937,
+      "encoding": "gzip",
+      "sha256Gz": "58fc4e4ad48b2f757760162bf48c8159ad3ca37b18303cefebb1b66c0ff5d542",
+      "sha256": "e696089d133326f7b42f6aa6df900aa9f751f2db40c394ee6cc0e53cf75385fe",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/sa-smle-2027_pack.json.gz"
     },
     {
       "appSlug": "ch-autotheorie-2026",
@@ -1729,7 +1948,7 @@
       "encoding": "gzip",
       "sha256Gz": "2968615b988de8fa54fe01c1b0b8ca77a9cc5edcece99b760ae9594fd44a1c7b",
       "sha256": "78765fd8833777282f531885a7b4ebe1a92e823ae924aed440fab2ecc9ef6729",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/ch-autotheorie-2026_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ch-autotheorie-2026_pack.json.gz"
     },
     {
       "appSlug": "asia-dlt-lto-upsc-2026",
@@ -1747,14 +1966,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T12:52:23+09:00",
-      "bytes": 156208,
-      "bytesRaw": 1998799,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:14+09:00",
+      "bytes": 305873,
+      "bytesRaw": 4710601,
       "encoding": "gzip",
-      "sha256Gz": "1e58855696e89be2ae703e7c72e7a47661c274159d027993aae47a8238ad56a1",
-      "sha256": "c4e0d2156c174fd194a94161bd28ce9bb851679cb2ed352289a04940a98877f2",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-dlt-lto-upsc-2026_pack.json.gz"
+      "sha256Gz": "8f76d2e48d3dd9ac25457c1488d624e35b52dc4f96bc4a7fb8fa07afef6f5a1d",
+      "sha256": "3e798dcd64435f6005389686d7ceac3aba09ec56de0314e3a7ee93857848ebcb",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-dlt-lto-upsc-2026_pack.json.gz"
     },
     {
       "appSlug": "gatepass",
@@ -1776,7 +1995,7 @@
       "encoding": "gzip",
       "sha256Gz": "0b99b79e258836ba1ab9adb809eba47c81610a840f892e63040eeaa5787c6055",
       "sha256": "ef8e3aac8d129b8267c3c8648c59ccbac933e527f3fcd1bd7c7349d0768e9b21",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/gatepass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/gatepass_pack.json.gz"
     },
     {
       "appSlug": "in-upsc-nda-2027",
@@ -1791,14 +2010,36 @@
       ],
       "subjectCount": 3,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:01+09:00",
-      "bytes": 667974,
-      "bytesRaw": 4799999,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:36+09:00",
+      "bytes": 885844,
+      "bytesRaw": 7826907,
       "encoding": "gzip",
-      "sha256Gz": "1bcd8c5ec4a190681b3b99658d390a2ad8f3861c11578bd5b2667599f22c8fcb",
-      "sha256": "03f9340f7fed41dc789dfa10e98e6d44370061c6bb0cafdc4df7a4e75d55a64f",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/in-upsc-nda-2027_pack.json.gz"
+      "sha256Gz": "bc7f752706395e6f7cd634f7d4e897b20300c87da3f6b4f351bb54dd438d0902",
+      "sha256": "d9e7b6b3f3f7c72ba54ffed56ccc06bcc4fef98002ca7b0c979f4ad866fd6e3d",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-upsc-nda-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "in-nism-viii-equity-derivatives-2027",
+      "appId": "in-nism-viii-equity-derivatives-2027",
+      "packageId": "kr.workinvision.in-nism-viii-equity-derivatives-2027",
+      "title": "인도 NISM Series VIII 주식 파생상품 자격시험 — NISM-Series-VIII: Equity Derivatives Certification Examination (NISM 워크북 10개 장 · 3,300문항 · 100문항 · 120분 · 합격 60% · 오답 25% 감점 · 4지선다)",
+      "subtitle": "National Institute of Securities Markets (NISM) — NISM-Series-VIII: Equity Derivatives Certification Examination: 100 marks — 100 questions of 1 mark each, 2 hours; negative marking of 25% of the marks assigned to each question; passing score 60%; certificate validity 3 years (fee ₹1,500 plus gateway charges); administered by NISM as mandated under SEBI (Certification of Associated Persons in the Securities Markets) Regulations, 2007. Workbook (Workbook Version: December 2024; the September 2026 edition is posted on NISM's flip-book site) — Syllabus Outline with Weights: Chapter 1 Basics of Derivatives 10; Chapter 2 Understanding the Index 5; Chapter 3 Introduction to Forwards and Futures 20; Chapter 4 Introduction to Options 20; Chapter 5 Strategies using equity futures and equity options 10; Chapter 6 Trading Mechanism 10; Chapter 7 Introduction to Clearing and Settlement System 10; Chapter 8 Legal and Regulatory Environment 5; Chapter 9 Accounting and Taxation 5; Chapter 10 Sales Practices and Investors Protection Services 5 = 100.",
+      "tagline": "인도 증권시장교육원(NISM)이 시행하는 주식 파생상품 자격시험(NISM-Series-VIII: Equity Derivatives)입니다. 100문항 · 2시간 · 합격 60% · 오답 25% 감점의 4지선다 시험이며, 워크북은 기초 파생상품, 지수, 선도·선물, 옵션, 매매전략, 거래 메커니즘, 청산·결제, 법규, 회계·세무, 판매실무·투자자보호의 10개 장으로 구성되고 장별 배점(10/5/20/20/10/10/10/5/5/5)이 공개되어 있습니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "NISM-Series-VIII: Equity Derivatives Certification Examination — National Institute of Securities Markets (NISM): 100 questions × 1 mark · 2 hours · negative marking 25% · pass 60% · workbook chapters 1–10 weights 10/5/20/20/10/10/10/5/5/5"
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:41+09:00",
+      "bytes": 3092908,
+      "bytesRaw": 27248649,
+      "encoding": "gzip",
+      "sha256Gz": "9eca6edab94b3121917f1fb2c96337b3f2d61d2befbbe096a8eb2873643600be",
+      "sha256": "4080dd4475820f6d7b193599e2f3ac934163f91ba86c762f00e08afea1470f83",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-nism-viii-equity-derivatives-2027_pack.json.gz"
     },
     {
       "appSlug": "ugcnetpass",
@@ -1820,7 +2061,7 @@
       "encoding": "gzip",
       "sha256Gz": "de88afde6ee2cc5598c35e3ad638c9853e37d1972708eb4b10f9bf1338729c4c",
       "sha256": "97a2b61f0ff83c68bffde8ba5ca4d5577490dfba8e07b6c7c01c0de1b8bce68c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/ugcnetpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ugcnetpass_pack.json.gz"
     },
     {
       "appSlug": "cuetugpass",
@@ -1842,7 +2083,7 @@
       "encoding": "gzip",
       "sha256Gz": "4bd0e4456d49b239999fa8b8b74dabfa059ba5ca27e5996ef6b147fa3dc80a16",
       "sha256": "e88a704688fad85d8309fe1372a6193ef8e275428d91afb2a1433ac4f78fec2c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/cuetugpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/cuetugpass_pack.json.gz"
     },
     {
       "appSlug": "kenchikushi1pass",
@@ -1857,14 +2098,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T11:09:32+09:00",
-      "bytes": 204533,
-      "bytesRaw": 3562345,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 280770,
+      "bytesRaw": 5510300,
       "encoding": "gzip",
-      "sha256Gz": "7789b3e1a36cceec10f3c3a78c561cc3ae9296870f4a2adaee69d967ff321506",
-      "sha256": "023bf56c2640db6ffe3f0b3f926739497cf4dbf7a1cf9df61e55feae63ae70d7",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kenchikushi1pass_pack.json.gz"
+      "sha256Gz": "4f7f73be82e0afd49ad05a619a7e5d376b0e2bad4a383ebb27422e02343fdffc",
+      "sha256": "34fa500b2eaad8fcdfaf27944fb7fafa6ca683c48879be3dd3f14a5591886e7b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/kenchikushi1pass_pack.json.gz"
     },
     {
       "appSlug": "02-ttalki-jp-itpassport-fe",
@@ -1879,14 +2120,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 1883,
-      "version": "1.0.2",
-      "updatedAt": "2026-12-13T17:52:23+09:00",
-      "bytes": 190391,
-      "bytesRaw": 1410754,
+      "version": "1.0.3",
+      "updatedAt": "2026-12-21T05:30:49+09:00",
+      "bytes": 297531,
+      "bytesRaw": 3558202,
       "encoding": "gzip",
-      "sha256Gz": "e0f93df42fa2d217c471e87b16ca0387806f97c3fdbe4a3b4b6f405df33f32fe",
-      "sha256": "7049925e45d5f1c0327ad48c26acbe92916ea36aac8520834b12f9e4dcfb14ff",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/02-ttalki-jp-itpassport-fe_pack.json.gz"
+      "sha256Gz": "1281de1673b3bff06e8b784c2c32e62fdfcec20a6a307e8f7ff87a5e1b26873f",
+      "sha256": "ad465a548b6ed9da384f3c430e57f25b36588e8fbf68505807c2ec7b962b4faa",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/02-ttalki-jp-itpassport-fe_pack.json.gz"
     },
     {
       "appSlug": "jp-kaigo-2026",
@@ -1901,14 +2142,14 @@
       ],
       "subjectCount": 1,
       "questionCount": 2440,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:19+09:00",
-      "bytes": 252208,
-      "bytesRaw": 1784118,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:51+09:00",
+      "bytes": 370224,
+      "bytesRaw": 4738213,
       "encoding": "gzip",
-      "sha256Gz": "f82027440d48cfb38b6f056d2262ace81540e322202b534a3eb0d7ead4ad60fe",
-      "sha256": "7925a80dc1d1d4b5502a111c29a1ed16896a167b74a71fe36f409369d488ff5c",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jp-kaigo-2026_pack.json.gz"
+      "sha256Gz": "71e7fa469886e6953cf3bed91ed9d3c320f13096559a91f98bf01ac6c991d994",
+      "sha256": "6a07eead287de03c48a08e40c76b48224498799a9ac2a3f8080739afa547edb5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/jp-kaigo-2026_pack.json.gz"
     },
     {
       "appSlug": "caremanagerpass",
@@ -1930,7 +2171,7 @@
       "encoding": "gzip",
       "sha256Gz": "f5fc24321bf22f0e8f1385da2aa7e617b7d6cc614985a19da3d01b5f7582ebdf",
       "sha256": "d8f49bd21d9d7db1ae52bb0b3eb62638412d3417d80daa34b0978eb555ccb522",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/caremanagerpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/caremanagerpass_pack.json.gz"
     },
     {
       "appSlug": "kanrishuninpass",
@@ -1945,14 +2186,14 @@
       ],
       "subjectCount": 5,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-14T10:16:45+09:00",
-      "bytes": 227407,
-      "bytesRaw": 4182333,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:51+09:00",
+      "bytes": 394005,
+      "bytesRaw": 8948909,
       "encoding": "gzip",
-      "sha256Gz": "3a7879c843cf0c45e75018c6b99f1b028042c209a054c7901c8e9fc4ab740d20",
-      "sha256": "ba8407168308e9c4387d0a71f644cc48b696e0884f43e5b8d04352cda26253c5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kanrishuninpass_pack.json.gz"
+      "sha256Gz": "32454140d10cce6e881443fb942e026788cc85add38eaffa938df39baeb26fed",
+      "sha256": "566392c5f9699fa367e58c9d067f53a925712e628694a15a5be0502c2afba14b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/kanrishuninpass_pack.json.gz"
     },
     {
       "appSlug": "kanrieiyoushipass",
@@ -1967,14 +2208,14 @@
       ],
       "subjectCount": 10,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-14T10:16:45+09:00",
-      "bytes": 257236,
-      "bytesRaw": 3368383,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:51+09:00",
+      "bytes": 407817,
+      "bytesRaw": 8220809,
       "encoding": "gzip",
-      "sha256Gz": "337be0d0ff9113385caea25c50aed731b8035d7fd4ea73f0b2c3ef6c00362af0",
-      "sha256": "352a0f0d4e5bc27db02b3deb1e001916e230c78ba0228e892b5c44011d312116",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kanrieiyoushipass_pack.json.gz"
+      "sha256Gz": "b572cde036a1da770914fdb13095ce189b430c9d1c8070af139708822f65159c",
+      "sha256": "cab878a26025c310e765d85961e553520e104b3b638dc8faca3cd7a1af7e8db2",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/kanrieiyoushipass_pack.json.gz"
     },
     {
       "appSlug": "japancommonpass",
@@ -1996,7 +2237,7 @@
       "encoding": "gzip",
       "sha256Gz": "c19e807cd2071a5f7f8614526da63e562e45c4235fe8240e384ed2248d920620",
       "sha256": "31d57fd2e6c7f030280d4bad60e8fe135f0e2c9ddb3d86c4da22623d2440b2be",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/japancommonpass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/japancommonpass_pack.json.gz"
     },
     {
       "appSlug": "shafukupass",
@@ -2011,14 +2252,14 @@
       ],
       "subjectCount": 19,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T11:09:39+09:00",
-      "bytes": 240412,
-      "bytesRaw": 3426249,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:51+09:00",
+      "bytes": 272490,
+      "bytesRaw": 4149205,
       "encoding": "gzip",
-      "sha256Gz": "9d5d765d05c1b20d82b3708b0da2b2d8e2f230966c4e27f4392889d406cd2fbf",
-      "sha256": "d96470d876fdc08f599d6723e45d956061ab808f313bb7a86f631aa4a31df99d",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/shafukupass_pack.json.gz"
+      "sha256Gz": "22004244ac4a4f01b7f3d894fe4659835fe3f01828fc98193c8ee5cf4eb38a95",
+      "sha256": "e4b306b1f0096854a593fde3f0e238b71f8bc99b5ffef3614f744f7fadc9e9ab",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/shafukupass_pack.json.gz"
     },
     {
       "appSlug": "jp-sonpo-2026",
@@ -2033,14 +2274,14 @@
       ],
       "subjectCount": 1,
       "questionCount": 2373,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-10T15:49:19+09:00",
-      "bytes": 101506,
-      "bytesRaw": 1378357,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:51+09:00",
+      "bytes": 172555,
+      "bytesRaw": 3523798,
       "encoding": "gzip",
-      "sha256Gz": "9a72cec6daceafde2e202430827cb2d89faff171dde52ede339fd6a91830f87e",
-      "sha256": "6d266de155e7c81958136b9ae456a2f6337d56d5c3912b7c8a1c9922ab5023e0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jp-sonpo-2026_pack.json.gz"
+      "sha256Gz": "75a5a431a9bcd6deb3be956e7e4bbc646ffbc6e03f229cc4d7f435bc5a7ccd0d",
+      "sha256": "4876586320615552e2e54702897445d579766e4c96dfa62d55e6392a9d21cec2",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/jp-sonpo-2026_pack.json.gz"
     },
     {
       "appSlug": "travelmgrpass",
@@ -2056,14 +2297,14 @@
       ],
       "subjectCount": 7,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T11:09:41+09:00",
-      "bytes": 209498,
-      "bytesRaw": 3535415,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:16+09:00",
+      "bytes": 272502,
+      "bytesRaw": 4979584,
       "encoding": "gzip",
-      "sha256Gz": "119ffe2b3b8fba50c29589281002440bcbe2c546485a8186e7a9d36cc7e4896f",
-      "sha256": "f8793f709dbbf52655ce0ae8ea17cca18f406457fb172e31f24bdc2daed119e5",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/travelmgrpass_pack.json.gz"
+      "sha256Gz": "e5491b147b3197b0ac501a1ff80a6628572832855c07223cc9690bf2928db542",
+      "sha256": "41a271a8f921e5ef702bfa4e45a22bec611faf7fb37d71768ae2a17ab2c48d8b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/travelmgrpass_pack.json.gz"
     },
     {
       "appSlug": "chourishipass",
@@ -2078,14 +2319,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 2100,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-14T10:16:44+09:00",
-      "bytes": 190339,
-      "bytesRaw": 3108657,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:50+09:00",
+      "bytes": 317540,
+      "bytesRaw": 6993581,
       "encoding": "gzip",
-      "sha256Gz": "ea4ac14067cf2c30a0cad4c05abf818f99de40589ee8cb289e9c4ac36fd8e445",
-      "sha256": "5ab48997a411c9d308860748d53113281e6e621a34c02f3b59506f736c436b73",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/chourishipass_pack.json.gz"
+      "sha256Gz": "6a373b70c43e57afe30273f9af2adc8181a74e84793893722ffd8dc1cc5a16dc",
+      "sha256": "15beec347e5736d9b5f989f8be83ddd0271428578e0096ddfb0a6bcdce4b23db",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/chourishipass_pack.json.gz"
     },
     {
       "appSlug": "shindanshipass",
@@ -2107,7 +2348,7 @@
       "encoding": "gzip",
       "sha256Gz": "ddf813979cb3c0a886086dd8a9b32c07474931acc13d4c984d45b9f1e426ea6a",
       "sha256": "f059933abc47d282192ff3a7e26fc6b564a91601e7d266eaf89c0752a4d19217",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/shindanshipass_pack.json.gz"
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/shindanshipass_pack.json.gz"
     },
     {
       "appSlug": "jp-gyosei-sharoshi-boki-2026",
@@ -2125,14 +2366,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 2578,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-12T04:46:27+09:00",
-      "bytes": 389276,
-      "bytesRaw": 2220271,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-21T05:30:50+09:00",
+      "bytes": 581132,
+      "bytesRaw": 5371913,
       "encoding": "gzip",
-      "sha256Gz": "20f3fb5d2de564fc1cc6fb70f9241d6c5db7c7dff9bce85eaac1106ab17b94cb",
-      "sha256": "60a39031976d5845ad1f2a337cbebcf265e39a9325b1d2437f8f81ac2c9edf43",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/jp-gyosei-sharoshi-boki-2026_pack.json.gz"
+      "sha256Gz": "863290d33047ef17a74b451a8822d3f4c7c2c3093309c2972626e20ee49cca7c",
+      "sha256": "af1d994797782996ae9fbcd8ba4a12a063ed245e0a555a28694b72079b0ada15",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/jp-gyosei-sharoshi-boki-2026_pack.json.gz"
     },
     {
       "appSlug": "일본-행정서사-15개년-실제기출-앱",
@@ -2147,14 +2388,14 @@
       ],
       "subjectCount": 6,
       "questionCount": 744,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-13T17:52:28+09:00",
-      "bytes": 361690,
-      "bytesRaw": 1493686,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T05:30:52+09:00",
+      "bytes": 437969,
+      "bytesRaw": 3477430,
       "encoding": "gzip",
-      "sha256Gz": "af056b47772261ac8c7150d0af731f7c8def95b31903c6e2c69f9f95fbee4d87",
-      "sha256": "244c11d3d91f3ba70bb2b55f4270e54748976616cfa099da0ef231764faf3ca8",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/일본-행정서사-15개년-실제기출-앱_pack.json.gz"
+      "sha256Gz": "805a708fc96c4d519ecc4b2889a710c423430dfc549ba7bd4217513d42058763",
+      "sha256": "566c4c3be175dfe7c6b3de9ba4c8a7ac48a21c7ac2ed6d49cf8407971e7bed69",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/일본-행정서사-15개년-실제기출-앱_pack.json.gz"
     },
     {
       "appSlug": "kg-ort-subject-2027",
@@ -2169,14 +2410,894 @@
       ],
       "subjectCount": 5,
       "questionCount": 3300,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-17T04:53:01+09:00",
-      "bytes": 225611,
-      "bytesRaw": 4772941,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-20T06:00:37+09:00",
+      "bytes": 372312,
+      "bytesRaw": 9965294,
       "encoding": "gzip",
-      "sha256Gz": "39faacb798082562ab4d5a16c0d744bab19e49993b68a92bf1f0fd04e247cf7e",
-      "sha256": "b9d39f25ce46d3100cc66aedb8f18aa88431863adfadafa610d3ceba1a87dd0a",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/kg-ort-subject-2027_pack.json.gz"
+      "sha256Gz": "eec71dc0b005a5aafcac3244b0f6437c14f3558f169cba51795a953c8a03ddb0",
+      "sha256": "e87ab568be763c7073976bc16dd7ef6499bca54d4b3971b79077d495537fefcd",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/kg-ort-subject-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-nurse-licensure-2027",
+      "appId": "ph-nurse-licensure-2027",
+      "packageId": "kr.workinvision.ph-nurse-licensure-2027",
+      "title": "필리핀 PRC 간호사 국가시험 마스터 — Nurses Licensure Examination 5과목 4지선다 (Nursing Practice I · Nursing Practice II · Nursing Practice III · Nursing Practice IV · Nursing Practice V)",
+      "subtitle": "PRC — Professional Regulatory Board of Nursing · Nurses Licensure Examination (NLE) · 5 parts × 100 items = 500 items · 각 과목 2시간 · 문항당 네 개 선택지 중 하나의 최선답 · 일반평균 75% 이상 & 모든 과목 60% 이상 합격(RA 9173 §15) · 별도 감점 없음",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 간호사규제위원회(Board of Nursing)가 주관하는 Nurses Licensure Examination은 Nursing Practice I~V 5개 과목, 각 100문항·2시간, 총 500문항의 4지선다 단일최선답 시험입니다. 2025년 11월 시험부터 Resolution No. 10 (s. 2025)의 Enhanced Tables of Specifications가 적용됩니다. 일반평균 75% 이상이면서 어느 과목도 60% 미만이 아니어야 합격입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Nurses Licensure Examination (NLE) — five parts: Nursing Practice I, Nursing Practice II, Nursing Practice III, Nursing Practice IV and Nursing Practice V"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:29:48+09:00",
+      "bytes": 1575138,
+      "bytesRaw": 13203594,
+      "encoding": "gzip",
+      "sha256Gz": "c2712777d2d188d8ae79db6aca7c1b956437e27da06fd9612449f983c3f8be26",
+      "sha256": "16591cc7cf35ddcac2d77a8dad0c542b9eca82769d6e136ac62fb20c4610dc45",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-nurse-licensure-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-food-technologist-2027",
+      "appId": "ph-food-technologist-2027",
+      "packageId": "kr.workinvision.ph-food-technologist-2027",
+      "title": "필리핀 공인 식품기술자 마스터 — Professional Food Technologists Licensure Examination (FTLE) (4과목 × 25% · 과목 4시간 · 과목별 75% 합격 · R.A. 11052 · PRC Board of Food Technology · August 2026 Program)",
+      "subtitle": "Professional Regulation Commission (PRC) · Professional Regulatory Board of Food Technology · Professional Food Technologists Licensure Examination — 4 subjects: Physical, Chemical, Biological, and Microbiological Principles 25% · Food Laws and Regulations and Concepts of Food Science and Technology, Food Safety, Food Analysis, Food Research, and Nutrition 25% · Food Processing, Preservation, and Food Engineering 25% · Food Quality Assurance and Sensory Evaluation and Other Aspects of Food Manufacturing 25% · August 12–13, 2026 · R.A. 11052 (Philippine Food Technology Act) · passing rating 75% in each subject",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 식품기술위원회(Professional Regulatory Board of Food Technology)가 시행하는 공인 식품기술자(Professional Food Technologist) 국가시험입니다. 2026년 8월 12~13일 컴퓨터 기반 시험 프로그램은 4개 과목을 각각 25%씩(과목당 4시간) 출제합니다: 물리·화학·생물·미생물 원리, 식품법령과 식품과학기술·식품안전·식품분석·식품연구·영양 개념, 식품가공·보존·식품공학, 식품품질보증·관능평가·식품제조 기타. R.A. 11052(필리핀 식품기술법, 2018) 제16조와 시행규칙 제16조는 과목별 75% 이상을 합격 기준으로 정하고, 과반 과목을 합격했으나 나머지 과목이 60% 이상 75% 미만이면 해당 과목에 한해 1회 재시험을 허용합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Professional Food Technologists Licensure Examination (FTLE) — 4 subjects × 25% — Physical, Chemical, Biological, and Microbiological Principles · Food Laws and Regulations and Concepts of Food Science and Technology, Food Safety, Food Analysis, Food Research, and Nutrition · Food Processing, Preservation, and Food Engineering · Food Quality Assurance and Sensory Evaluation and Other Aspects of Food Manufacturing"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:32:36+09:00",
+      "bytes": 6975869,
+      "bytesRaw": 33145081,
+      "encoding": "gzip",
+      "sha256Gz": "16cf84d8f662d753ef2a60170bebc5ac85a322bc51aeaaefc03f1bf8a787a391",
+      "sha256": "a029e6e946bf1593ec09312d5645251a8f77877a532cfad56cb55722924cd025",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-food-technologist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-customs-broker-2027",
+      "appId": "ph-customs-broker-2027",
+      "packageId": "kr.workinvision.ph-customs-broker-2027",
+      "title": "필리핀 관세사 — Customs Brokers Licensure Examination (CBLE: Customs Laws, Rules, Regulations, Ethics and Customs Broker Practices 25% · Customs Documentations, Clearance and Procedures 25% · Tariff Laws, Rules, Regulations and International Trade 25% · Tariff Classification and Practical Computations 25% = 4과목 · 2일 · 4지선다 설계 전제 · 합격 평균 75%·과목별 60% 이상 · RA 9280 · CMTA)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board for Customs Brokers — Revised Program of the Customs Brokers Licensure Examination on November 17 and 18, 2026: November 17 — 8:00–11:00 A.M. Customs Laws, Rules, Regulations, Ethics and Customs Broker Practices 25%; 1:00–4:00 P.M. Customs Documentations, Clearance and Procedures 25%; November 18 — 8:00–11:00 A.M. Tariff Laws, Rules, Regulations and International Trade 25%; 1:00–1:40 P.M. Tariff Classification 25%; 1:40–4:00 P.M. Practical Computations; total 100%. Republic Act No. 9280 (Customs Brokers Act of 2004): Sec. 15 scope of examination, Sec. 16 qualifications (Bachelor's degree in Customs Administration), Sec. 17 ratings (average of at least 75% in all subjects, with no rating below 60% in any subject). Republic Act No. 10863 (Customs Modernization and Tariff Act, CMTA): goods declaration, entry process, valuation, tariff classification (GRI), alert orders, audit, protest, surcharges.",
+      "tagline": "필리핀 전문규제위원회(PRC) 관세사규제위원회가 시행하는 관세사 면허시험(CBLE)입니다. 「Revised Program of the Customs Brokers Licensure Examination on November 17 and 18, 2026」은 이틀에 걸쳐 Customs Laws, Rules, Regulations, Ethics and Customs Broker Practices 25% · Customs Documentations, Clearance and Procedures 25% · Tariff Laws, Rules, Regulations and International Trade 25% · Tariff Classification 25% · Practical Computations를 치르도록 합니다. RA 9280 제17조에 따라 전 과목 평균 75% 이상이면서 어느 과목도 60% 미만이면 안 됩니다. 출제 범위는 RA 10863 관세현대화및관세법(CMTA)과 관련 통상·관세 법령입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Customs Brokers Licensure Examination (CBLE) — Customs Laws, Rules, Regulations, Ethics and Customs Broker Practices 25% · Customs Documentations, Clearance and Procedures 25% · Tariff Laws, Rules, Regulations and International Trade 25% · Tariff Classification and Practical Computations 25% — 2 days, 720 minutes (180 / 180 / 180 / 180) — Republic Act No. 9280 Sec. 17: average of at least 75% in all subjects, with no rating below 60% in any subject"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:44+09:00",
+      "bytes": 4629265,
+      "bytesRaw": 28889578,
+      "encoding": "gzip",
+      "sha256Gz": "a8f659204a28b680256350c786a70a2dcebd93b15081810da77fe91f8672bdee",
+      "sha256": "02b37a5310a69aa1cee9933768a1a2931cec7867efbae35a348c60c843ef6a5b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-customs-broker-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-mining-engineer-2027",
+      "appId": "ph-mining-engineer-2027",
+      "packageId": "kr.workinvision.ph-mining-engineer-2027",
+      "title": "필리핀 광산기사 마스터 — Mining Engineering Licensure Examination (2026년 10월 20~22일 프로그램 · Mining Engineering I 35% · II 35% · III 30% · R.A. 4274 · R.A. 7942 · DAO 2010-21 · R.A. 7076)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Mining Engineering — Mining Engineering Licensure Examination, October 20, 21 and 22, 2026 (Computer-Based): Mining Engineering I 35% (Mineral Prospecting and Evaluation; Mine Planning, Design, and Development; Mining Methods; Mine Safety, Health and Ventilation; Rock Mechanics in Mine Engineering; Environmental Protection and Impact Mitigation) · Mining Engineering II 35% (Mine Valuation; Mine Management; Ethics and Mining Laws; Applied Mathematics and Surveying; Feasibility Studies; Computer Applications; General Information) · Mining Engineering III 30% (General Geology; Mineralogy/Petrology; Economic Geology; Structural Geology; Principles of Metallurgy; Mineral Processing; Assaying; Ecology) — Republic Act No. 4274 (Mining Engineering Act); RA 7942 (Philippine Mining Act of 1995); DENR Administrative Order No. 2010-21 (IRR); RA 7076 (People's Small-Scale Mining Act)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 광산공학심의회(Professional Regulatory Board of Mining Engineering)가 시행하는 광산기사(Mining Engineer) 국가시험입니다. 2026년 10월 20~22일 컴퓨터기반시험(CBLE) 프로그램은 Mining Engineering I 35%(광상탐사·평가, 광산설계·개발, 채굴법, 광산안전·보건·환기, 암반역학, 환경보호), Mining Engineering II 35%(광산평가, 광산관리, 윤리·광업법, 응용수학·측량, 타당성조사, 컴퓨터응용, 일반정보), Mining Engineering III 30%(일반지질, 광물·암석학, 경제지질, 구조지질, 야금원리, 선광, 시금, 생태학)으로 출제됩니다. 법령은 RA 4274(광산기사법), RA 7942(1995년 필리핀 광업법), DAO 2010-21(시행령), RA 7076(소규모광업법)입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Mining Engineering Licensure Examination — October 20, 21 and 22, 2026 (CBLE) — Mining Engineering I 35% (Mineral Prospecting and Evaluation; Mine Planning, Design, and Development; Mining Methods; Mine Safety, Health and Ventilation; Rock Mechanics in Mine Engineering; Environmental Protection and Impact Mitigation) · Mining Engineering II 35% (Mine Valuation; Mine Management; Ethics and Mining Laws; Applied Mathematics and Surveying; Feasibility Studies; Computer Applications; General Information) · Mining Engineering III 30% (General Geology; Mineralogy/Petrology; Economic Geology; Structural Geology; Principles of Metallurgy; Mineral Processing; Assaying; Ecology)"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:27:29+09:00",
+      "bytes": 5262452,
+      "bytesRaw": 27024310,
+      "encoding": "gzip",
+      "sha256Gz": "52db441d569f071712088841131ca2ea5090a5a8a97c10bd663391d69348d0b9",
+      "sha256": "77a0ebb229ff120cb800ed268ba77bad188dde924e1f96c0e08ed4ba797e8e58",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-mining-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-mechanical-engineer-2027",
+      "appId": "ph-mechanical-engineer-2027",
+      "packageId": "kr.workinvision.ph-mechanical-engineer-2027",
+      "title": "필리핀 기계기사 면허시험 마스터 — PRC Mechanical Engineers Licensure Examination (MELE · 3과목 4지선다 · Power Plant Engineering · Mathematics · Machine Design, Materials and Shop Practice)",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board of Mechanical Engineering · Mechanical Engineers Licensure Examination · three subjects over three days (February 17, 18 and 19, 2027; 8:00 A.M.–2:00 P.M. each day): Power Plant Engineering 35% · Mathematics, Engineering Economics and Basic Engineering Sciences 35% · Machine Design, Materials and Shop Practice 30% · passing: average of 70% with no rating below 50% in any subject (R.A. No. 8495, Sec. 18)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 기계공학위원회(Professional Regulatory Board of Mechanical Engineering)가 주관하는 기계기사(Mechanical Engineer) 국가시험입니다. 2026년 10월 26일 승인된 2027년 2월 17~19일 프로그램은 Power Plant Engineering 35%, Mathematics 35%, Machine Design, Materials and Shop Practice 30% 세 과목을 각각 6시간(오전 8시~오후 2시)에 걸쳐 치릅니다. 공화국법 제8495호 제18조는 전체 평균 70% 이상·어느 과목도 50% 미만이면 불합격으로 규정하고, 제17조는 시험 과목을 Machine Design, Materials & Shop Practice, Industrial & Power Plant Engineering, Mathematics·Engineering Economics·Basic Engineering Sciences로 정합니다. 범위는 열역학·증기·가스터빈·냉동공조·유체기계·발전소 경제성, 수학·공업경제·역학·기계설계·재료·열처리·용접·치공구입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Mechanical Engineers Licensure Examination (MELE) — Power Plant Engineering · Mathematics, Engineering Economics and Basic Engineering Sciences · Machine Design, Materials and Shop Practice"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:30:56+09:00",
+      "bytes": 2782872,
+      "bytesRaw": 16885831,
+      "encoding": "gzip",
+      "sha256Gz": "2e051e781fbdc5fdf681cab389e09b57cf499640b5079ca8980665caf60788e7",
+      "sha256": "4e56770f3f739613d09c4a54cab936f4241cc1eeb2fa464d02896993aa442f7a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-mechanical-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-agricultural-biosystems-engineer-2027",
+      "appId": "ph-agricultural-biosystems-engineer-2027",
+      "packageId": "kr.workinvision.ph-agricultural-biosystems-engineer-2027",
+      "title": "필리핀 농업·바이오시스템기술자 — Agricultural and Biosystems Engineers Licensure Examination (ABELE: Agricultural and Biosystems Structures, Environment Engineering, Bioprocess Engineering and Allied Subjects 36% · Land and Water Resources Engineering and Allied Subjects 32% · Agricultural and Biosystems Power, Energy and Machinery Engineering and Allied Subjects 32% = 300문항 · 2일 · 4지선다 · 합격 가중평균 70%·과목별 55% 이상 · RA 10915 · Resolution No. 04, s. 2024 TOS)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Agricultural and Biosystems Engineering — Program of the Agricultural and Biosystems Engineers Licensure Examination on November 19 and 20, 2026: Day 1 (Nov 19) Agricultural and Biosystems Structures, Environment Engineering, Bioprocess Engineering and Allied Subjects 36%, 8:00 AM–2:00 PM; Day 2 (Nov 20) Land and Water Resources Engineering and Allied Subjects 32%, 8:00 AM–1:00 PM; Agricultural and Biosystems Power, Energy and Machinery Engineering and Allied Subjects 32%, 2:00 PM–6:00 PM. Table of Specifications (Board Resolution No. 04, s. 2024, Annex A): 100 items per subject. Passing: RA 10915 Sec. 18 — weighted general average of not less than 70 percent with no grade lower than 55 percent in any given subject; a candidate with a 70% average but a grade below 55% in a subject retakes that subject. Non-programmable calculators per Commission Resolution No. 1809, s. 2024.",
+      "tagline": "필리핀 전문규제위원회(PRC) 농업·바이오시스템공학규제위원회가 시행하는 농업·바이오시스템기술자 면허시험(ABELE)입니다. Agricultural and Biosystems Structures, Environment Engineering, Bioprocess Engineering and Allied Subjects 36%(100문항) · Land and Water Resources Engineering and Allied Subjects 32%(100문항) · Agricultural and Biosystems Power, Energy and Machinery Engineering and Allied Subjects 32%(100문항) = 300문항을 이틀에 걸쳐 치르며, 2024년 9월 Board Resolution No. 04, s. 2024의 Table of Specifications가 출제 기준입니다. RA 10915 제18조에 따라 가중평균 70% 이상이면서 어느 과목도 55% 미만이면 안 됩니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Agricultural and Biosystems Engineers Licensure Examination (ABELE) — Agricultural and Biosystems Structures, Environment Engineering, Bioprocess Engineering and Allied Subjects 36% (100 items) · Land and Water Resources Engineering and Allied Subjects 32% (100 items) · Agricultural and Biosystems Power, Energy and Machinery Engineering and Allied Subjects 32% (100 items) — 300 items, 2 days (6 + 5 + 4 hours = 900 min) — RA 10915 §18: weighted general average 70% and no subject below 55%"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:43+09:00",
+      "bytes": 3786196,
+      "bytesRaw": 23241373,
+      "encoding": "gzip",
+      "sha256Gz": "a1fcc6f55de03365ef69085e8e6ad107d416af9c59bd05d17bc55ceef3de48a8",
+      "sha256": "6062f612a19ab6a61489adb1fb1a615a914b4e097e443ac723918975074bb9e1",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-agricultural-biosystems-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-agriculturists-2027",
+      "appId": "ph-agriculturists-2027",
+      "packageId": "kr.workinvision.ph-agriculturists-2027",
+      "title": "필리핀 농업기술사 — Agriculturists Licensure Examination (AgLE) (2026년 12월 1~3일 프로그램 · Crop Science · Soil Science · Crop Protection · Animal Science · Agricultural Economics and Marketing · Agricultural Extension and Communication · R.A. 12215 평균 75%·과목 50% 미만 불가)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Agriculture — Agriculturists Licensure Examination, December 1, 2 and 3, 2026: December 1 — 7:00–7:45 a.m. general instructions; 8:00–11:30 a.m. Crop Science; 1:00–4:30 p.m. Soil Science. December 2 — 8:00–11:30 a.m. Crop Protection; 1:00–4:30 p.m. Animal Science. December 3 — 8:00–11:30 a.m. Agricultural Economics and Marketing; 1:00–4:30 p.m. Agricultural Extension and Communication. Republic Act No. 12215 «Philippine Agriculturists Act» (May 29, 2025): §5 Board of a chairperson and five members, one for each of the six fields; §13 examination at least once a year; §14 six foundation subjects; §15 qualifications; §16 average of at least 75% with no rating below 50% in any subject; §17 release within 14 working days",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 농업전문위원회(Professional Regulatory Board of Agriculture)가 시행하는 농업기술사 (Agriculturists) 국가시험입니다. 2026년 12월 1~3일 프로그램은 사흘간 하루 두 과목씩 Crop Science · Soil Science · Crop Protection · Animal Science · Agricultural Economics and Marketing · Agricultural Extension and Communication의 6개 과목을 치릅니다. R.A. 12215 제16조는 전 과목 평균 75% 이상이면서 어느 과목도 50% 미만이 아니어야 합격으로 정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Agriculturists Licensure Examination — Crop Science · Soil Science · Crop Protection · Animal Science · Agricultural Economics and Marketing · Agricultural Extension and Communication — average 75% with no grade below 50% — R.A. 12215"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:39+09:00",
+      "bytes": 2182202,
+      "bytesRaw": 17111027,
+      "encoding": "gzip",
+      "sha256Gz": "ad9a6257baee9187063f68ca792887031f28d89ae3231f37c8f7e54edb7d24bf",
+      "sha256": "30c66189f2525202fcfa85ba259d5a30c5b53db62dbde7eb284f82684654c742",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-agriculturists-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-registered-master-electrician-2027",
+      "appId": "ph-registered-master-electrician-2027",
+      "packageId": "kr.workinvision.ph-registered-master-electrician-2027",
+      "title": "필리핀 등록마스터전기기술자 — Registered Master Electricians Licensure Examination (RME, PRC Board of Electrical Engineering: Technical Subjects 50% · Philippine Electrical Code, Parts 1 and 2 50% — 2과목 · 2026년 9월 프로그램 · 2027년 4월 28일 / 9월 5일 · RA 7920 제19조(c) 평균 70% 이상·과목 50% 미만 불가 · 4지선다 설계 전제)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Electrical Engineering — Revised Program of the September 2026 Registered Electrical Engineers Licensure Examination and Registered Master Electricians Licensure Examination (Manila, August 28, 2026; supersedes the program dated March 30, 2026). Registered Master Electricians (RME): Monday, September 7, 2026 — 8:00 A.M.–12:00 NN Technical Subjects 50%; 1:00–5:00 P.M. Philippine Electrical Code, Parts 1 and 2 50%. Republic Act No. 7920 §19(c): passing general average of 70% with no grade below 50% in any subject; §31(c): field of practice — installation, wiring, operation, maintenance and repair, subject to PEE/REE supervision above 500 kVA or above 600 V. PRC 2027 Schedule (Resolution No. 2270, s. 2026): April 28, 2027 and September 5, 2027.",
+      "tagline": "필리핀 전문규제위원회(PRC) 전기공학규제위원회가 시행하는 등록마스터전기기술자(Registered Master Electrician, RME) 면허시험입니다. 2개 과목 — Technical Subjects 50% · Philippine Electrical Code, Parts 1 and 2 50% — 이며, 합격 기준은 RA 7920 제19조(c)의 «평균 70% 이상, 어느 과목도 50% 미만 불가»입니다. 2027년 일정은 4월 28일과 9월 5일입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Registered Master Electricians Licensure Examination (RME) — PRC Professional Regulatory Board of Electrical Engineering — Revised Program of the September 2026 REE and RME Licensure Examinations: Technical Subjects 50% · Philippine Electrical Code, Parts 1 and 2 50% — RA 7920 §19(c): passing general average 70% with no grade below 50% in any subject"
+      ],
+      "subjectCount": 2,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:45+09:00",
+      "bytes": 2320382,
+      "bytesRaw": 17126385,
+      "encoding": "gzip",
+      "sha256Gz": "7f4229ad09f2175f3943b1eb5cb1deee6514c8c1479611dce0586e9079194597",
+      "sha256": "565ebbfb68a6c5b458c8f4c0e08b892e57bdf2a4a513670860c124899bbedc5e",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-registered-master-electrician-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-registered-electrical-engineer-2027",
+      "appId": "ph-registered-electrical-engineer-2027",
+      "packageId": "kr.workinvision.ph-registered-electrical-engineer-2027",
+      "title": "필리핀 등록전기기술자 — Registered Electrical Engineers Licensure Examination (REE, PRC Board of Electrical Engineering: Mathematics 25% · Engineering Sciences and Allied Subjects 30% · Electrical Engineering Professional Subjects 45% — 3과목 · 2026년 9월 프로그램 개정(과목 순서 변경) · 2027년 4월 26–27일 / 9월 3–4일 · RA 7920 제19조(b) 가중평균 70% 이상·과목군 50% 미만 불가 · 4지선다 설계 전제)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Electrical Engineering — Revised Program of the September 2026 Registered Electrical Engineers Licensure Examination and Registered Master Electricians Licensure Examination (Manila, August 28, 2026; supersedes the program dated March 30, 2026). Registered Electrical Engineers (REE): Day 1 — 8:00 AM–12:00 NN Engineering Sciences and Allied Subjects 30%; 1:00 PM–7:00 PM Electrical Engineering Professional Subjects 45%; Day 2 — 8:00 AM–1:00 PM Mathematics 25% = 100%. Republic Act No. 7920 §19(b): passing general weighted average of 70% with no grade below 50% in any group of subjects; §21: re-examination of failed subjects. PRC 2027 Schedule (Resolution No. 2270, s. 2026): April 26–27, 2027 and September 3–4, 2027.",
+      "tagline": "필리핀 전문규제위원회(PRC) 전기공학규제위원회가 시행하는 등록전기기술자(Registered Electrical Engineer, REE) 면허시험입니다. 3개 과목군 — Mathematics 25% · Engineering Sciences and Allied Subjects 30% · Electrical Engineering Professional Subjects 45% — 이며, 합격 기준은 RA 7920 제19조(b)의 «가중평균 70% 이상, 어느 과목군도 50% 미만 불가»입니다. 2026년 9월 시험부터 과목 순서가 Engineering Sciences → Professional Subjects → Mathematics로 바뀌었고, 2027년 일정은 4월 26–27일과 9월 3–4일입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Registered Electrical Engineers Licensure Examination (REE) — PRC Professional Regulatory Board of Electrical Engineering — Revised Program of the September 2026 REE and RME Licensure Examinations: Mathematics 25% · Engineering Sciences and Allied Subjects 30% · Electrical Engineering Professional Subjects 45% — RA 7920 §19(b): general weighted average 70% with no grade below 50% in any group of subjects"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:45+09:00",
+      "bytes": 2080470,
+      "bytesRaw": 15809570,
+      "encoding": "gzip",
+      "sha256Gz": "b6ef949a532b094e0a08f875d0ad5d62bba63fdb60ad51185b53d8ef74ba5eda",
+      "sha256": "fdc7549d63b6741c74e6ac94a312ef598d9895a6fafc24bd85f2db503de3679e",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-registered-electrical-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-physical-therapist-2027",
+      "appId": "ph-physical-therapist-2027",
+      "packageId": "kr.workinvision.ph-physical-therapist-2027",
+      "title": "필리핀 물리치료사 — Physical Therapists Licensure Examination (PTLE: Physical Therapy Basic Sciences · Medical-Surgical Conditions · Physical Therapy Application — 3과목 · 2026년 6월 2–3일 / 12월 5–6일 프로그램 · 2024년 프로그램 배점 30% / 25% / 45% · RA 5680 · 합격 기준 가중평균 75%·과목 60% 미만 불가 · 4지선다 설계 전제)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Physical Therapy — Program of the Physical Therapists Licensure Examination on June 2 and 3, 2026 (same three subjects on December 5 and 6, 2026): Tuesday, June 2, 2026 — 8:00 A.M.–12:00 P.M. Physical Therapy Basic Sciences; 1:00 P.M.–5:00 P.M. Medical-Surgical Conditions; Wednesday, June 3, 2026 — 8:00 A.M.–12:00 P.M. PT Application. Program of the Physical Therapists Licensure Examination on June 5 and 6, 2024: Basic Sciences 30%; Medical and Surgical Condition, Pathology 25%; Physical Therapy Applications, Electrotherapy, Therapeutics Exercises, Principles of Rehabilitation and Hydrotherapy 45% = 100%. Republic Act No. 5680 (Philippine Physical and Occupational Therapy Law): Sec. 14 examinations on the first Saturday of June and December; Sec. 15 qualifications; Sec. 16 scope; Sec. 17 a general rating of not below 75% in the written examination with no rating below 60%.",
+      "tagline": "필리핀 전문규제위원회(PRC) 물리치료규제위원회가 시행하는 물리치료사 면허시험(PTLE)입니다. 2026년 6월 2–3일(12월 5–6일도 동일) 프로그램은 Physical Therapy Basic Sciences(오전 8시–12시) · Medical-Surgical Conditions(오후 1시–5시) · Physical Therapy Application(오전 8시–12시)의 3과목이며, 2024년 6월 프로그램은 이 3과목을 30% · 25% · 45%로 배점했습니다. 합격 기준은 RA 5680 제17조의 «필기시험 전체 평점 75% 이상, 어느 과목도 60% 미만 불가»입니다. 2026년 프로그램은 과목·시간만 인쇄하고 문항 수·선택지 수는 인쇄하지 않습니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Physical Therapists Licensure Examination (PTLE) — PRC Professional Regulatory Board of Physical Therapy — Program of June 2 and 3, 2026 (December 5 and 6, 2026): Physical Therapy Basic Sciences · Medical-Surgical Conditions · Physical Therapy Application — each 4 hours — June 2024 program weights 30% / 25% / 45% — RA 5680 general rating 75% and no subject below 60%"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:45+09:00",
+      "bytes": 3275410,
+      "bytesRaw": 20906617,
+      "encoding": "gzip",
+      "sha256Gz": "8bb161f7e388b5944ef8ea1e0e72a2858a9f8cda7805be6db35077d47605d48a",
+      "sha256": "b18c8c6f22ac84fa532e89a55af2ebdbcc3612464423bd4519d9a531a0184f9c",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-physical-therapist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-radiologic-technologist-2027",
+      "appId": "ph-radiologic-technologist-2027",
+      "packageId": "kr.workinvision.ph-radiologic-technologist-2027",
+      "title": "필리핀 방사선사 면허시험 마스터 — PRC Radiologic Technologists Licensure Examination (RTLE) 5과목 4지선다 (Radiologic Physics, Equipment, Biology, Protection · Image Production and Evaluation · Radiographic Positioning and Radiologic Procedures · Patient Care and Management · Radiological Sciences)",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board of Radiologic Technology · Radiologic Technologists Licensure Examination (RTLE) · 5 subjects, 20% each, 2 hours 30 minutes per subject (December 10–11, 2026) · passing: weighted average of at least 75% with no rating below 60% in any subject (R.A. No. 7431, Sec. 22) · reexamination in subjects rated below 60%",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 방사선기술위원회(Board of Radiologic Technology)가 주관하는 Radiologic Technologists Licensure Examination(RTLE)은 필리핀 방사선사(Radiologic Technologist) 면허를 취득하는 국가시험입니다. 2023년 8월 9일 채택된 Enhanced Tables of Specifications(Resolution No. 08, s. 2023)에 따라 Radiologic Physics, Equipment, Biology, Protection · Image Production and Evaluation · Radiographic Positioning and Radiologic Procedures · Patient Care and Management · Radiological Sciences의 5과목(각 20%)을 이틀에 걸쳐 과목당 2시간 30분씩 치르며, Republic Act No. 7431 제22조가 가중평균 75% 이상·과목별 60% 이상을 합격 기준으로 정하고 있습니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Radiologic Technologists Licensure Examination (RTLE) — Radiologic Physics, Equipment, Biology, Protection · Image Production and Evaluation · Radiographic Positioning and Radiologic Procedures · Patient Care and Management · Radiological Sciences"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:26:54+09:00",
+      "bytes": 3654771,
+      "bytesRaw": 24471554,
+      "encoding": "gzip",
+      "sha256Gz": "cca1b3b4cb71ab004c07791fc26942cd8d8a3de7df38cec4b4efd8f42901e9f6",
+      "sha256": "51da239613867c538d31162b2d9fef3e9d3b85270006817d8af5fe1866247a53",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-radiologic-technologist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-master-plumber-2027",
+      "appId": "ph-master-plumber-2027",
+      "packageId": "kr.workinvision.ph-master-plumber-2027",
+      "title": "필리핀 배관사 마스터 — PRC Master Plumbers Licensure Examination (MPLE · 4과목 · Plumbing Arithmetic 10% · Sanitation, Plumbing Design and Installation 40% · Plumbing Code 10% · Practical Problems and Experiences 40% · February 22–23, 2027)",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board for Master Plumbers · Master Plumbers Licensure Examination (NCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pagadian, Rosales, Tacloban and Tuguegarao) · February 22 and 23, 2027 · four subjects: Plumbing Arithmetic 10%, Sanitation, Plumbing Design and Installation 40%, Plumbing Code 10%, Practical Problems and Experiences 40% · Republic Act No. 1378 (Plumbing Law of 1955)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 배관사위원회(Professional Regulatory Board for Master Plumbers)가 주관하는 배관사(Master Plumber) 국가시험입니다. 2026년 11월 26일 승인된 2027년 2월 22~23일 프로그램은 4개 과목을 다음과 같이 치릅니다: Plumbing Arithmetic 10%(2월 22일 오전 8–10시), Sanitation, Plumbing Design and Installation 40%(2월 22일 오전 11시–오후 5시), Plumbing Code 10%(2월 23일 오전 8–10시), Practical Problems and Experiences 40%(2월 23일 오전 11시–오후 5시). 근거법은 공화국법 제1378호(1955, 배관법)로, 응시 자격(제12조)과 시험 과목(제13조)·선서(제16조)를 규정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Master Plumbers Licensure Examination (MPLE) — Plumbing Arithmetic · Sanitation, Plumbing Design and Installation · Plumbing Code · Practical Problems and Experiences"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:33:26+09:00",
+      "bytes": 3003548,
+      "bytesRaw": 19394251,
+      "encoding": "gzip",
+      "sha256Gz": "55cd7ea5e087a1891e3dcec26d54e206192af7b02363e84ea39ce934259c9213",
+      "sha256": "ce534293560e62b077c94f056bee1ddf28d885a5be2c6dd7827b4684f6b71b1e",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-master-plumber-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-real-estate-broker-2027",
+      "appId": "ph-real-estate-broker-2027",
+      "packageId": "kr.workinvision.ph-real-estate-broker-2027",
+      "title": "필리핀 부동산 중개사 — Real Estate Brokers Licensure Examination (REBLE: General/Fundamentals of Real Estate Service 25% · Special and Technical Knowledge 25% · Professional Practice 50% = 400문항 · 1일 · 4지선다 설계 전제 · 합격 평균 75%·과목별 50% 이상 · RA 9646)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Real Estate Service — Revised Program of the April 16, 2026 Real Estate Brokers Licensure Examination: General/Fundamentals of Real Estate Service 25% (8:00–10:00 A.M., 100 items); Special and Technical Knowledge 25% (11:00–1:00 P.M., 100 items); Professional Practice 50% (2:00–6:00 P.M., 200 items). Tables of Specifications for the subjects in the Board Licensure Examination for Real Estate Brokers (PRBRES Resolution No. 04, s. 2011, Annex A): General/Fundamentals 100 items (4 topics of 25 items); Special and Technical Knowledge 100 items (4 topics of 25 items); Professional Practice 200 items (6 topics of 33 items + 2 items). Republic Act No. 9646 — qualifications (Sec. 14), rating (Sec. 15 — average of at least 75% in all subjects, with no rating below 50% in any subject), professional indemnity insurance or bond of at least P20,000 (Sec. 26), salespersons accredited without examination (Sec. 31).",
+      "tagline": "필리핀 전문규제위원회(PRC) 부동산서비스규제위원회가 시행하는 부동산 중개사 면허시험(REBLE)입니다. General/Fundamentals of Real Estate Service 25% · Special and Technical Knowledge 25% · Professional Practice 50%를 하루에 치르며(2시간·2시간·4시간), 2011년 Resolution No. 04의 Table of Specifications가 과목별 100/100/200문항과 주제별 배점을 정합니다. 리얼에스테이트서비스법(RA 9646) 제15조에 따라 전 과목 평균 75% 이상이면서 어느 과목도 50% 미만이면 안 됩니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Real Estate Brokers Licensure Examination (REBLE) — General/Fundamentals of Real Estate Service 25% (100 items) · Special and Technical Knowledge 25% (100 items) · Professional Practice 50% (200 items) — 400 items, one day (2 + 2 + 4 hours = 480 min) — Republic Act No. 9646 Sec. 15: average of at least 75% in all subjects, with no rating below 50% in any subject"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:45+09:00",
+      "bytes": 4022948,
+      "bytesRaw": 25252413,
+      "encoding": "gzip",
+      "sha256Gz": "405819029ed288cb38af44d3d6edbaa445a3bfcf8796764ece8b011fced418d8",
+      "sha256": "0f12943d0be6833d3003b65398b6fc2b71f88ac7e0185de7600e7c24a0bd3913",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-real-estate-broker-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-librarians-2027",
+      "appId": "ph-librarians-2027",
+      "packageId": "kr.workinvision.ph-librarians-2027",
+      "title": "필리핀 사서 — Librarians Computer-Based Licensure Examination (LLE/CBLE) (2026년 9월 3~4일 프로그램 · Library Organization and Management 20% · Reference, Bibliography and User Services 20% · Indexing and Abstracting 15% · Cataloging and Classification 20% · Selection and Acquisition 15% · Information Technology 10% · R.A. 9246 가중평균 75%·과목 50% 미만 불가)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board for Librarians — Librarians Computer-Based Licensure Examination (LLE), September 3 and 4, 2026. September 3 — 7:00–7:45 A.M. general instructions and filling out of forms; 8:00–10:30 A.M. Library Organization and Management (20%); 11:00 A.M.–1:30 P.M. Reference, Bibliography and User Services (20%); 2:00–4:30 P.M. Indexing and Abstracting (15%). September 4 — 8:00–10:30 A.M. Cataloging and Classification (20%); 11:00 A.M.–1:30 P.M. Selection and Acquisition (15%); 2:00–4:30 P.M. Information Technology (10%). Total 100%. Republic Act No. 9246 §17: weighted general average of 75% with no grade lower than 50% in any subject",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 사서전문규제위원회(Professional Regulatory Board for Librarians)가 시행하는 사서(Librarian) 컴퓨터 기반 면허시험(LLE/CBLE)입니다. 2026년 9월 3~4일 이틀간 6개 과목(Library Organization and Management 20%, Reference, Bibliography and User Services 20%, Cataloging and Classification 20%, Indexing and Abstracting 15%, Selection and Acquisition 15%, Information Technology 10%)을 치르며, R.A. 9246 제17조는 가중평균 75% 이상과 과목별 50% 미만 불가를 합격 기준으로 정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Librarians Computer-Based Licensure Examination (LLE/CBLE) — Library Organization and Management 20% · Reference, Bibliography and User Services 20% · Indexing and Abstracting 15% · Cataloging and Classification 20% · Selection and Acquisition 15% · Information Technology 10% — weighted general average of at least 75% with no grade below 50% — R.A. 9246"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:44+09:00",
+      "bytes": 2134282,
+      "bytesRaw": 18469981,
+      "encoding": "gzip",
+      "sha256Gz": "68bd349b320df531adb58124d13fb6258d16eeacd7377e7b7c8fa081515b7e26",
+      "sha256": "aa7008d40f0ec8d5a7efaf6253c81d5b5c179d0583a34e1bdd21ba643f8960ab",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-librarians-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-social-worker-2027",
+      "appId": "ph-social-worker-2027",
+      "packageId": "kr.workinvision.ph-social-worker-2027",
+      "title": "필리핀 사회복지사 면허시험 마스터 — PRC Social Workers Licensure Examination (SWLE) 5과목 4지선다 (Human Behavior and Social Environment · Social Welfare Policies, Programs, and Services · Social Work Practice I with Field Instruction I · Social Work Methods II (Working with Groups) · Social Work Practice III with Field Instruction III (Communities))",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board for Social Workers · Social Workers Licensure Examination (SWLE) · 5 subjects, 20% each: Human Behavior and Social Environment · Social Welfare Policies, Programs, and Services · Social Work Practice I with Field Instruction I · Social Work Methods II (Working with Groups) · Social Work Practice III with Field Instruction III (Communities) · 4 hours per subject (8:00–12:00, 13:00–17:00, three days) · passing: general rating of at least 70% with no rating below 50% in any subject (R.A. 4373, Sec. 14)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 사회복지사위원회(Board for Social Workers)가 주관하는 Social Workers Licensure Examination(SWLE)은 필리핀에서 사회복지사(Registered Social Worker) 면허를 취득하는 국가시험입니다. 2022년 9월부터 적용된 Enhanced Tables of Specifications(Resolution No. 04, s. 2022)에 따라 Human Behavior and Social Environment, Social Welfare Policies, Programs, and Services, Social Work Practice I with Field Instruction I, Social Work Methods II (Working with Groups), Social Work Practice III with Field Instruction III (Communities)의 5과목(과목당 20%, 100문항)으로 사흘에 걸쳐 치러지며, 과목당 4시간(오전 8시–12시, 오후 1시–5시)입니다. 합격은 전체 평점 70% 이상이면서 어느 과목도 50% 미만이면 안 됩니다(Republic Act No. 4373, Sec. 14).",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Social Workers Licensure Examination (SWLE) — Human Behavior and Social Environment · Social Welfare Policies, Programs, and Services · Social Work Practice I with Field Instruction I · Social Work Methods II (Working with Groups) · Social Work Practice III with Field Instruction III (Communities)"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:29:35+09:00",
+      "bytes": 2729940,
+      "bytesRaw": 21162096,
+      "encoding": "gzip",
+      "sha256Gz": "ff4ebdf19697f55b7119b8027de7922f26aa32fd2f4e09048a621ece1621c4a5",
+      "sha256": "b437bbbafd93c5586d2aafd1ef045dc8c867f1dae3a8d73f961ab17f736b2fec",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-social-worker-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-fisheries-professional-2027",
+      "appId": "ph-fisheries-professional-2027",
+      "packageId": "kr.workinvision.ph-fisheries-professional-2027",
+      "title": "필리핀 수산전문가 마스터 — Fisheries Professional Licensure Examination (2026년 10월 1~2일 프로그램 · Aquaculture 25% · Capture Fisheries 25% · Aquatic Resources and Ecology 25% · Post-Harvest Fisheries 25% · R.A. 11398 가중평균 75%·과목 60% 미만 불가)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Fisheries — Fisheries Professional Licensure Examination, October 1 and 2, 2026: October 1 — 7:00–7:45 a.m. general instructions; 8:00 a.m.–12:00 noon Aquaculture 25%; 1:00–5:00 p.m. Capture Fisheries 25%. October 2 — 8:00 a.m.–12:00 noon Aquatic Resources and Ecology 25%; 1:00–5:00 p.m. Post-Harvest Fisheries 25% (total 100%). Republic Act No. 11398 «Philippine Fisheries Profession Act» (approved August 22, 2019): §5 Board of a Chairperson and four members; §13 licensure examination at least once a year; §14 scope of examination (Aquatic Resources and Ecology; Aquaculture; Capture Fisheries; Post-Harvest Fisheries); §15 qualifications; §17 to pass, a weighted general average rating of at least 75% and no grade lower than 60% in any subject; §18 report of ratings within 10 calendar days after the examination in the last subject; §20 professional identification card renewed every three years",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 수산전문위원회(Professional Regulatory Board of Fisheries)가 시행하는 수산전문가 (Fisheries Professional) 국가시험입니다. 2026년 10월 1~2일 프로그램은 Aquaculture 25%, Capture Fisheries 25%, Aquatic Resources and Ecology 25%, Post-Harvest Fisheries 25%의 네 과목으로 출제합니다. R.A. 11398 제17조는 가중평균 75% 이상이면서 어느 과목도 60% 미만이 아니어야 합격으로 정하며, 제18조는 마지막 과목 시험 후 10일 안의 성적 제출을 정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Fisheries Professional Licensure Examination — Aquaculture 25% · Capture Fisheries 25% · Aquatic Resources and Ecology 25% · Post-Harvest Fisheries 25% — weighted average 75% with no grade below 60% — R.A. 11398"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:29:17+09:00",
+      "bytes": 2459596,
+      "bytesRaw": 18092416,
+      "encoding": "gzip",
+      "sha256Gz": "2c12777263aa4cee7f2e37292d67aa5983992775de6ef325b8b04342365866cb",
+      "sha256": "f3a41799e7ac88aecd50e504440fa64008e4f51d8cef9130b530d1a76be95b34",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-fisheries-professional-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-veterinarians-2027",
+      "appId": "ph-veterinarians-2027",
+      "packageId": "kr.workinvision.ph-veterinarians-2027",
+      "title": "필리핀 수의사 — Veterinarians Licensure Examination (Veterinarians CBLE) (2026년 11월 4~6일 프로그램 · Veterinary Anatomy 10% · Veterinary Pharmacology 10% · Veterinary Medicine 14% · Veterinary Zootechnics 12% · Veterinary Physiology 10% · Veterinary Pathology 10% · Veterinary Parasitology 10% · Veterinary Microbiology and Public Health 14% · Veterinary Surgery 10% · R.A. 9268 §17 가중평균 75%·과목 60% 미만 불가)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Veterinary Medicine — Veterinarians Computer-Based Licensure Examination, November 04, 05 and 06, 2026. November 4 — 8:00–10:00 A.M. Veterinary Anatomy (10%), 11:00 A.M.–1:00 P.M. Veterinary Pharmacology (10%), 2:00–4:00 P.M. Veterinary Medicine (14%); November 5 — 8:00–10:00 A.M. Veterinary Zootechnics (12%), 11:00 A.M.–1:00 P.M. Veterinary Physiology (10%), 2:00–4:00 P.M. Veterinary Pathology (10%); November 6 — 8:00–10:00 A.M. Veterinary Parasitology (10%), 11:00 A.M.–1:00 P.M. Veterinary Microbiology and Public Health (14%), 2:00–4:00 P.M. Veterinary Surgery (10%); total 100%. Republic Act No. 9268 «The Philippine Veterinary Medicine Act of 2004» §17: weighted average of at least 75 percent with no rating below 60 percent in any subject. The program prints the subject names, weights and time allotments but not the number of items; a four-choice single-best-answer format is assumed for this app.",
+      "tagline": "필리핀 전문규제위원회(PRC) 수의위원회(Professional Regulatory Board of Veterinary Medicine)가 시행하는 Veterinarians Licensure Examination(Veterinarians CBLE)입니다. 2026년 11월 4~6일 컴퓨터 기반 프로그램의 9개 과목(10% / 10% / 14% / 12% / 10% / 10% / 10% / 14% / 10%)을 기준으로 하며, R.A. 9268은 가중평균 75% 이상·과목별 60% 미만 불가로 합격을 정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Veterinarians Licensure Examination (Veterinarians CBLE) — Veterinary Anatomy 10% · Veterinary Pharmacology 10% · Veterinary Medicine 14% · Veterinary Zootechnics 12% · Veterinary Physiology 10% · Veterinary Pathology 10% · Veterinary Parasitology 10% · Veterinary Microbiology and Public Health 14% · Veterinary Surgery 10% — weighted average of at least 75% with no rating below 60% in any subject — R.A. 9268 §17"
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:44+09:00",
+      "bytes": 2864550,
+      "bytesRaw": 19519491,
+      "encoding": "gzip",
+      "sha256Gz": "08f546a9b09e9d86cbe11dd819d14669ea3799d7d25bfcf7b007ec6a539fcd74",
+      "sha256": "8774352f208a67355fb84aae7b86a43d1e82f5fe7c3608e3dcf5797c1f102c8e",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-veterinarians-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-psychometrician-2027",
+      "appId": "ph-psychometrician-2027",
+      "packageId": "kr.workinvision.ph-psychometrician-2027",
+      "title": "필리핀 심리측정사 면허시험 마스터 — PRC Psychometricians Licensure Examination (PMLE) 4과목 4지선다 3,300문항 (Developmental Psychology · Abnormal Psychology · Industrial-Organizational Psychology · Psychological Assessment/Psychometricians)",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board of Psychology · Psychometricians Licensure Examination (PMLE) · 4 subjects · Developmental Psychology 100 items / Abnormal Psychology 100 / Industrial-Organizational Psychology 100 / Psychological Assessment/Psychometricians 130 (430 TOS items) · 3 hours per subject · weights 20% / 20% / 20% / 40% · passing: weighted general average of at least 75% with no grade lower than 60% in any given subject (R.A. 10029, Sec. 18)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 심리학위원회(Board of Psychology)가 주관하는 Psychometricians Licensure Examination(PMLE)은 필리핀에서 심리측정사(Registered Psychometrician) 면허를 취득하는 국가시험입니다. 시험은 이틀에 걸쳐 4과목으로 치러지며 Developmental Psychology 20%, Abnormal Psychology 20%, Industrial-Organizational Psychology 20%, Psychological Assessment/Psychometricians 40%의 비중이고, 과목별 100문항(심리평가는 130문항)·과목당 3시간입니다. 합격은 모든 과목의 가중평균 75% 이상이며 어느 과목도 60% 미만이면 안 됩니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Psychometricians Licensure Examination (PMLE) — Developmental Psychology · Abnormal Psychology · Industrial-Organizational Psychology · Psychological Assessment/Psychometricians"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:28:37+09:00",
+      "bytes": 2557199,
+      "bytesRaw": 20681653,
+      "encoding": "gzip",
+      "sha256Gz": "1564249e281ad3704a1608196fccdecbcfc35b9fed0aa2af512c793b0f3cbc5a",
+      "sha256": "e6a515904a7d9763c0556bc3f97cbcda07650d114ca114847f11b5527bbddf74",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-psychometrician-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-psychologists-2027",
+      "appId": "ph-psychologists-2027",
+      "packageId": "kr.workinvision.ph-psychologists-2027",
+      "title": "필리핀 심리학자 — Psychologists Licensure Examination (2026년 9월 1~2일 프로그램 · Advanced Theories of Personality 20% · Counseling and Psychotherapy 25% · Advanced Psychological Assessment 30% · Advanced Abnormal Psychology 25% · R.A. 10029 §18 가중평균 75%·과목 60% 미만 불가)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Psychology — Revised Program for the September 1-2, 2026 Psychologists Licensure Examination. September 1 — 8:00–11:00 A.M. Advanced Theories of Personality (20%), 1:00–4:00 P.M. Counseling and Psychotherapy (25%); September 2 — 8:00–11:00 A.M. Advanced Psychological Assessment (30%), 1:00–4:00 P.M. Advanced Abnormal Psychology (25%); total 100%. Republic Act No. 10029 «Philippine Psychology Act of 2009» §18: weighted general average of at least 75 percent with no grade lower than 60 percent in any given subject. The program prints the subject names, weights and time allotments but not the number of items; a four-choice single-best-answer format is assumed for this app.",
+      "tagline": "필리핀 전문규제위원회(PRC) 심리학위원회(Professional Regulatory Board of Psychology)가 시행하는 Psychologists Licensure Examination입니다. 2026년 9월 1~2일 프로그램의 4개 과목(Advanced Theories of Personality 20% · Counseling and Psychotherapy 25% · Advanced Psychological Assessment 30% · Advanced Abnormal Psychology 25%)을 기준으로 하며, R.A. 10029는 가중평균 75% 이상·과목별 60% 미만 불가로 합격을 정합니다. 출제 범위는 Board Resolution No. 02, s. 2023 Annex A(Table of Specifications for Psychologists)를 따릅니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Psychologists Licensure Examination — Advanced Theories of Personality 20% · Counseling and Psychotherapy 25% · Advanced Psychological Assessment 30% · Advanced Abnormal Psychology 25% — weighted general average of at least 75% with no grade lower than 60% in any subject — R.A. 10029 §18"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:44+09:00",
+      "bytes": 2800856,
+      "bytesRaw": 20453577,
+      "encoding": "gzip",
+      "sha256Gz": "a9e32d7920f5ce83a808eaa50fc08c9103e6541244c9fd9aea8f2a9c4e909d16",
+      "sha256": "fb0264833b96167268550431c3bb8cf33a47f92ed5b65da0e31fa69f52761312",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-psychologists-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-metallurgical-engineer-2027",
+      "appId": "ph-metallurgical-engineer-2027",
+      "packageId": "kr.workinvision.ph-metallurgical-engineer-2027",
+      "title": "필리핀 야금기사 마스터 — Metallurgical Engineering Licensure Examination (2026년 10월 20~22일 프로그램 · Metallurgy I 35% · II 35% · III 30% · R.A. 10688 (Metallurgical Engineering Act of 2015))",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Metallurgical Engineering — Metallurgical Engineers Licensure Examination, October 20, 21 and 22, 2026: Metallurgy I 35% (Mineral Processing, Pyrometallurgy, Hydrometallurgy and Electrometallurgy) · Metallurgy II 35% (Physical Metallurgy, Adaptive Metallurgy, Mechanical Metallurgy, Metal Characterization and Metallography, Metal Degradation and Failure) · Metallurgy III 30% (Assaying and Chemistry, Fuel Technology and Refractory Science, Metallurgical Law, Jurisprudence and Ethics, Applied Mathematics and Mechanics, Engineering Management and Economics, Metallurgical Plant Operation and Practice, Metallurgical Plant Design) — Republic Act No. 10688 (Metallurgical Engineering Act of 2015), §16 scope and §19 passing rating (general weighted average ≥ 70%, no subject below 50%)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 야금공학심의회(Professional Regulatory Board of Metallurgical Engineering)가 시행하는 야금기사(Metallurgical Engineer) 국가시험입니다. 2026년 10월 20~22일 프로그램은 Metallurgy I 35%(선광, 건식제련, 습식제련, 전기제련), Metallurgy II 35%(물리야금, 적응야금, 기계야금, 금속 특성분석·조직학, 금속 열화·파괴), Metallurgy III 30%(시금·화학, 연료공학·내화물, 야금법·윤리, 응용수학·역학, 공학관리·경제, 야금공장 운전·설계)으로 출제됩니다. R.A. 10688 제19조는 가중평균 70% 이상·어느 과목도 50% 미만이 아닐 것을 합격 기준으로 정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Metallurgical Engineers Licensure Examination — October 20, 21 and 22, 2026 — Metallurgy I 35% (Mineral Processing, Pyrometallurgy, Hydrometallurgy and Electrometallurgy); Metallurgy II 35% (Physical, Adaptive and Mechanical Metallurgy; Metal Characterization and Metallography; Metal Degradation and Failure); Metallurgy III 30% (Assaying and Chemistry; Fuel Technology and Refractory Science; Metallurgical Law, Jurisprudence and Ethics; Applied Mathematics and Mechanics; Engineering Management and Economics; Metallurgical Plant Operation and Practice; Metallurgical Plant Design) — R.A. 10688"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:33:11+09:00",
+      "bytes": 5837534,
+      "bytesRaw": 28249299,
+      "encoding": "gzip",
+      "sha256Gz": "3663319e98d03e7d8feb8fa86eb978368da7269db325f89179b2ebcd41dba120",
+      "sha256": "62a7fa4a8f6ce2e255db8c52c1b38667128c6b09526645cabb62ceddea7c01db",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-metallurgical-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-speech-language-pathologist-2027",
+      "appId": "ph-speech-language-pathologist-2027",
+      "packageId": "kr.workinvision.ph-speech-language-pathologist-2027",
+      "title": "필리핀 언어재활사 — Speech-Language Pathologists Licensure Examination (CBLE: Normal Functions and Development 25% · Clinical Conditions 25% · Speech-Language Pathology Applications 50% — 3과목 · 2026년 11월 29–30일 / 5월 18–19일 CBLE 프로그램 · RA 11249 제16조 합격 기준 가중평균 75% 이상·과목 50% 미만 불가 · 4지선다 설계 전제)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Speech-Language Pathology — Program of the Speech-Language Pathologists Computer-Based Licensure Examination (CBLE) on November 29-30, 2026 (same subjects and weights on May 18-19, 2026): Sunday, November 29, 2026 — 8:00 AM–12:00 NN Normal Functions and Development 25%; 1:00 PM–5:00 PM Clinical Conditions 25%; Monday, November 30, 2026 — 8:00 AM–3:00 PM Speech-Language Pathology Applications 50% = 100%. Republic Act No. 11249 (Speech Language Pathology Act, March 22, 2019): Sec. 13 qualifications, Sec. 14 scope of examination, Sec. 16 a general weighted average of at least 75% with no grade lower than 50% in any given subject. PRC Board Resolution No. 04, Series of 2026 — Code of Ethics (Annex A) and Standards of Professional Practice (Annex B).",
+      "tagline": "필리핀 전문규제위원회(PRC) 언어병리규제위원회가 시행하는 언어재활사 면허시험(CBLE)입니다. 2026년 11월 29–30일(5월 18–19일도 동일) 프로그램은 Normal Functions and Development 25% · Clinical Conditions 25% · Speech-Language Pathology Applications 50%의 3과목이며, 컴퓨터 기반 시험(CBLE)으로 실기 단계가 없습니다. 합격 기준은 RA 11249 제16조의 «전 과목 가중평균 75% 이상, 어느 과목도 50% 미만 불가»입니다. 프로그램은 문항 수·선택지 수를 인쇄하지 않습니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Speech-Language Pathologists Computer-Based Licensure Examination (CBLE) — PRC Professional Regulatory Board of Speech-Language Pathology — Program of November 29-30, 2026 (and May 18-19, 2026): Normal Functions and Development 25% · Clinical Conditions 25% · Speech-Language Pathology Applications 50% — RA 11249 Sec. 16: general weighted average of at least 75% with no grade lower than 50% in any subject"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:46+09:00",
+      "bytes": 2176717,
+      "bytesRaw": 16539233,
+      "encoding": "gzip",
+      "sha256Gz": "0abd61f1787e3ed22bf9b43f322deb70db3c3d0c550f3f2ab3cd0c1ec9f53f65",
+      "sha256": "c511a39856932db47bd77a3b5353647c4b1c35c607bb98bec41a3425166e6635",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-speech-language-pathologist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-nutritionist-dietitian-2027",
+      "appId": "ph-nutritionist-dietitian-2027",
+      "packageId": "kr.workinvision.ph-nutritionist-dietitian-2027",
+      "title": "필리핀 영양사 면허시험 마스터 — PRC Nutritionist-Dietitian Licensure Examination (NDLE) 3과목 4지선다 (Nutrition and Dietetics · Community and Applied Nutrition · Foods and Food Service Systems)",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board of Nutrition and Dietetics · Nutritionist-Dietitian Licensure Examination (NDLE) · 3 subjects: Nutrition and Dietetics 35% · Community and Applied Nutrition 30% · Foods and Food Service Systems 35% · 4 hours per subject (computer-based) · passing: weighted average of at least 75% with no rating below 50% in any subject (R.A. 10862, Sec. 17)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 영양·식이위원회(Board of Nutrition and Dietetics)가 주관하는 Nutritionist-Dietitian Licensure Examination(NDLE)은 필리핀에서 영양사(Nutritionist-Dietitian) 면허를 취득하는 국가시험입니다. 시험은 Nutrition and Dietetics(35%), Community and Applied Nutrition(30%), Foods and Food Service Systems(35%)의 3과목으로 치러지며 과목당 4시간의 컴퓨터 기반 시험입니다. 합격은 가중평균 75% 이상이면서 어느 과목도 50% 미만이면 안 됩니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Nutritionist-Dietitian Licensure Examination (NDLE) — Nutrition and Dietetics · Community and Applied Nutrition · Foods and Food Service Systems"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:27:15+09:00",
+      "bytes": 3634405,
+      "bytesRaw": 23319182,
+      "encoding": "gzip",
+      "sha256Gz": "97e3d131733a211be8223d427fcff4ca95fd762f8e2db376d3acc050ae894898",
+      "sha256": "f350a7759244e5a9d10b6e1cfa48181f92e4eadeee5179a68971858d615a2654",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-nutritionist-dietitian-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-sanitary-engineer-2027",
+      "appId": "ph-sanitary-engineer-2027",
+      "packageId": "kr.workinvision.ph-sanitary-engineer-2027",
+      "title": "필리핀 위생기사 면허시험 마스터 — PRC Sanitary Engineers Licensure Examination (SELE · 6과목 4지선다 · Civil Engineering · Public Health Engineering · Environmental Engineering · Sanitary Science as Applied to Buildings · Waste Water and Urban Drainage · Water Supply Engineering)",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board of Sanitary Engineering · Sanitary Engineers Licensure Examination (January 25, 26 and 27, 2027; computer-based) · six subjects: Civil Engineering 10%, Public Health Engineering 18%, Environmental Engineering 18%, Sanitary Science as Applied to Buildings 18%, Waste Water and Urban Drainage 18%, Water Supply Engineering 18% · four hours per subject · Republic Act No. 1364 (Sanitary Engineering Law of 1955)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 위생공학위원회(Professional Regulatory Board of Sanitary Engineering)가 주관하는 위생기사(Sanitary Engineer) 국가시험입니다. 2026년 11월 11일 승인된 2027년 1월 25~27일 프로그램은 6과목을 각각 4시간씩 치릅니다: Civil Engineering 10%, Public Health Engineering 18%, Environmental Engineering 18%, Sanitary Science as Applied to Buildings 18%, Waste Water and Urban Drainage 18%, Water Supply Engineering 18%. 시험은 컴퓨터 기반(CBLE)으로 운영되며, 근거법은 공화국법 제1364호(1955, Sanitary Engineering Law) 제13조입니다. 범위는 수리·측량·구조, 상수도 정수·배수, 하수·도시배수, 환경법(청정수법·청정공기법·폐기물법·EIS), 건축배관·위생설비, 공중보건·식품위생·매개체 관리입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Sanitary Engineers Licensure Examination (SELE) — Civil Engineering · Public Health Engineering · Environmental Engineering · Sanitary Science as Applied to Buildings · Waste Water and Urban Drainage · Water Supply Engineering"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:31:15+09:00",
+      "bytes": 3602077,
+      "bytesRaw": 20230004,
+      "encoding": "gzip",
+      "sha256Gz": "3e84f565425e4f36d552fad50ae6172c03054ef51a3c92dbbce6d1aeca2f8ef6",
+      "sha256": "9bde2d1a149ce6b2bf1975ad50f6064a23855ffe6b82f6b421771904a2a44955",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-sanitary-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-mtle-2027",
+      "appId": "ph-mtle-2027",
+      "packageId": "kr.workinvision.ph-mtle-2027",
+      "title": "필리핀 의료기술사 면허시험 마스터 — PRC Medical Technologists Licensure Examination (MTLE) 6과목 4지선다 3,300문항 (Clinical Chemistry · Microbiology and Parasitology · Clinical Microscopy · Hematology · Blood Banking and Serology · Histopathologic Techniques, Medical Technology Laws and Ethics)",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board of Medical Technology · Medical Technologists Licensure Examination (MTLE) · 6 subjects × 100 items · 2 hours per subject · weights Clinical Chemistry 20% / Microbiology and Parasitology 20% / Clinical Microscopy 10% / Hematology 20% / Blood Banking and Serology 20% / Histopathologic Techniques, Medical Technology Laws and Ethics 10% · multiple-choice objective examination · passing: general average of at least 75%, no rating below 50% in any major subject, and not failed in at least 60% of the subjects computed by relative weights (R.A. 5527, Sec. 19)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 의료기술위원회가 주관하는 Medical Technologists Licensure Examination(MTLE)은 간호사·약사·의사와 함께 필리핀 대표 보건의료 면허시험입니다. 시험은 2일간 6과목, 과목당 100문항·2시간의 객관식(다지선다)으로 치르며, 과목별 비중은 Clinical Chemistry 20%, Microbiology and Parasitology 20%, Clinical Microscopy 10%, Hematology 20%, Blood Banking and Serology 20%, Histopathologic Techniques, Medical Technology Laws and Ethics 10%입니다. 합격은 일반평균 75% 이상, 전공과목별 50% 미만 금지, 과목 가중치 기준 60% 이상 불합격 금지입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Medical Technologists Licensure Examination (MTLE) — Clinical Chemistry · Microbiology and Parasitology · Clinical Microscopy · Hematology · Blood Banking and Serology · Histopathologic Techniques, Medical Technology Laws and Ethics"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:28:23+09:00",
+      "bytes": 2176304,
+      "bytesRaw": 18186337,
+      "encoding": "gzip",
+      "sha256Gz": "16f01dced4dd43b13e57c499681dfbad80f2f123e97b71ab1571f0008a534d85",
+      "sha256": "c359914f6acc616c951e648bade17f12e450e47ad03b9810fdf4917b06104ae3",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-mtle-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-occupational-therapist-2027",
+      "appId": "ph-occupational-therapist-2027",
+      "packageId": "kr.workinvision.ph-occupational-therapist-2027",
+      "title": "필리핀 작업치료사 면허시험 마스터 — PRC Occupational Therapists Licensure Examination (OTLE) 2과목 4지선다 (Occupational Therapy Application I · Occupational Therapy Application II)",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board of Occupational Therapy · Occupational Therapists Licensure Examination (OTLE) · 2 subjects: Occupational Therapy Application I 50% · Occupational Therapy Application II 50% · 4 hours per subject (8:00–12:00, 13:00–17:00, one day) · passing: general average of at least 75% with no grade lower than 60% in any given subject (R.A. 11241, Sec. 15)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 작업치료위원회(Board of Occupational Therapy)가 주관하는 Occupational Therapists Licensure Examination(OTLE)은 필리핀에서 작업치료사(Occupational Therapist) 면허를 취득하는 국가시험입니다. 2025년 개정 시험표(Enhanced TOS)에 따라 Occupational Therapy Application I(50%)과 Occupational Therapy Application II(50%)의 2과목으로 하루에 치러지며, 과목당 4시간(오전 8시–12시, 오후 1시–5시)입니다. 합격은 전체 평균 75% 이상이면서 어느 과목도 60% 미만이면 안 됩니다(RA 11241 제15조).",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Occupational Therapists Licensure Examination (OTLE) — Occupational Therapy Application I · Occupational Therapy Application II"
+      ],
+      "subjectCount": 2,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:26:59+09:00",
+      "bytes": 3352181,
+      "bytesRaw": 22541765,
+      "encoding": "gzip",
+      "sha256Gz": "1aedd655c79b40fe3fd508f94eecfaa1cc91c696d584d9d6c395744e17777597",
+      "sha256": "7d22b777a911981f9dbb4e029022298a1f00ae42cdcea07ae093e926dcb82d30",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-occupational-therapist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-professional-forester-2027",
+      "appId": "ph-professional-forester-2027",
+      "packageId": "kr.workinvision.ph-professional-forester-2027",
+      "title": "필리핀 전문 산림기사 마스터 — Professional Foresters Licensure Examination (2026년 10월 8~9일 프로그램 · Forest Ecosystem 25% · Forest Governance and Social Forestry 25% · Forest Utilization Engineering 20% · Forest Production Management 30% · R.A. 10690 가중평균 75% 합격)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board for Foresters — Professional Foresters Licensure Examination, October 8 and 9, 2026: October 8 — Forest Ecosystem 25% (8:00 a.m.–12:00 noon), Forest Governance and Social Forestry 25% (1:00 p.m.–5:00 p.m.); October 9 — Forest Utilization Engineering 20% (8:00 a.m.–12:00 noon), Forest Production Management 30% (1:00 p.m.–6:00 p.m.). Republic Act No. 10690 «The Forestry Profession Act» (2015): §14 qualifications, §15 subjects, §16 general or weighted average rating of 75% to pass, §17 report of rating within 10 days, §19 professional identification card reissued every 3 years, §21 grounds for revocation or suspension. Republic Act No. 6239 was repealed",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 산림전문위원회(Professional Regulatory Board for Foresters)가 시행하는 전문 산림기사 (Professional Forester) 국가시험입니다. 2026년 10월 8~9일 프로그램은 Forest Ecosystem 25%, Forest Governance and Social Forestry 25%, Forest Utilization Engineering 20%, Forest Production Management 30%의 네 과목으로 출제합니다. R.A. 10690 제16조는 가중평균 75% 이상을 합격 기준으로 정하며, 제17조는 시험 후 10일 안의 성적 제출, 제19조는 3년마다 전문신분증 재발급을 정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Professional Foresters Licensure Examination — Forest Ecosystem 25% · Forest Governance and Social Forestry 25% · Forest Utilization Engineering 20% · Forest Production Management 30% — weighted average 75% to pass — R.A. 10690"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:31:17+09:00",
+      "bytes": 3218763,
+      "bytesRaw": 23097777,
+      "encoding": "gzip",
+      "sha256Gz": "706b91cf1d8c483c08eaaaaead8ba98ba905c074e5224227705e932a432efa5c",
+      "sha256": "ffb1fba908f2716798ad3bb7ffd9864743523e4eccf874b12b73a56184374c4c",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-professional-forester-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-electronics-engineer-2027",
+      "appId": "ph-electronics-engineer-2027",
+      "packageId": "kr.workinvision.ph-electronics-engineer-2027",
+      "title": "필리핀 전자공학기술자 — Electronics Engineers Licensure Examination (EELE / ECE Board): Mathematics 20% · Electronics Engineering 30% · General Engineering and Applied Sciences 20% · Electronics Systems and Technologies 30% · RA 9292 §16 과목별 70% 합격",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Electronics Engineering — Program for the October 17 and 18, 2026 Electronics Engineers Licensure Examination: Day 1 Mathematics 20% (8:00 A.M.–12:00 Noon, 100 items) and Electronics Engineering 30% (1:00–6:00 P.M., 100 items); Day 2 General Engineering and Applied Sciences 20% (8:00 A.M.–12:00 Noon, 100 items) and Electronics Systems and Technologies 30% (1:00–6:00 P.M., 100 items) — 400 items total; RA 9292 §16: passing rating of 70% in each subject, with one removal examination allowed for a subject rated 60% to below 70% when the majority of subjects are passed; enhanced Table of Specifications, Resolution No. 10, s. 2022",
+      "tagline": "필리핀 전문규제위원회(PRC) 전자공학기술자 면허시험(EELE)은 2일간 4과목 400문항(과목당 100문항)으로 치릅니다. Mathematics 20% · Electronics Engineering 30% · General Engineering and Applied Sciences 20% · Electronics Systems and Technologies 30%이며, 공화국법 제9292호 제16조에 따라 과목별 70% 이상이어야 합격입니다(과목별 60% 이상 70% 미만이고 대다수 과목 합격 시 해당 과목 1회 재시험 기회).",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Electronics Engineers Licensure Examination (EELE) — Mathematics 20% (100 items) · Electronics Engineering 30% (100 items) · General Engineering and Applied Sciences 20% (100 items) · Electronics Systems and Technologies 30% (100 items) — 400 items, 2 days (4 + 5 + 4 + 5 hours) — RA 9292 §16: 70% in each subject to pass"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:40+09:00",
+      "bytes": 2702700,
+      "bytesRaw": 17687345,
+      "encoding": "gzip",
+      "sha256Gz": "7ef97abbff7f8713022476b3a3fc40b94f2d9a82fd235c5330a262f52d24d581",
+      "sha256": "68a0e4f3176bd3c8dae170bc518b788b6fd374c0c7cf429c2e6b4f98ff3d2cc9",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-electronics-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-midwives-2027",
+      "appId": "ph-midwives-2027",
+      "packageId": "kr.workinvision.ph-midwives-2027",
+      "title": "필리핀 조산사 면허시험 마스터 — PRC Midwives Licensure Examination (MLE) 5과목 4지선다 (Obstetrics · Fundamentals of Health Care · Infant Care and Feeding · Primary Health Care · Professional Growth and Development)",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board of Midwifery · Midwives Licensure Examination (MLE) · 5 subjects, 20% each: Obstetrics · Fundamentals of Health Care · Infant Care and Feeding · Primary Health Care · Professional Growth and Development · 2 hours per subject over two days (April 14–15, 2026) · passing: general rating of at least 75% with no grade lower than 50% in any subject (R.A. No. 7392, Sec. 16)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 조산사위원회(Board of Midwifery)가 주관하는 Midwives Licensure Examination(MLE)은 필리핀 조산사(Registered Midwife) 면허를 취득하는 국가시험입니다. 2013년 1월 25일 채택된 Tables of Specifications(Board Resolution No. 01, s. 2013)이 Obstetrics, Fundamentals of Health Care, Infant Care and Feeding, Primary Health Care, Professional Growth and Development의 5과목(과목당 100문항)의 세부 역량·배점을 정하고, Republic Act No. 7392 제16조가 전체 평점 75% 이상·과목별 50% 미만 불합격을 규정합니다. 2026년 4월 프로그램은 이틀에 걸쳐 과목당 2시간씩 치릅니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Midwives Licensure Examination (MLE) — Obstetrics · Fundamentals of Health Care · Infant Care and Feeding · Primary Health Care · Professional Growth and Development"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:27:18+09:00",
+      "bytes": 2649887,
+      "bytesRaw": 17137157,
+      "encoding": "gzip",
+      "sha256Gz": "828b9e2f561248a6f7a1873dbad2546a7330df467ffac6840b42103d15243c32",
+      "sha256": "01e75148b435b11db69d611c323e8f3e2efb8e9bcaf3bb0fd4a6f2f1161d185d",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-midwives-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-naval-architect-2027",
+      "appId": "ph-naval-architect-2027",
+      "packageId": "kr.workinvision.ph-naval-architect-2027",
+      "title": "필리핀 조선기사 마스터 — Naval Architects Licensure Examination (2026년 10월 5~7일 프로그램 · Mathematics 20% · Principles of Marine Engineering 20% · Principles of Naval Architecture 30% · Philippine Merchant Marine Regulations and Code of Ethics 10% · Ship Design 20% · R.A. 10698)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Naval Architecture — Naval Architects Licensure Examination, October 5, 6 and 7, 2026: October 5 — Mathematics 20% (8:00 a.m.–11:30 a.m.), Principles of Marine Engineering 20% (1:30 p.m.–5:00 p.m.); October 6 — Principles of Naval Architecture 30% (8:00 a.m.–1:00 p.m.), Philippine Merchant Marine Regulations and Code of Ethics 10% (2:30 p.m.–4:30 p.m.); October 7 — Ship Design 20% (8:00 a.m.–5:00 p.m.) — Republic Act No. 10698, §12 examination once every calendar year, §13 qualifications, §14 scope (general engineering, naval architecture, marine engineering, ship design and construction, maritime rules and regulations), §15 passing ratings (general average at least 70%, no rating below 60% in any subject), §16 report within fifteen days, §17 reexamination after a third failure, §19 professional identification card valid for three years",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 조선전문위원회(Professional Regulatory Board of Naval Architecture)가 시행하는 조선기사(Naval Architect) 국가시험입니다. 2026년 10월 5~7일 프로그램은 Mathematics 20%, Principles of Marine Engineering 20%, Principles of Naval Architecture 30%, Philippine Merchant Marine Regulations and Code of Ethics 10%, Ship Design 20%로 출제합니다. R.A. 10698 제15조는 전체 평균 70% 이상이면서 어느 과목도 60% 미만이 아닐 것을 합격 기준으로 정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Naval Architects Licensure Examination — October 5, 6 and 7, 2026 — Mathematics 20% · Principles of Marine Engineering 20% · Principles of Naval Architecture 30% · Philippine Merchant Marine Regulations and Code of Ethics 10% · Ship Design 20% — RA 10698"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:27:40+09:00",
+      "bytes": 2663783,
+      "bytesRaw": 19604197,
+      "encoding": "gzip",
+      "sha256Gz": "f8a6329f8aa44e81deb0d0e71a208a85202112ed53d73bf1fd698b2f2d00fa4a",
+      "sha256": "a7bf3c3938c00205ad5c736b305cc7eb7f8d3c60b7b350f587eef7a037b49ad8",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-naval-architect-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-guidance-counselor-2027",
+      "appId": "ph-guidance-counselor-2027",
+      "packageId": "kr.workinvision.ph-guidance-counselor-2027",
+      "title": "필리핀 지도·상담사 — Guidance and Counseling Computer-Based Licensure Examination (CBLE) (2026년 8월 17~18일 프로그램 · Counseling, Theories, Tools and Techniques 25% · Career Guidance 15% · Foundation of Guidance 15% · Group Process and Program Development 15% · Psychological Testing 15% · Organization, Administration and Management of Guidance Service 15% · R.A. 9258 가중평균 75%·과목 60% 미만 불가)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Guidance and Counseling — Guidance and Counseling Computer-Based Licensure Examination (CBLE), August 17-18, 2026: August 17 — 7:00–7:45 A.M. general instructions and filling out of forms; 8:00–11:00 A.M. Counseling, Theories, Tools and Techniques (25%); 1:00–2:30 P.M. Career Guidance (15%); 2:30–4:00 P.M. Foundation of Guidance (15%). August 18 — 8:00–10:00 A.M. Group Process and Program Development (15%); 10:00 A.M.–12:00 N.N. Psychological Testing (15%); 1:00–2:30 P.M. Organization, Administration and Management of Guidance Service (15%). Total 100%. Republic Act No. 9258 §17: weighted general average of 75% with no grade lower than 60% in any given subject",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 지도·상담전문위원회(Professional Regulatory Board of Guidance and Counseling)가 시행하는 지도·상담사(Guidance Counselor) 컴퓨터 기반 면허시험(CBLE)입니다. 2026년 8월 17~18일 이틀에 걸쳐 6개 과목(Counseling, Theories, Tools and Techniques 25%, 나머지 5개 과목 각 15%)을 치르며, R.A. 9258 제17조는 가중평균 75% 이상과 과목별 60% 미만 불가를 합격 기준으로 정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Guidance and Counseling Computer-Based Licensure Examination (CBLE) — Counseling, Theories, Tools and Techniques 25% · Career Guidance 15% · Foundation of Guidance 15% · Group Process and Program Development 15% · Psychological Testing 15% · Organization, Administration and Management of Guidance Service 15% — weighted general average of at least 75% with no grade below 60% — R.A. 9258"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:42+09:00",
+      "bytes": 2371332,
+      "bytesRaw": 19591775,
+      "encoding": "gzip",
+      "sha256Gz": "e98ba23ba0190fcb1c88f65e59ea92e12774c9b249f33fe4b951489581de7ec8",
+      "sha256": "5403569a2332c614ae9e950e97cf84f38af21d0cfa0cbf429c3e7a4bfe55a34e",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-guidance-counselor-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-geologists-2027",
+      "appId": "ph-geologists-2027",
+      "packageId": "kr.workinvision.ph-geologists-2027",
+      "title": "필리핀 지질사 — Geologists Computer-Based Licensure Examination (CBLE) (2026년 11월 25~27일 프로그램 · General Geology 40% · Mineralogy and Petrology 30% · Applied Geology 30% · R.A. 10166 평균 70%·과목 50% 미만 불가)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Geology — Geologists Computer-Based Licensure Examination, November 25, 26 and 27, 2026: November 25 — 7:00–7:45 A.M. general instructions; 8:00 A.M.–4:00 P.M. General Geology (40%: Earth as a Planet, Structural Geology and Plate Tectonics Theory, Earth Materials, Earth Processes and Landforms, Stratigraphy, Historical Geology, Geology of the Philippines and Asia/Southeast Asia). November 26 — 8:00 A.M.–4:00 P.M. Mineralogy and Petrology (30%: Chemistry, Crystallography, Physical and Optical Properties of Minerals, Petrographic Techniques, Common Rock Forming Minerals, Igneous, Sedimentary and Metamorphic Rocks, Identification of Samples of Rocks and Minerals). November 27 — 8:00 A.M.–4:00 P.M. Applied Geology (30%: Geologic Resources and Geologic Application, mapping, exploration methods, geohazards, hydrogeology, environmental and engineering geology, Analytical Methods and Tools, preparation of geologic reports, Laws and Policies Relevant to the Practice of Geology). Republic Act No. 10166 §19: general weighted average of at least 70% and no rating below 50% in any subject",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 지질전문위원회(Professional Regulatory Board of Geology)가 시행하는 지질사 (Geologists) 컴퓨터 기반 면허시험(CBLE)입니다. 2026년 11월 25~27일 사흘간 하루 한 과목씩 General Geology 40% · Mineralogy and Petrology 30% · Applied Geology 30%를 치르며, R.A. 10166 제19조는 가중평균 70% 이상과 과목별 50% 미만 없음을 합격 기준으로 정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Geologists Computer-Based Licensure Examination (CBLE) — General Geology 40% · Mineralogy and Petrology 30% · Applied Geology 30% — general weighted average of at least 70% and no rating below 50% in any subject — R.A. 10166 §19"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:42+09:00",
+      "bytes": 2014043,
+      "bytesRaw": 16117331,
+      "encoding": "gzip",
+      "sha256Gz": "cea7c791ea93a81b122c27705a0a6d529c1c492bd27ddc344e5f2538d5f3bec5",
+      "sha256": "94b0aa5ce95de24e28919ffcb684a80d79368fc656d5bc5eaada095b720a5ef5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-geologists-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-geodetic-engineer-2027",
+      "appId": "ph-geodetic-engineer-2027",
+      "packageId": "kr.workinvision.ph-geodetic-engineer-2027",
+      "title": "필리핀 측지기사 마스터 — Geodetic Engineering Licensure Examination (2026년 9월 23~24일 프로그램 · 5과목 각 20% · R.A. 8560 · 가중평균 70%·과목 55% 미만 불가)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Geodetic Engineering — Geodetic Engineering Licensure Examination, September 23 and 24, 2026 — Laws, Rules and Regulations 20% · Mathematics 20% · Theory and Practice of Surveying 20% · Geodesy 20% · Cartography 20% — Republic Act No. 8560 (Philippine Geodetic Engineering Act of 1998), as amended by Republic Act No. 9200 (2003) — passing: weighted general average of 70% with no grade lower than 55% in any subject (§15)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 측지공학심의회(Professional Regulatory Board of Geodetic Engineering)가 시행하는 측지기사(Geodetic Engineer) 국가시험입니다. 2026년 9월 23~24일 프로그램은 5개 과목을 법령·규정 20%, 수학 20%, 측량 이론·실무 20%, 측지학 20%, 지도제작 20%로 균등 출제합니다. R.A. 8560 제15조는 전 과목 가중평균 70% 이상, 어느 과목도 55% 미만 불가를 합격 기준으로 정하고, 평균 70% 이상이어도 55% 미만 과목이 있으면 그 과목을 다시 시험 봐야 합니다. 측지공학은 측량·지도제작·지적측량·측지측량·공사측량·광물측량과 측지공학 컨설팅을 포함하며, R.A. 9200이 이를 개정했습니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Geodetic Engineering Licensure Examination — 5 subjects (Laws, Rules and Regulations 20%, Mathematics 20%, Theory and Practice of Surveying 20%, Geodesy 20%, Cartography 20%) — R.A. 8560 §15 passing standard"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:29:09+09:00",
+      "bytes": 5135700,
+      "bytesRaw": 26437597,
+      "encoding": "gzip",
+      "sha256Gz": "e12d2c02af260bee49af124877661896b7ed4e882843685968f3cc51338f8d06",
+      "sha256": "880a1920b58e79b46bf585307c5327b159433cee3f7ca6113db74dd821b63b8f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-geodetic-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-civil-engineer-2027",
+      "appId": "ph-civil-engineer-2027",
+      "packageId": "kr.workinvision.ph-civil-engineer-2027",
+      "title": "필리핀 토목기사 — Civil Engineers Licensure Examination (CELE: Principles of Structural Analysis and Design 35% · Applied Mathematics, Surveying, Principles of Transportation and Highway Engineering, Construction Management and Methods 35% · Hydraulics and Principles of Geotechnical Engineering 30% = 3과목 · 2일 · TOS 75/75/50 = 200문항 · 4지선다 설계 전제 · RA 544 · Board Resolution No. 01 s. 2022)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Civil Engineering — Revised Program of the Civil Engineers Licensure Examination on March 26 and 27, 2026 (Board Resolution No. 01, s. 2026): Day 1 — 8:00 A.M.–2:00 P.M. Principles of Structural Analysis and Design 35%; Day 2 — 8:00 A.M.–1:00 P.M. Applied Mathematics, Surveying, Principles of Transportation and Highway Engineering, Construction Management and Methods 35%; 2:00 P.M.–6:00 P.M. Hydraulics and Principles of Geotechnical Engineering 30%; total 100%. Board Resolution No. 01, s. 2022, Annex A Revised Tables of Specifications: 75 / 75 / 50 = 200 items. Republic Act No. 544 (Civil Engineering Law, as amended by RA 1582): Sec. 8 examination requirement; Sec. 10 subjects of examination; Sec. 12 qualifications (at least 21 years old, Philippine citizen, good reputation and moral character, graduate of a four-year civil engineering course). Non-programmable calculator only (Board Resolution No. 05, s. 2024).",
+      "tagline": "필리핀 전문규제위원회(PRC) 토목공학규제위원회가 시행하는 토목기사 면허시험(CELE)입니다. 2026년 3월 26~27일 시험 프로그램(위원회 결의 제01호, 2026)에 따라 첫날 Principles of Structural Analysis and Design 35%, 둘째 날 Applied Mathematics, Surveying, Principles of Transportation and Highway Engineering, Construction Management and Methods 35%와 Hydraulics and Principles of Geotechnical Engineering 30%를 차례로 치릅니다. 2022년 개정 출제세칙(Table of Specifications)은 75/75/50 = 200문항의 문항 수와 역량별 배점을 정하고 있으며, 합격 기준은 프로그램에 인쇄되어 있지 않습니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Civil Engineers Licensure Examination (CELE) — Revised Program March 26 and 27, 2026: Principles of Structural Analysis and Design 35% · Applied Mathematics, Surveying, Principles of Transportation and Highway Engineering, Construction Management and Methods 35% · Hydraulics and Principles of Geotechnical Engineering 30% — 2 days, 900 minutes (360 / 300 / 240) — 2022 TOS 75 / 75 / 50 = 200 items — RA 544"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:44+09:00",
+      "bytes": 3477199,
+      "bytesRaw": 22128598,
+      "encoding": "gzip",
+      "sha256Gz": "c0871d4d195f6f72aef7d825bdf7f4e91c8778791f94c40b3f32a015a22e06c2",
+      "sha256": "29bf72ecc1fea819ed49d4a298c267b940bdf49218f57a27c91e2f9ad1e7fdfc",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-civil-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-certified-plant-mechanic-2027",
+      "appId": "ph-certified-plant-mechanic-2027",
+      "packageId": "kr.workinvision.ph-certified-plant-mechanic-2027",
+      "title": "필리핀 플랜트 기계사 마스터 — PRC Certified Plant Mechanics Licensure Examination (CPMLE · 3과목 · Elements of Power Plant Machinery 30% · Shop Machinery Practice 35% · Elements of Industrial Plant Machinery 35% · February 17–19, 2027)",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board of Mechanical Engineering · Certified Plant Mechanics Licensure Examination (CPMLE) · February 17, 18 and 19, 2027 · three subjects: Elements of Power Plant Machinery 30%, Shop Machinery Practice 35%, Elements of Industrial Plant Machinery 35% · Republic Act No. 8495 (Philippine Mechanical Engineering Act of 1998) · Board Resolution No. 10, s. 2026 (order of subjects) · Board Resolution No. 18, s. 2012 (Table of Specifications)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 기계공학위원회(Professional Regulatory Board of Mechanical Engineering)가 주관하는 플랜트 기계사(Certified Plant Mechanic, CPM) 국가시험입니다. 2026년 10월 26일 승인된 2027년 2월 17~19일 프로그램은 3개 과목을 다음과 같이 치릅니다: Elements of Power Plant Machinery 30%(2월 17일 오전 8–11시, 증기·내연·수력 등 원동기), Shop Machinery Practice 35%(2월 18일 오전 8–11시, 밀링·플레이너·셰이퍼·선반·드릴·용접·열처리·부품수리·정비), Elements of Industrial Plant Machinery 35%(2월 19일 오전 8–11시, 제당·제재·제유·제빙·공조 등 산업플랜트 설비). 근거법은 공화국법 제8495호(1998, 기계공학법)로, 자격 3범주(제13조), CPM 응시 자격(제16조), 시험 범위(제17조 c), 평균 70%·과목별 50% 이상 합격(제18조), 배치 인원(제34조)을 규정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Certified Plant Mechanics Licensure Examination (CPMLE) — Elements of Power Plant Machinery 30% · Shop Machinery Practice 35% · Elements of Industrial Plant Machinery 35%"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:28:30+09:00",
+      "bytes": 3541520,
+      "bytesRaw": 21654238,
+      "encoding": "gzip",
+      "sha256Gz": "ceca06c868df21041690d1008e8570cb9036e2b8adb639b6cf861000233df4c5",
+      "sha256": "72d05aa32a272d54335f079e3edb0df275860fe81829a0b454dfd0e5589a6dfd",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-certified-plant-mechanic-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-aeronautical-engineer-2027",
+      "appId": "ph-aeronautical-engineer-2027",
+      "packageId": "kr.workinvision.ph-aeronautical-engineer-2027",
+      "title": "필리핀 항공기술사 마스터 — Aeronautical Engineers Licensure Examination (2026년 11월 프로그램 · 6과목 10/25/20/15/20/10% · PD 1570 · 가중평균 75%·과목 50% 미만 불가)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Aeronautical Engineering — Aeronautical Engineers Licensure Examination, November 9, 10 and 11, 2026 — Mathematics 10% · Aerodynamics 25% · Aircraft Structures and Design 20% · Aircraft Construction, Repair and Modification 15% · Aircraft Power Plant 20% · Engineering Economics and Management Laws and Ethics 10% — Presidential Decree No. 1570 (Philippine Aeronautical Engineering Decree, 1978) · passing: general weighted average of 75% with no rating below 50% in any subject (§17)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 항공기술위원회(Professional Regulatory Board of Aeronautical Engineering)가 시행하는 항공기술사(Aeronautical Engineer) 국가시험입니다. 2026년 11월 9~11일 프로그램은 6개 과목을 수학 10%, 공기역학 25%, 항공기 구조·설계 20%, 항공기 제작·수리·개조 15%, 항공기 동력장치 20%, 공학경제·경영 법규·윤리 10%로 출제합니다. PD 1570 제17조는 전 과목 가중평균 75% 이상, 어느 과목도 50% 미만 불가를 합격 기준으로 정하며, 제17조는 위원회가 PRC 승인을 받아 과목과 배점을 조정할 수 있게 합니다. 시험은 매년 1회(제15조) 시행됩니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Aeronautical Engineers Licensure Examination — 6 subjects (Mathematics 10%, Aerodynamics 25%, Aircraft Structures and Design 20%, Aircraft Construction, Repair and Modification 15%, Aircraft Power Plant 20%, Engineering Economics and Management Laws and Ethics 10%) — PD 1570 §17 passing standard"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:31:30+09:00",
+      "bytes": 5287605,
+      "bytesRaw": 26640634,
+      "encoding": "gzip",
+      "sha256Gz": "ed0b779ed886078ef06c02c4759628069c9d78f6511cd653df3ade0cee18ed2f",
+      "sha256": "11e3eae336bae3dc418d8ef7bfb05844501dc9ec26cefd8928b56196b923ad7c",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-aeronautical-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-respiratory-therapist-2027",
+      "appId": "ph-respiratory-therapist-2027",
+      "packageId": "kr.workinvision.ph-respiratory-therapist-2027",
+      "title": "필리핀 호흡치료사 면허시험 마스터 — PRC Respiratory Therapists Licensure Examination (RTRP · 4과목 4지선다 · Diagnostics · Pathophysiology · Respiratory Care · Neonatal and Pediatric Respiratory Care)",
+      "subtitle": "Republic of the Philippines · Professional Regulation Commission (PRC) · Professional Regulatory Board of Respiratory Therapy · Respiratory Therapists Licensure Examination (RTRP) · 4 subjects, 25% each over two days (February 09–10, 2026: Diagnostics · Pathophysiology on day 1; Respiratory Care · Neonatal and Pediatric Respiratory Care on day 2) · 150–180 minutes per subject · passing: general average of at least 75% with no grade lower than 60% in any given subject (R.A. No. 10024, Sec. 15) · scope of examination: nine subjects (R.A. No. 10024, Sec. 14)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 호흡치료위원회(Professional Regulatory Board of Respiratory Therapy)가 주관하는 호흡치료사(Registered Respiratory Therapist, RTRP) 국가시험입니다. 2026년 2월 9~10일 개정 프로그램은 Diagnostics, Pathophysiology, Respiratory Care, Neonatal and Pediatric Respiratory Care 4과목을 각각 25%씩 배정해 이틀에 걸쳐 치르고, Republic Act No. 10024 제15조는 전체 평균 75% 이상·과목별 60% 미만 불합격을 규정합니다. 제14조는 환자평가·심전도, 심폐병리, 신생아·소아 호흡치료, 기계환기, 산염기·혈액가스, 기도관리, 폐기능검사, 폐재활, 산소요법 9개 분야를 시험 범위로 제시합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Respiratory Therapists Licensure Examination (RTRP) — Diagnostics · Pathophysiology · Respiratory Care · Neonatal and Pediatric Respiratory Care"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:29:21+09:00",
+      "bytes": 2956760,
+      "bytesRaw": 17905706,
+      "encoding": "gzip",
+      "sha256Gz": "bf73e9f6fb44689ac8fb39d63a5dbc017bd16b64d70821c6199d515cafa9d3bb",
+      "sha256": "0a7ba604bdadc8648d9f297bb408b9d88f0c87915c8f4dac2840d1b7e397a53b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-respiratory-therapist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-chemical-engineer-2027",
+      "appId": "ph-chemical-engineer-2027",
+      "packageId": "kr.workinvision.ph-chemical-engineer-2027",
+      "title": "필리핀 화학공학기술자 — Chemical Engineers Licensure Examination (ChELE: Physical and Chemical Principles 30% · Chemical Engineering Principles 40% · General Engineering 30% = 275문항 · 3일 · 4지선다 · 합격 general average 70%·과목별 50% 이상 · RA 9297 · Resolution No. 03, s. 2023 TOS)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Chemical Engineering — Program of the Chemical Engineers Examination on November 14, 15 and 16, 2026: Day 1 (Nov 14) Physical and Chemical Principles 30% 8:00 AM–3:00 PM; Day 2 (Nov 15) Chemical Engineering Principles 40% 8:00 AM–5:00 PM; Day 3 (Nov 16) General Engineering 30% 8:00 AM–3:00 PM. Enhanced Table of Specifications (Resolution No. 03, s. 2023, Annex A): Physical and Chemical Principles 100 items (Chemistry for Engineers 15, Analytical Chemistry 15, Organic Chemistry 15, Physical Chemistry for Engineers 15, Fundamentals of Material Science and Engineering 15, Environmental Science and Engineering 15, Introduction to Biochemical Engineering 10); Chemical Engineering Principles 75 items (Chemical Engineering Calculations 10, Chemical Engineering Thermodynamics 10, Solution Thermodynamics 5, Transport Phenomena and Momentum Transfer 5, Heat and Mass Transfer 5, Particle Technology 5, Separation Processes 10, Chemical Reaction Engineering 10, Plant Design 10, Biochemical Engineering 5); General Engineering 100 items (Engineering Calculus 10, Engineering Data Analysis 10, Differential Equations 10, Industrial Process Safety 10, Engineering Economics 10, Engineering Management 10, Engineering Mechanics 10, Laws and Ethics for Chemical Engineers and Process Safety 10, Process Control and Analysis 6, Chemical Process Industries 6, Industrial Waste Management and Control 8). Perry's Handbook and an updated periodic table allowed; non-programmable calculator per Commission Resolution No. 1809, s. 2024.",
+      "tagline": "필리핀 전문규제위원회(PRC) 화학공학규제위원회가 시행하는 화학공학기술자 면허시험(ChELE)입니다. Physical and Chemical Principles 30%(100문항) · Chemical Engineering Principles 40%(75문항) · General Engineering 30%(100문항) = 275문항을 사흘에 걸쳐 치르며, 2023년 8월 Resolution No. 03, s. 2023 강화 TOS가 2023년 10월 시험부터 적용됩니다. RA 9297 제19조에 따라 general average 70% 이상이면서 어느 과목도 50% 미만이면 안 됩니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Chemical Engineers Licensure Examination (ChELE) — Physical and Chemical Principles 30% (100 items) · Chemical Engineering Principles 40% (75 items) · General Engineering 30% (100 items) — 275 items, 3 days (7 + 9 + 7 hours = 1380 min) — RA 9297 §19: general average 70% and no subject below 50%"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:42+09:00",
+      "bytes": 3798878,
+      "bytesRaw": 22201692,
+      "encoding": "gzip",
+      "sha256Gz": "4550c93e5cf65522110f07a4e72bd33b7e04c8cc649da6ca3badd1c9579e9287",
+      "sha256": "3e126ebba9a9542a7a2214e517bd3e649cb2053ea3944b76cb65581934e1dac8",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-chemical-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-chemist-2027",
+      "appId": "ph-chemist-2027",
+      "packageId": "kr.workinvision.ph-chemist-2027",
+      "title": "필리핀 화학사 마스터 — Chemist Licensure Examination (2026년 10월 13~14일 프로그램 · Inorganic 25% · Analytical 25% · Physical 20% · Organic 15% · Biochemistry 15% · R.A. 10657 (Chemistry Profession Act of 2015))",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Chemistry — Chemist Licensure Examination, October 13 and 14, 2026: October 13 — Inorganic Chemistry 25% (8:00 a.m.–12:00 p.m.), Analytical Chemistry 25% (1:00 p.m.–5:00 p.m.); October 14 — Physical Chemistry 20% (8:00 a.m.–11:00 a.m.), Organic Chemistry 15% (12:00 p.m.–2:30 p.m.), Biochemistry 15% (2:30 p.m.–5:00 p.m.) — Republic Act No. 10657, §16 qualifications, §17 scope of examination (five professional chemistry subjects; no subject above 30% or below 15%), §22(a) passing rating (general average at least 70% and no rating below 50% in any subject)",
+      "tagline": "필리핀 전문규제위원회(PRC) 산하 화학전문위원회(Professional Regulatory Board of Chemistry)가 시행하는 화학사(Chemist) 국가시험입니다. 2026년 10월 13~14일 프로그램은 무기화학 25%(4시간), 분석화학 25%(4시간), 물리화학 20%(3시간), 유기화학 15%(2시간 30분), 생화학 15%(2시간 30분)로 출제합니다. R.A. 10657 제22조 (a)는 전체 평균 70% 이상이면서 어느 과목도 50% 미만이 아닐 것을 합격 기준으로 정하며, 두 과목 이상 합격하면 Chemical Technician 자격을 자동으로 받습니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Chemist Licensure Examination — October 13 and 14, 2026 — Inorganic Chemistry 25% · Analytical Chemistry 25% · Physical Chemistry 20% · Organic Chemistry 15% · Biochemistry 15% — RA 10657"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T09:32:40+09:00",
+      "bytes": 3475365,
+      "bytesRaw": 21801211,
+      "encoding": "gzip",
+      "sha256Gz": "ad8c2a27885fa5ee8781dc0b435ae4f8fc7e22d714378eb64ffa736077d6d44b",
+      "sha256": "1771c41175f5a1a3e7a3c2a59add7dfb946c40d6c36b21483745f042a695820f",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-chemist-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-environmental-planners-2027",
+      "appId": "ph-environmental-planners-2027",
+      "packageId": "kr.workinvision.ph-environmental-planners-2027",
+      "title": "필리핀 환경계획가 — Environmental Planners Licensure Examination (EPLE) (2026년 5월 27~28일 프로그램 · Environmental Planning Processes, Techniques and Strategies 45% · History, Concepts, Theories, and Principles of Environmental Planning 20% · Plan Implementation, Legal Aspects and Plan Administration 35% · R.A. 10587 가중평균 70%·과목 50% 미만 불가)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Environmental Planning — Environmental Planners Computer-Based Licensure Examination, May 27 and 28, 2026. May 27 — 8:00 A.M.–2:00 P.M. Environmental Planning Processes, Techniques and Strategies (45%); May 28 — 8:00 A.M.–11:00 A.M. History, Concepts, Theories, and Principles of Environmental Planning (20%); 12:00 P.M.–4:30 P.M. Plan Implementation, Legal Aspects and Plan Administration in Environmental Planning (35%); total 100%. Republic Act No. 10587 «Environmental Planning Act of 2013» §16: weighted average of at least 70 percent with no grade lower than 50 percent in any subject. The program prints the subject names, weights and time allotments but not the number of items; a four-choice single-best-answer format is assumed for this app.",
+      "tagline": "필리핀 전력규제위원회(PRC) 환경계획위원회(Professional Regulatory Board of Environmental Planning)가 시행하는 Environmental Planners Licensure Examination(EPLE)입니다. 2026년 5월 27~28일 컴퓨터 기반 프로그램의 세 과목(45% / 20% / 35%)을 기준으로 하며, R.A. 10587은 가중평균 70% 이상·과목별 50% 미만 불가로 합격을 정합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Environmental Planners Licensure Examination (EPLE) — Environmental Planning Processes, Techniques and Strategies 45% · History, Concepts, Theories, and Principles of Environmental Planning 20% · Plan Implementation, Legal Aspects and Plan Administration in Environmental Planning 35% — weighted average of at least 70% with no grade below 50% in any subject — R.A. 10587 §16"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-22T18:35:41+09:00",
+      "bytes": 2569894,
+      "bytesRaw": 21949545,
+      "encoding": "gzip",
+      "sha256Gz": "74be14cec6407c4ecabbddd885065ba63bb42ad61d28dd51d396d409ba1f7d7d",
+      "sha256": "06b0d2cbfda31e8e67c312bffd81468721c67c2b658979eb0c2a0cd51dc7cb45",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-environmental-planners-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "hk-estate-agents-qualifying-2027",
+      "appId": "hk-estate-agents-qualifying-2027",
+      "packageId": "kr.workinvision.hk-estate-agents-qualifying-2027",
+      "title": "홍콩 부동산중개사 자격시험 — Estate Agents Qualifying Examination (EAQE, Estate Agents Authority: Part I 30 독립문항 60점 · Part II 20 사례문항 40점 = 50문항 · 3시간 · 합격 60%(Part I 36점·Part II 24점) · 4지선다 · 8개 Syllabus Part)",
+      "subtitle": "Estate Agents Authority (EAA), Hong Kong — Estate Agents Qualifying Examination (EAQE): 50 questions (Part I: 30 stand-alone questions carrying 60 marks; Part II: 20 questions based on one or two case studies carrying 40 marks); 3 hours; pass mark 60% — at least 36 marks in Part I and 24 marks in Part II; multiple choice; administered by the Institute of Professional Education And Knowledge (PEAK) of the Vocational Training Council. Syllabus (8 Parts): Part 1 Introduction to the real estate agency trade in Hong Kong; Part 2 Estate Agents Ordinance and estate agency practice; Part 3 Laws governing real estate agency work; Part 4 Property information systems and land searches; Part 5 Buildings: classification, terminology and technical concepts; Part 6 Principles of property valuation; Part 7 Tenancy laws and practice; Part 8 Effective agency management and supervision for compliance.",
+      "tagline": "홍콩 중개업규제청(Estate Agents Authority, EAA)이 시행하는 부동산중개사 자격시험(EAQE)입니다. Part I 30개 독립문항(60점)과 Part II 20개 사례문항(40점), 총 50문항 · 3시간 · 합격 60%(Part I 36점, Part II 24점)이며 4지선다입니다. 출제 범위는 8개 Syllabus Part — 중개업 개요, 부동산중개업 조례(Cap. 511), 관련 법률, 토지등기와 열람, 건물·면적, 평가, 임대차, 사무소 관리·감독입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Hong Kong Estate Agents Qualifying Examination (EAQE) — Estate Agents Authority (EAA) Syllabus (8 Parts) and Examination Handbook (August 2026): 50 questions (Part I 30 stand-alone · Part II 20 case-study) · 3 hours · pass 60% (Part I ≥ 36/60 marks · Part II ≥ 24/40 marks) · multiple choice — 8 Parts, 55 sub-section units, 3,300 questions"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T09:37:40+09:00",
+      "bytes": 2808268,
+      "bytesRaw": 20980556,
+      "encoding": "gzip",
+      "sha256Gz": "df53908d71bf50a4fbeed90aeb24f46bf6161458158c30c546b456cdcdc363f5",
+      "sha256": "0e217bc12d036917d2c72be3bf3a2dbc6a071f22d4b6a7fad2099621345cf292",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/hk-estate-agents-qualifying-2027_pack.json.gz"
     },
     {
       "appSlug": "asia-hk-sg-tw-pro-2026",
@@ -2194,14 +3315,14 @@
       ],
       "subjectCount": 4,
       "questionCount": 2100,
-      "version": "1.0.0",
-      "updatedAt": "2026-12-11T15:11:53+09:00",
-      "bytes": 127962,
-      "bytesRaw": 2019568,
+      "version": "1.0.2",
+      "updatedAt": "2026-12-21T10:31:14+09:00",
+      "bytes": 232766,
+      "bytesRaw": 4498785,
       "encoding": "gzip",
-      "sha256Gz": "661d678807a08ce50dce8596261d3cbf594e50f79385cf2326198afd42c94363",
-      "sha256": "81e6a2e38ba8826701f30ffe08223ab25ff56cbe79a44c21c79d2105a93385f0",
-      "file": "https://kwangmin88.github.io/superapp-cdn-b/05_ExamPass_Asia/packs/asia-hk-sg-tw-pro-2026_pack.json.gz"
+      "sha256Gz": "702f0b055710576a5b0d631ba9a8f98dc822fd59eaa608380171aebc0ce33493",
+      "sha256": "f4831cc9ecd9944ebcc6e2c0fc0b7718dcff949221d40c4374ed16c76bfed00e",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/asia-hk-sg-tw-pro-2026_pack.json.gz"
     }
   ]
 }
