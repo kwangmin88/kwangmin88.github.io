@@ -3,16 +3,16 @@
   "manifestType": "category_manifest",
   "category": "07_GlobalPass",
   "displayName": "GlobalPass",
-  "bundleVersion": "3.30.1",
+  "bundleVersion": "3.31.1",
   "cdnProfile": "gzip",
-  "packCount": 156,
-  "questionCount": 432314,
-  "subjectCount": 1645,
+  "packCount": 164,
+  "questionCount": 458714,
+  "subjectCount": 1701,
   "basePath": "packs/",
-  "updatedAt": "2026-12-23T09:37:55+09:00",
+  "updatedAt": "2026-12-24T04:32:29+09:00",
   "movedTo": "https://kwangmin88.github.io/superapp-cdn-d/manifest_part4.json",
   "stub": true,
-  "note": "v3.30.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.31.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "asispass",
@@ -3200,6 +3200,28 @@
       "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-g1-citizenship-2026_pack.json.gz"
     },
     {
+      "appSlug": "ca-red-seal-mobile-crane-operator-2027",
+      "appId": "ca-red-seal-mobile-crane-operator-2027",
+      "packageId": "kr.workinvision.ca-red-seal-mobile-crane-operator-2027",
+      "title": "캐나다 Red Seal Mobile Crane Operator — Mobile Crane Operator (110문항: MWA A 7 · B 20 · C 14 · D 13 · E 16 · F 15 · G 25 · Tasks 1–23 · 4지선다 A–D · 합격 70% · 4시간 · RSOS)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Mobile Crane Operator — «Exam Information — Mobile Crane Operator»: 110 questions distributed as MWA A Performs common occupational skills 7 (Task 1 safety-related functions 4; Task 2 communication and mentoring 3) · MWA B Performs hoisting calculations 20 (Task 3 load weights 6; Task 4 crane capacity 8; Task 5 rigging calculations 6) · MWA C Inspects and maintains crane 14 (Task 6 pre-operational checks 6; Task 7 operational and continual checks 5; Task 8 minor maintenance 3) · MWA D Performs rigging 13 (Task 9 slings and hardware 6; Task 10 rigging procedures 7) · MWA E Plans lift, prepares site and sets up crane 16 (Task 11 pre-lift planning 9; Task 12 sets up crane 7) · MWA F Assembles, disassembles and transports crane 15 (Tasks 13–17: 3, 2, 4, 4, 2) · MWA G Operates crane 25 (Tasks 18–23: 5, 2, 6, 5, 4, 3). All questions are four-choice (A–D); pass mark 70%; writing time four hours.",
+      "tagline": "캐나다 주간 상호인정 Red Seal 프로그램(CCDA)의 이동식 크레인 운전자(Mobile Crane Operator) 자격시험입니다. 7개 Major Work Activity와 23개 Task로 110문항을 4지선다로 출제하며, 합격 70% · 4시간입니다. 안전·의사소통(A), 양중 계산(B), 크레인 점검·정비(C), 리깅(D), 인양 계획·설치(E), 조립·해체·운송(F), 운전(G)으로 구성됩니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Mobile Crane Operator — Interprovincial Standards Red Seal Program (CCDA): 110 questions — MWA A 7 · B 20 · C 14 · D 13 · E 16 · F 15 · G 25 (Tasks 1–23) — four-choice A–D · 4 hours · 70% to pass (77 of 110) — RSOS Mobile Crane Operator (182 pages)"
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:24+09:00",
+      "bytes": 3835936,
+      "bytesRaw": 26235274,
+      "encoding": "gzip",
+      "sha256Gz": "ee39cd5d3eadf7ddd3991cd68bcbb5fcadde720a104932bc47f137fb08411dec",
+      "sha256": "49fe367b6356db3a1457ee2ff2c9b6c485ac2ed5b82506313316003eaf27a74b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-mobile-crane-operator-2027_pack.json.gz"
+    },
+    {
       "appSlug": "ca-red-seal-agri-equipment-tech-2027",
       "appId": "ca-red-seal-agri-equipment-tech-2027",
       "packageId": "kr.workinvision.ca-red-seal-agri-equipment-tech-2027",
@@ -3222,6 +3244,28 @@
       "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-agri-equipment-tech-2027_pack.json.gz"
     },
     {
+      "appSlug": "ca-red-seal-painter-decorator-2027",
+      "appId": "ca-red-seal-painter-decorator-2027",
+      "packageId": "kr.workinvision.ca-red-seal-painter-decorator-2027",
+      "title": "캐나다 Red Seal 도장·장식사 — Painter and Decorator (130문항: Major Work Activity A 20 · B 30 · C 31 · D 9 · E 11 · F 29 · Tasks 1–19 · 4지선다 A–D · 합격 70% · 4시간 · RSOS © 2022)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Painter and Decorator — «Exam Information — Painter and Decorator»: 130 questions distributed as Major Work Activity A Performs common occupational skills 20 (Task 1 Performs safety-related functions 4; Task 2 Uses and maintains tools and equipment 6; Task 3 Performs routine trade practices 6; Task 4 Performs quality control assessments 3; Task 5 Uses communication and mentoring techniques 1) · B Prepares surfaces 30 (Task 6 Performs general surface preparation 9; Task 7 Prepares wood surfaces 5; Task 8 Prepares concrete and masonry surfaces 5; Task 9 Prepares metal surfaces 6; Task 10 Prepares plaster surfaces and drywall 5) · C Prepares and applies residential, institutional and commercial paints, coatings and finishes 31 (Task 11 Prepares for application 12; Task 12 Applies paints and coatings 15; Task 13 Applies decorative/specialty finishes 4) · D Prepares and applies wall coverings 9 (Task 14 Prepares 4; Task 15 Applies wall coverings 5) · E Prepares and applies wood finishes 11 (Task 16 Prepares 5; Task 17 Finishes wood surfaces 6) · F Prepares and applies industrial paints and coatings 29 (Task 18 Prepares 15; Task 19 Applies 14). All questions are four-choice (A–D). Red Seal Occupational Standard — Painter and Decorator © 2022.",
+      "tagline": "캐나다 주간 상호인정 Red Seal 프로그램(CCDA)의 도장·장식사(Painter and Decorator) 자격시험입니다. 일반 직무 기술, 표면 준비, 주거·기관·상업용 도료와 마감, 벽지, 목재 마감, 산업용 도료를 6개 Major Work Activity(A 20 · B 30 · C 31 · D 9 · E 11 · F 29)와 19개 Task로 나누어 130문항을 출제합니다. 4지선다, 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Painter and Decorator — Interprovincial Standards Red Seal Program (CCDA): 130 questions — A 20 · B 30 · C 31 · D 9 · E 11 · F 29 (Tasks 1–19) — four-choice A–D · 4 hours · 70% to pass — RSOS Painter and Decorator © 2022"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:24+09:00",
+      "bytes": 3564629,
+      "bytesRaw": 25432132,
+      "encoding": "gzip",
+      "sha256Gz": "17f0a7ce1384b50169f7e63bd8ba59579842022ce04ac718625676a354e15621",
+      "sha256": "c9508c2d9c5528f61bd65b417efcd4146c91f4bc49fbe8603641dbcf57d87e56",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-painter-decorator-2027_pack.json.gz"
+    },
+    {
       "appSlug": "ca-red-seal-rv-service-tech-2027",
       "appId": "ca-red-seal-rv-service-tech-2027",
       "packageId": "kr.workinvision.ca-red-seal-rv-service-tech-2027",
@@ -3242,6 +3286,28 @@
       "sha256Gz": "92f23eab3bd38aca028db22ed2adb96f697fa19aeb55975030b944f960acee3f",
       "sha256": "d7815f744f4eba9714cbc1fcc76a2a959d22a0363cea9066e626c957c3ebb743",
       "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-rv-service-tech-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-carpenter-2027",
+      "appId": "ca-red-seal-carpenter-2027",
+      "packageId": "kr.workinvision.ca-red-seal-carpenter-2027",
+      "title": "캐나다 Red Seal 목수 — Carpenter (100문항: Major Work Activity A 12 · B 14 · C 16 · D 20 · E 14 · F 14 · G 10 · Tasks A-1~G-22 · 4지선다 A–D · 합격 70% · 4시간 · RSOS)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Carpenter — «Exam Information — Carpenter»: 100 questions distributed as MWA A Performs common occupational skills 12 (Task A-1 Uses and maintains tools and equipment 4; A-2 Performs safety-related activities 3; A-3 Builds and uses temporary access structures 3; A-4 Uses communication and mentoring techniques 2) · MWA B Performs planning and layout 14 (B-5 Interprets documentation 5; B-6 Organizes work 3; B-7 Performs layout 6) · MWA C Performs concrete work 16 (C-8 Constructs formwork 12; C-9 Installs concrete, cement-based and epoxy products 4) · MWA D Performs framing 20 (D-10 Constructs floor systems 6; D-11 Constructs deck systems 3; D-12 Constructs wall systems 6; D-13 Constructs roof and ceiling systems 5) · MWA E Performs exterior finishing 14 (E-14 Installs exterior doors and windows 5; E-15 Installs roofing 4; E-16 Installs exterior finishes 5) · MWA F Performs interior finishing 14 (F-17 Applies wall and ceiling finishes 3; F-18 Installs flooring 2; F-19 Installs interior doors and windows 4; F-20 Constructs and installs finish components and stairs 5) · MWA G Performs renovations 10 (G-21 Performs renovation-specific support activities 5; G-22 Performs renovation-specific construction activities 5). All questions are four-choice (A–D).",
+      "tagline": "캐나다 주간 상호인정 Red Seal 프로그램(CCDA)의 목수(Carpenter) 자격시험입니다. 7개 Major Work Activity와 22개 Task로 100문항을 출제하며, 4지선다, 4시간, 합격 70%입니다. 일반 작업기술(A), 계획·레이아웃(B), 콘크리트 공사(C), 골조(D), 외부 마감(E), 내부 마감(F), 개조(G)로 구성됩니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Carpenter — Interprovincial Standards Red Seal Program (CCDA): 100 questions — MWA A 12 · B 14 · C 16 · D 20 · E 14 · F 14 · G 10 (Tasks A-1–G-22) — four-choice A–D · 4 hours · 70% to pass (70 of 100) — RSOS Carpenter (199 pages)"
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:22+09:00",
+      "bytes": 3996342,
+      "bytesRaw": 25715781,
+      "encoding": "gzip",
+      "sha256Gz": "5b7aaa1808d04e0f8edece267b9d5c87f5c7eeb9ffb677d47dd59369f0a6e5f3",
+      "sha256": "454a749ba716394d92f7321b51fadb57298a407e3647bc4c9bdc76dd7c1b6c5d",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-carpenter-2027_pack.json.gz"
     },
     {
       "appSlug": "ca-red-seal-parts-technician-2027",
@@ -3288,6 +3354,28 @@
       "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-motorcycle-tech-2027_pack.json.gz"
     },
     {
+      "appSlug": "ca-red-seal-cook-2027",
+      "appId": "ca-red-seal-cook-2027",
+      "packageId": "kr.workinvision.ca-red-seal-cook-2027",
+      "title": "캐나다 Red Seal 요리사 — Cook (150문항: Major Work Activity A 13 · B 11 · C 12 · D 12 · E 13 · F 10 · G 10 · H 11 · I 16 · J 15 · K 9 · L 8 · M 10 · Tasks A-1–M-41 · 4지선다 A–D · 합격 70% · 4시간 · RSOS © 2020)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Cook — «Exam Information — Cook»: 150 questions distributed as Major Work Activity A Hygiene, sanitation and safety 13 (Task A-1 Performs safety and hygiene-related functions 5; Task A-2 Practices food safety procedures 8) · B Common occupational skills 11 (Task B-3 Uses tools and equipment 2; Task B-4 Organizes work 1; Task B-5 Manages information 1; Task B-6 Manages products 2; Task B-7 Performs trade activities 2; Task B-8 Adapts cooking practices to meet dietary requirements 2; Task B-9 Uses communication and mentoring techniques 1) · C Produce 12 (Task C-10 Prepares herbs and spices 3; Task C-11 Prepares vegetables 5; Task C-12 Prepares fruit 4) · D Stocks, broths and soups 12 (Task D-13 Prepares stocks and broths 6; Task D-14 Prepares soups 6) · E Sauces 13 (Task E-15 Prepares thickening and binding agents 4; Task E-16 Prepares sauces 9) · F Cheese, dairy, plant-based dairy alternatives, eggs and egg products 10 (Task F-17 Uses cheese, dairy products and plant-based dairy alternative products 5; Task F-18 Prepares eggs and egg-based dishes 5) · G Pastas, noodles, stuffed pastas and dumplings 10 (Task G-19 Prepares pastas and noodles 6; Task G-20 Prepares stuffed pastas and dumplings 4) · H Grains, pulses, seeds, nuts and alternative proteins 11 (Task H-21 Prepares grains and pulses 4; Task H-22 Prepares seeds and nuts 3; Task H-23 Prepares alternative proteins 4) · I Meats, game, poultry, game birds and variety meats 16 (Task I-24 Prepares meats and game meats 8; Task I-25 Prepares poultry and game birds 6; Task I-26 Prepares variety meats 2) · J Fish and seafood 15 (Task J-27 Prepares fin fish 7; Task J-28 Prepares seafood 8) · K Salads and sandwiches 9 (Task K-29 Prepares sandwiches 3; Task K-30 Prepares salads 3; Task K-31 Prepares condiments, preserves and dressings 3) · L Specialty preparation 8 (Task L-32 Prepares hors d'oeuvres and other finger foods 3; Task L-33 Prepares charcuterie and cured products 2; Task L-34 Prepares gels and glazes 1; Task L-35 Prepares marinades, rubs and brines 2) · M Sweet and savoury baked goods and desserts 10 (Task M-36 Prepares dough-based products 2; Task M-37 Prepares batter-based products 2; Task M-38 Prepares creams, mousses, frozen desserts, fillings, icings, toppings and sugar works 2; Task M-39 Assembles cakes 1; Task M-40 Prepares savoury and sweet pastries and pies 2; Task M-41 Prepares chocolate 1). All questions are four-choice (A–D). Red Seal Occupational Standard — Cook © 2020.",
+      "tagline": "캐나다 주간 상호인정 Red Seal 프로그램(CCDA)의 요리사(Cook) 자격시험입니다. 위생·안전, 식품안전, 공통 직무, 채소·과일, 육수·수프, 소스, 유제품·달걀, 파스타·만두, 곡물·콩류·대체단백질, 육류·가금, 생선·해산물, 샐러드·샌드위치, 특수조리, 구움·디저트를 13개 Major Work Activity(A 13 · B 11 · C 12 · D 12 · E 13 · F 10 · G 10 · H 11 · I 16 · J 15 · K 9 · L 8 · M 10)와 41개 Task로 나누어 150문항을 출제합니다. 4지선다, 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Cook — Interprovincial Standards Red Seal Program (CCDA): 150 questions — A 13 · B 11 · C 12 · D 12 · E 13 · F 10 · G 10 · H 11 · I 16 · J 15 · K 9 · L 8 · M 10 (Tasks A-1–M-41) — four-choice A–D · 4 hours · 70% to pass — RSOS Cook © 2020"
+      ],
+      "subjectCount": 13,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:21+09:00",
+      "bytes": 3633458,
+      "bytesRaw": 24530664,
+      "encoding": "gzip",
+      "sha256Gz": "dbe66695800272a2ab270c53db6d1caa6b4d1ad7bcfae0758dbc9f6b1fb43f77",
+      "sha256": "cec8de73c2916a8638e3ec4a192981d4d9107ef500bdfa66e59a8eab142e1ae7",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-cook-2027_pack.json.gz"
+    },
+    {
       "appSlug": "ca-red-seal-transport-trailer-tech-2027",
       "appId": "ca-red-seal-transport-trailer-tech-2027",
       "packageId": "kr.workinvision.ca-red-seal-transport-trailer-tech-2027",
@@ -3310,6 +3398,72 @@
       "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-transport-trailer-tech-2027_pack.json.gz"
     },
     {
+      "appSlug": "ca-red-seal-glazier-2027",
+      "appId": "ca-red-seal-glazier-2027",
+      "packageId": "kr.workinvision.ca-red-seal-glazier-2027",
+      "title": "캐나다 Red Seal 유리공 — Glazier (120문항: Block A 20 · Block B 41 · Block C 17 · Block D 19 · Block E 23 · Tasks 1–15 · 4지선다 A–D · 합격 70% · 4시간 · RSOS © 2020)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Glazier — «Exam Information — Glazier»: 120 questions distributed as Block A Performs common occupational skills 20 (Task 1 safety-related functions 2; Task 2 tools and equipment 4; Task 3 rigging, hoisting and lifting equipment 2; Task 4 organizes work 4; Task 5 routine trade activities 6; Task 6 communication and mentoring 2) · Block B Fabricates and installs commercial window and door systems 41 (Task 7 fabricates 14; Task 8 installs 27) · Block C Installs residential window and door systems 17 (Task 9 residential window systems 10; Task 10 residential door systems 7) · Block D Fabricates and installs specialty glass, products and glass systems 19 (Task 11 commercial specialty 13; Task 12 residential specialty 6) · Block E Performs servicing 23 (Task 13 commercial 13; Task 14 residential 6; Task 15 specialty glass 4). All questions are four-choice (A–D). Question types: Knowledge and Recall 20–30%, Procedural and Application 65–75%, Critical Thinking less than 10%. Red Seal Occupational Standard — Glazier © 2020.",
+      "tagline": "캐나다 주간 상호인정 Red Seal 프로그램(CCDA)의 유리공(Glazier) 자격시험입니다. 유리·유리 대체재의 측정·운반·절단·설치·보수와 커튼월·스토어프런트·창호·출입구·천창·특수유리·서비스까지 다루며, 120문항을 5개 Block(A 20 · B 41 · C 17 · D 19 · E 23)과 15개 Task로 나누어 출제합니다. 4지선다, 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Glazier — Interprovincial Standards Red Seal Program (CCDA): 120 questions — A 20 · B 41 · C 17 · D 19 · E 23 (Tasks 1–15) — four-choice A–D · 4 hours · 70% to pass — RSOS Glazier © 2020"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:22+09:00",
+      "bytes": 4115071,
+      "bytesRaw": 31469316,
+      "encoding": "gzip",
+      "sha256Gz": "f33b60566cda1ec1650aceb9c895fc5c22f0e044eddc6aae826b643a7b6fc795",
+      "sha256": "dfd3245234c051105a3ae158070a414c36947be060f22e1977c4dd93aa1f6231",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-glazier-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-baker-2027",
+      "appId": "ca-red-seal-baker-2027",
+      "packageId": "kr.workinvision.ca-red-seal-baker-2027",
+      "title": "캐나다 Red Seal 제빵사 — Baker (150문항: Major Work Activity A 23 · B 41 · C 33 · D 26 · E 15 · F 12 · Tasks A-1–F-28 · 4지선다 A–D · 합격 70% · 4시간 · RSOS © 2023)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Baker — «Exam Information — Baker»: 150 questions distributed as Major Work Activity A Performs common occupational skills 23 (Task A-1 Performs safety- and hygiene-related functions 3; Task A-2 Practices food safety procedures 3; Task A-3 Uses and maintains tools and equipment 3; Task A-4 Organizes work 4; Task A-5 Manages products and information 4; Task A-6 Performs routine work practices 3; Task A-7 Adapts baking practices to meet dietary requirements 3; Task A-8 Uses communication and mentoring techniques 0) · B Prepares fermented goods 41 (Task B-9 Prepares pre-ferment 6; Task B-10 Prepares dough 11; Task B-11 Forms dough 9; Task B-12 Forms laminated dough 7; Task B-13 Finishes fermented goods 8) · C Prepares cookies, bars, quick breads, pastry doughs and cakes 33 (Task C-14 Prepares cookies and bars 7; Task C-15 Prepares quick breads 7; Task C-16 Prepares pastry doughs 9; Task C-17 Prepares cakes 10) · D Performs assembly and finishing 26 (Task D-18 Prepares creams, custards, sweet fillings, decorating pastes and icings 6; Task D-19 Prepares savoury fillings 3; Task D-20 Prepares sauces, glazes and garnishes 4; Task D-21 Assembles and bakes sweet and savoury pastries 4; Task D-22 Assembles cakes and other baked goods 5; Task D-23 Decorates and finishes baked goods 4) · E Prepares chocolate, confections and sugar work 15 (Task E-24 Prepares chocolate 9; Task E-25 Prepares confections and sugar work 6) · F Prepares desserts, ice creams and ices 12 (Task F-26 Prepares plated desserts 4; Task F-27 Prepares ice creams and ices 4; Task F-28 Prepares frozen desserts 4). All questions are four-choice (A–D). «Red Seal Occupational Standard — Baker» © 2023.",
+      "tagline": "캐나다 주간 상호인정 Red Seal 프로그램(CCDA)의 제빵사(Baker) 자격시험입니다. 위생·안전과 식품안전, 도구·장비, 작업 조직, 제품·정보 관리, 일상 작업(베이커스 퍼센트), 식이 요건, 발효 제품(예비발효종·반죽·성형·라미네이션·마무리), 쿠키·바·퀵브레드·페이스트리·케이크, 조립·마무리(크림·커스터드·필링·글레이즈·장식), 초콜릿·사탕·설탕공예, 디저트·아이스크림·셔벗을 6개 Major Work Activity(A 23 · B 41 · C 33 · D 26 · E 15 · F 12)와 28개 Task로 나누어 150문항을 출제합니다. 4지선다, 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Baker — Interprovincial Standards Red Seal Program (CCDA): 150 questions — A 23 · B 41 · C 33 · D 26 · E 15 · F 12 (Tasks A-1–F-28) — four-choice A–D · 4 hours · 70% to pass (105 of 150) — RSOS Baker © 2023"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:19+09:00",
+      "bytes": 3059998,
+      "bytesRaw": 21620185,
+      "encoding": "gzip",
+      "sha256Gz": "f905f489e68d9f60225df087f1b5915dfba20a1b5eba0fdc4f755838e6ebdaaf",
+      "sha256": "c149eba970ed97182ee5ed8b24dc2f163c20e4f3b2442d3d51a8aaaa3d9839d8",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-baker-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-roofer-2027",
+      "appId": "ca-red-seal-roofer-2027",
+      "packageId": "kr.workinvision.ca-red-seal-roofer-2027",
+      "title": "캐나다 Red Seal 지붕 시공자 — Roofer (125문항: Major Work Activity A 23 · B 18 · C 38 · D 17 · E 12 · F 17 · Tasks 1–17 · 4지선다 A–D · 합격 70% · 4시간 · RSOS © 2020)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Roofer — «Exam Information — Roofer»: 125 questions distributed as Major Work Activity A Performs common occupational skills 23 (Task 1 safety related functions 7; Task 2 uses tools and equipment 7; Task 3 organizes work 6; Task 4 uses communication and mentoring techniques 3) · B Prepares roof and deck 18 (Task 5 prepares roof for replacement 10; Task 6 prepares deck for roof installation 8) · C Installs low slope roofing 38 (Task 7 applies low slope roofing components 18; Task 8 applies low slope roofing membranes 20) · D Installs steep slope roofing 17 (Task 9 common steep slope practices 6; Task 10 applies shingles 6; Task 11 applies roof tiles 2; Task 12 applies pre-formed metal roofing 3) · E Waterproofs and damp-proofs surfaces 12 (Task 13 waterproofs surfaces 8; Task 14 damp-proofs surfaces 4) · F Assesses, maintains and repairs roof 17 (Task 15 assesses roof condition 5; Task 16 maintains and repairs low slope roofing 7; Task 17 maintains and repairs steep slope roofing 5). All questions are four-choice (A–D). Question types for this trade: Knowledge and Recall 15–25%, Procedural and Application 60–70%, Critical Thinking 10–20%. Red Seal Occupational Standard — Roofer © 2020.",
+      "tagline": "캐나다 주간 상호인정 Red Seal 프로그램(CCDA)의 지붕 시공자(Roofer) 자격시험입니다. 저경사 지붕(단열·증기차단·커버보드·막 시공·배수구·금속 플래싱)과 급경사 지붕(언더레이멘트·골짜기·아스팔트 슁글·기와·성형 금속지붕), 방수·방습, 지붕 점검·유지보수까지 다루며, 125문항을 6개 Major Work Activity(A 23 · B 18 · C 38 · D 17 · E 12 · F 17)와 17개 Task로 나누어 출제합니다. 4지선다, 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Roofer — Interprovincial Standards Red Seal Program (CCDA): 125 questions — A 23 · B 18 · C 38 · D 17 · E 12 · F 17 (Tasks 1–17) — four-choice A–D · 4 hours · 70% to pass — RSOS Roofer © 2020"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:25+09:00",
+      "bytes": 7444270,
+      "bytesRaw": 43017749,
+      "encoding": "gzip",
+      "sha256Gz": "d6917c9ce1bc8032c12f9e1461a3f920954e5516e9458ea13dd33c9a1e52d059",
+      "sha256": "a652ab658fc704d193f4c4cac69c4c885d97939e158653d3e7069ae02f825eb1",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-roofer-2027_pack.json.gz"
+    },
+    {
       "appSlug": "ca-red-seal-concrete-finisher-2027",
       "appId": "ca-red-seal-concrete-finisher-2027",
       "packageId": "kr.workinvision.ca-red-seal-concrete-finisher-2027",
@@ -3330,6 +3484,28 @@
       "sha256Gz": "c85c671a0ce632460dd703e43eba13f62493b6d00550843904b3201679414ae4",
       "sha256": "ac5c3d8894e6860d1b756b4aa1bf0667cd995dd1eeaf17b63f3e786557db0416",
       "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-concrete-finisher-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ca-red-seal-tilesetter-2027",
+      "appId": "ca-red-seal-tilesetter-2027",
+      "packageId": "kr.workinvision.ca-red-seal-tilesetter-2027",
+      "title": "캐나다 Red Seal 타일공 — Tilesetter (100문항: Major Work Activity A 12 · B 15 · C 21 · D 14 · E 24 · F 14 · Tasks 1–16 · 4지선다 A–D · 합격 70% · 4시간 · RSOS)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Tilesetter — «Exam Information — Tilesetter»: 100 questions distributed as Block A Occupational skills 12 (Task 1 Performs safety-related functions 4; Task 2 Uses and maintains tools and equipment 4; Task 3 Organizes work 4) · Block B Substrate preparation 15 (Task 4 Removes existing finishes 4; Task 5 Evaluates and prepares surface 7; Task 6 Installs specialty products 4) · Block C Layouts 21 (Task 7 Lays out work area 16; Task 8 Evaluates joints 5) · Block D Material preparation 14 (Task 9 Inspects materials 3; Task 10 Prepares material for installation 6; Task 11 Mixes materials 5) · Block E Material setting 24 (Task 12 Installs tiles 13; Task 13 Installs stone slabs 7; Task 14 Pours terrazzo mixture 4) · Block F Finishing 14 (Task 15 Finishes installed product 9; Task 16 Finishes terrazzo and stone 5). All questions are four-choice (A–D). «Red Seal Occupational Standard — Tilesetter» (RSOS): MWA A 12%, B 15%, C 21%, D 14%, E 24%, F 14%.",
+      "tagline": "캐나다 주간 상호인정 Red Seal 프로그램(CCDA)의 타일공(Tilesetter) 자격시험입니다. 안전·도구·작업 조직(A), 기초 바탕 처리(B), 레이아웃(C), 자재 준비(D), 자재 시공(E), 마감(F)의 6개 Major Work Activity와 16개 Task로 100문항을 출제합니다. 4지선다, 4시간, 합격 70%입니다.",
+      "category": "07_GlobalPass",
+      "examNames": [
+        "Red Seal Tilesetter — Interprovincial Standards Red Seal Program (CCDA): 100 questions — Block A 12 · B 15 · C 21 · D 14 · E 24 · F 14 (Tasks 1–16) — four-choice A–D · 4 hours · 70% to pass (70 of 100) — RSOS Tilesetter © 2023"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:24+09:00",
+      "bytes": 3330885,
+      "bytesRaw": 24996739,
+      "encoding": "gzip",
+      "sha256Gz": "dfaba61d3b50d2c5526241c057071f8acf98b1fae618d5d493cfc0ccaeb257a6",
+      "sha256": "b5b9853f828630057f6e13f328fe5018defa4db2ad99a3cd855dd5eb5a598db5",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/07_GlobalPass/packs/ca-red-seal-tilesetter-2027_pack.json.gz"
     },
     {
       "appSlug": "ca-notce-occupational-therapy-2027",

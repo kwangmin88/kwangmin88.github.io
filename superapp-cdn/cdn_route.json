@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "bundleVersion": "3.30.1",
-  "generatedAt": "2026-12-23T11:03:41+09:00",
+  "bundleVersion": "3.31.1",
+  "generatedAt": "2026-12-24T04:37:32+09:00",
   "partCount": 5,
   "defaultCdnBase": "https://kwangmin88.github.io/superapp-cdn/",
   "defaultManifest": "manifest_part1.json",
@@ -100,9 +100,9 @@
         "01_자격의정석",
         "04_CertAtlas_US"
       ],
-      "packs": 752,
-      "gzBytes": 799621277,
-      "gzMB": 799.6,
+      "packs": 809,
+      "gzBytes": 880651609,
+      "gzMB": 880.7,
       "fits": true
     },
     {
@@ -113,9 +113,9 @@
         "01_자격의정석",
         "04_CertAtlas_US"
       ],
-      "packs": 755,
-      "gzBytes": 799622494,
-      "gzMB": 799.6,
+      "packs": 811,
+      "gzBytes": 880643615,
+      "gzMB": 880.6,
       "fits": true
     },
     {
@@ -126,9 +126,9 @@
         "01_자격의정석",
         "04_CertAtlas_US"
       ],
-      "packs": 752,
-      "gzBytes": 799621741,
-      "gzMB": 799.6,
+      "packs": 809,
+      "gzBytes": 880639471,
+      "gzMB": 880.6,
       "fits": true
     },
     {
@@ -146,9 +146,9 @@
         "08_TechCert_Pro",
         "09_LinguaPass_Global"
       ],
-      "packs": 1026,
-      "gzBytes": 799623208,
-      "gzMB": 799.6,
+      "packs": 1042,
+      "gzBytes": 880683673,
+      "gzMB": 880.7,
       "fits": true
     },
     {
@@ -159,9 +159,9 @@
         "01_자격의정석",
         "04_CertAtlas_US"
       ],
-      "packs": 753,
-      "gzBytes": 799606795,
-      "gzMB": 799.6,
+      "packs": 807,
+      "gzBytes": 880667456,
+      "gzMB": 880.7,
       "fits": true
     }
   ]

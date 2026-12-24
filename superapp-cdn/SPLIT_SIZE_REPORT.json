@@ -1,16 +1,16 @@
 {
-  "bundleVersion": "3.30.1",
-  "generatedAt": "2026-12-23T11:03:41+09:00",
+  "bundleVersion": "3.31.1",
+  "generatedAt": "2026-12-24T04:37:32+09:00",
   "splitMode": "5way",
   "splitBasis": "균형 혼합 배치 — 01·04 팩 단위 5사이트 분산(LPT) + 02·03·05~09 D 고정",
   "limitBytes": 1000000000,
   "total": {
-    "gzipBytes": 3998095515,
-    "gzipMB": 3998.1,
-    "packCount": 4038,
-    "overLimitBytes": 2998095515,
+    "gzipBytes": 4403285824,
+    "gzipMB": 4403.3,
+    "packCount": 4278,
+    "overLimitBytes": 3403285824,
     "fitsSingleSite": false,
-    "sitesNeededMin": 4
+    "sitesNeededMin": 5
   },
   "part1": {
     "part": 1,
@@ -19,27 +19,27 @@
       "04_CertAtlas_US"
     ],
     "scope": null,
-    "packs": 752,
-    "gzipBytes": 799621277,
-    "gzipMB": 799.6,
-    "headroomBytes": 200378723,
-    "headroomMB": 200.4,
-    "usagePercent": 80.0,
+    "packs": 809,
+    "gzipBytes": 880651609,
+    "gzipMB": 880.7,
+    "headroomBytes": 119348391,
+    "headroomMB": 119.3,
+    "usagePercent": 88.1,
     "fits": true,
     "site": "https://kwangmin88.github.io/superapp-cdn/",
     "manifest": "manifest_part1.json",
     "perCategory": {
       "01_자격의정석": {
-        "packs": 548,
-        "questionCount": 2341251,
-        "gzipBytes": 516957921,
-        "gzipMB": 517.0
+        "packs": 597,
+        "questionCount": 2559557,
+        "gzipBytes": 579302538,
+        "gzipMB": 579.3
       },
       "04_CertAtlas_US": {
-        "packs": 204,
-        "questionCount": 687203,
-        "gzipBytes": 282663356,
-        "gzipMB": 282.7
+        "packs": 212,
+        "questionCount": 710925,
+        "gzipBytes": 301349071,
+        "gzipMB": 301.3
       }
     }
   },
@@ -50,27 +50,27 @@
       "04_CertAtlas_US"
     ],
     "scope": null,
-    "packs": 755,
-    "gzipBytes": 799622494,
-    "gzipMB": 799.6,
-    "headroomBytes": 200377506,
-    "headroomMB": 200.4,
-    "usagePercent": 80.0,
+    "packs": 811,
+    "gzipBytes": 880643615,
+    "gzipMB": 880.6,
+    "headroomBytes": 119356385,
+    "headroomMB": 119.4,
+    "usagePercent": 88.1,
     "fits": true,
     "site": "https://kwangmin88.github.io/superapp-cdn-b/",
     "manifest": "manifest_part2.json",
     "perCategory": {
       "01_자격의정석": {
-        "packs": 555,
-        "questionCount": 2366682,
-        "gzipBytes": 524737936,
-        "gzipMB": 524.7
+        "packs": 585,
+        "questionCount": 2501745,
+        "gzipBytes": 561349717,
+        "gzipMB": 561.3
       },
       "04_CertAtlas_US": {
-        "packs": 200,
-        "questionCount": 668107,
-        "gzipBytes": 274884558,
-        "gzipMB": 274.9
+        "packs": 226,
+        "questionCount": 762846,
+        "gzipBytes": 319293898,
+        "gzipMB": 319.3
       }
     }
   },
@@ -81,27 +81,27 @@
       "04_CertAtlas_US"
     ],
     "scope": null,
-    "packs": 752,
-    "gzipBytes": 799621741,
-    "gzipMB": 799.6,
-    "headroomBytes": 200378259,
-    "headroomMB": 200.4,
-    "usagePercent": 80.0,
+    "packs": 809,
+    "gzipBytes": 880639471,
+    "gzipMB": 880.6,
+    "headroomBytes": 119360529,
+    "headroomMB": 119.4,
+    "usagePercent": 88.1,
     "fits": true,
     "site": "https://kwangmin88.github.io/superapp-cdn-c/",
     "manifest": "manifest_part3.json",
     "perCategory": {
       "01_자격의정석": {
-        "packs": 539,
-        "questionCount": 2246807,
-        "gzipBytes": 500171813,
-        "gzipMB": 500.2
+        "packs": 590,
+        "questionCount": 2528515,
+        "gzipBytes": 576314401,
+        "gzipMB": 576.3
       },
       "04_CertAtlas_US": {
-        "packs": 213,
-        "questionCount": 706321,
-        "gzipBytes": 299449928,
-        "gzipMB": 299.4
+        "packs": 219,
+        "questionCount": 731890,
+        "gzipBytes": 304325070,
+        "gzipMB": 304.3
       }
     }
   },
@@ -119,21 +119,21 @@
       "09_LinguaPass_Global"
     ],
     "scope": null,
-    "packs": 1026,
-    "gzipBytes": 799623208,
-    "gzipMB": 799.6,
-    "headroomBytes": 200376792,
-    "headroomMB": 200.4,
-    "usagePercent": 80.0,
+    "packs": 1042,
+    "gzipBytes": 880683673,
+    "gzipMB": 880.7,
+    "headroomBytes": 119316327,
+    "headroomMB": 119.3,
+    "usagePercent": 88.1,
     "fits": true,
     "site": "https://kwangmin88.github.io/superapp-cdn-d/",
     "manifest": "manifest_part4.json",
     "perCategory": {
       "01_자격의정석": {
-        "packs": 318,
-        "questionCount": 1073752,
-        "gzipBytes": 187168727,
-        "gzipMB": 187.2
+        "packs": 310,
+        "questionCount": 1037968,
+        "gzipBytes": 178949548,
+        "gzipMB": 178.9
       },
       "02_공시의정석": {
         "packs": 38,
@@ -148,34 +148,34 @@
         "gzipMB": 13.8
       },
       "04_CertAtlas_US": {
-        "packs": 27,
-        "questionCount": 70250,
-        "gzipBytes": 13411522,
-        "gzipMB": 13.4
+        "packs": 29,
+        "questionCount": 76682,
+        "gzipBytes": 16456723,
+        "gzipMB": 16.5
       },
       "05_ExamPass_Asia": {
-        "packs": 147,
-        "questionCount": 482318,
-        "gzipBytes": 205881152,
-        "gzipMB": 205.9
+        "packs": 154,
+        "questionCount": 505418,
+        "gzipBytes": 236049598,
+        "gzipMB": 236.0
       },
       "06_EuroCert_Master": {
-        "packs": 124,
-        "questionCount": 335914,
-        "gzipBytes": 118191330,
-        "gzipMB": 118.2
+        "packs": 130,
+        "questionCount": 355714,
+        "gzipBytes": 138398112,
+        "gzipMB": 138.4
       },
       "07_GlobalPass": {
-        "packs": 156,
-        "questionCount": 432314,
-        "gzipBytes": 154349945,
-        "gzipMB": 154.3
+        "packs": 164,
+        "questionCount": 458714,
+        "gzipBytes": 187330534,
+        "gzipMB": 187.3
       },
       "08_TechCert_Pro": {
-        "packs": 126,
-        "questionCount": 334649,
-        "gzipBytes": 73240281,
-        "gzipMB": 73.2
+        "packs": 127,
+        "questionCount": 337949,
+        "gzipBytes": 76118907,
+        "gzipMB": 76.1
       },
       "09_LinguaPass_Global": {
         "packs": 56,
@@ -192,27 +192,27 @@
       "04_CertAtlas_US"
     ],
     "scope": null,
-    "packs": 753,
-    "gzipBytes": 799606795,
-    "gzipMB": 799.6,
-    "headroomBytes": 200393205,
-    "headroomMB": 200.4,
-    "usagePercent": 80.0,
+    "packs": 807,
+    "gzipBytes": 880667456,
+    "gzipMB": 880.7,
+    "headroomBytes": 119332544,
+    "headroomMB": 119.3,
+    "usagePercent": 88.1,
     "fits": true,
     "site": "https://kwangmin88.github.io/superapp-cdn-e/",
     "manifest": "manifest_part5.json",
     "perCategory": {
       "01_자격의정석": {
-        "packs": 551,
-        "questionCount": 2347875,
-        "gzipBytes": 517418117,
-        "gzipMB": 517.4
+        "packs": 599,
+        "questionCount": 2565253,
+        "gzipBytes": 582893923,
+        "gzipMB": 582.9
       },
       "04_CertAtlas_US": {
-        "packs": 202,
-        "questionCount": 678297,
-        "gzipBytes": 282188678,
-        "gzipMB": 282.2
+        "packs": 208,
+        "questionCount": 693691,
+        "gzipBytes": 297773533,
+        "gzipMB": 297.8
       }
     }
   },
@@ -220,16 +220,16 @@
     "partsNeeded": 5,
     "allPartsFit": true,
     "maxPart": "part4",
-    "maxPartMB": 799.6,
-    "minHeadroomMB": 200.4,
-    "sumOfPartsBytes": 3998095515,
+    "maxPartMB": 880.7,
+    "minHeadroomMB": 119.3,
+    "sumOfPartsBytes": 4403285824,
     "sumMatchesTotal": true
   },
   "perCategory": {
     "01_자격의정석": {
-      "packs": 2511,
-      "gzipBytes": 2246454514,
-      "gzipMB": 2246.5,
+      "packs": 2681,
+      "gzipBytes": 2478810127,
+      "gzipMB": 2478.8,
       "parts": [
         "A",
         "B",
@@ -239,29 +239,29 @@
       ],
       "byPart": {
         "A": {
-          "packs": 548,
-          "gzipBytes": 516957921,
-          "gzipMB": 517.0
+          "packs": 597,
+          "gzipBytes": 579302538,
+          "gzipMB": 579.3
         },
         "B": {
-          "packs": 555,
-          "gzipBytes": 524737936,
-          "gzipMB": 524.7
+          "packs": 585,
+          "gzipBytes": 561349717,
+          "gzipMB": 561.3
         },
         "C": {
-          "packs": 539,
-          "gzipBytes": 500171813,
-          "gzipMB": 500.2
+          "packs": 590,
+          "gzipBytes": 576314401,
+          "gzipMB": 576.3
         },
         "D": {
-          "packs": 318,
-          "gzipBytes": 187168727,
-          "gzipMB": 187.2
+          "packs": 310,
+          "gzipBytes": 178949548,
+          "gzipMB": 178.9
         },
         "E": {
-          "packs": 551,
-          "gzipBytes": 517418117,
-          "gzipMB": 517.4
+          "packs": 599,
+          "gzipBytes": 582893923,
+          "gzipMB": 582.9
         }
       }
     },
@@ -296,9 +296,9 @@
       }
     },
     "04_CertAtlas_US": {
-      "packs": 846,
-      "gzipBytes": 1152598042,
-      "gzipMB": 1152.6,
+      "packs": 894,
+      "gzipBytes": 1239198295,
+      "gzipMB": 1239.2,
       "parts": [
         "A",
         "B",
@@ -308,89 +308,89 @@
       ],
       "byPart": {
         "A": {
-          "packs": 204,
-          "gzipBytes": 282663356,
-          "gzipMB": 282.7
+          "packs": 212,
+          "gzipBytes": 301349071,
+          "gzipMB": 301.3
         },
         "B": {
-          "packs": 200,
-          "gzipBytes": 274884558,
-          "gzipMB": 274.9
+          "packs": 226,
+          "gzipBytes": 319293898,
+          "gzipMB": 319.3
         },
         "C": {
-          "packs": 213,
-          "gzipBytes": 299449928,
-          "gzipMB": 299.4
+          "packs": 219,
+          "gzipBytes": 304325070,
+          "gzipMB": 304.3
         },
         "D": {
-          "packs": 27,
-          "gzipBytes": 13411522,
-          "gzipMB": 13.4
+          "packs": 29,
+          "gzipBytes": 16456723,
+          "gzipMB": 16.5
         },
         "E": {
-          "packs": 202,
-          "gzipBytes": 282188678,
-          "gzipMB": 282.2
+          "packs": 208,
+          "gzipBytes": 297773533,
+          "gzipMB": 297.8
         }
       }
     },
     "05_ExamPass_Asia": {
-      "packs": 147,
-      "gzipBytes": 205881152,
-      "gzipMB": 205.9,
+      "packs": 154,
+      "gzipBytes": 236049598,
+      "gzipMB": 236.0,
       "parts": [
         "D"
       ],
       "byPart": {
         "D": {
-          "packs": 147,
-          "gzipBytes": 205881152,
-          "gzipMB": 205.9
+          "packs": 154,
+          "gzipBytes": 236049598,
+          "gzipMB": 236.0
         }
       }
     },
     "06_EuroCert_Master": {
-      "packs": 124,
-      "gzipBytes": 118191330,
-      "gzipMB": 118.2,
+      "packs": 130,
+      "gzipBytes": 138398112,
+      "gzipMB": 138.4,
       "parts": [
         "D"
       ],
       "byPart": {
         "D": {
-          "packs": 124,
-          "gzipBytes": 118191330,
-          "gzipMB": 118.2
+          "packs": 130,
+          "gzipBytes": 138398112,
+          "gzipMB": 138.4
         }
       }
     },
     "07_GlobalPass": {
-      "packs": 156,
-      "gzipBytes": 154349945,
-      "gzipMB": 154.3,
+      "packs": 164,
+      "gzipBytes": 187330534,
+      "gzipMB": 187.3,
       "parts": [
         "D"
       ],
       "byPart": {
         "D": {
-          "packs": 156,
-          "gzipBytes": 154349945,
-          "gzipMB": 154.3
+          "packs": 164,
+          "gzipBytes": 187330534,
+          "gzipMB": 187.3
         }
       }
     },
     "08_TechCert_Pro": {
-      "packs": 126,
-      "gzipBytes": 73240281,
-      "gzipMB": 73.2,
+      "packs": 127,
+      "gzipBytes": 76118907,
+      "gzipMB": 76.1,
       "parts": [
         "D"
       ],
       "byPart": {
         "D": {
-          "packs": 126,
-          "gzipBytes": 73240281,
-          "gzipMB": 73.2
+          "packs": 127,
+          "gzipBytes": 76118907,
+          "gzipMB": 76.1
         }
       }
     },
@@ -412,77 +412,77 @@
   },
   "categorySplit": {
     "01_자격의정석": {
-      "totalPacks": 2511,
-      "totalGzBytes": 2246454514,
-      "totalGzMB": 2246.5,
+      "totalPacks": 2681,
+      "totalGzBytes": 2478810127,
+      "totalGzMB": 2478.8,
       "ownerSite": "https://kwangmin88.github.io/superapp-cdn/",
       "slices": {
         "A": {
-          "packs": 548,
-          "gzipBytes": 516957921,
-          "gzipMB": 517.0,
+          "packs": 597,
+          "gzipBytes": 579302538,
+          "gzipMB": 579.3,
           "site": "https://kwangmin88.github.io/superapp-cdn/"
         },
         "B": {
-          "packs": 555,
-          "gzipBytes": 524737936,
-          "gzipMB": 524.7,
+          "packs": 585,
+          "gzipBytes": 561349717,
+          "gzipMB": 561.3,
           "site": "https://kwangmin88.github.io/superapp-cdn-b/"
         },
         "C": {
-          "packs": 539,
-          "gzipBytes": 500171813,
-          "gzipMB": 500.2,
+          "packs": 590,
+          "gzipBytes": 576314401,
+          "gzipMB": 576.3,
           "site": "https://kwangmin88.github.io/superapp-cdn-c/"
         },
         "D": {
-          "packs": 318,
-          "gzipBytes": 187168727,
-          "gzipMB": 187.2,
+          "packs": 310,
+          "gzipBytes": 178949548,
+          "gzipMB": 178.9,
           "site": "https://kwangmin88.github.io/superapp-cdn-d/"
         },
         "E": {
-          "packs": 551,
-          "gzipBytes": 517418117,
-          "gzipMB": 517.4,
+          "packs": 599,
+          "gzipBytes": 582893923,
+          "gzipMB": 582.9,
           "site": "https://kwangmin88.github.io/superapp-cdn-e/"
         }
       }
     },
     "04_CertAtlas_US": {
-      "totalPacks": 846,
-      "totalGzBytes": 1152598042,
-      "totalGzMB": 1152.6,
+      "totalPacks": 894,
+      "totalGzBytes": 1239198295,
+      "totalGzMB": 1239.2,
       "ownerSite": "https://kwangmin88.github.io/superapp-cdn-c/",
       "slices": {
         "A": {
-          "packs": 204,
-          "gzipBytes": 282663356,
-          "gzipMB": 282.7,
+          "packs": 212,
+          "gzipBytes": 301349071,
+          "gzipMB": 301.3,
           "site": "https://kwangmin88.github.io/superapp-cdn/"
         },
         "B": {
-          "packs": 200,
-          "gzipBytes": 274884558,
-          "gzipMB": 274.9,
+          "packs": 226,
+          "gzipBytes": 319293898,
+          "gzipMB": 319.3,
           "site": "https://kwangmin88.github.io/superapp-cdn-b/"
         },
         "C": {
-          "packs": 213,
-          "gzipBytes": 299449928,
-          "gzipMB": 299.4,
+          "packs": 219,
+          "gzipBytes": 304325070,
+          "gzipMB": 304.3,
           "site": "https://kwangmin88.github.io/superapp-cdn-c/"
         },
         "D": {
-          "packs": 27,
-          "gzipBytes": 13411522,
-          "gzipMB": 13.4,
+          "packs": 29,
+          "gzipBytes": 16456723,
+          "gzipMB": 16.5,
           "site": "https://kwangmin88.github.io/superapp-cdn-d/"
         },
         "E": {
-          "packs": 202,
-          "gzipBytes": 282188678,
-          "gzipMB": 282.2,
+          "packs": 208,
+          "gzipBytes": 297773533,
+          "gzipMB": 297.8,
           "site": "https://kwangmin88.github.io/superapp-cdn-e/"
         }
       }

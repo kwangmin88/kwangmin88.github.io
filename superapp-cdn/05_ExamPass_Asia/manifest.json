@@ -3,16 +3,16 @@
   "manifestType": "category_manifest",
   "category": "05_ExamPass_Asia",
   "displayName": "ExamPass Asia",
-  "bundleVersion": "3.30.1",
+  "bundleVersion": "3.31.1",
   "cdnProfile": "gzip",
-  "packCount": 147,
-  "questionCount": 482318,
-  "subjectCount": 973,
+  "packCount": 154,
+  "questionCount": 505418,
+  "subjectCount": 1031,
   "basePath": "packs/",
-  "updatedAt": "2026-12-23T09:37:55+09:00",
+  "updatedAt": "2026-12-24T04:32:29+09:00",
   "movedTo": "https://kwangmin88.github.io/superapp-cdn-d/manifest_part4.json",
   "stub": true,
-  "note": "v3.30.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.31.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "in-upsc-cds-2027",
@@ -2020,6 +2020,50 @@
       "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-upsc-nda-2027_pack.json.gz"
     },
     {
+      "appSlug": "in-nism1-currency-derivatives-2027",
+      "appId": "in-nism1-currency-derivatives-2027",
+      "packageId": "kr.workinvision.in-nism1-currency-derivatives-2027",
+      "title": "인도 NISM Series I 통화 파생상품 자격시험 — NISM-Series-I: Currency Derivatives Certification Examination (NISM 워크북 10개 장 · 3,300문항 · 100문항 · 120분 · 합격 60% · 오답 25% 감점 · 4지선다)",
+      "subtitle": "National Institute of Securities Markets (NISM) — NISM-Series-I: Currency Derivatives Certification Examination: 100 marks — 100 questions of 1 mark each, 2 hours; negative marking of 25% of the marks assigned to each question; passing score 60%; fee ₹1,500 (payment gateway charges extra); certificate validity 3 years (passing certificate issued to candidates who furnish their PAN). Workbook (Workbook Version: March 2026, to be used for the examination on or after April 20, 2026) — Syllabus Outline and Weightages: Unit 1 Introduction to Currency Markets 10; Unit 2 Foreign Exchange Derivatives 5; Unit 3 Exchange Traded Currency Futures 20; Unit 4 Exchange Traded Currency Options 20; Unit 5 Strategies using Exchange Traded Currency Derivatives 10; Unit 6 Trading Mechanism in Exchange Traded Currency Derivatives 10; Unit 7 Clearing, Settlement and Risk Management in ETCD 10; Unit 8 Regulatory Framework for Exchange Traded Currency Derivatives 5; Unit 9 Accounting and Taxation of ETCD 5; Unit 10 Codes of Conduct and Investor Protection Measures 5 = 100.",
+      "tagline": "인도 증권시장교육원(NISM)이 시행하는 통화 파생상품 자격시험(NISM-Series-I: Currency Derivatives)입니다. 100문항 · 2시간 · 합격 60% · 오답 25% 감점의 4지선다 시험이며, 워크북은 통화시장 입문, 외환 파생상품, 거래소 통화선물, 거래소 통화옵션, 매매전략, 거래 메커니즘, 청산·결제 및 리스크 관리, 규제 체계, 회계·세무, 행동강령·투자자보호의 10개 장으로 구성되고 장별 배점(10/5/20/20/10/10/10/5/5/5)이 공개되어 있습니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "NISM-Series-I: Currency Derivatives Certification Examination — National Institute of Securities Markets (NISM): 100 questions × 1 mark · 2 hours · negative marking 25% · pass 60% · workbook chapters 1–10 weights 10/5/20/20/10/10/10/5/5/5"
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:12+09:00",
+      "bytes": 4475837,
+      "bytesRaw": 36179276,
+      "encoding": "gzip",
+      "sha256Gz": "87b8e4e20e5883077bc0254d8de34763e94c3cb04896846e59aee41e0b7e93c9",
+      "sha256": "8ca9f6787cc6ca6312b36320714f05768415358304b500aedeaa2c1546c993ba",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-nism1-currency-derivatives-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "in-nism4-interest-rate-derivatives-2027",
+      "appId": "in-nism4-interest-rate-derivatives-2027",
+      "packageId": "kr.workinvision.in-nism4-interest-rate-derivatives-2027",
+      "title": "인도 NISM Series IV 이자율 파생상품 자격시험 — NISM-Series-IV: Interest Rate Derivatives Certification Examination (NISM 워크북 10개 장 · 3,300문항 · 100문항 · 120분 · 합격 60% · 오답 25% 감점 · 4지선다)",
+      "subtitle": "National Institute of Securities Markets (NISM) — NISM-Series-IV: Interest Rate Derivatives Certification Examination (NISM-Series-IV: IRD Examination): 100 marks — 100 questions of 1 mark each, 2 hours; negative marking of 25% of the marks assigned to the question for each wrong answer; passing score 60 marks (60%). Workbook Version: March 2026 (to be used for the examination on or after April 20, 2026). Syllabus Outline with Weights: Unit 1 Introduction to Interest Rate, Interest Rate Instruments and Fixed Income Markets 10; Unit 2 Interest Rate Derivatives 5; Unit 3 Exchange Traded Interest Rate Futures 20; Unit 4 Exchange Traded Interest Rate Options 15; Unit 5 Strategies using Interest Rate Derivatives 15; Unit 6 Trading Mechanism in Exchange Traded Interest Rate Derivatives 10; Unit 7 Clearing, Settlement and Risk Management of Interest Rate Derivatives 10; Unit 8 Regulatory Environment for Exchange Traded Interest Rate Derivatives 5; Unit 9 Accounting and Taxation of Interest Rate Derivatives 5; Unit 10 Code of Conduct and Investor Protection Measures 5 = 100.",
+      "tagline": "인도 증권시장교육원(NISM)이 시행하는 이자율 파생상품 자격시험(NISM-Series-IV: Interest Rate Derivatives)입니다. 100문항 · 2시간 · 합격 60% · 오답 25% 감점의 4지선다 시험이며, 워크북은 이자율·고정금리시장, 이자율 파생상품, 거래소 이자율선물, 거래소 이자율옵션, 매매전략, 거래 메커니즘, 청산·결제 및 리스크 관리, 규제 환경, 회계·세무, 행동강령·투자자보호의 10개 장으로 구성되고 장별 배점(10/5/20/15/15/10/10/5/5/5)이 공개되어 있습니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "NISM-Series-IV: Interest Rate Derivatives Certification Examination — National Institute of Securities Markets (NISM): 100 questions × 1 mark · 2 hours · negative marking 25% · pass 60% · workbook chapters 1–10 weights 10/5/20/15/15/10/10/5/5/5"
+      ],
+      "subjectCount": 10,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:13+09:00",
+      "bytes": 5071944,
+      "bytesRaw": 38727027,
+      "encoding": "gzip",
+      "sha256Gz": "2192cdcdb5c3c77bc988ca69f4515c80645c390e57089e0bd23126f32ed76b8a",
+      "sha256": "94d1a59d7548286a13ce3683fe4ee8f433528a9a2a295da550c96a7274336ce3",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-nism4-interest-rate-derivatives-2027_pack.json.gz"
+    },
+    {
       "appSlug": "in-nism-viii-equity-derivatives-2027",
       "appId": "in-nism-viii-equity-derivatives-2027",
       "packageId": "kr.workinvision.in-nism-viii-equity-derivatives-2027",
@@ -2040,6 +2084,50 @@
       "sha256Gz": "9eca6edab94b3121917f1fb2c96337b3f2d61d2befbbe096a8eb2873643600be",
       "sha256": "4080dd4475820f6d7b193599e2f3ac934163f91ba86c762f00e08afea1470f83",
       "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-nism-viii-equity-derivatives-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "in-nism-va-mutual-fund-distributors-2027",
+      "appId": "in-nism-va-mutual-fund-distributors-2027",
+      "packageId": "kr.workinvision.in-nism-va-mutual-fund-distributors-2027",
+      "title": "인도 NISM-Series-V-A Mutual Fund Distributors (NISM: 100문항 · 120분 · 합격 50% · 감점 없음 · 12개 단원: Investment Landscape 8% · Concept & Role of a Mutual Fund 6% · Legal Structure of Mutual Funds in India 4% · Legal and Regulatory Framework 10% · Scheme Related Information 10% · Fund Distribution & Channel Management Practices 6% · NAV, Total Expense Ratio & Pricing of Units 8% · Taxation 4% · Investor Services 15% · Risk, Return & Performance of Funds 7% · Mutual Fund Scheme Performance 7% · Mutual Fund Scheme Selection 15%)",
+      "subtitle": "National Institute of Securities Markets (NISM) — NISM-Series-V-A: Mutual Fund Distributors Certification Examination (English) — computer-based, multiple choice; 100 questions of 1 mark each (100 marks); 2 hours; pass 50%; no negative marking; certificate validity 3 years; fee Rs. 1,500; 12 units with weightages (8/6/4/10/10/6/8/4/15/7/7/15). Workbook Version September 2026 (323 pages) applies to examinations on or after 20 November 2026 and reflects the SEBI (Mutual Funds) Regulations, 2026.",
+      "tagline": "인도 증권시장연구원(NISM)이 시행하는 뮤추얼펀드 분배업자 자격시험 NISM-Series-V-A(Mutual Fund Distributors)입니다. 100문항·100점·120분·합격 50%·오답 감점 없음으로 치르며, 12개 단원 가중치(8/6/4/10/10/6/8/4/15/7/7/15)에 따라 투자환경, 뮤추얼펀드 개념·구조, 법적 구조·규제(SEBI (Mutual Funds) Regulations, 2026), 계획서류(SID·SAI·KIM), 분배채널, NAV·경비율, 세금, 투자자 서비스, 위험·수익·성과, 벤치마크, 상품 선택을 냅니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "NISM-Series-V-A: Mutual Fund Distributors Certification Examination (NISM) — 100 questions · 100 marks · 120 minutes · pass 50% · no negative marking · 12 units with weightages 8/6/4/10/10/6/8/4/15/7/7/15 — Workbook Version September 2026"
+      ],
+      "subjectCount": 12,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:09+09:00",
+      "bytes": 2844868,
+      "bytesRaw": 19571778,
+      "encoding": "gzip",
+      "sha256Gz": "7ff9e3462853d242ff686e51c6545c99b217325126252134925d0cf207544a3b",
+      "sha256": "9d87f45d891e976490214d03a53ec16766b1a954f662177fe28eb54b63e77e75",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-nism-va-mutual-fund-distributors-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "in-nism-vii-securities-operations-2027",
+      "appId": "in-nism-vii-securities-operations-2027",
+      "packageId": "kr.workinvision.in-nism-vii-securities-operations-2027",
+      "title": "인도 NISM-Series-VII Securities Operations and Risk Management (NISM: 100문항 · 120분 · 합격 50% · 오답 25% 감점 · 8개 단원: Introduction to Securities Market 5% · Market Participants in the Securities Market 10% · Introduction to Securities Broking Operations 20% · Risk Management 15% · Clearing Process 15% · Settlement Process 15% · Investor Grievances and Arbitration 10% · Other Services Provided by Brokers 10%)",
+      "subtitle": "National Institute of Securities Markets (NISM) — NISM-Series-VII: Securities Operations and Risk Management Certification Examination (English) — computer-based, multiple choice; 100 questions of 1 mark each (100 marks); 2 hours; pass 50%; negative marking 25% of the marks assigned to a question; certificate validity 3 years; fee Rs. 1,500; 8 chapters with weightages (5/10/20/15/15/15/10/10). Workbook Version July 2026 (274 pages) applies to examinations on or after 15 September 2026.",
+      "tagline": "인도 증권시장연구원(NISM)이 시행하는 증권운영·리스크관리 자격시험 NISM-Series-VII입니다. 100문항·100점·120분·합격 50%·오답 25% 감점으로 치르며, 8개 단원 가중치(5/10/20/15/15/15/10/10)에 따라 증권시장 개요, 시장참여자·규제기관, 브로킹 운영(트레이드 라이프사이클·프런트/미들/백오피스·계약통지서), 리스크관리(VaR·ELM·Core SGF), 청산(T+1·노베이션·예탁결제·T+0), 결제(경매·close-out·기업행위 조정), 투자자 불만·중재(SMART ODR·IPF), 부가서비스(ASBA·PMS·증거금거래·리서치)를 냅니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "NISM-Series-VII: Securities Operations and Risk Management Certification Examination (NISM) — 100 questions · 100 marks · 120 minutes · pass 50% · negative marking 25% · 8 chapters with weightages 5/10/20/15/15/15/10/10 — Workbook Version July 2026"
+      ],
+      "subjectCount": 8,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:09+09:00",
+      "bytes": 4082810,
+      "bytesRaw": 24854412,
+      "encoding": "gzip",
+      "sha256Gz": "f070acee348472f4ffeeec8183d1c132a785a7f571319b0a7d57cbd2d9659680",
+      "sha256": "a26f50dd0d728ec7f47c76780894a06777a71f3015fd5f6d04b252ed387966ae",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/in-nism-vii-securities-operations-2027_pack.json.gz"
     },
     {
       "appSlug": "ugcnetpass",
@@ -2440,6 +2528,28 @@
       "sha256Gz": "c2712777d2d188d8ae79db6aca7c1b956437e27da06fd9612449f983c3f8be26",
       "sha256": "16591cc7cf35ddcac2d77a8dad0c542b9eca82769d6e136ac62fb20c4610dc45",
       "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-nurse-licensure-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-prc-architect-licensure-2027",
+      "appId": "ph-prc-architect-licensure-2027",
+      "packageId": "kr.workinvision.ph-prc-architect-licensure-2027",
+      "title": "필리핀 건축사 면허시험 — Architect Licensure Examination (PRC, PRBoA: 2027년 1월 19·21일 실시 · 3과목 가중치 30% / 30% / 40% · ToS 450문항 100+150+200 · 가중평균 합격 70%, 과목별 50% 미만 불가 · RA 9266)",
+      "subtitle": "PRC — Professional Regulatory Board of Architecture — «Program of the Licensure Examination for Architects, January 19 & 21, 2027»: Day 1 (Jan 19) 8:00 AM–1:00 PM History & Theory of Architecture, Principles of Planning & Architectural Practice 30%; 2:00–7:00 PM Utilities, Structural Conceptualization, Building Materials & Technology 30%; Day 2 (Jan 21) 8:00 AM–6:00 PM Architectural Design and Site Planning 40%. «Board Resolution No. 05, s. 2011 — Table of Specifications (BLEA)»: 450 questions — 100 / 150 / 200; History of Architecture 7.5%, Theory of Architecture 6%, Principles of Planning 9%, Architectural Practice 7.5%, Utilities 9%, Structural Conceptualization 9%, Building Materials and Technology 12%, ADSP 40% (Compliances 7%, Site Development Planning 7%, Space Planning 7%, Architectural Design 7%, Structural Conceptualization 6%, Architectural Interiors 6%).",
+      "tagline": "필리핀 전문규제위원회(PRC) 건축규제위원회(PRBoA)가 시행하는 건축사 면허시험(Architect Licensure Examination, BLEA)입니다. 2027년 1월 19일·21일 이틀에 걸쳐 3과목(가중치 30%·30%·40%)으로 치르며, ToS상 450문항(100·150·200)입니다. RA 9266 제15조에 따라 가중평균 70% 이상, 어느 과목도 50% 미만이 아니어야 합격입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Architect Licensure Examination (BLEA) — Professional Regulation Commission (PRC), Professional Regulatory Board of Architecture — «Program of the Licensure Examination for Architects, January 19 & 21, 2027»: History and Theory of Architecture, Principles of Planning and Architectural Practice 30% · Utilities, Structural Conceptualization, Building Materials and Technology 30% · Architectural Design and Site Planning 40% — ToS 450 questions (100/150/200) · RA 9266 Sec. 15: weighted general average of 70% with no grade lower than 50% in any given subject"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:14+09:00",
+      "bytes": 4171818,
+      "bytesRaw": 30131797,
+      "encoding": "gzip",
+      "sha256Gz": "e9800d75c688f7bcdb4f9f9a5d4c2bae85d1ae3d42dbe47ca860f226acf47921",
+      "sha256": "42b6f1fcab1892bf68263625d190d5fa9063b23fa6917f2115c47e832c6d0b0d",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-prc-architect-licensure-2027_pack.json.gz"
     },
     {
       "appSlug": "ph-food-technologist-2027",
@@ -2860,6 +2970,28 @@
       "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-metallurgical-engineer-2027_pack.json.gz"
     },
     {
+      "appSlug": "ph-pharmacists-licensure-2027",
+      "appId": "ph-pharmacists-licensure-2027",
+      "packageId": "kr.workinvision.ph-pharmacists-licensure-2027",
+      "title": "필리핀 약사 면허시험 — Pharmacists Licensure Examination (PRC Professional Regulatory Board of Pharmacy: Pharmaceutical Chemistry 20% · Pharmacognosy/Biochemistry 15% · Practice of Pharmacy 17.5% · Pharmacology-Pharmacokinetics 15% · Pharmaceutics 17.5% · Quality Control/Quality Assurance 15% = 100% · 6과목 · 2일 · 합격 75% 평균·과목 50% 미만 불가 · 4지선다)",
+      "subtitle": "Professional Regulation Commission (PRC) — Professional Regulatory Board of Pharmacy — «PROGRAM OF THE PHARMACISTS LICENSURE EXAMINATION ON OCTOBER 15 AND 16, 2026» (approved July 21, 2026): Day 1 — Pharmaceutical Chemistry 20% (Inorganic Pharmaceutical and Medicinal Chemistry; Organic Pharmaceutical and Medicinal Chemistry; Qualitative Pharmaceutical Chemistry; 8:00–10:00 A.M.) · Pharmacognosy/Biochemistry 15% (Plant Chemistry; 11:00 A.M.–12:30 P.M.) · Practice of Pharmacy 17.5% (Compounding-Dispensing; Clinical/Hospital Pharmacy; Pharmaceutical Calculations; 1:30–3:30 P.M.). Day 2 — Pharmacology-Pharmacokinetics 15% (Toxicology; Incompatibilities and Adverse Drug Reactions; 8:00–9:30 A.M.) · Pharmaceutics 17.5% (Manufacturing Pharmacy; Pharmaceutical Dosage Forms; Physical Pharmacy; Jurisprudence and Ethics; 10:30 A.M.–12:30 P.M.) · Quality Control/Quality Assurance 15% (Drug Testing with Instrumentation, Microbiology and Public Health; 1:30–3:30 P.M.). Total 100%. Passing under RA 10918 Sec. 17: general weighted average of 75% with no rating lower than 50% in any subject. The six subjects correspond to 600 items (100 items per subject) as described in the Board's Table of Specifications and PRC review materials; the official program prints the weights and session times.",
+      "tagline": "필리핀 전문규제위원회(PRC) 약사위원회가 시행하는 약사 면허시험(Pharmacists Licensure Examination)입니다. 2일·6과목(Pharmaceutical Chemistry 20% · Pharmacognosy/Biochemistry 15% · Practice of Pharmacy 17.5% · Pharmacology-Pharmacokinetics 15% · Pharmaceutics 17.5% · Quality Control/Quality Assurance 15%)으로 치르며, 합격 기준은 가중평균 75% 이상이고 어떤 과목도 50% 미만이면 안 됩니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Pharmacists Licensure Examination (PhLE) — PRC Professional Regulatory Board of Pharmacy — «PROGRAM OF THE PHARMACISTS LICENSURE EXAMINATION ON OCTOBER 15 AND 16, 2026»: six subjects and weights Pharmaceutical Chemistry 20% · Pharmacognosy/Biochemistry 15% · Practice of Pharmacy 17.5% · Pharmacology-Pharmacokinetics 15% · Pharmaceutics 17.5% · Quality Control/Quality Assurance 15% = 100% — RA 10918 Sec. 17: general weighted average of 75%, with no rating lower than 50% in any subject — 600 items (100 per subject) per the Board's TOS (Res. No. 10, s. 2013)"
+      ],
+      "subjectCount": 6,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:13+09:00",
+      "bytes": 4230314,
+      "bytesRaw": 30178147,
+      "encoding": "gzip",
+      "sha256Gz": "5b93c0cc2a66a37600c9e1b0f42de3376e86c28932480a179d227efa8aa3c21c",
+      "sha256": "46c4f10bb19bcb2f2ef2a6fcfacbe2e5614100f33c51b3fd7399e006aaf81f06",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-pharmacists-licensure-2027_pack.json.gz"
+    },
+    {
       "appSlug": "ph-speech-language-pathologist-2027",
       "appId": "ph-speech-language-pathologist-2027",
       "packageId": "kr.workinvision.ph-speech-language-pathologist-2027",
@@ -3122,6 +3254,28 @@
       "sha256Gz": "e12d2c02af260bee49af124877661896b7ed4e882843685968f3cc51338f8d06",
       "sha256": "880a1920b58e79b46bf585307c5327b159433cee3f7ca6113db74dd821b63b8f",
       "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-geodetic-engineer-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "ph-dentist-licensure-2027",
+      "appId": "ph-dentist-licensure-2027",
+      "packageId": "kr.workinvision.ph-dentist-licensure-2027",
+      "title": "필리핀 치과의사 — Dentists Licensure Examination (Written Phase, PRC Professional Regulatory Board of Dentistry: General and Oral Anatomy and Physiology 15% · General and Oral Pathology, General and Oral Microscopic Anatomy and Embryology and Microbiology 15% · Restorative Dentistry, Community Dentistry and Public Health 10% · Fixed, Removable Partial, Complete Denture Prosthodontics and Dental Materials 10% · Roentgenology, Oral Diagnosis and Oral Surgery 10% · Anesthesiology and Pharmacology 10% · Pediatric Dentistry and Orthodontics 10% · Dental Jurisprudence and Ethics and Practice Management 10% · Periodontics and Endodontics 10% · 9과목 · 과목당 2시간 · 합격 75% 가중평균·과목 50% 미만 불가 · 필기 60% + 실기 40% · 4지선다)",
+      "subtitle": "Professional Regulation Commission — Professional Regulatory Board of Dentistry — «PROGRAM OF THE DENTISTS LICENSURE EXAMINATION (WRITTEN PHASE) ON NOVEMBER 22, 23 AND 24, 2026»: Sunday, November 22 — General and Oral Anatomy and Physiology (15%); General and Oral Pathology, General and Oral Microscopic Anatomy and Embryology and Microbiology (15%); Restorative Dentistry, Community Dentistry and Public Health (10%). Monday, November 23 — Fixed, Removable Partial, Complete Denture Prosthodontics and Dental Materials (10%); Roentgenology, Oral Diagnosis and Oral Surgery (10%); Anesthesiology and Pharmacology (10%). Tuesday, November 24 — Pediatric Dentistry and Orthodontics (10%); Dental Jurisprudence and Ethics and Practice Management (10%); Periodontics and Endodontics (10%). Each subject is given two hours (8:00–10:00 a.m., 11:00 a.m.–1:00 p.m., 2:00–4:00 p.m.). Republic Act No. 9484, Section 16: the examination consists of written and practical tests; to pass, an examinee must obtain a general weighted average of at least 75 percent, with no rating below 50 percent in any subject. Resolution No. 02, s. 2021: written phase 60% and practical phase 40%.",
+      "tagline": "필리핀 전문규제위원회(PRC) 치과위원회(Professional Regulatory Board of Dentistry)가 시행하는 치과의사 면허시험(BLED)의 필기 단계입니다. 2026년 11월 22~24일 사흘에 걸쳐 9과목을 과목당 2시간씩 치르며, General and Oral Anatomy and Physiology 15% · General and Oral Pathology, General and Oral Microscopic Anatomy and Embryology and Microbiology 15% · Restorative Dentistry, Community Dentistry and Public Health 10% · Fixed, Removable Partial, Complete Denture Prosthodontics and Dental Materials 10% · Roentgenology, Oral Diagnosis and Oral Surgery 10% · Anesthesiology and Pharmacology 10% · Pediatric Dentistry and Orthodontics 10% · Dental Jurisprudence and Ethics and Practice Management 10% · Periodontics and Endodontics 10%입니다. Republic Act No. 9484 제16조에 따라 가중평균 75% 이상, 어느 과목도 50% 미만이 아니어야 하며, 필기 60%와 실기 40%를 합산합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "Dentists Licensure Examination (Written Phase) — Professional Regulation Commission, Professional Regulatory Board of Dentistry — «PROGRAM OF THE DENTISTS LICENSURE EXAMINATION (WRITTEN PHASE) ON NOVEMBER 22, 23 AND 24, 2026»: nine subjects, two hours each, weights General and Oral Anatomy and Physiology 15% · General and Oral Pathology, General and Oral Microscopic Anatomy and Embryology and Microbiology 15% · Restorative Dentistry, Community Dentistry and Public Health 10% · Fixed, Removable Partial, Complete Denture Prosthodontics and Dental Materials 10% · Roentgenology, Oral Diagnosis and Oral Surgery 10% · Anesthesiology and Pharmacology 10% · Pediatric Dentistry and Orthodontics 10% · Dental Jurisprudence and Ethics and Practice Management 10% · Periodontics and Endodontics 10% = 100% — RA 9484 Sec. 16: general weighted average of at least 75% with no rating below 50% in any subject — Board Res. No. 02, s. 2021: written phase 60% + practical phase 40%"
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:13+09:00",
+      "bytes": 5290855,
+      "bytesRaw": 36321856,
+      "encoding": "gzip",
+      "sha256Gz": "8fffc089df2b50263854a331fbfa42a8b5f9ea126909dc37bcc17305ce467704",
+      "sha256": "c0b78b0ab0020c1bc8dcc1dac9f33f6cb8472733aef4f5e33bb0fa16613bc175",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/ph-dentist-licensure-2027_pack.json.gz"
     },
     {
       "appSlug": "ph-civil-engineer-2027",

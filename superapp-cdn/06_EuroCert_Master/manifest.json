@@ -3,16 +3,16 @@
   "manifestType": "category_manifest",
   "category": "06_EuroCert_Master",
   "displayName": "EuroCert Master",
-  "bundleVersion": "3.30.1",
+  "bundleVersion": "3.31.1",
   "cdnProfile": "gzip",
-  "packCount": 124,
-  "questionCount": 335914,
-  "subjectCount": 1053,
+  "packCount": 130,
+  "questionCount": 355714,
+  "subjectCount": 1079,
   "basePath": "packs/",
-  "updatedAt": "2026-12-23T09:37:55+09:00",
+  "updatedAt": "2026-12-24T04:32:29+09:00",
   "movedTo": "https://kwangmin88.github.io/superapp-cdn-d/manifest_part4.json",
   "stub": true,
-  "note": "v3.30.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.31.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "bs7671pass",
@@ -2275,6 +2275,50 @@
       "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-age-gestion-civil-2027_pack.json.gz"
     },
     {
+      "appSlug": "es-cgae-auxiliares-administrativos-2027",
+      "appId": "es-cgae-auxiliares-administrativos-2027",
+      "packageId": "kr.workinvision.es-cgae-auxiliares-administrativos-2027",
+      "title": "스페인 국가행정청 행정보조원 — Cuerpo General Auxiliar de la Administración del Estado (C2, ingreso libre · 1.450 plazas · ejercicio único: 60+50문항 · 110 minutos · error −1/3 · bloque I 16 temas · bloque II 12 temas)",
+      "subtitle": "Secretaría de Estado de Función Pública — «Resolución de 24 de noviembre de 2026, por la que se convocan procesos selectivos para el ingreso y el acceso en Cuerpos de la Administración General del Estado» (BOE núm. 294, de 26 de noviembre de 2026, págs. 160976–161064; BOE-A-2026-24839), Anexo I: 1.450 plazas (141 reservadas a personas con discapacidad ≥ 33 %); ejercicio único en dos partes obligatorias y eliminatorias: primera parte 60 preguntas (30 del bloque I y 30 psicotécnicas), segunda parte 50 preguntas del bloque II; tiempo máximo 110 minutos; respuestas alternativas con una sola correcta; error −1/3; en blanco sin penalización; cada parte 0–50 puntos con mínimo de 25; programa de 28 temas.",
+      "tagline": "스페인 재정·디지털전환부 기능공무원국(Secretaría de Estado de Función Pública)이 공고한 국가행정청 행정보조원(Cuerpo General Auxiliar de la Administración del Estado, subgrupo C2, ingreso libre) 채용시험입니다. 1,450명 선발, 110분, 블록 I(조직·공법 16주제 30문항 + 심리기능 30문항)와 블록 II(행정실무·오피스 12주제 50문항)로 구성되며, 오답 −1/3 감점입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Cuerpo General Auxiliar de la Administración del Estado (ingreso libre, subgrupo C2) — Secretaría de Estado de Función Pública, Resolución de 24 de noviembre de 2026 (BOE-A-2026-24839) — 1.450 plazas · ejercicio único: 60 preguntas (30 bloque I + 30 psicotécnicas) + 50 preguntas (bloque II) · 110 minutos · error −1/3 · bloque I Organización pública 16 temas / bloque II Actividad administrativa y ofimática 12 temas"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:17+09:00",
+      "bytes": 3810553,
+      "bytesRaw": 36603480,
+      "encoding": "gzip",
+      "sha256Gz": "5957ee2489f40c5b1715a5f12226aeb915ce05f0e778fe424ce395846b7272f9",
+      "sha256": "fbd2cc8667e19b8fd7e376702751c0b54315ebd1d2968eabd0438cfb6c23a1a2",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-cgae-auxiliares-administrativos-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-uned-auxiliares-administrativos-2027",
+      "appId": "es-uned-auxiliares-administrativos-2027",
+      "packageId": "kr.workinvision.es-uned-auxiliares-administrativos-2027",
+      "title": "스페인 국립원격교육대학교 행정보조원 — Universidad Nacional de Educación a Distancia — Escala de Auxiliares Administrativos (54 plazas · oposición: 90 preguntas tipo test de 4 opciones · 100 minutos · error −1/4 · Anexo I Programa 21 temas: Constitución · Ley 40/2015 · Ley 39/2015 · TREBEP · LO 3/2007 · LO 3/2018 · LOSU · Estatutos UNED · estudiantes, estudios y precios públicos · Word, Excel y Outlook 365)",
+      "subtitle": "Universidad Nacional de Educación a Distancia — «Resolución de 20 de mayo de 2026, de la Universidad Nacional de Educación a Distancia, por la que se convocan pruebas selectivas para ingreso, por el sistema general de acceso libre, en la Escala de Auxiliares Administrativos» (BOE núm. 130, de 28 de mayo de 2026, págs. 72422–72433; BOE-A-2026-11556): 54 plazas (6 reservadas a personas con discapacidad ≥ 33 %); fase de oposición: un ejercicio obligatorio y eliminatorio, cuestionario tipo test de noventa preguntas con cuatro respuestas alternativas, 100 minutos, penalización de un cuarto por respuesta errónea; fase de concurso; Anexo I Programa de 21 temas.",
+      "tagline": "스페인 국립원격교육대학교(Universidad Nacional de Educación a Distancia) 행정보조원(Escala de Auxiliares Administrativos, subgrupo C2) 공채 시험입니다. 54명 선발, 오프닝(oposición)은 4지선다 90문항·100분·오답 −1/4이며, Anexo I의 21개 주제(헌법, Ley 40/2015, Ley 39/2015, TREBEP, LO 3/2007, LO 3/2018, LOSU, Estatutos UNED, 학생·학업·공적요금, Word·Excel·Outlook 365)가 출제 범위입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Universidad Nacional de Educación a Distancia — Escala de Auxiliares Administrativos (subgrupo C2) — 54 plazas · fase de oposición: cuestionario tipo test de 90 preguntas con cuatro respuestas alternativas · 100 minutos · error −1/4 · 10 preguntas de reserva · calificación 0–80 puntos · Anexo I Programa 21 temas"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:20+09:00",
+      "bytes": 3164605,
+      "bytesRaw": 35556842,
+      "encoding": "gzip",
+      "sha256Gz": "41d365428912b2c19d98de51ab7094c70c0a89ddba88f6480ca97d85c4b675b9",
+      "sha256": "f0d7a560c62bb8de9b7880c17d3de9aaebdbb59b5ebe2047330c905d4bf1a89b",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-uned-auxiliares-administrativos-2027_pack.json.gz"
+    },
+    {
       "appSlug": "es-ucm-auxiliar-administrativa-2027",
       "appId": "es-ucm-auxiliar-administrativa-2027",
       "packageId": "kr.workinvision.es-ucm-auxiliar-administrativa-2027",
@@ -2319,6 +2363,50 @@
       "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-malaga-auxiliar-administrativo-2027_pack.json.gz"
     },
     {
+      "appSlug": "es-uva-auxiliares-administrativos-2027",
+      "appId": "es-uva-auxiliares-administrativos-2027",
+      "packageId": "kr.workinvision.es-uva-auxiliares-administrativos-2027",
+      "title": "스페인 바야돌리드 대학교 Escala de Auxiliares Administrativos (UVa · Subgrupo C2) — 1er ejercicio 40문항 + 2º ejercicio 40문항(2 supuestos×20) · 110분 · 4지선다 · 오답 −1/3 · 각 40점 만점 최소 20점 · 5개 블록 25개 주제: Bloque I Normativa general 6 · II Derecho Administrativo y Régimen del Sector Público 6 · III Gestión de Personal 4 · IV Gestión Universitaria 8 · V Gestión Económico-Financiera 1",
+      "subtitle": "Universidad de Valladolid — «Resolución de 12 de febrero de 2026, de la Universidad de Valladolid, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Auxiliares Administrativos» (BOE núm. 47, de 21 de febrero de 2026, págs. 26919–26939; BOE-A-2026-4036): 20 plazas (18 acceso libre + 2 discapacidad); concurso-oposición; fase de oposición con dos ejercicios eliminatorios en una única sesión; cuestionario de preguntas tipo test con cuatro respuestas (una correcta); 110 minutos; respuesta incorrecta penalizada en un tercio del valor; 1er ejercicio 40 preguntas teóricas (temario anexo I); 2º ejercicio 40 preguntas teórico-prácticas (dos supuestos × 20); mínimo 20 puntos sobre 40 en cada ejercicio; fase de concurso (máximo 20 puntos); Anexo I Temario: 5 bloques, 25 temas.",
+      "tagline": "스페인 바야돌리드 대학교(Universidad de Valladolid)가 공고한 Escala de Auxiliares Administrativos(행정보조직, Subgrupo C2) 채용시험입니다. BOE-A-2026-4036(2026-02-21) 공고로 오포시시온 2개 연습(제1연습 이론 40문항 + 제2연습 실무 40문항)을 한 회차 110분 동안 4지선다로 치르며, 오답은 −1/3 감점, 각 연습 40점 만점에 최소 20점을 받아야 합니다. 출제 범위는 Anexo I의 5개 블록 25개 주제(헌법·투명성·개인정보·산업안전·평등, LPAC·LRJSP, 공무원법·카스티야이레온 공무원법·근로자기본법·과학기술혁신법, UVa 정관·LOSU·카스티야이레온 대학법·RD 822/2021·학사·등록·공동생활·진급 규정, 예산)입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Escala de Auxiliares Administrativos de la Universidad de Valladolid (UVa) — Subgrupo C2 — 80 preguntas tipo test (1er ejercicio 40 + 2º ejercicio 40 en 2 supuestos × 20) · 110 minutos · 4 opciones · −1/3 por error · mínimo 20/40 en cada ejercicio · Anexo I: 5 bloques, 25 temas (6/6/4/8/1)"
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:22+09:00",
+      "bytes": 3902021,
+      "bytesRaw": 39619723,
+      "encoding": "gzip",
+      "sha256Gz": "d1db9c1648851beea1b47ae694f2541761a3df39924a258a495a06dad0746941",
+      "sha256": "97d8da0a1f15c20cc0759ab4bf4d24570bb2832acb2e5c7bccb5cd5a0d6e80b2",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-uva-auxiliares-administrativos-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-ual-auxiliar-administrativa-2027",
+      "appId": "es-ual-auxiliar-administrativa-2027",
+      "packageId": "kr.workinvision.es-ual-auxiliar-administrativa-2027",
+      "title": "스페인 알메리아대학교 행정보조원 — Escala Auxiliar Administrativa de la Universidad de Almería (Subgrupo C2 · 21 plazas · primer ejercicio 50문항+2 supuestos×15문항 · −1/4 · 0–10점 / 0–5점×2 · segundo ejercicio 실무 0–20점 · oposición 40점 + concurso 17점 · 합격선은 Tribunal이 사전 결정 · 24개 주제: Normativa general 8 · Normativa universitaria 15 · Informática 1)",
+      "subtitle": "Universidad de Almería — «Resolución de 30 de junio de 2026, de la Universidad de Almería, por la que se convocan pruebas selectivas para ingreso, por el sistema general de acceso libre, en la Escala Auxiliar Administrativa» (BOE núm. 164, de 7 de julio de 2026; BOJA núm. 132, de 10 de julio de 2026): 21 plazas de funcionario de carrera (Subgrupo C2), 1 reservada para personas con discapacidad igual o superior al 33 por ciento. Primer ejercicio: parte 1, cuestionario de cuatro respuestas alternativas sobre los bloques I y II, máximo 50 preguntas, 60 minutos, 0–10 puntos; parte 2, 2 supuestos prácticos de hasta 15 preguntas cada uno sobre el bloque II, 60 minutos, 0–5 puntos cada uno; cada error penaliza un cuarto: AC = A − (F × 0,25); las preguntas no contestadas no se tienen en cuenta. Segundo ejercicio: demostración práctica de informática (bloque III) sobre PC, 0–20 puntos, 2 horas y 30 minutos. Fase de oposición 40 puntos; fase de concurso 17 puntos. Anexo II Programa: 24 temas — I. Normativa general 8 · II. Normativa universitaria 15 · III. Informática 1 (Microsoft 365: Excel y Word).",
+      "tagline": "스페인 알메리아대학교(Universidad de Almería)가 2026년 7월 7일 국보(BOE)에 공고한 행정보조원(Escala Auxiliar Administrativa, Subgrupo C2) 정규직 채용시험입니다. 21개 정원(장애인 1명 예약), 4지선다, 오답 −1/4, 첫 시험은 최대 50문항(블록 I·II)과 실무 2세트(각 최대 15문항, 블록 II), 두 번째 시험은 컴퓨터 실무(블록 III: Microsoft 365 Word·Excel) 20점입니다. 주제는 24개(일반법규 8 · 대학법규 15 · 정보화 1)입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Universidad de Almería — Escala Auxiliar Administrativa (Subgrupo C2) — 21 plazas · primer ejercicio: máximo 50 preguntas (bloques I y II, 60 min, 0–10 puntos) + 2 supuestos de hasta 15 preguntas (bloque II, 60 min, 0–5 puntos cada uno) · error −1/4 (AC = A − (F × 0,25)) · segundo ejercicio: práctica de informática (bloque III), 0–20 puntos, 2 h 30 min · oposición 40 puntos · concurso 17 puntos · Anexo II Programa: 24 temas (I. Normativa general 8 · II. Normativa universitaria 15 · III. Informática 1: Microsoft 365 Excel y Word)"
+      ],
+      "subjectCount": 3,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:16+09:00",
+      "bytes": 3315024,
+      "bytesRaw": 29633472,
+      "encoding": "gzip",
+      "sha256Gz": "199f08d84f992bd57d6c8d85940a66c28bd1a3c4546fd4a04f8d1f5771b73470",
+      "sha256": "42f4413ebe8522a8adaf8695be8c72ffc71fff167210948e15480645fa84ac15",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-ual-auxiliar-administrativa-2027_pack.json.gz"
+    },
+    {
       "appSlug": "es-huesca-ayuntamiento-auxiliar-2027",
       "appId": "es-huesca-ayuntamiento-auxiliar-2027",
       "packageId": "kr.workinvision.es-huesca-ayuntamiento-auxiliar-2027",
@@ -2361,6 +2449,50 @@
       "sha256Gz": "581897d4540d743bd3d851404bb386b9f92259f7b1487bafa7fa4abe77707829",
       "sha256": "85ca2fb20e27a4387fd7b5973a3c6e3c1e14e9603b3fb4ac19df43aa4535b0f1",
       "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/18-ttalki-es-testdgt_pack.json.gz"
+    },
+    {
+      "appSlug": "es-uc3m-auxiliar-administrativa-2027",
+      "appId": "es-uc3m-auxiliar-administrativa-2027",
+      "packageId": "kr.workinvision.es-uc3m-auxiliar-administrativa-2027",
+      "title": "스페인 카를로스 3세 대학교(UC3M) 행정보조원 — Escala Auxiliar Administrativa, Grupo C, Subgrupo C2 (34 plazas · acceso libre · 70문항+5 예비문항 · 4지선다 · 60분 · 오답 −1/3 · 합격 35점/70점 · 20개 테마: 일반 9 · 인사 3 · 대학행정 5 · 재무 3)",
+      "subtitle": "Universidad Carlos III de Madrid — Resolución de 30 de junio de 2026, de la Universidad Carlos III de Madrid, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Auxiliar Administrativa (BOE núm. 163, de 6 de julio de 2026; BOE-A-2026-14624). 34 plazas, grupo C, subgrupo C2. Fase de oposición 70% (único ejercicio, obligatorio y eliminatorio: cuestionario tipo test de 70 preguntas y 5 adicionales de reserva, cuatro respuestas alternativas, 1 punto correcta, pregunta en blanco sin valoración, error −1/3, 60 minutos, calificación 0–70, mínimo 35 puntos) + fase de concurso 30% (idioma inglés y experiencia profesional). Anexo I Programa: I. Temas generales (1–9: Constitución Española de 1978; Ley 39/2015; Ley 40/2015; Ley Orgánica 3/2018; Ley 10/2019 de Transparencia y Participación de la Comunidad de Madrid; Ley Orgánica 3/2007; Word 2019, Excel 2019 y herramientas Google; correo electrónico) — II. Gestión de Recursos Humanos (10–12: TREBEP; Real Decreto 364/1995 y Ley 53/1984; Ley 31/1995 de Prevención de Riesgos Laborales) — III. Gestión Universitaria (13–17: Ley Orgánica 2/2023 del Sistema Universitario; Estatutos de la UC3M; Real Decreto 822/2021; Real Decreto 534/2024) — IV. Gestión Económico-Financiera (18–20: presupuesto de la UC3M; Ley 9/2017 de Contratos del Sector Público).",
+      "tagline": "스페인 마드리드의 공립대학인 카를로스 3세 대학교(UC3M)가 공고한 Escala Auxiliar Administrativa(행정보조원, Grupo C2) 공개채용 시험입니다. 오프닝 단계는 70문항(+5 예비문항) 4지선다 60분, 오답 −1/3 감점, 70점 만점에 35점 이상 합격이며, 프로그램은 헌법·행정절차법·공공부문법·개인정보·투명성·평등·오피스, 공무원 인사·노동안전, 대학기본법(LOSU)·UC3M 정관·대학원 규정, UC3M 예산과 공공계약법의 20개 테마로 구성됩니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Escala Auxiliar Administrativa (Grupo C, Subgrupo C2) — Universidad Carlos III de Madrid — acceso libre: 70 preguntas + 5 de reserva · 4 respuestas alternativas · 60 minutos · error −1/3 · 0–70, mínimo 35 · fase de oposición 70% + fase de concurso 30% · 20 temas (4 bloques)"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:18+09:00",
+      "bytes": 3186808,
+      "bytesRaw": 34051244,
+      "encoding": "gzip",
+      "sha256Gz": "c21741f4d4218df421327aa731fa649269cc44dacda343ad5c0f7b5a24ae5ff7",
+      "sha256": "a91277a424ace2cf3cb4324accd8dc6781619f09cbd2a9af0033d4f4947cdb38",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-uc3m-auxiliar-administrativa-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-sacyl-auxiliar-administrativo-2027",
+      "appId": "es-sacyl-auxiliar-administrativo-2027",
+      "packageId": "kr.workinvision.es-sacyl-auxiliar-administrativo-2027",
+      "title": "스페인 카스티야이레온 보건청(SACYL) 행정보조원 — Auxiliar Administrativo del Servicio de Salud de Castilla y León (130 plazas · 80문항: 60 일반 + 20 실무(주제 21–29) · 4지선다 · 100분 · 오답 −1/4 · 0–150점 · 합격 기준: 상위 10개 점수 평균의 60% 이상 · 29개 주제: 일반 20 · 정보화 9)",
+      "subtitle": "Servicio de Salud de Castilla y León (Gerencia Regional de Salud) — «ORDEN SAN/1378/2026, de 10 de diciembre» (BOCyL n.º 239, de 14 de diciembre de 2026), por la que se convoca proceso selectivo para el acceso a la condición de personal estatutario fijo de la categoría de Auxiliar Administrativo del Servicio de Salud de Castilla y León: 130 plazas (13 reservadas para personas con discapacidad). Fase de oposición: ejercicio único, obligatorio y eliminatorio, en dos partes realizadas en la misma sesión — primera parte: 60 preguntas sobre todo el programa; segunda parte: 20 preguntas tipo test sobre uno o varios supuestos prácticos referidos a los temas 21 a 29; más el 10% de preguntas de reserva; cuatro respuestas alternativas; el error penaliza con un cuarto del valor de la respuesta correcta; las preguntas en blanco no puntúan ni restan; 100 minutos; el ejercicio se califica de 0 a 150 puntos y para superarlo hay que obtener al menos el 60% de la puntuación resultante de la media de las 10 puntuaciones más altas; fase de concurso 100 puntos (40%). Anexo II Programa: 29 temas.",
+      "tagline": "스페인 카스티야이레온 자치주 보건청(Gerencia Regional de Salud — SACYL)이 시행하는 행정보조원(Auxiliar Administrativo) 정규직 채용시험입니다. 2026년 12월 14일 자치주 공보(BOCyL n.º 239)에 공고된 최신 회차로, 80문항(프로그램 전체 60문항 + 주제 21–29 실무 20문항), 4지선다, 오답 −1/4, 100분, 0–150점 만점이며 상위 10명 점수 평균의 60% 이상이면 합격입니다. 프로그램은 29개 주제(보건조직·의료인력·행정절차·정보화 등)로 구성됩니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Auxiliar Administrativo del Servicio de Salud de Castilla y León — acceso libre: 80 preguntas (60 sobre todo el programa + 20 de supuesto práctico de los temas 21 a 29) + 10% de reserva · 4 respuestas alternativas · 100 minutos · error −1/4 · 0–150 puntos · superación ≥60% de la media de las 10 puntuaciones más altas · fase de oposición 60% + fase de concurso 40% · 29 temas"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:17+09:00",
+      "bytes": 2827771,
+      "bytesRaw": 29596124,
+      "encoding": "gzip",
+      "sha256Gz": "2073d403a9bb054a4ef736b92c44247fb052dcd1e028ee239e0c3af559abbbd0",
+      "sha256": "79631dfa613c822e9b5f3227e051cb6feecd40f3befc3d209c0a159c50cfd4cb",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-sacyl-auxiliar-administrativo-2027_pack.json.gz"
     },
     {
       "appSlug": "es-constantina-ayuntamiento-auxiliar-2027",
