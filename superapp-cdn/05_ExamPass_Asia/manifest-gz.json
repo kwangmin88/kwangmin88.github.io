@@ -3,16 +3,16 @@
   "manifestType": "category_manifest",
   "category": "05_ExamPass_Asia",
   "displayName": "ExamPass Asia",
-  "bundleVersion": "3.31.1",
+  "bundleVersion": "3.32.1",
   "cdnProfile": "gzip",
-  "packCount": 154,
-  "questionCount": 505418,
-  "subjectCount": 1031,
+  "packCount": 156,
+  "questionCount": 512018,
+  "subjectCount": 1047,
   "basePath": "packs/",
-  "updatedAt": "2026-12-24T04:32:29+09:00",
+  "updatedAt": "2026-12-24T14:19:20+09:00",
   "movedTo": "https://kwangmin88.github.io/superapp-cdn-d/manifest_part4.json",
   "stub": true,
-  "note": "v3.31.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.32.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "in-upsc-cds-2027",
@@ -2196,6 +2196,28 @@
       "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/kenchikushi1pass_pack.json.gz"
     },
     {
+      "appSlug": "jp-doboku-kensetsu-2-2027",
+      "appId": "jp-doboku-kensetsu-2-2027",
+      "packageId": "kr.workinvision.jp-doboku-kensetsu-2-2027",
+      "title": "일본 2級土木施工管理技士 第一次検定（種別：土木） — 一般財団法人 全国建設研修センター (四肢択一 66문항 중 45문항 답안 · 2시간 10분 · 합격 기준 득점 60% 이상 · 7개 출제구분: 工学基礎知識 5 · 土木一般 11→9 · 専門土木 20→6 · 法規 11→6 · 共通工学 4 · 施工管理法 7 · 施工管理法（基礎的な能力） 8)",
+      "subtitle": "一般財団法人 全国建設研修センター「2級土木施工管理技術検定 第一次検定（種別：土木）」(令和8年度) — 国土交通大臣指定試験機関による国家試験。第一次検定は四肢択一・マークシート方式で、出題数66問、うち45問を解答（No.1〜5 必須、No.6〜16 のうち9問、No.17〜36 のうち6問、No.37〜47 のうち6問、No.48〜66 必須）、試験時間2時間10分、合格基準は得点が60%以上。第一次検定合格者は「2級土木施工管理技士補」の国家資格を取得する。",
+      "tagline": "일본 건설업법에 근거한 국가시험 2級土木施工管理技士 第一次検定(토목)입니다. 66문항 중 45문항을 골라 답하는 사지선다 시험으로, 工学基礎知識(土質工学·構造力学·水理学) · 土木一般(土工·コンクリート工·基礎工) · 専門土木 · 法規 · 共通工学(測量·契約·設計·機械·電気) · 施工管理法 · 施工管理法（基礎的な能力）의 7개 출제구분에서 2시간 10분 · 60% 이상이면 합격입니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "2級土木施工管理技士 第一次検定（種別：土木）— 一般財団法人 全国建設研修センター — 四肢択一 66問中45問解答 · 2時間10分 · 合格基準 得点60%以上 · 7出題区分 工学基礎知識5 / 土木一般11→9 / 専門土木20→6 / 法規11→6 / 共通工学4 / 施工管理法7 / 施工管理法（基礎的な能力）8"
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T14:19:03+09:00",
+      "bytes": 751309,
+      "bytesRaw": 23364489,
+      "encoding": "gzip",
+      "sha256Gz": "72a54c45139a32e0f807af91cd1ec7e0a695113f405f35e19840e9f03c3ca284",
+      "sha256": "846a4bfe5dfdf36c5759d483fe9531f317e5187c95322f4b9fe5ecf7b2c73a0a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/jp-doboku-kensetsu-2-2027_pack.json.gz"
+    },
+    {
       "appSlug": "02-ttalki-jp-itpassport-fe",
       "appId": "02-ttalki-jp-itpassport-fe",
       "packageId": "kr.workinvision.superapp.02ttalkijpitpassportfe",
@@ -2216,6 +2238,28 @@
       "sha256Gz": "1281de1673b3bff06e8b784c2c32e62fdfcec20a6a307e8f7ff87a5e1b26873f",
       "sha256": "ad465a548b6ed9da384f3c430e57f25b36588e8fbf68505807c2ec7b962b4faa",
       "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/02-ttalki-jp-itpassport-fe_pack.json.gz"
+    },
+    {
+      "appSlug": "jp-electrician-class-1-2027",
+      "appId": "jp-electrician-class-1-2027",
+      "packageId": "kr.workinvision.jp-electrician-class-1-2027",
+      "title": "일본 第一種電気工事士 学科試験 — 一般財団法人 電気技術者試験センター (四肢択一 50問 · 140분 · 合格基準点 60점 · 1問2점 · 9개 과목: 電気に関する基礎理論 · 配電理論及び配線設計 · 電気応用 · 電気機器、蓄電池、配線器具、電気工事用の材料及び工具並びに受電設備 · 電気工事の施工方法 · 自家用電気工作物の検査方法 · 配線図 · 発電施設、送電施設及び変電施設の基礎的な構造及び特性 · 一般用電気工作物等及び自家用電気工作物の保安に関する法令)",
+      "subtitle": "一般財団法人 電気技術者試験センター「第一種電気工事士試験 学科試験」— 試験方法: 以下の科目と範囲から出題される一般問題、配線図問題に四肢択一方式で解答する。試験時間 140分、出題数 50問 (一般問題 40問程度・配線図問題 10問程度)。学科試験科目は9科目: 電気に関する基礎理論 / 配電理論及び配線設計 / 電気応用 / 電気機器、蓄電池、配線器具、電気工事用の材料及び工具並びに受電設備 / 電気工事の施工方法 / 自家用電気工作物の検査方法 / 配線図 / 発電施設、送電施設及び変電施設の基礎的な構造及び特性 / 一般用電気工作物等及び自家用電気工作物の保安に関する法令。合格基準点は60点(1問2点)、令和5年度からCBT方式を導入(令和9年度より原則CBT方式へ移行)。",
+      "tagline": "일본 국가자격 第一種電気工事士 학과시험입니다. 一般用電気工作物와 自家用電気工作物의 전기공사를 다루는 자격으로, 학과시험은 9개 과목에서 사지선다 50문항 · 140분 · 100점 만점(1문항 2점) · 60점 이상이면 합격입니다. 고압 수전설비(單線結線圖), 配線圖, 自家用電気工作物의 檢查方法, 電氣設備技術基準과 法令까지 출제합니다.",
+      "category": "05_ExamPass_Asia",
+      "examNames": [
+        "第一種電気工事士 学科試験 (一般財団法人 電気技術者試験センター) — 四肢択一 50問 · 140分 · 合格基準点 60点 (1問2点, 30問/50問) · 9科目: 電気に関する基礎理論 / 配電理論及び配線設計 / 電気応用 / 電気機器、蓄電池、配線器具、電気工事用の材料及び工具並びに受電設備 / 電気工事の施工方法 / 自家用電気工作物の検査方法 / 配線図 / 発電施設、送電施設及び変電施設の基礎的な構造及び特性 / 一般用電気工作物等及び自家用電気工作物の保安に関する法令"
+      ],
+      "subjectCount": 9,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T14:19:03+09:00",
+      "bytes": 654613,
+      "bytesRaw": 18699138,
+      "encoding": "gzip",
+      "sha256Gz": "159b0d8ac4a1654fa1276bd3f2ff1ea09573f7c6a5ab73ace4c8dea7a482361f",
+      "sha256": "44da47bdb3696e5df556448a11e40d7627742f5aaf8e8812228d4ecf3973dd01",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/05_ExamPass_Asia/packs/jp-electrician-class-1-2027_pack.json.gz"
     },
     {
       "appSlug": "jp-kaigo-2026",

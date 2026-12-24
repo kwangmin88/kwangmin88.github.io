@@ -3,16 +3,16 @@
   "manifestType": "category_manifest",
   "category": "06_EuroCert_Master",
   "displayName": "EuroCert Master",
-  "bundleVersion": "3.31.1",
+  "bundleVersion": "3.32.1",
   "cdnProfile": "gzip",
-  "packCount": 130,
-  "questionCount": 355714,
-  "subjectCount": 1079,
+  "packCount": 134,
+  "questionCount": 368914,
+  "subjectCount": 1100,
   "basePath": "packs/",
-  "updatedAt": "2026-12-24T04:32:29+09:00",
+  "updatedAt": "2026-12-24T14:19:20+09:00",
   "movedTo": "https://kwangmin88.github.io/superapp-cdn-d/manifest_part4.json",
   "stub": true,
-  "note": "v3.31.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
+  "note": "v3.32.1 5분할 배포 C안 호환 스텁 — 실제 팩은 movedTo 사이트의 절대 URL에 있습니다.",
   "packs": [
     {
       "appSlug": "bs7671pass",
@@ -2253,6 +2253,28 @@
       "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/se-korkort-2026_pack.json.gz"
     },
     {
+      "appSlug": "es-unia-auxiliar-administrativa-2027",
+      "appId": "es-unia-auxiliar-administrativa-2027",
+      "packageId": "kr.workinvision.es-unia-auxiliar-administrativa-2027",
+      "title": "스페인 Universidad Internacional de Andalucía (UNIA) Escala Auxiliar Administrativa (Subgrupo C2) — 단일 시험 2개 섹션(Sección 1 60 % · Sección 2 40 %) · 4지선다 · NA − (NE/3) 감점 · 10점 만점 · 각 섹션 최소 50 % · Anexo II Temario 46개 주제 (Apartado A 34 · Apartado B 12)",
+      "subtitle": "Universidad Internacional de Andalucía (UNIA) — «Resolución de 2 de julio de 2026, de la Universidad Internacional de Andalucía, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Auxiliar Administrativa» (BOE núm. 165, de 8 de julio de 2026, págs. 94378–94393; BOE-A-2026-14830; 3 plazas en la Sede Antonio Machado, Baeza, 1 de ellas reservada a personas con discapacidad; hermana BOE-A-2026-14831, 1 plaza en la Sede Tecnológica de Málaga): concurso-oposición libre, Subgrupo C2; fase de oposición: un único ejercicio con dos secciones diferenciadas — cuestionario de preguntas tipo test teóricas y prácticas con cuatro respuestas alternativas (solo una correcta) sobre el temario del Anexo II; Resultado = NA − (NE/3); Sección 1 = 60 %, Sección 2 = 40 %; máximo 10 puntos; mínimo el 50 % de la puntuación máxima en cada sección; fase de concurso: máximo 5 puntos (servicios prestados hasta 4; inglés hasta 1).",
+      "tagline": "스페인 Universidad Internacional de Andalucía(UNIA)가 공고한 Escala Auxiliar Administrativa(행정보조직, Subgrupo C2) 채용시험입니다. BOE-A-2026-14830(2026-07-08)·BOE-A-2026-14831 공고로 단일 시험이 두 섹션(60 %·40 %) 4지선다형으로 출제되고 NA − (NE/3)으로 채점하며, 출제 범위는 Anexo II의 46개 주제(Apartado A 34 · Apartado B 12)입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Escala Auxiliar Administrativa de la Universidad Internacional de Andalucía (UNIA) — Subgrupo C2 — fase de oposición: un único ejercicio con dos secciones diferenciadas (Sección 1 60 % · Sección 2 40 %), cuestionario tipo test con cuatro respuestas alternativas, Resultado = NA − (NE/3), máximo 10 puntos, mínimo 50 % en cada sección — Anexo II Temario 46 temas: Apartado A 1–34 · Apartado B 35–46"
+      ],
+      "subjectCount": 2,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T14:18:58+09:00",
+      "bytes": 2867609,
+      "bytesRaw": 24966815,
+      "encoding": "gzip",
+      "sha256Gz": "47ba6c2260127422f5ca5bd0f306d19e249b2c17abb343c97cafe1bb7ce12628",
+      "sha256": "26575d36d36549a6940fb8864ac8641a888060207f1e3a5aa15d9db7d0781d7a",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-unia-auxiliar-administrativa-2027_pack.json.gz"
+    },
+    {
       "appSlug": "es-age-gestion-civil-2027",
       "appId": "es-age-gestion-civil-2027",
       "packageId": "kr.workinvision.es-age-gestion-civil-2027",
@@ -2317,6 +2339,28 @@
       "sha256Gz": "41d365428912b2c19d98de51ab7094c70c0a89ddba88f6480ca97d85c4b675b9",
       "sha256": "f0d7a560c62bb8de9b7880c17d3de9aaebdbb59b5ebe2047330c905d4bf1a89b",
       "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-uned-auxiliares-administrativos-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-uam-auxiliar-administrativa-2027",
+      "appId": "es-uam-auxiliar-administrativa-2027",
+      "packageId": "kr.workinvision.es-uam-auxiliar-administrativa-2027",
+      "title": "스페인 마드리드 자치대학교 Universidad Autónoma de Madrid (UAM) Escala Auxiliar Administrativa (Subgrupo C2) — 100문항 4지선다 · 100분 · 정답 0,8점 · 오답 −1/3(문항값의 1/3) · 80점 만점 최소 40점(순정답 50) · Anexo III Temario 20개 주제 (I. Legislación general 8 · II. Gestión académica 7 · III. Gestión de Personal 3 · IV. Gestión Económica 2)",
+      "subtitle": "Universidad Autónoma de Madrid — «Resolución de 7 de abril de 2026, de la Universidad Autónoma de Madrid, por la que se publica la convocatoria de pruebas selectivas para ingreso, por el sistema general de acceso libre, en la Escala Auxiliar Administrativa» (BOE núm. 90, de 13 de abril de 2026, pág. 52396; BOE-A-2026-8174; bases en BOCM núm. 81, de 7 de abril de 2026, pág. 60): 17 plazas por oposición libre y 25 plazas por concurso-oposición libre (42 plazas), Subgrupo C2; fase de oposición: un único ejercicio eliminatorio — cuestionario de 100 preguntas tipo test basadas en el Anexo III (más 10 preguntas de reserva), 100 minutos, 0,8 puntos por acierto, penalización de 1/3 del valor de una pregunta correcta por error, calificación 0–80 puntos, mínimo 40 puntos (50 preguntas netas correctas); conocimiento de inglés B1 voluntario (hasta 5 puntos); fase de concurso hasta 15 puntos.",
+      "tagline": "스페인 마드리드 자치대학교(Universidad Autónoma de Madrid)가 공고한 Escala Auxiliar Administrativa(행정보조직, Subgrupo C2) 채용시험입니다. BOE-A-2026-8174(2026-04-13)·BOCM 81호(2026-04-07) 공고로 단일 오푸지시온 연습이 100문항 4지선다(100분·정답 0,8점·오답은 정답값의 1/3 감점·80점 만점 최소 40점 = 순정답 50문항)이며, 출제 범위는 Anexo III의 20개 주제(I. Legislación general 8 · II. Gestión académica 7 · III. Gestión de Personal 3 · IV. Gestión Económica 2)입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Escala Auxiliar Administrativa de la Universidad Autónoma de Madrid (UAM) — Subgrupo C2 — fase de oposición: un único ejercicio de 100 preguntas tipo test del Anexo III (+10 de reserva), 100 minutos, 0,8 por acierto, error −1/3 del valor de la pregunta correcta, 0–80 puntos, mínimo 40 (50 netas) — Anexo III Temario 20 temas: I. Legislación general 8 · II. Gestión académica 7 · III. Gestión de Personal 3 · IV. Gestión Económica 2"
+      ],
+      "subjectCount": 4,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T14:18:58+09:00",
+      "bytes": 3599113,
+      "bytesRaw": 36596671,
+      "encoding": "gzip",
+      "sha256Gz": "8e133f8acd680813a1abdedee721394e6161991668024dfe8704b50b06ddc467",
+      "sha256": "5402ac61a2e87d642975e34ade3ba4c410a81fc89c0a9612758c484293f0d589",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-uam-auxiliar-administrativa-2027_pack.json.gz"
     },
     {
       "appSlug": "es-ucm-auxiliar-administrativa-2027",
@@ -2405,6 +2449,28 @@
       "sha256Gz": "199f08d84f992bd57d6c8d85940a66c28bd1a3c4546fd4a04f8d1f5771b73470",
       "sha256": "42f4413ebe8522a8adaf8695be8c72ffc71fff167210948e15480645fa84ac15",
       "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-ual-auxiliar-administrativa-2027_pack.json.gz"
+    },
+    {
+      "appSlug": "es-unex-auxiliar-administrativa-2027",
+      "appId": "es-unex-auxiliar-administrativa-2027",
+      "packageId": "kr.workinvision.es-unex-auxiliar-administrativa-2027",
+      "title": "스페인 엑스트레마두라 대학교 Escala Auxiliar Administrativa (UEx · Subgrupo C2) — 1er ejercicio 최대 100문항 · 4지선다 · 오답 −0,10 · 2시간 이상 · 0–30점 만점 최소 15점 · 2º ejercicio Word Office 365 40문항 · 45분 · Anexo III Programa 25개 주제 (A) Parte general 13 · B) Parte específica 12)",
+      "subtitle": "Universidad de Extremadura — «Resolución de 5 de febrero de 2026, de la Universidad de Extremadura, por la que se convocan pruebas selectivas para ingreso, por el sistema general de acceso libre, en la Escala Auxiliar Administrativa» (BOE núm. 41, de 16 de febrero de 2026, págs. 24336–24349; BOE-A-2026-3576): 20 plazas (3 reservadas a personas con discapacidad), Subgrupo C2, concurso-oposición; fase de oposición de dos ejercicios obligatorios y eliminatorios: 1er ejercicio, cuestionario de hasta 100 preguntas con cuatro respuestas (una correcta) sobre el Anexo III, penalización 0,10 por errónea, tiempo no inferior a dos horas, 0–30 puntos con mínimo 15; 2º ejercicio, prueba práctica de Word (Office 365) de hasta 40 preguntas, penalización 0,15, 45 minutos, 0–30 puntos con mínimo 15; fase de concurso hasta 40 puntos; Anexo III Programa: A) Parte general (temas 1–13) y B) Parte específica (temas 14–25).",
+      "tagline": "스페인 엑스트레마두라 대학교(Universidad de Extremadura)가 공고한 Escala Auxiliar Administrativa(행정보조직, Subgrupo C2) 채용시험입니다. BOE-A-2026-3576(2026-02-16) 공고로 오푸지시온은 제1연습 최대 100문항 4지선다(오답 −0,10·2시간 이상·30점 만점 최소 15점)와 제2연습 Word Office 365 실기 40문항(45분·최소 15점)이며, 출제 범위는 Anexo III의 25개 주제(헌법·LRJSP·LPAC·EBEP·겸직금지법·산업안전, UEx 제3차 규정협약·UEx 정관(Decreto 163/2026)·LOSU·RD 534/2024·RD 1125/2003·RD 22/2015·RD 822/2021·UEx 진급·평가 규정)입니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Escala Auxiliar Administrativa de la Universidad de Extremadura (UEx) — Subgrupo C2 — 1er ejercicio hasta 100 preguntas tipo test (4 opciones, −0,10, ≥2 horas, 0–30 puntos, mínimo 15) + 2º ejercicio práctico Word Office 365 hasta 40 preguntas (45 minutos, −0,15, mínimo 15) — Anexo III Programa 25 temas: A) Parte general 13 · B) Parte específica 12"
+      ],
+      "subjectCount": 2,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T14:18:59+09:00",
+      "bytes": 4907344,
+      "bytesRaw": 40956527,
+      "encoding": "gzip",
+      "sha256Gz": "de40a3d5d7f78204cb54eadcdcb5475b915bcfdd2d41edc153ea11c2906ff0dc",
+      "sha256": "486c177605883654148b1794bf423fad51771183b84a277d938effa11e44cad4",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/es-unex-auxiliar-administrativa-2027_pack.json.gz"
     },
     {
       "appSlug": "es-huesca-ayuntamiento-auxiliar-2027",
@@ -2901,6 +2967,28 @@
       "sha256Gz": "da87433403e256729e0ce2a1298a6809b34aa7e3a10473ac3cbacf73872463bd",
       "sha256": "28182ca3a24c1068a9f94ed08e3ae0cd31afe40c6bddcc82c2312ca8d800ab5c",
       "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/it-sfp-admission-2026_pack.json.gz"
+    },
+    {
+      "appSlug": "it-mic-assistenti-cultura-2027",
+      "appId": "it-mic-assistenti-cultura-2027",
+      "packageId": "kr.workinvision.it-mic-assistenti-cultura-2027",
+      "title": "이탈리아 문화부 1,800명 공개채용 — Area assistenti, Codice 01 assistente per la tutela, accoglienza e vigilanza per il patrimonio e i servizi culturali (Commissione RIPAM · Ministero della cultura: 40문항 · 60분 · 4지선다 · +0,75/−0,25 · 합격 21/30 · 10문항 공통 + 15문항 Codice 01 전용 + 7문항 논리 + 8문항 상황판단)",
+      "subtitle": "Ministero della cultura — «Concorso pubblico, su base territoriale, per esami, per il reclutamento di un contingente complessivo di n. 1.800 unità di personale non dirigenziale, a tempo pieno e indeterminato, da inquadrare nell'Area assistenti dei ruoli del Ministero della cultura» (bando pubblicato l'11 dicembre 2025; n. 1.500 posti Codice 01 assistente per la tutela, accoglienza e vigilanza per il patrimonio e i servizi culturali; n. 300 posti Codice 02 assistente tecnico). Prova scritta unica: 40 quesiti a risposta multipla in 60 minuti — 25 quesiti di materia (10 comuni + 15 specifici del Codice 01), 7 quesiti di logica, 8 quesiti situazionali; punteggio +0,75 risposta esatta, 0 mancata risposta, −0,25 risposta errata (situazionali: +0,75 / +0,375 / 0); soglia 21/30.",
+      "tagline": "이탈리아 문화부(MiC)가 Commissione RIPAM을 통해 실시하는 1,800명 규모 공개채용(Area assistenti) 중 Codice 01 «assistente per la tutela, accoglienza e vigilanza per il patrimonio e i servizi culturali»(문화유산 보호·안내·감시 보좌) 시험입니다. 유일한 필기시험은 40문항 4지선다 · 60분 · 오답 −0,25 · 21/30 이상 합격이며, 공통 10문항과 Codice 01 전용 15문항(산업안전·마케팅·문화유산법·문화부 조직), 논리 7문항, 상황판단 8문항으로 구성됩니다.",
+      "category": "06_EuroCert_Master",
+      "examNames": [
+        "Ministero della cultura — Concorso pubblico 1.800 unità Area assistenti Codice 01 (Commissione RIPAM) — 40 quesiti a risposta multipla · 60 minuti · +0,75/−0,25 · soglia 21/30 · 10 quesiti comuni + 15 quesiti specifici Codice 01 + 7 logica + 8 situazionali"
+      ],
+      "subjectCount": 13,
+      "questionCount": 3300,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T14:19:03+09:00",
+      "bytes": 865157,
+      "bytesRaw": 18854224,
+      "encoding": "gzip",
+      "sha256Gz": "7c9b61b23afb72fab9fd7392a10d0c567d6f2290716b8360ab967ace03130710",
+      "sha256": "15e97884addb3bb84bd99d3a158754d9e8577a197721197aa705291746bd0a92",
+      "file": "https://kwangmin88.github.io/superapp-cdn-d/06_EuroCert_Master/packs/it-mic-assistenti-cultura-2027_pack.json.gz"
     },
     {
       "appSlug": "euro-central-east-driving-2026",
